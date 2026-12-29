@@ -1,0 +1,728 @@
+[
+  {
+    "name": "疲惫",
+    "keys": [
+      "capek",
+      "lelah",
+      "letih",
+      "疲惫",
+      "好累",
+      "很累",
+      "累死",
+      "累了"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "体贴",
+        "ref": "chat-062"
+      },
+      {
+        "level": 2,
+        "tone": "倾听",
+        "ref": "chat-061"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Kalau hari ini ada tombol skip, bagian mana yang mau kamu lewatin? 😄",
+        "zh": "要是今天有个跳过键，你最想跳过哪一段？"
+      },
+      {
+        "level": 3,
+        "tone": "暖心",
+        "id": "Andai aku di sana, aku pengen bikinin kamu minuman terus duduk nemenin kamu sebentar.",
+        "zh": "要是我在，就给你弄杯喝的，陪你坐会儿。"
+      }
+    ]
+  },
+  {
+    "name": "想静一静",
+    "keys": [
+      "pengen sendiri",
+      "mau sendiri",
+      "butuh waktu sendiri",
+      "jangan ganggu",
+      "nggak mau ngobrol",
+      "想静静",
+      "想一个人待",
+      "想独处",
+      "别打扰",
+      "不想聊天"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "尊重",
+        "ref": "chat-067"
+      },
+      {
+        "level": 1,
+        "tone": "简短",
+        "id": "Oke, aku kasih kamu waktu dulu ya.",
+        "zh": "好，你先自己待会儿。"
+      },
+      {
+        "level": 1,
+        "tone": "体贴",
+        "id": "Nggak perlu balas lagi kok. Semoga nanti rasanya lebih ringan.",
+        "zh": "这条不用回了，希望你待会儿能轻松些。"
+      }
+    ]
+  },
+  {
+    "name": "犯困",
+    "keys": [
+      "ngantuk",
+      "mengantuk",
+      "困了",
+      "好困",
+      "犯困"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "关心",
+        "id": "Masih harus melek atau udah bisa istirahat?",
+        "zh": "还得撑着，还是能休息了？"
+      },
+      {
+        "level": 1,
+        "tone": "轻松",
+        "id": "Matanya udah mulai berat ya? 😄",
+        "zh": "眼皮已经开始打架了吧？"
+      },
+      {
+        "level": 2,
+        "tone": "收尾",
+        "ref": "chat-039"
+      }
+    ]
+  },
+  {
+    "name": "准备睡觉",
+    "keys": [
+      "mau tidur",
+      "pengen tidur",
+      "tidur dulu",
+      "bobo dulu",
+      "mau bobo",
+      "去睡了",
+      "要睡了",
+      "先睡",
+      "想睡觉"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "温柔",
+        "ref": "chat-102"
+      },
+      {
+        "level": 1,
+        "tone": "简短",
+        "id": "Selamat istirahat, semoga bangun nanti lebih segar.",
+        "zh": "好好休息，希望醒来精神好点。"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Oke, ceritanya kita kasih jeda iklan dulu. 😄",
+        "zh": "好，咱们的故事先插播一段广告。😄"
+      }
+    ]
+  },
+  {
+    "name": "睡不着",
+    "keys": [
+      "nggak bisa tidur",
+      "susah tidur",
+      "insomnia",
+      "睡不着",
+      "失眠"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "陪伴",
+        "id": "Kalau mau ngobrol sebentar, aku masih di sini.",
+        "zh": "想聊一会儿的话，我还在。"
+      },
+      {
+        "level": 1,
+        "tone": "体贴",
+        "id": "Tenang aja, kalau mulai ngantuk langsung tidur ya. Nggak usah pamit.",
+        "zh": "困了就直接睡，不用特意说一声。"
+      },
+      {
+        "level": 2,
+        "tone": "倾听",
+        "ref": "chat-026"
+      }
+    ]
+  },
+  {
+    "name": "刚睡醒",
+    "keys": [
+      "baru bangun",
+      "baru melek",
+      "刚醒",
+      "刚睡醒",
+      "刚起床"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "关心",
+        "id": "Tidurnya nyenyak nggak tadi?",
+        "zh": "刚才睡得香吗？"
+      },
+      {
+        "level": 1,
+        "tone": "轻松",
+        "id": "Sekarang lebih butuh kopi atau lima menit lagi? 😄",
+        "zh": "现在更需要咖啡，还是再睡五分钟？"
+      },
+      {
+        "level": 2,
+        "tone": "调侃",
+        "ref": "chat-021"
+      }
+    ]
+  },
+  {
+    "name": "肚子饿",
+    "keys": [
+      "lapar",
+      "laper",
+      "belum makan",
+      "好饿",
+      "饿了",
+      "没吃饭",
+      "还没吃"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "想象",
+        "ref": "chat-022"
+      },
+      {
+        "level": 1,
+        "tone": "关心",
+        "id": "Udah ada makanan di dekat kamu belum?",
+        "zh": "你那边现在有吃的吗？"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Kalau aku sebut nama makanan sekarang, kamu bakal makin lapar nggak? 😂",
+        "zh": "我要是现在报菜名，你会不会更饿？"
+      }
+    ]
+  },
+  {
+    "name": "无聊",
+    "keys": [
+      "gabut",
+      "bosan",
+      "bosen",
+      "nggak ada kerjaan",
+      "好无聊",
+      "无聊",
+      "没事干"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "游戏",
+        "ref": "chat-215"
+      },
+      {
+        "level": 1,
+        "tone": "轻松",
+        "id": "Mau dengar cerita lucu atau main tebak-tebakan?",
+        "zh": "想听个好笑的事还是玩猜谜？"
+      },
+      {
+        "level": 2,
+        "tone": "互动",
+        "ref": "chat-041"
+      }
+    ]
+  },
+  {
+    "name": "正在忙",
+    "keys": [
+      "sibuk",
+      "banyak kerjaan",
+      "lagi kerja",
+      "正忙",
+      "在忙",
+      "很忙",
+      "在上班"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "简短",
+        "ref": "chat-038"
+      },
+      {
+        "level": 1,
+        "tone": "关心",
+        "id": "Semoga lancar ya. Nggak perlu buru-buru balas.",
+        "zh": "希望一切顺利，不用急着回。"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Oke, aku simpan dulu cerita lucunya buat nanti. 😄",
+        "zh": "好，好笑的事我先攒着，等会儿再讲。"
+      }
+    ]
+  },
+  {
+    "name": "刚下班",
+    "keys": [
+      "baru pulang kerja",
+      "selesai kerja",
+      "selesai shift",
+      "baru kelar kerja",
+      "刚下班",
+      "下班了"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "关心",
+        "id": "Udah sampai rumah atau masih di jalan?",
+        "zh": "已经到家了，还是在路上？"
+      },
+      {
+        "level": 1,
+        "tone": "体贴",
+        "id": "Selamat istirahat ya, akhirnya punya waktu buat diri sendiri.",
+        "zh": "好好歇会儿，终于有自己的时间了。"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "ref": "chat-028"
+      }
+    ]
+  },
+  {
+    "name": "心烦",
+    "keys": [
+      "kesal",
+      "kesel",
+      "bete",
+      "sebel",
+      "emosi",
+      "bad mood",
+      "好烦",
+      "烦死",
+      "生气了",
+      "心烦"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "倾听",
+        "id": "Mau cerita apa yang bikin kamu kesal?",
+        "zh": "想讲讲是什么让你这么烦吗？"
+      },
+      {
+        "level": 1,
+        "tone": "共情",
+        "id": "Duh, kedengarannya hari ini berat banget buat kamu.",
+        "zh": "听起来你今天挺不好过的。"
+      },
+      {
+        "level": 2,
+        "tone": "支持",
+        "ref": "chat-063"
+      }
+    ]
+  },
+  {
+    "name": "难过",
+    "keys": [
+      "sedih",
+      "pengen nangis",
+      "mau nangis",
+      "kecewa",
+      "难过",
+      "伤心",
+      "想哭",
+      "失落"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "陪伴",
+        "id": "Aku di sini ya. Nggak perlu buru-buru cerita.",
+        "zh": "我在这儿，不用急着讲。"
+      },
+      {
+        "level": 1,
+        "tone": "倾听",
+        "id": "Kalau kamu mau cerita, aku dengerin. Mulai dari mana aja boleh.",
+        "zh": "你想说的话我听着，从哪儿讲都行。"
+      },
+      {
+        "level": 2,
+        "tone": "关心",
+        "id": "Mau ditemenin ngobrol atau lebih pengen tenang dulu?",
+        "zh": "想让我陪你聊聊，还是想先静一静？"
+      }
+    ]
+  },
+  {
+    "name": "身体不舒服",
+    "keys": [
+      "nggak enak badan",
+      "sakit kepala",
+      "demam",
+      "flu",
+      "pusing",
+      "不舒服",
+      "头疼",
+      "感冒",
+      "发烧"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "关心",
+        "id": "Sekarang rasanya gimana? Udah bisa istirahat belum?",
+        "zh": "现在感觉怎么样？能歇会儿了吗？"
+      },
+      {
+        "level": 1,
+        "tone": "体贴",
+        "id": "Istirahat dulu ya. Chat ini nggak perlu dibalas sekarang.",
+        "zh": "先休息，这条不用现在回。"
+      },
+      {
+        "level": 2,
+        "tone": "陪伴",
+        "id": "Kalau kamu pengen ditemenin lewat telepon, bilang aja ya.",
+        "zh": "想让我打电话陪你的话，跟我说一声。"
+      }
+    ]
+  },
+  {
+    "name": "下雨了",
+    "keys": [
+      "hujan",
+      "下雨",
+      "雨好大"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "闲聊",
+        "ref": "chat-002"
+      },
+      {
+        "level": 1,
+        "tone": "关心",
+        "id": "Kamu lagi di luar atau udah di rumah?",
+        "zh": "你在外面还是已经到家了？"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Kalau hujan punya soundtrack, kamu mau putar lagu apa sekarang?",
+        "zh": "如果下雨有配乐，你现在想放哪首？"
+      },
+      {
+        "level": 3,
+        "tone": "暧昧",
+        "ref": "chat-079"
+      }
+    ]
+  },
+  {
+    "name": "想你了",
+    "keys": [
+      "kangen kamu",
+      "kangen sama kamu",
+      "aku kangen",
+      "rindu kamu",
+      "想你了",
+      "想你啦"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "温和",
+        "id": "Senang dengar kabar kamu. Belakangan ini gimana?",
+        "zh": "很高兴收到你的消息，最近怎么样？"
+      },
+      {
+        "level": 2,
+        "tone": "好奇",
+        "id": "Tadi ada apa sampai keinget aku? 😄",
+        "zh": "刚才发生了什么，让你想起我啦？"
+      },
+      {
+        "level": 2,
+        "tone": "直球",
+        "id": "Aku juga kangen ngobrol sama kamu.",
+        "zh": "我也想跟你聊天了。"
+      },
+      {
+        "level": 3,
+        "tone": "暧昧",
+        "id": "Kalau aku telepon sekarang, kangennya berkurang atau malah nambah? 😄",
+        "zh": "我现在打给你，会好一点还是会更想我？"
+      }
+    ]
+  },
+  {
+    "name": "问你想她吗",
+    "keys": [
+      "kangen nggak",
+      "kangen aku nggak",
+      "kangen sama aku nggak",
+      "kangen gak",
+      "想我吗",
+      "想不想我"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "自然",
+        "id": "Aku senang tiap kali kita ngobrol.",
+        "zh": "每次跟你聊天我都挺开心的。"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Kalau aku jawab dulu, nanti kamu juga jawab ya. 😄",
+        "zh": "我先答的话，等会儿你也得答哦。"
+      },
+      {
+        "level": 3,
+        "tone": "直球",
+        "ref": "chat-071"
+      },
+      {
+        "level": 3,
+        "tone": "调侃",
+        "id": "Mau jawaban jujur atau yang bikin aku kelihatan cool? 😂",
+        "zh": "想听实话，还是想听让我显得比较酷的答案？"
+      }
+    ]
+  },
+  {
+    "name": "在干嘛",
+    "keys": [
+      "lagi apa",
+      "lagi ngapain",
+      "ngapain nih",
+      "干嘛呢",
+      "在干嘛",
+      "在做什么"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "自然",
+        "id": "Lagi balas chat kamu nih. Kamu sendiri lagi apa? 😄",
+        "zh": "在回你消息呀，你呢？"
+      },
+      {
+        "level": 1,
+        "tone": "互动",
+        "id": "Coba tebak dulu, nanti aku kasih satu petunjuk.",
+        "zh": "你先猜猜，我给你一个提示。"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Lagi cari ide buat makan nanti. Ada usul?",
+        "zh": "正在想待会儿吃什么，有建议吗？"
+      },
+      {
+        "level": 3,
+        "tone": "暧昧",
+        "id": "Lagi mikirin kapan bisa ketemu kamu lagi. 😄",
+        "zh": "在想什么时候能再见到你。"
+      }
+    ]
+  },
+  {
+    "name": "在路上",
+    "keys": [
+      "otw",
+      "di jalan",
+      "macet",
+      "在路上",
+      "堵车"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "简短",
+        "id": "Oke, hati-hati di jalan ya.",
+        "zh": "好，路上小心。"
+      },
+      {
+        "level": 1,
+        "tone": "体贴",
+        "ref": "chat-103"
+      },
+      {
+        "level": 2,
+        "tone": "关心",
+        "id": "Nanti kalau udah sampai dan sempat, kabarin aku ya.",
+        "zh": "到了有空的时候跟我说一声。"
+      }
+    ]
+  },
+  {
+    "name": "笑了",
+    "keys": [
+      "wkwk",
+      "haha",
+      "hahaha",
+      "哈哈",
+      "笑死"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "互动",
+        "id": "Sekarang gantian kamu dong, ceritain yang lucu juga. 😄",
+        "zh": "现在轮到你啦，也讲个好笑的吧。"
+      },
+      {
+        "level": 2,
+        "tone": "调侃",
+        "ref": "chat-034"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Lumayan, hari ini berhasil bikin kamu ketawa. 😂",
+        "zh": "还不错，今天成功把你逗笑了。"
+      }
+    ]
+  },
+  {
+    "name": "没事",
+    "keys": [
+      "gpp",
+      "gapapa",
+      "nggak apa apa",
+      "没事",
+      "没关系"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "接受",
+        "id": "Oke, makasih udah bilang ya.",
+        "zh": "好，谢谢你跟我说。"
+      },
+      {
+        "level": 2,
+        "tone": "关心",
+        "ref": "chat-069"
+      },
+      {
+        "level": 2,
+        "tone": "换话题",
+        "ref": "chat-187"
+      }
+    ]
+  },
+  {
+    "name": "嗯 · 表示同意",
+    "keys": [
+      "iya",
+      "嗯",
+      "是啊"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "认同",
+        "ref": "chat-031"
+      },
+      {
+        "level": 1,
+        "tone": "自然",
+        "id": "Sip, aku ngerti sekarang.",
+        "zh": "好，我现在明白了。"
+      },
+      {
+        "level": 2,
+        "tone": "调侃",
+        "id": "Wah, kali ini kita kompak. 😄",
+        "zh": "哟，这回咱俩挺有默契。"
+      }
+    ]
+  },
+  {
+    "name": "已经吃了",
+    "keys": [
+      "udah makan",
+      "吃过了",
+      "吃了",
+      "已经吃了"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "闲聊",
+        "id": "Tadi makan apa yang enak?",
+        "zh": "刚才吃了什么好吃的？"
+      },
+      {
+        "level": 1,
+        "tone": "轻松",
+        "id": "Kalau menunya sama besok, masih mau makan itu lagi nggak?",
+        "zh": "明天还是一样的菜，你还愿意吃吗？"
+      },
+      {
+        "level": 2,
+        "tone": "调侃",
+        "ref": "chat-032"
+      }
+    ]
+  },
+  {
+    "name": "已经到家",
+    "keys": [
+      "udah sampai rumah",
+      "udah sampe rumah",
+      "到家了",
+      "已到家"
+    ],
+    "options": [
+      {
+        "level": 1,
+        "tone": "放心",
+        "id": "Syukurlah udah sampai. Istirahat dulu ya.",
+        "zh": "到家就好，先歇会儿。"
+      },
+      {
+        "level": 1,
+        "tone": "闲聊",
+        "id": "Tadi perjalanan pulangnya lancar nggak?",
+        "zh": "刚才回去的路上顺利吗？"
+      },
+      {
+        "level": 2,
+        "tone": "轻松",
+        "id": "Akhirnya ketemu kasur juga ya. 😄",
+        "zh": "终于跟床见面了呀。"
+      }
+    ]
+  }
+]
