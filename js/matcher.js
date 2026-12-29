@@ -37,16 +37,16 @@
   };
 
   const GOAL_TONES = {
-    fun: ['有趣', '轻松', '调侃', '互动', '游戏', '好奇'],
-    care: ['体贴', '关心', '共情', '陪伴', '倾听', '暖心', '放心', '温柔', '尊重', '支持', '关怀', '安全'],
-    closer: ['亲密', '暧昧', '走心', '直球', '暖心', '欣赏', '夸奖']
+    fun: ['有趣', '轻松', '调侃', '互动', '游戏', '好奇', '庆祝'],
+    care: ['体贴', '关心', '共情', '陪伴', '倾听', '暖心', '放心', '温柔', '尊重', '支持', '关怀', '安全', '理解', '站队'],
+    closer: ['亲密', '暧昧', '走心', '直球', '暖心', '欣赏', '夸奖', '细节', '真诚', '怀念']
   };
 
   const PERSONALITY_TONES = {
-    slow: ['体贴', '自然', '温和', '尊重', '倾听', '简短', '放心'],
-    lively: ['有趣', '轻松', '调侃', '互动', '游戏', '好奇'],
-    rational: ['简短', '自然', '好奇', '认可', '坦诚', '尊重', '闲聊'],
-    emotional: ['共情', '暖心', '陪伴', '走心', '体贴', '温柔', '关怀', '支持']
+    slow: ['体贴', '自然', '温和', '尊重', '倾听', '简短', '放心', '理解', '诚实'],
+    lively: ['有趣', '轻松', '调侃', '互动', '游戏', '好奇', '庆祝'],
+    rational: ['简短', '自然', '好奇', '认可', '坦诚', '尊重', '闲聊', '细节', '诚实', '请教'],
+    emotional: ['共情', '暖心', '陪伴', '走心', '体贴', '温柔', '关怀', '支持', '站队', '欣赏', '怀念']
   };
 
   const SAFETY_TONES = ['尊重', '安全', '体贴', '简短', '关心', '陪伴', '倾听'];
@@ -60,6 +60,10 @@
     udah: {
       reason: '只说「Udah（已经…）」看不出对方刚完成了什么，选一个最贴近的上文：',
       suggestions: ['ate', 'home', 'offwork', 'bedtime']
+    },
+    belum: {
+      reason: '只说「Belum（还没有）」要结合上文接话，对方是指还没做什么？',
+      suggestions: ['hungry', 'overtime', 'insomnia', 'otw']
     },
     iya: {
       reason: '对方只回了「Iya（嗯/是的）」，不同上文接法不同，请选一下：',
@@ -80,6 +84,18 @@
     oke: {
       reason: '对方只回了「Oke」，请选一下刚才聊的方向：',
       suggestions: ['agree', 'fine', 'busy']
+    },
+    siap: {
+      reason: '对方回了「Siap（收到/好嘞）」，请选一下贴近的情境：',
+      suggestions: ['agree', 'busy', 'otw']
+    },
+    'nggak tahu': {
+      reason: '对方说「不知道（Gatau）」，如果是在纠结选什么可以点下面情境：',
+      suggestions: ['indecisive', 'fine', 'bored']
+    },
+    '不知道': {
+      reason: '对方回了「不知道」，如果是在纠结选什么可以点下面情境：',
+      suggestions: ['indecisive', 'fine', 'bored']
     }
   };
 
@@ -89,24 +105,42 @@
       .replace(/\b(?:gabisa|ga\s+bisa|gak\s+bisa|gk\s+bisa)\b/g, 'nggak bisa')
       .replace(/\b(?:gamau|ga\s+mau|gak\s+mau|gk\s+mau)\b/g, 'nggak mau')
       .replace(/\b(?:gaenak|ga\s+enak|gak\s+enak)\b/g, 'nggak enak')
+      .replace(/\b(?:gatau|ga\s+tau|gak\s+tau|gk\s+tau|nggak\s+tau)\b/g, 'nggak tahu')
       .replace(/\b(?:gak|ga|ngga|gk|nggak|enggak|ndak|tdk)\b/g, 'nggak')
       .replace(/\b(?:uda|udh|dah|sudah)\b/g, 'udah')
       .replace(/\b(?:cape+|capek+)\b/g, 'capek')
-      .replace(/\b(?:iy+a+|ya+h?)\b/g, 'iya')
+      .replace(/\b(?:iy+a+)\b/g, 'iya')
       .replace(/\b(?:wk){1,}w?\b/g, 'wkwk')
       .replace(/\b(?:h[ai]){2,}\b/g, 'haha')
       .replace(/\b(?:pengin|ingin|pgn|pingin)\b/g, 'pengen')
       .replace(/\b(?:lg|lgi)\b/g, 'lagi')
       .replace(/\b(?:bgt|banget+)\b/g, 'banget')
       .replace(/\b(?:aq|aku+|gw|gue)\b/g, 'aku')
+      .replace(/\b(?:km|kmu|lu|lo)\b/g, 'kamu')
       .replace(/\b(?:ngantuk+)\b/g, 'ngantuk')
       .replace(/\b(?:blm)\b/g, 'belum')
       .replace(/\b(?:gpp|gapapa)\b/g, 'gapapa')
       .replace(/\b(?:klo|kl|kalo)\b/g, 'kalau')
       .replace(/\b(?:skrg)\b/g, 'sekarang')
       .replace(/\b(?:knp)\b/g, 'kenapa')
-      .replace(/\b(?:sm)\b/g, 'sama')
-      .replace(/\b(?:tpi|tp)\b/g, 'tapi');
+      .replace(/\b(?:sm|dgn)\b/g, 'sama')
+      .replace(/\b(?:tpi|tp)\b/g, 'tapi')
+      .replace(/\b(?:mksh|makasi|maaci|trims|thx|tq)\b/g, 'makasih')
+      .replace(/\b(?:sry|sori|maap)\b/g, 'maaf')
+      .replace(/\b(?:ujan)\b/g, 'hujan')
+      .replace(/\b(?:sholat|solat)\b/g, 'salat')
+      .replace(/\b(?:nyampe|sampe)\b/g, 'sampai')
+      .replace(/\b(?:males)\b/g, 'malas')
+      .replace(/\b(?:tgl)\b/g, 'tanggal')
+      .replace(/\b(?:bls|bales|respon)\b/g, 'balas')
+      .replace(/\b(?:dmn|dimana)\b/g, 'di mana')
+      .replace(/\b(?:gmn|bgmn)\b/g, 'gimana')
+      .replace(/\b(?:smgt)\b/g, 'semangat')
+      .replace(/\b(?:krn|karna)\b/g, 'karena')
+      .replace(/\b(?:yg)\b/g, 'yang')
+      .replace(/\b(?:jg)\b/g, 'juga')
+      .replace(/\b(?:mlm)\b/g, 'malam')
+      .replace(/\b(?:bsk)\b/g, 'besok');
   }
 
   function normalizeForMatch(str) {
@@ -263,9 +297,32 @@
     }
 
     const words = normalized.split(' ');
+    const isQuestionToUser = /[?？]/.test(trimmed) || words.includes('kamu') || /你/.test(trimmed);
+    const hasFirstPerson = words.includes('aku') || /我/.test(trimmed);
+    const askEatIdx = topics.findIndex(t => t.id === 'ask_you_eat');
+    const askWhereIdx = topics.findIndex(t => t.id === 'ask_you_where');
+
     const keyEntries = buildTopicIndex(topics);
-    const hits = new Map(); // topicIndex -> { score, priority, negated }
+    const hits = new Map(); // topicIndex -> { score, priority }
     let sawNegatedPositive = false;
+
+    function recordHit(idx, score, priority) {
+      if (idx < 0) return;
+      if (isQuestionToUser && !hasFirstPerson) {
+        const tid = topics[idx]?.id;
+        if (tid === 'ate' && askEatIdx >= 0) {
+          idx = askEatIdx;
+          priority = topics[askEatIdx].priority || 78;
+        } else if ((tid === 'home' || tid === 'offwork') && askWhereIdx >= 0) {
+          idx = askWhereIdx;
+          priority = topics[askWhereIdx].priority || 76;
+        }
+      }
+      const prev = hits.get(idx);
+      if (!prev || priority > prev.priority || (priority === prev.priority && score > prev.score)) {
+        hits.set(idx, { score, priority });
+      }
+    }
 
     for (const entry of keyEntries) {
       if (entry.isZh) {
@@ -277,10 +334,7 @@
           continue;
         }
         const score = entry.key.length * 2 + (entry.isNegKey ? 6 : 0);
-        const prev = hits.get(entry.topicIndex);
-        if (!prev || score > prev.score) {
-          hits.set(entry.topicIndex, { score, priority: entry.priority });
-        }
+        recordHit(entry.topicIndex, score, entry.priority);
       } else {
         const keyWords = entry.key.split(' ');
         for (let i = 0; i <= words.length - keyWords.length; i++) {
@@ -303,16 +357,13 @@
             }
           }
 
-          // Special guard: if someone asks "kamu capek nggak" -> question about user, not sender being tired
-          if (entry.key === 'capek' && words.includes('kamu') && (words[i + 1] === 'nggak' || trimmed.includes('?') || trimmed.includes('？'))) {
+          // Special guard: if someone asks "kamu capek nggak?" -> question about user, not sender being tired
+          if (entry.key === 'capek' && words.includes('kamu') && (words[i + 1] === 'nggak' || /[?？]/.test(trimmed))) {
             continue;
           }
 
           const score = entry.key.length + (entry.isNegKey ? 6 : 0);
-          const prev = hits.get(entry.topicIndex);
-          if (!prev || score > prev.score) {
-            hits.set(entry.topicIndex, { score, priority: entry.priority });
-          }
+          recordHit(entry.topicIndex, score, entry.priority);
         }
       }
     }

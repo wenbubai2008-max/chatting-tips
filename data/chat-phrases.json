@@ -8,7 +8,7 @@
     "主动开场",
     "久未联系",
     "日常接话",
-    "她回得很短",
+    "回得很短",
     "轻松调侃",
     "夸人和欣赏",
     "安慰和陪伴",
@@ -31,14 +31,14 @@
     {
       "id": "chat-001",
       "category": "主动开场",
-      "situation": "请她教一句口语",
+      "situation": "请对方教一句口语",
       "relationship": "初识",
       "text": {
         "zh": "有没有哪个词你常挂在嘴边，课本上却学不到？",
         "id": "Kata apa sih yang sering kamu pakai tapi nggak ada di buku pelajaran? 😄"
       },
       "followUp": {
-        "expectedReply": "她教了一个词",
+        "expectedReply": "对方教了一个词",
         "text": {
           "zh": "这词我能直接跟你用吗？还是说了会挨骂？",
           "id": "Ini boleh aku pakai ke kamu atau nanti aku malah dimarahin? 😂"
@@ -55,7 +55,7 @@
         "id": "Kalau hujan, aku bawaannya pengen makan pisang goreng. Kamu biasanya ngidam apa kalau hujan?"
       },
       "followUp": {
-        "expectedReply": "她说 bakso 肉丸汤",
+        "expectedReply": "对方说 bakso 肉丸汤",
         "text": {
           "zh": "配好多辣椒，还是清汤派？",
           "id": "Pakai sambal yang banyak atau kuah bening aja?"
@@ -72,7 +72,7 @@
         "id": "Kalau tiba-tiba malam ini libur, kamu langsung ngajak teman jalan atau balik selimutan? 😂"
       },
       "followUp": {
-        "expectedReply": "她说 tidur 睡觉",
+        "expectedReply": "对方说 tidur 睡觉",
         "text": {
           "zh": "那我小声问最后一句，睡醒想吃什么？",
           "id": "Kalau gitu aku bisik-bisik aja ya, bangun nanti mau makan apa? 😄"
@@ -89,7 +89,7 @@
         "id": "Jujur deh, pas pertama ketemu, kamu kira aku orangnya banyak omong nggak?"
       },
       "followUp": {
-        "expectedReply": "她说以为你很安静",
+        "expectedReply": "对方说以为你很安静",
         "text": {
           "zh": "看来我那天装得挺像的。",
           "id": "Berarti waktu itu aku berhasil pura-pura kalem. 😂"
@@ -106,7 +106,7 @@
         "id": "Kalau kita tukeran kerjaan sehari, kira-kira siapa yang duluan nyerah? 😂"
       },
       "followUp": {
-        "expectedReply": "她说肯定是你",
+        "expectedReply": "对方说肯定是你",
         "text": {
           "zh": "这么肯定？你那儿最难熬的是哪一关？",
           "id": "Yakin banget? Bagian paling berat dari kerjaan kamu apa, sih?"
@@ -123,7 +123,7 @@
         "id": "Kalau ada teman yang baru pertama kali datang ke kota asalmu, kamu bakal ajak dia makan apa dulu?"
       },
       "followUp": {
-        "expectedReply": "她推荐了菜",
+        "expectedReply": "对方推荐了菜",
         "text": {
           "zh": "哪一家最对味？我想把店名记下来。",
           "id": "Paling enak di mana? Aku mau catat nama tempatnya."
@@ -143,14 +143,14 @@
     {
       "id": "chat-008",
       "category": "主动开场",
-      "situation": "主动找她",
+      "situation": "主动找对方",
       "relationship": "熟悉",
       "text": {
         "zh": "刚才还在想找个什么借口跟你聊天。想了想，干嘛非得找借口呀。",
         "id": "Tadi aku mikir, cari alasan apa ya buat ngechat kamu? Eh, ngapain juga pakai alasan. 😂"
       },
       "followUp": {
-        "expectedReply": "她问 emangnya kenapa 怎么啦",
+        "expectedReply": "对方问 emangnya kenapa 怎么啦",
         "text": {
           "zh": "就是想听听你最近的故事，鸡毛蒜皮的小事也行。",
           "id": "Pengen dengar cerita kamu aja. Yang receh juga boleh."
@@ -173,11 +173,11 @@
       "situation": "一句印尼语情话",
       "relationship": "暧昧",
       "text": {
-        "zh": "怎么才能不说“想你”，又让人知道我想她了？我现在急用。",
+        "zh": "怎么才能不说“想你”，又让人知道我在想某个人？我现在急用。",
         "id": "Gimana caranya bilang kangen tanpa bilang “kangen”? Aku lagi butuh nih. 😂"
       },
       "followUp": {
-        "expectedReply": "她问 buat siapa 给谁",
+        "expectedReply": "对方问 buat siapa 给谁",
         "text": {
           "zh": "给正在教我怎么说的那个人。",
           "id": "Buat yang lagi ngajarin aku. 😄"
@@ -194,7 +194,7 @@
         "id": "Udah lama kita nggak ngobrol. Belakangan ini ada hal kecil yang bikin kamu senang nggak?"
       },
       "followUp": {
-        "expectedReply": "她说 nggak ada 没有",
+        "expectedReply": "对方说 nggak ada 没有",
         "text": {
           "zh": "那我换个简单的，最近吃到什么好吃的了吗？",
           "id": "Kalau gitu yang gampang aja, akhir-akhir ini makan apa yang enak?"
@@ -204,7 +204,7 @@
     {
       "id": "chat-012",
       "category": "久未联系",
-      "situation": "想念她讲故事",
+      "situation": "想念对方讲故事",
       "relationship": "熟悉",
       "text": {
         "zh": "突然有点怀念你讲故事的样子，小事都能被你讲得很好笑。",
@@ -221,7 +221,7 @@
         "id": "Udah lama nggak dengar kabar kamu. Gimana kabarmu belakangan ini?"
       },
       "followUp": {
-        "expectedReply": "她说 baik 好",
+        "expectedReply": "对方说 baik 好",
         "text": {
           "zh": "那就好。我这边还在跟印尼语较劲呢。",
           "id": "Syukurlah. Aku di sini masih berjuang belajar bahasa Indonesia. 😄"
@@ -248,7 +248,7 @@
         "id": "Tadi aku lewat tempat kita makan waktu itu, terus langsung keinget kamu."
       },
       "followUp": {
-        "expectedReply": "她问还记得啊",
+        "expectedReply": "对方问还记得啊",
         "text": {
           "zh": "当然记得。你后来又去过吗？",
           "id": "Ingat dong. Kamu pernah ke sana lagi nggak?"
@@ -258,7 +258,7 @@
     {
       "id": "chat-016",
       "category": "久未联系",
-      "situation": "上次她说想独处",
+      "situation": "上次对方说想独处",
       "relationship": "熟悉",
       "text": {
         "zh": "路过来打个招呼。希望这几天你过得轻松了点，不用急着回。",
@@ -268,14 +268,14 @@
     {
       "id": "chat-017",
       "category": "久未联系",
-      "situation": "惦记她之前的难事",
+      "situation": "惦记对方之前的难事",
       "relationship": "熟悉",
       "text": {
         "zh": "上次你说的事我还记得。最近有没有顺利一点？",
         "id": "Aku masih ingat yang kamu ceritain waktu itu. Sekarang udah agak lancar belum?"
       },
       "followUp": {
-        "expectedReply": "她说还在等消息",
+        "expectedReply": "对方说还在等消息",
         "text": {
           "zh": "一直等消息也挺磨人的。希望你很快能有个准信。",
           "id": "Nunggu kabar terus juga bikin capek ya. Semoga segera ada kepastian."
@@ -302,7 +302,7 @@
         "id": "Kalau ada lomba siapa yang tahan paling lama nggak ngechat duluan, aku nyerah deh. 😂"
       },
       "followUp": {
-        "expectedReply": "她说 aku menang 我赢了",
+        "expectedReply": "对方说 aku menang 我赢了",
         "text": {
           "zh": "冠军要什么奖品，冰茶还是咖啡？",
           "id": "Sang juara mau hadiah apa nih, es teh atau kopi?"
@@ -312,7 +312,7 @@
     {
       "id": "chat-020",
       "category": "久未联系",
-      "situation": "直说有点想她",
+      "situation": "直说有点想对方",
       "relationship": "暧昧",
       "text": {
         "zh": "老实说，有点想跟你聊聊天了。你最近怎么样？",
@@ -329,7 +329,7 @@
         "id": "Matanya udah melek, nyawanya udah kumpul belum? 😂"
       },
       "followUp": {
-        "expectedReply": "她说 belum 还没",
+        "expectedReply": "对方说 belum 还没",
         "text": {
           "zh": "好，那我先跟被子聊一会儿。",
           "id": "Oke, aku ngobrol sama selimut kamu dulu deh."
@@ -386,7 +386,7 @@
         "id": "Pikirannya masih ke mana-mana atau emang belum ngantuk?"
       },
       "followUp": {
-        "expectedReply": "她说想太多",
+        "expectedReply": "对方说想太多",
         "text": {
           "zh": "想讲就讲吧，想到哪儿说到哪儿。",
           "id": "Kalau mau cerita, cerita aja. Nggak harus urut kok."
@@ -426,7 +426,7 @@
     {
       "id": "chat-030",
       "category": "日常接话",
-      "situation": "她发美食照片",
+      "situation": "对方发美食照片",
       "relationship": "初识",
       "text": {
         "zh": "光看照片我就饿了。要是下次再去，你还会点这道吗？",
@@ -435,7 +435,7 @@
     },
     {
       "id": "chat-031",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "iya 嗯 是啊",
       "relationship": "初识",
       "text": {
@@ -445,7 +445,7 @@
     },
     {
       "id": "chat-032",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "udah 已经吃了",
       "relationship": "熟悉",
       "text": {
@@ -455,7 +455,7 @@
     },
     {
       "id": "chat-033",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "belum 还没吃",
       "relationship": "初识",
       "text": {
@@ -465,7 +465,7 @@
     },
     {
       "id": "chat-034",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "wkwk 哈哈哈",
       "relationship": "熟悉",
       "text": {
@@ -475,7 +475,7 @@
     },
     {
       "id": "chat-035",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "gatau nggak tahu 不知道",
       "relationship": "熟悉",
       "text": {
@@ -485,7 +485,7 @@
     },
     {
       "id": "chat-036",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "terserah 随便你选",
       "relationship": "初识",
       "text": {
@@ -493,7 +493,7 @@
         "id": "Aku pilih dua tempat, kamu tinggal coret satu. Gimana?"
       },
       "followUp": {
-        "expectedReply": "她说 boleh 好啊",
+        "expectedReply": "对方说 boleh 好啊",
         "text": {
           "zh": "先选方向吧，吃面还是吃饭？",
           "id": "Mulai dari sini dulu deh, mau mi atau nasi?"
@@ -502,7 +502,7 @@
     },
     {
       "id": "chat-037",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "biasa aja 一般般",
       "relationship": "初识",
       "text": {
@@ -512,7 +512,7 @@
     },
     {
       "id": "chat-038",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "lagi sibuk 正忙",
       "relationship": "初识",
       "text": {
@@ -522,7 +522,7 @@
     },
     {
       "id": "chat-039",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "ngantuk 困了",
       "relationship": "熟悉",
       "text": {
@@ -532,7 +532,7 @@
     },
     {
       "id": "chat-040",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "mager 懒得动",
       "relationship": "熟悉",
       "text": {
@@ -550,7 +550,7 @@
         "id": "Main yuk. Kirim tiga emoji, nanti aku tebak hari ini kamu ngapain aja. 😄"
       },
       "followUp": {
-        "expectedReply": "她猜完或你猜完",
+        "expectedReply": "对方猜完或你猜完",
         "text": {
           "zh": "现在轮到我了。你可以问一个问题当提示。",
           "id": "Sekarang giliranku. Kamu boleh tanya satu hal buat petunjuk."
@@ -570,7 +570,7 @@
     {
       "id": "chat-043",
       "category": "轻松调侃",
-      "situation": "她说自己很凶 galak",
+      "situation": "对方说自己很凶 galak",
       "relationship": "熟悉",
       "text": {
         "zh": "我先问清楚，有吃的能让你温柔几分钟？",
@@ -580,14 +580,14 @@
     {
       "id": "chat-044",
       "category": "轻松调侃",
-      "situation": "她说又买东西了",
+      "situation": "对方说又买东西了",
       "relationship": "熟悉",
       "text": {
         "zh": "这次是因为真的需要，还是因为不买就亏了？",
         "id": "Kali ini karena emang butuh atau karena kalau nggak dibeli rasanya rugi? 😂"
       },
       "followUp": {
-        "expectedReply": "她说打折 diskon",
+        "expectedReply": "对方说打折 diskon",
         "text": {
           "zh": "这理由我太熟了，每次打折我的钱包都最紧张。",
           "id": "Alasan ini aku hafal banget. Tiap ada diskon, dompetku yang paling deg-degan."
@@ -607,7 +607,7 @@
     {
       "id": "chat-046",
       "category": "轻松调侃",
-      "situation": "她说不擅长拍照",
+      "situation": "对方说不擅长拍照",
       "relationship": "熟悉",
       "text": {
         "zh": "那咱俩搭档吧，你负责摆姿势，我负责拍一百张挑一张。",
@@ -617,7 +617,7 @@
     {
       "id": "chat-047",
       "category": "轻松调侃",
-      "situation": "她说你印尼语不错",
+      "situation": "对方说你印尼语不错",
       "relationship": "初识",
       "text": {
         "zh": "谢谢！咱们最好趁我还没说错下一句，赶紧结束考试。😂",
@@ -627,7 +627,7 @@
     {
       "id": "chat-048",
       "category": "轻松调侃",
-      "situation": "她说自己能吃辣",
+      "situation": "对方说自己能吃辣",
       "relationship": "熟悉",
       "text": {
         "zh": "先统一一下标准，你说的“有点辣”是几颗辣椒？",
@@ -637,7 +637,7 @@
     {
       "id": "chat-049",
       "category": "轻松调侃",
-      "situation": "她说自己方向感差",
+      "situation": "对方说自己方向感差",
       "relationship": "熟悉",
       "text": {
         "zh": "咱俩出门得带个第三人，最好是个认识路的。",
@@ -647,7 +647,7 @@
     {
       "id": "chat-050",
       "category": "轻松调侃",
-      "situation": "她说才不信 nggak percaya",
+      "situation": "对方说才不信 nggak percaya",
       "relationship": "熟悉",
       "text": {
         "zh": "好，证人只有一个，偏偏还是我自己。",
@@ -677,14 +677,14 @@
     {
       "id": "chat-053",
       "category": "夸人和欣赏",
-      "situation": "她分享砍价成功",
+      "situation": "对方分享砍价成功",
       "relationship": "初识",
       "text": {
         "zh": "从五十万砍到二十五万？快教教我，你最后说了哪一句？",
         "id": "Dari lima ratus ribu jadi dua ratus lima puluh ribu? Ajarin dong, kalimat terakhir kamu tadi apa? 😂"
       },
       "followUp": {
-        "expectedReply": "她分享诀窍",
+        "expectedReply": "对方分享诀窍",
         "text": {
           "zh": "这句我要记下来，下回去市场就试试。",
           "id": "Ini harus aku catat. Besok kalau ke pasar mau aku coba."
@@ -704,7 +704,7 @@
     {
       "id": "chat-055",
       "category": "夸人和欣赏",
-      "situation": "她记住你说过的小事",
+      "situation": "对方记住你说过的小事",
       "relationship": "熟悉",
       "text": {
         "zh": "我当时只是随口一说，你居然还记得。真有点开心。",
@@ -714,7 +714,7 @@
     {
       "id": "chat-056",
       "category": "夸人和欣赏",
-      "situation": "她做了一桌菜",
+      "situation": "对方做了一桌菜",
       "relationship": "熟悉",
       "text": {
         "zh": "这么多菜，你一个人得忙多久啊？换我在那儿，洗碗我包了。",
@@ -724,7 +724,7 @@
     {
       "id": "chat-057",
       "category": "夸人和欣赏",
-      "situation": "她讲故事很有趣",
+      "situation": "对方讲故事很有趣",
       "relationship": "熟悉",
       "text": {
         "zh": "最逗的是你学他说话那一段，我现在想起来还想笑。",
@@ -744,7 +744,7 @@
     {
       "id": "chat-059",
       "category": "夸人和欣赏",
-      "situation": "她耐心教印尼语",
+      "situation": "对方耐心教印尼语",
       "relationship": "初识",
       "text": {
         "zh": "你刚才举的那个例子，一下就让我听懂了。你真会教。",
@@ -754,7 +754,7 @@
     {
       "id": "chat-060",
       "category": "夸人和欣赏",
-      "situation": "她会照顾别人的感受",
+      "situation": "对方会照顾别人的感受",
       "relationship": "熟悉",
       "text": {
         "zh": "刚才大家都在说话，只有你注意到她还没讲完。这个细节我很喜欢。",
@@ -771,7 +771,7 @@
         "id": "Capek badannya atau capek ngadepin orang hari ini?"
       },
       "followUp": {
-        "expectedReply": "她说 dua-duanya 两个都累",
+        "expectedReply": "对方说 dua-duanya 两个都累",
         "text": {
           "zh": "那今天不用费力找话题了。想吐槽我就听着，想安静也行。",
           "id": "Kalau gitu nggak usah mikirin topik. Mau curhat, aku dengerin. Mau diam dulu juga boleh."
@@ -798,7 +798,7 @@
         "id": "Duh, nyebelin banget ya. Mau ngeluarin unek-unek dulu atau kita cari jalan keluarnya bareng?"
       },
       "followUp": {
-        "expectedReply": "她说 cuma mau cerita 只想讲讲",
+        "expectedReply": "对方说 cuma mau cerita 只想讲讲",
         "text": {
           "zh": "好，我听着。你想从哪儿开始都行。",
           "id": "Oke, aku dengerin. Mulai dari mana aja boleh."
@@ -808,14 +808,14 @@
     {
       "id": "chat-064",
       "category": "安慰和陪伴",
-      "situation": "同事把活推给她",
+      "situation": "同事把活推给对方",
       "relationship": "熟悉",
       "text": {
         "zh": "自己的活干完了还得替别人收尾，难怪你这么气。",
         "id": "Kerjaan sendiri udah beres, masih harus beresin kerjaan orang lain. Pantes kamu kesel."
       },
       "followUp": {
-        "expectedReply": "她说差点骂人",
+        "expectedReply": "对方说差点骂人",
         "text": {
           "zh": "当时你忍住没说的那一句是什么？😂",
           "id": "Kalimat yang tadi udah di ujung lidah tapi kamu tahan itu apa? 😂"
@@ -845,7 +845,7 @@
     {
       "id": "chat-067",
       "category": "安慰和陪伴",
-      "situation": "她想独处 pengen sendiri dulu",
+      "situation": "对方想独处 pengen sendiri dulu",
       "relationship": "初识",
       "text": {
         "zh": "好，我先不打扰你。哪天想聊了，随时找我。",
@@ -855,7 +855,7 @@
     {
       "id": "chat-068",
       "category": "安慰和陪伴",
-      "situation": "她说自己很笨 bodoh",
+      "situation": "对方说自己很笨 bodoh",
       "relationship": "熟悉",
       "text": {
         "zh": "你平时对朋友那么有耐心，要不要也分一点给自己？",
@@ -865,7 +865,7 @@
     {
       "id": "chat-069",
       "category": "安慰和陪伴",
-      "situation": "她说没事 nggak apa-apa",
+      "situation": "对方说没事 nggak apa-apa",
       "relationship": "熟悉",
       "text": {
         "zh": "好，我不追问。以后你想说了，我愿意听。",
@@ -885,14 +885,14 @@
     {
       "id": "chat-071",
       "category": "一点暧昧",
-      "situation": "她问 kangen nggak 想我吗",
+      "situation": "对方问 kangen nggak 想我吗",
       "relationship": "暧昧",
       "text": {
         "zh": "想。本来还想矜持一下，结果你问得这么直接。",
         "id": "Kangen. Tadinya mau jual mahal sedikit, eh kamu malah nanya langsung. 😂"
       },
       "followUp": {
-        "expectedReply": "她笑着说 masa sih 真的啊",
+        "expectedReply": "对方笑着说 masa sih 真的啊",
         "text": {
           "zh": "真的，尤其想听你笑出声的那个瞬间。",
           "id": "Iya, apalagi kangen dengar kamu ketawa lepas."
@@ -902,7 +902,7 @@
     {
       "id": "chat-072",
       "category": "一点暧昧",
-      "situation": "她问怎么突然找我",
+      "situation": "对方问怎么突然找我",
       "relationship": "暧昧",
       "text": {
         "zh": "刚才想起你了。后来觉得，干嘛只想着，直接找你聊好了。",
@@ -912,7 +912,7 @@
     {
       "id": "chat-073",
       "category": "一点暧昧",
-      "situation": "她问对别人也这样吗",
+      "situation": "对方问对别人也这样吗",
       "relationship": "暧昧",
       "text": {
         "zh": "平时我也会关心朋友，但逛超市都能让我想起来的人确实不多。",
@@ -922,7 +922,7 @@
     {
       "id": "chat-074",
       "category": "一点暧昧",
-      "situation": "她说你很会说话",
+      "situation": "对方说你很会说话",
       "relationship": "暧昧",
       "text": {
         "zh": "也得看跟谁聊。跟你说话我好像特别有灵感。",
@@ -932,7 +932,7 @@
     {
       "id": "chat-075",
       "category": "一点暧昧",
-      "situation": "她说梦到你 mimpi",
+      "situation": "对方说梦到你 mimpi",
       "relationship": "暧昧",
       "text": {
         "zh": "梦里的我表现怎么样？有什么需要本人出来解释的吗？",
@@ -942,7 +942,7 @@
     {
       "id": "chat-076",
       "category": "一点暧昧",
-      "situation": "她问喜欢什么类型",
+      "situation": "对方问喜欢什么类型",
       "relationship": "暧昧",
       "text": {
         "zh": "我喜欢那种聊着聊着就让我忘了看时间的人。刚才我就忘了。",
@@ -952,7 +952,7 @@
     {
       "id": "chat-077",
       "category": "一点暧昧",
-      "situation": "她发来语音 voice note",
+      "situation": "对方发来语音 voice note",
       "relationship": "暧昧",
       "text": {
         "zh": "这条我听了两遍，第二遍纯粹是想听你最后那声笑。",
@@ -962,7 +962,7 @@
     {
       "id": "chat-078",
       "category": "一点暧昧",
-      "situation": "她说今天很冷 dingin",
+      "situation": "对方说今天很冷 dingin",
       "relationship": "暧昧",
       "text": {
         "zh": "要是我在，大概已经把外套借给你，然后自己在旁边发抖了。",
@@ -972,7 +972,7 @@
     {
       "id": "chat-079",
       "category": "一点暧昧",
-      "situation": "雨天想见她",
+      "situation": "雨天想见对方",
       "relationship": "暧昧",
       "text": {
         "zh": "这天气，想和你坐在路边小店里吃炸香蕉。雨停了也不用急着走。",
@@ -982,7 +982,7 @@
     {
       "id": "chat-080",
       "category": "一点暧昧",
-      "situation": "想她 kangen 直说",
+      "situation": "想对方 kangen 直说",
       "relationship": "暧昧",
       "text": {
         "zh": "今天没什么特别的事，就是有点想听你的声音。",
@@ -999,7 +999,7 @@
         "id": "Hal sederhana apa dari kampung halamanmu yang baru terasa ngangenin setelah kamu pergi?"
       },
       "followUp": {
-        "expectedReply": "她说家常菜",
+        "expectedReply": "对方说家常菜",
         "text": {
           "zh": "是哪道菜？家里谁做的最合你口味？",
           "id": "Masakan apa tuh? Di rumah siapa yang masaknya paling pas sama selera kamu?"
@@ -1026,7 +1026,7 @@
         "id": "Waktu baru kenal, orang paling sering salah paham soal apa tentang kamu?"
       },
       "followUp": {
-        "expectedReply": "她说别人觉得她高冷 jutek",
+        "expectedReply": "对方说别人觉得对方高冷 jutek",
         "text": {
           "zh": "那熟了以后，哪一面最让他们吃惊？",
           "id": "Terus kalau udah akrab, sisi kamu yang mana yang paling bikin mereka kaget?"
@@ -1073,7 +1073,7 @@
         "id": "Kalau lagi capek, hal kecil apa yang bikin kamu merasa diperhatiin?"
       },
       "followUp": {
-        "expectedReply": "她说只想有人听",
+        "expectedReply": "对方说只想有人听",
         "text": {
           "zh": "好，我记住了。下次我就先听你讲完。",
           "id": "Oke, aku ingat. Lain kali aku dengerin kamu sampai selesai dulu."
@@ -1120,7 +1120,7 @@
         "id": "Sabtu sore ini aku mau ngopi. Kalau kamu senggang, mau ikut?"
       },
       "followUp": {
-        "expectedReply": "她说 boleh 可以",
+        "expectedReply": "对方说 boleh 可以",
         "text": {
           "zh": "你觉得三点合适吗？咱们找个你过去方便的地方。",
           "id": "Jam tiga cocok nggak? Kita cari tempat yang gampang kamu datangi ya."
@@ -1130,7 +1130,7 @@
     {
       "id": "chat-092",
       "category": "邀约见面",
-      "situation": "约她推荐的店",
+      "situation": "约对方推荐的店",
       "relationship": "初识",
       "text": {
         "zh": "你之前推荐的那家店，我一直想去试试。你下次休息要不要一起去？",
@@ -1180,7 +1180,7 @@
     {
       "id": "chat-097",
       "category": "邀约见面",
-      "situation": "她说改天吧 kapan-kapan",
+      "situation": "对方说改天吧 kapan-kapan",
       "relationship": "初识",
       "text": {
         "zh": "好，等你哪天时间定了再告诉我。",
@@ -1190,7 +1190,7 @@
     {
       "id": "chat-098",
       "category": "邀约见面",
-      "situation": "她说没空 nggak bisa",
+      "situation": "对方说没空 nggak bisa",
       "relationship": "初识",
       "text": {
         "zh": "没关系，谢谢你跟我说。希望你今天一切顺利。",
@@ -1220,7 +1220,7 @@
     {
       "id": "chat-101",
       "category": "自然收尾",
-      "situation": "她要上班",
+      "situation": "对方要上班",
       "relationship": "初识",
       "text": {
         "zh": "你先去忙吧。希望今天工作顺利，还能抽空好好吃顿饭。",
@@ -1230,7 +1230,7 @@
     {
       "id": "chat-102",
       "category": "自然收尾",
-      "situation": "她准备睡觉",
+      "situation": "对方准备睡觉",
       "relationship": "初识",
       "text": {
         "zh": "好，睡个好觉。等你睡醒了咱们再聊。",
@@ -1240,7 +1240,7 @@
     {
       "id": "chat-103",
       "category": "自然收尾",
-      "situation": "她在路上",
+      "situation": "对方在路上",
       "relationship": "初识",
       "text": {
         "zh": "路上小心，手机先收起来吧，到了再说。",
@@ -1270,7 +1270,7 @@
     {
       "id": "chat-106",
       "category": "自然收尾",
-      "situation": "她倾诉之后",
+      "situation": "对方倾诉之后",
       "relationship": "熟悉",
       "text": {
         "zh": "谢谢你愿意告诉我这些。今晚不用急着想出答案。",
@@ -1327,7 +1327,7 @@
         "id": "Selamat menunaikan ibadah puasa ya! Hari pertama puasa biasanya paling berat nggak sih?"
       },
       "followUp": {
-        "expectedReply": "她说还好，就是有点饿",
+        "expectedReply": "对方说还好，就是有点饿",
         "text": {
           "zh": "那开斋的时候，你最想先吃什么？",
           "id": "Terus pas buka nanti, yang paling pengen kamu makan duluan apa?"
@@ -1337,7 +1337,7 @@
     {
       "id": "chat-112",
       "category": "节日和祝福",
-      "situation": "她在封斋 puasa",
+      "situation": "对方在封斋 puasa",
       "relationship": "熟悉",
       "text": {
         "zh": "离开斋还有几个小时？我今天先不发吃的照片了，免得害你。",
@@ -1374,7 +1374,7 @@
         "id": "Selamat Hari Raya Idulfitri! Mohon maaf lahir dan batin ya kalau aku pernah salah ngomong."
       },
       "followUp": {
-        "expectedReply": "她回 maaf lahir batin juga",
+        "expectedReply": "对方回 maaf lahir batin juga",
         "text": {
           "zh": "今年回老家了吗？最期待吃哪道菜？",
           "id": "Tahun ini mudik nggak? Paling nunggu masakan apa?"
@@ -1394,7 +1394,7 @@
     {
       "id": "chat-117",
       "category": "节日和祝福",
-      "situation": "她生日 ulang tahun",
+      "situation": "对方生日 ulang tahun",
       "relationship": "初识",
       "text": {
         "zh": "生日快乐！今年有没有什么特别想实现的小愿望？",
@@ -1424,7 +1424,7 @@
     {
       "id": "chat-120",
       "category": "节日和祝福",
-      "situation": "放假时想她",
+      "situation": "放假时想对方",
       "relationship": "暧昧",
       "text": {
         "zh": "放假什么都好，就是少了个能陪我逛夜市的人。",
@@ -1454,14 +1454,14 @@
     {
       "id": "chat-123",
       "category": "道歉和和好",
-      "situation": "她生气了 marah kesal",
+      "situation": "对方生气了 marah kesal",
       "relationship": "熟悉",
       "text": {
         "zh": "我知道你现在不开心。你愿意的话，告诉我哪里让你难受，我认真听。",
         "id": "Aku tahu kamu lagi kesal. Kalau kamu mau, bilang aja bagian mana yang bikin kamu nggak enak. Aku dengerin baik-baik."
       },
       "followUp": {
-        "expectedReply": "她说了原因",
+        "expectedReply": "对方说了原因",
         "text": {
           "zh": "谢谢你直接告诉我。这点确实是我没考虑到，下次我会注意。",
           "id": "Makasih udah bilang langsung. Itu memang aku yang kurang mikirin. Lain kali aku lebih hati-hati."
@@ -1491,7 +1491,7 @@
     {
       "id": "chat-126",
       "category": "道歉和和好",
-      "situation": "她说算了 udahlah",
+      "situation": "对方说算了 udahlah",
       "relationship": "熟悉",
       "text": {
         "zh": "我不想就这么算了。你现在不想说也没关系，我等你。",
@@ -1511,7 +1511,7 @@
     {
       "id": "chat-128",
       "category": "道歉和和好",
-      "situation": "她向你道歉 maaf",
+      "situation": "对方向你道歉 maaf",
       "relationship": "熟悉",
       "text": {
         "zh": "没事，我没往心里去。你愿意说出来，我就很开心了。",
@@ -1541,7 +1541,7 @@
     {
       "id": "chat-131",
       "category": "学语言和文化",
-      "situation": "没看懂她的话",
+      "situation": "没看懂对方的话",
       "relationship": "初识",
       "text": {
         "zh": "这句我没看懂，能换个简单点的说法吗？我在努力跟上。",
@@ -1558,7 +1558,7 @@
         "id": "\"gws\" itu artinya apa sih? Singkatan kalian aku selalu nggak bisa nebak. 😂"
       },
       "followUp": {
-        "expectedReply": "她说是 get well soon 早日康复",
+        "expectedReply": "对方说是 get well soon 早日康复",
         "text": {
           "zh": "原来如此！那“otw”我懂，这个我天天用。",
           "id": "Ooh gitu! Kalau \"otw\" aku tahu, itu aku pakai tiap hari. 😄"
@@ -1568,7 +1568,7 @@
     {
       "id": "chat-133",
       "category": "学语言和文化",
-      "situation": "请她纠正印尼语",
+      "situation": "请对方纠正印尼语",
       "relationship": "初识",
       "text": {
         "zh": "我说错的地方你直接纠正就行，不用客气。",
@@ -1585,7 +1585,7 @@
         "id": "Biar adil, kamu ajarin aku satu kalimat bahasa Indonesia, aku ajarin kamu satu kalimat bahasa Mandarin. Hari ini mau belajar apa?"
       },
       "followUp": {
-        "expectedReply": "她想学一句日常用语",
+        "expectedReply": "对方想学一句日常用语",
         "text": {
           "zh": "那就学“吃饭了吗”。在中国，这句话差不多就是打招呼。",
           "id": "Oke, kita belajar \"chī fàn le ma\", artinya \"udah makan belum\". Di Tiongkok, kalimat ini hampir sama kayak nyapa."
@@ -1595,7 +1595,7 @@
     {
       "id": "chat-135",
       "category": "学语言和文化",
-      "situation": "问她家乡话 bahasa daerah",
+      "situation": "问对方家乡话 bahasa daerah",
       "relationship": "初识",
       "text": {
         "zh": "你在家说印尼语，还是说家乡话？比如爪哇语？",
@@ -1605,7 +1605,7 @@
     {
       "id": "chat-136",
       "category": "学语言和文化",
-      "situation": "请她推荐印尼菜",
+      "situation": "请对方推荐印尼菜",
       "relationship": "初识",
       "text": {
         "zh": "我想试试地道的印尼菜，第一次吃应该点什么？",
@@ -1615,7 +1615,7 @@
     {
       "id": "chat-137",
       "category": "学语言和文化",
-      "situation": "她说要去礼拜 salat",
+      "situation": "对方说要去礼拜 salat",
       "relationship": "初识",
       "text": {
         "zh": "你先去吧，我等你。",
@@ -1635,7 +1635,7 @@
     {
       "id": "chat-139",
       "category": "学语言和文化",
-      "situation": "她夸你印尼语进步",
+      "situation": "对方夸你印尼语进步",
       "relationship": "熟悉",
       "text": {
         "zh": "都是老师教得好。下次我想挑战一下，用印尼语讲个笑话。",
@@ -1655,7 +1655,7 @@
     {
       "id": "chat-141",
       "category": "尊重和边界",
-      "situation": "她不想回答私人问题",
+      "situation": "对方不想回答私人问题",
       "relationship": "初识",
       "text": {
         "zh": "好，这个问题跳过。换个轻松的：你最近在追什么剧？",
@@ -1665,7 +1665,7 @@
     {
       "id": "chat-142",
       "category": "尊重和边界",
-      "situation": "她说有男朋友 udah punya pacar",
+      "situation": "对方说有男朋友 udah punya pacar",
       "relationship": "初识",
       "text": {
         "zh": "明白了，谢谢你直接告诉我。那我们就像普通朋友一样聊。",
@@ -1675,7 +1675,7 @@
     {
       "id": "chat-143",
       "category": "尊重和边界",
-      "situation": "她还不想见面",
+      "situation": "对方还不想见面",
       "relationship": "初识",
       "text": {
         "zh": "没关系，在这儿聊也挺好。等你觉得合适了再说。",
@@ -1685,7 +1685,7 @@
     {
       "id": "chat-144",
       "category": "尊重和边界",
-      "situation": "她犹豫要不要发照片",
+      "situation": "对方犹豫要不要发照片",
       "relationship": "初识",
       "text": {
         "zh": "不用勉强，你不方便发也完全没问题。",
@@ -1695,7 +1695,7 @@
     {
       "id": "chat-145",
       "category": "尊重和边界",
-      "situation": "她说自己回消息慢",
+      "situation": "对方说自己回消息慢",
       "relationship": "熟悉",
       "text": {
         "zh": "你按自己的节奏回就好，我不会催你。",
@@ -1705,7 +1705,7 @@
     {
       "id": "chat-146",
       "category": "尊重和边界",
-      "situation": "问她喜欢怎么被称呼",
+      "situation": "问对方喜欢怎么被称呼",
       "relationship": "熟悉",
       "text": {
         "zh": "我能叫你小名吗？还是你更喜欢我叫你全名？",
@@ -1715,7 +1715,7 @@
     {
       "id": "chat-147",
       "category": "尊重和边界",
-      "situation": "她说家里管得严",
+      "situation": "对方说家里管得严",
       "relationship": "熟悉",
       "text": {
         "zh": "那我们白天聊就好，别让你为难。",
@@ -1725,7 +1725,7 @@
     {
       "id": "chat-148",
       "category": "尊重和边界",
-      "situation": "她不肯收礼物",
+      "situation": "对方不肯收礼物",
       "relationship": "熟悉",
       "text": {
         "zh": "好，我尊重你的意思。那下次你来挑地方，我们各付各的。",
@@ -1735,14 +1735,14 @@
     {
       "id": "chat-149",
       "category": "尊重和边界",
-      "situation": "她说太快了 terlalu cepat",
+      "situation": "对方说太快了 terlalu cepat",
       "relationship": "暧昧",
       "text": {
         "zh": "谢谢你告诉我。我们慢慢来，我不着急。",
         "id": "Makasih udah bilang. Kita pelan-pelan aja, aku nggak buru-buru."
       },
       "followUp": {
-        "expectedReply": "她说谢谢你理解",
+        "expectedReply": "对方说谢谢你理解",
         "text": {
           "zh": "跟你聊天本来就很开心，不用赶进度。",
           "id": "Ngobrol sama kamu aja udah bikin senang, nggak perlu buru-buru."
@@ -1752,7 +1752,7 @@
     {
       "id": "chat-150",
       "category": "尊重和边界",
-      "situation": "她明确拒绝 nggak mau",
+      "situation": "对方明确拒绝 nggak mau",
       "relationship": "熟悉",
       "text": {
         "zh": "好的，我明白了。谢谢你说清楚。",
@@ -1762,14 +1762,14 @@
     {
       "id": "chat-151",
       "category": "分享好消息",
-      "situation": "她通过考试 lulus",
+      "situation": "对方通过考试 lulus",
       "relationship": "初识",
       "text": {
         "zh": "恭喜！努力总算有回报了。打算怎么犒劳自己？",
         "id": "Selamat ya! Usahamu akhirnya terbayar. Mau kasih hadiah apa buat diri sendiri?"
       },
       "followUp": {
-        "expectedReply": "她说想去吃顿好的",
+        "expectedReply": "对方说想去吃顿好的",
         "text": {
           "zh": "必须的！吃完记得发照片，让我也沾沾喜气。",
           "id": "Harus! Nanti kirim fotonya ya, biar aku ikut kecipratan senangnya. 😄"
@@ -1779,7 +1779,7 @@
     {
       "id": "chat-152",
       "category": "分享好消息",
-      "situation": "她发工资 gajian",
+      "situation": "对方发工资 gajian",
       "relationship": "熟悉",
       "text": {
         "zh": "发工资啦！今天是先吃顿好的，还是先清空购物车？",
@@ -1789,7 +1789,7 @@
     {
       "id": "chat-153",
       "category": "分享好消息",
-      "situation": "她找到新工作",
+      "situation": "对方找到新工作",
       "relationship": "初识",
       "text": {
         "zh": "恭喜你找到新工作！新公司最吸引你的是什么？",
@@ -1799,7 +1799,7 @@
     {
       "id": "chat-154",
       "category": "分享好消息",
-      "situation": "她被老板夸了",
+      "situation": "对方被老板夸了",
       "relationship": "熟悉",
       "text": {
         "zh": "我就知道你可以。老板终于发现你有多靠谱了。",
@@ -1809,7 +1809,7 @@
     {
       "id": "chat-155",
       "category": "分享好消息",
-      "situation": "她买到想要的东西",
+      "situation": "对方买到想要的东西",
       "relationship": "熟悉",
       "text": {
         "zh": "终于到手了！看到实物，跟你想象的一样吗？",
@@ -1819,7 +1819,7 @@
     {
       "id": "chat-156",
       "category": "分享好消息",
-      "situation": "她分享旅行计划",
+      "situation": "对方分享旅行计划",
       "relationship": "初识",
       "text": {
         "zh": "听起来好棒！那里有没有你一定要去的地方？",
@@ -1839,7 +1839,7 @@
     {
       "id": "chat-158",
       "category": "分享好消息",
-      "situation": "我有好消息想告诉她",
+      "situation": "我有好消息想告诉对方",
       "relationship": "暧昧",
       "text": {
         "zh": "我有个好消息，第一个就想告诉你。猜猜是什么？",
@@ -1849,7 +1849,7 @@
     {
       "id": "chat-159",
       "category": "分享好消息",
-      "situation": "她学会新技能",
+      "situation": "对方学会新技能",
       "relationship": "初识",
       "text": {
         "zh": "你也太厉害了吧！从零开始学会这个花了多久？",
@@ -1876,7 +1876,7 @@
         "id": "Dua-duanya antre panjang nih, sate sama bakso. Kamu antre yang mana?"
       },
       "followUp": {
-        "expectedReply": "她说 dua-duanya 两个都要",
+        "expectedReply": "对方说 dua-duanya 两个都要",
         "text": {
           "zh": "懂了，咱俩一人排一队。",
           "id": "Paham. Kita bagi tugas, masing-masing antre di satu tempat. 😂"
@@ -1893,7 +1893,7 @@
         "id": "Kalau cuma lihat isi galeri HP kamu, orang bakal nebak kerjaan kamu apa? 😂"
       },
       "followUp": {
-        "expectedReply": "她问 kamu sendiri 你呢",
+        "expectedReply": "对方问 kamu sendiri 你呢",
         "text": {
           "zh": "我得先看看我那堆截图能不能算一门手艺。",
           "id": "Aku harus cek dulu, hobi screenshot bisa jadi profesi nggak ya? 😂"
@@ -1910,7 +1910,7 @@
         "id": "Akhir pekan ini kita masing-masing cobain satu makanan baru, terus tukeran ulasan. Berani nggak?"
       },
       "followUp": {
-        "expectedReply": "她说 boleh 好啊",
+        "expectedReply": "对方说 boleh 好啊",
         "text": {
           "zh": "预算两万盾，看谁能挖到宝。",
           "id": "Modal dua puluh ribu aja. Kita lihat siapa yang nemu makanan paling enak."
@@ -1927,7 +1927,7 @@
         "id": "Di rumah, siapa yang kalau manggil nama lengkapmu bikin kamu langsung tahu bakal kena omel? 😂"
       },
       "followUp": {
-        "expectedReply": "她说妈妈 mama",
+        "expectedReply": "对方说妈妈 mama",
         "text": {
           "zh": "光听第一个字就知道了吧？",
           "id": "Baru dengar suku kata pertama aja udah tahu ya? 😂"
@@ -1987,7 +1987,7 @@
     {
       "id": "chat-170",
       "category": "主动开场",
-      "situation": "想听她说话",
+      "situation": "想听对方说话",
       "relationship": "暧昧",
       "text": {
         "zh": "你今天还有聊天的电量吗？有个百分之五我就申请占用两分钟。",
@@ -1997,14 +1997,14 @@
     {
       "id": "chat-171",
       "category": "回复动态",
-      "situation": "她发海边照片 pantai",
+      "situation": "对方发海边照片 pantai",
       "relationship": "初识",
       "text": {
         "zh": "这张照片就差一点海浪声了。那边风大吗？",
         "id": "Foto ini cuma kurang suara ombaknya. Di sana anginnya kencang nggak?"
       },
       "followUp": {
-        "expectedReply": "她说风很大 kencang banget",
+        "expectedReply": "对方说风很大 kencang banget",
         "text": {
           "zh": "那头发这么整齐的照片是怎么拍到的？😂",
           "id": "Terus kok rambut kamu bisa rapi gitu di foto? 😂"
@@ -2014,14 +2014,14 @@
     {
       "id": "chat-172",
       "category": "回复动态",
-      "situation": "她晒咖啡馆 ngopi",
+      "situation": "对方晒咖啡馆 ngopi",
       "relationship": "初识",
       "text": {
         "zh": "那家店是咖啡好喝，还是坐下就不想走？",
         "id": "Di situ kopinya yang enak atau tempatnya yang bikin betah?"
       },
       "followUp": {
-        "expectedReply": "她说 tempatnya 环境",
+        "expectedReply": "对方说 tempatnya 环境",
         "text": {
           "zh": "那我得记下来，我一直在找适合坐着看书的地方。",
           "id": "Aku catat deh. Lagi cari tempat yang enak buat baca buku."
@@ -2031,14 +2031,14 @@
     {
       "id": "chat-173",
       "category": "回复动态",
-      "situation": "她发童年照 foto kecil",
+      "situation": "对方发童年照 foto kecil",
       "relationship": "熟悉",
       "text": {
         "zh": "小时候的你，看着像带头捣蛋的，还是专门负责望风的？😂",
         "id": "Dulu kamu yang ngajak teman-teman bikin ulah atau yang kebagian jaga pintu? 😂"
       },
       "followUp": {
-        "expectedReply": "她说 aku anak baik 我很乖",
+        "expectedReply": "对方说 aku anak baik 我很乖",
         "text": {
           "zh": "这事得听听你小时候同桌的证词。",
           "id": "Kayaknya perlu dengar kesaksian teman sebangkumu dulu nih. 😂"
@@ -2048,14 +2048,14 @@
     {
       "id": "chat-174",
       "category": "回复动态",
-      "situation": "她发猫咪 kucing",
+      "situation": "对方发猫咪 kucing",
       "relationship": "初识",
       "text": {
         "zh": "这只猫一直这么黏人，还是听到零食袋响了？",
         "id": "Kucingnya emang semanja itu atau tadi dengar bunyi bungkus camilan? 😄"
       },
       "followUp": {
-        "expectedReply": "她说平时很高冷",
+        "expectedReply": "对方说平时很高冷",
         "text": {
           "zh": "那今天被它选中，挺光荣的啊。",
           "id": "Wah, suatu kehormatan hari ini dipilih sama dia. 😄"
@@ -2065,7 +2065,7 @@
     {
       "id": "chat-175",
       "category": "回复动态",
-      "situation": "她晒演唱会 konser",
+      "situation": "对方晒演唱会 konser",
       "relationship": "初识",
       "text": {
         "zh": "现场哪首歌一响，全场都跟着唱了？",
@@ -2075,7 +2075,7 @@
     {
       "id": "chat-176",
       "category": "回复动态",
-      "situation": "她发车窗雨景 hujan",
+      "situation": "对方发车窗雨景 hujan",
       "relationship": "熟悉",
       "text": {
         "zh": "这个画面像电影开头。要你配首歌，你会选哪首？",
@@ -2085,7 +2085,7 @@
     {
       "id": "chat-177",
       "category": "回复动态",
-      "situation": "她发手作作品",
+      "situation": "对方发手作作品",
       "relationship": "初识",
       "text": {
         "zh": "成品看着很干净利落。哪一步花的时间最长？",
@@ -2095,7 +2095,7 @@
     {
       "id": "chat-178",
       "category": "回复动态",
-      "situation": "她晒一桌饭",
+      "situation": "对方晒一桌饭",
       "relationship": "熟悉",
       "text": {
         "zh": "让我猜猜，拍完照最先被抢光的是哪盘？我押炸鸡。",
@@ -2105,7 +2105,7 @@
     {
       "id": "chat-179",
       "category": "回复动态",
-      "situation": "她发旅行视频 jalan-jalan",
+      "situation": "对方发旅行视频 jalan-jalan",
       "relationship": "初识",
       "text": {
         "zh": "这一路有没有哪个地方，本来只是路过，结果舍不得走？",
@@ -2115,7 +2115,7 @@
     {
       "id": "chat-180",
       "category": "回复动态",
-      "situation": "她发镜子自拍 selfie",
+      "situation": "对方发镜子自拍 selfie",
       "relationship": "暧昧",
       "text": {
         "zh": "本来想看你新穿搭的，结果光顾着看你笑了。",
@@ -2124,7 +2124,7 @@
     },
     {
       "id": "chat-181",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "oh gitu 哦这样啊",
       "relationship": "熟悉",
       "text": {
@@ -2132,7 +2132,7 @@
         "id": "Iya, ceritaku agak muter-muter ya. Kalau kamu di posisiku, kamu bakal gimana?"
       },
       "followUp": {
-        "expectedReply": "她说不知道 gatau",
+        "expectedReply": "对方说不知道 gatau",
         "text": {
           "zh": "我当时也是，愣了好几秒。",
           "id": "Aku juga gitu waktu itu. Sempat bengong beberapa detik."
@@ -2141,7 +2141,7 @@
     },
     {
       "id": "chat-182",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "masa sih 真的假的",
       "relationship": "熟悉",
       "text": {
@@ -2149,7 +2149,7 @@
         "id": "Udah kuduga kamu bakal ragu. Coba tebak habis itu apa yang terjadi?"
       },
       "followUp": {
-        "expectedReply": "她说直接讲 cepetan",
+        "expectedReply": "对方说直接讲 cepetan",
         "text": {
           "zh": "好好好，悬念到此结束。😂",
           "id": "Iya, iya, langsung ke intinya aja deh. 😂"
@@ -2158,7 +2158,7 @@
     },
     {
       "id": "chat-183",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "hehe 害羞笑",
       "relationship": "熟悉",
       "text": {
@@ -2166,7 +2166,7 @@
         "id": "Kalau cuma “hehe” gini, kayaknya aku perlu dengar nadanya dulu. 😂"
       },
       "followUp": {
-        "expectedReply": "她说 malu 害羞",
+        "expectedReply": "对方说 malu 害羞",
         "text": {
           "zh": "那就用表情包配个字幕吧。",
           "id": "Kalau gitu pakai stiker aja buat terjemahannya. 😄"
@@ -2175,7 +2175,7 @@
     },
     {
       "id": "chat-184",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "iya dong 那当然",
       "relationship": "熟悉",
       "text": {
@@ -2183,7 +2183,7 @@
         "id": "Pede banget nih, pasti ada cerita di baliknya. 😄"
       },
       "followUp": {
-        "expectedReply": "她问想听吗 mau tahu",
+        "expectedReply": "对方问想听吗 mau tahu",
         "text": {
           "zh": "当然，先讲你最得意的那段。",
           "id": "Mau dong. Mulai dari bagian yang paling bikin kamu bangga."
@@ -2192,7 +2192,7 @@
     },
     {
       "id": "chat-185",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "otw 在路上",
       "relationship": "初识",
       "text": {
@@ -2202,7 +2202,7 @@
     },
     {
       "id": "chat-186",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "siap 收到",
       "relationship": "初识",
       "text": {
@@ -2212,8 +2212,8 @@
     },
     {
       "id": "chat-187",
-      "category": "她回得很短",
-      "situation": "gpp 没事 她不愿细说",
+      "category": "回得很短",
+      "situation": "gpp 没事 对方不愿细说",
       "relationship": "熟悉",
       "text": {
         "zh": "嗯，知道了。要不要聊点轻松的？",
@@ -2222,7 +2222,7 @@
     },
     {
       "id": "chat-188",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "ntar nanti 等会儿",
       "relationship": "初识",
       "text": {
@@ -2232,7 +2232,7 @@
     },
     {
       "id": "chat-189",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "kepo 爱打听",
       "relationship": "熟悉",
       "text": {
@@ -2242,7 +2242,7 @@
     },
     {
       "id": "chat-190",
-      "category": "她回得很短",
+      "category": "回得很短",
       "situation": "bingung 纠结",
       "relationship": "熟悉",
       "text": {
@@ -2260,7 +2260,7 @@
         "id": "Pas bangun tadi langsung lihat jam atau langsung hitung masih bisa tidur berapa menit? 😂"
       },
       "followUp": {
-        "expectedReply": "她说又睡了 tidur lagi",
+        "expectedReply": "对方说又睡了 tidur lagi",
         "text": {
           "zh": "那几分钟是不是比前面几小时还香？",
           "id": "Tidur tambahan beberapa menit itu malah paling enak ya? 😂"
@@ -2270,14 +2270,14 @@
     {
       "id": "chat-192",
       "category": "夜班前后",
-      "situation": "她说今天换班 tukar shift",
+      "situation": "对方说今天换班 tukar shift",
       "relationship": "熟悉",
       "text": {
         "zh": "换完班你能多休息一会儿，还是时间更赶了？",
         "id": "Habis tukar shift, kamu jadi bisa istirahat lebih lama atau malah makin mepet waktunya?"
       },
       "followUp": {
-        "expectedReply": "她说更赶了 mepet",
+        "expectedReply": "对方说更赶了 mepet",
         "text": {
           "zh": "那你先去准备，路上别着急。",
           "id": "Kalau gitu siap-siap dulu ya. Hati-hati di jalan, nggak usah buru-buru."
@@ -2294,7 +2294,7 @@
         "id": "Waktu istirahat kamu lebih suka ngobrol sebentar atau pakai earphone dan santai sendiri?"
       },
       "followUp": {
-        "expectedReply": "她说喜欢安静",
+        "expectedReply": "对方说喜欢安静",
         "text": {
           "zh": "好，那这几分钟就留给你自己。",
           "id": "Oke, nikmatin dulu waktu tenangmu ya."
@@ -2311,7 +2311,7 @@
         "id": "Jam segini di dekat tempat kerjamu masih ada yang jual makanan hangat nggak?"
       },
       "followUp": {
-        "expectedReply": "她说只有泡面 mi instan",
+        "expectedReply": "对方说只有泡面 mi instan",
         "text": {
           "zh": "那你是加蛋派，还是原味派？",
           "id": "Kalau bikin mi, kamu tim tambah telur atau tim polos?"
@@ -2388,7 +2388,7 @@
         "id": "Kayaknya obrolan kita waktu itu kepotong deh. Aku masih penasaran kelanjutannya gimana."
       },
       "followUp": {
-        "expectedReply": "她问哪件事 yang mana",
+        "expectedReply": "对方问哪件事 yang mana",
         "text": {
           "zh": "就是那件让你犹豫了好几天的事，最后怎么选的？",
           "id": "Yang waktu itu bikin kamu galau berhari-hari. Akhirnya kamu pilih yang mana?"
@@ -2405,7 +2405,7 @@
         "id": "Udah lama nggak ngobrol. Gimana kalau kita masing-masing pilih satu foto buat merangkum hidup akhir-akhir ini?"
       },
       "followUp": {
-        "expectedReply": "她说你先 kamu dulu",
+        "expectedReply": "对方说你先 kamu dulu",
         "text": {
           "zh": "好，我翻翻相册，尽量挑张看起来过得不错的。😂",
           "id": "Oke, aku cari dulu foto yang bikin hidupku kelihatan lumayan. 😂"
@@ -2422,7 +2422,7 @@
         "id": "Akhirnya aku nyobain makanan yang kamu rekomendasiin. Sekarang ada pertanyaan penting nih, paling cocok minumnya apa? 😄"
       },
       "followUp": {
-        "expectedReply": "她说 es teh manis 甜冰茶",
+        "expectedReply": "对方说 es teh manis 甜冰茶",
         "text": {
           "zh": "果然，甜冰茶什么都能配。",
           "id": "Emang paling aman es teh manis ya, cocok sama apa aja."
@@ -2439,7 +2439,7 @@
         "id": "Lama nggak ngobrol, kayaknya perlu kenalan lagi. Hai, aku yang bahasa Indonesianya masih perlu kamu koreksi. 😂"
       },
       "followUp": {
-        "expectedReply": "她说认识 kok masih ingat",
+        "expectedReply": "对方说认识 kok masih ingat",
         "text": {
           "zh": "那太好了，省去自我介绍，直接讲近况吧。",
           "id": "Syukurlah, kita skip kenalannya. Langsung tukeran kabar aja. 😄"
@@ -2516,7 +2516,7 @@
         "id": "Kalau liburan gratis, pilih hotel mewah tapi nggak boleh keluar atau bebas keliling tapi penginapannya biasa aja?"
       },
       "followUp": {
-        "expectedReply": "她选酒店",
+        "expectedReply": "对方选酒店",
         "text": {
           "zh": "那得选个早餐能吃到中午的。",
           "id": "Kalau gitu cari yang sarapannya sampai siang. 😂"
@@ -2533,7 +2533,7 @@
         "id": "Lain kali pas lihat menu, kita tebak pesanan masing-masing dulu. Yang salah tebak kebagian ngupasin udang. 😂"
       },
       "followUp": {
-        "expectedReply": "她说要是没虾呢",
+        "expectedReply": "对方说要是没虾呢",
         "text": {
           "zh": "那就负责给对方拍张好看的照片。",
           "id": "Kalau gitu tugasnya fotoin yang menang sampai dapat foto bagus."
@@ -2550,7 +2550,7 @@
         "id": "Aku hitung sampai tiga, kita kirim nama makanan yang lagi kita pengen barengan. Siapa tahu langsung sepakat mau makan apa. 😄"
       },
       "followUp": {
-        "expectedReply": "她说不一样 beda",
+        "expectedReply": "对方说不一样 beda",
         "text": {
           "zh": "好，两个都点，一人一半。",
           "id": "Oke, pesan dua-duanya terus kita bagi dua."
@@ -2567,7 +2567,7 @@
         "id": "Kita masing-masing cerita dua hal tentang diri sendiri, satu benar satu bohong. Mau nebak dulu atau cerita dulu?"
       },
       "followUp": {
-        "expectedReply": "她让你先讲",
+        "expectedReply": "对方让你先讲",
         "text": {
           "zh": "那我先想个听起来比真事还真的假故事。",
           "id": "Aku pikirin dulu cerita bohong yang lebih meyakinkan dari cerita aslinya. 😂"
@@ -2644,7 +2644,7 @@
         "id": "Tiap aku ngucapin kata ini rasanya aneh. Kalau sempat, boleh kirim contoh lewat voice note?"
       },
       "followUp": {
-        "expectedReply": "她发来语音",
+        "expectedReply": "对方发来语音",
         "text": {
           "zh": "听出来了，原来我一直把后半截念得太重了。",
           "id": "Oh, kedengaran bedanya. Ternyata bagian akhirnya selama ini terlalu aku tekan."
@@ -2661,7 +2661,7 @@
         "id": "Di VN tadi kamu belum sampai ke inti cerita udah ketawa duluan. Aku jadi ikut ketawa. 😂"
       },
       "followUp": {
-        "expectedReply": "她说忍不住 nggak tahan",
+        "expectedReply": "对方说忍不住 nggak tahan",
         "text": {
           "zh": "下回先笑完再录，算了，还是这样好听。",
           "id": "Lain kali ketawanya diberesin dulu baru rekam. Eh, tapi gini lebih seru. 😂"
@@ -2678,7 +2678,7 @@
         "id": "Tadi telepon kamu nggak sempat aku angkat. Masih bisa ngobrol? Aku bisa telepon balik."
       },
       "followUp": {
-        "expectedReply": "她说晚点 nanti aja",
+        "expectedReply": "对方说晚点 nanti aja",
         "text": {
           "zh": "好，等你方便的时候发个消息给我。",
           "id": "Oke, chat aku aja kalau udah bisa."
@@ -2688,14 +2688,14 @@
     {
       "id": "chat-224",
       "category": "语音和电话",
-      "situation": "她问能打字吗 ketik aja",
+      "situation": "对方问能打字吗 ketik aja",
       "relationship": "初识",
       "text": {
         "zh": "可以呀，我打字。你想先听简短版还是完整版？",
         "id": "Bisa kok, aku ketik aja. Mau versi singkat atau lengkap? 😄"
       },
       "followUp": {
-        "expectedReply": "她说简短版 singkat",
+        "expectedReply": "对方说简短版 singkat",
         "text": {
           "zh": "好，我尽量三句话讲完。",
           "id": "Oke, aku usahain tiga kalimat aja."
@@ -2705,7 +2705,7 @@
     {
       "id": "chat-225",
       "category": "语音和电话",
-      "situation": "她语速太快 kecepetan",
+      "situation": "对方语速太快 kecepetan",
       "relationship": "熟悉",
       "text": {
         "zh": "开头我听懂了，后面我的印尼语就跟不上你了。能慢一点再说一遍吗？😂",
@@ -2735,7 +2735,7 @@
     {
       "id": "chat-228",
       "category": "语音和电话",
-      "situation": "她嫌自己声音难听",
+      "situation": "对方嫌自己声音难听",
       "relationship": "熟悉",
       "text": {
         "zh": "我最喜欢你讲到好笑的地方，声音突然变快的那一下。",
@@ -2765,14 +2765,14 @@
     {
       "id": "chat-231",
       "category": "安慰和陪伴",
-      "situation": "她说压力大 banyak pikiran",
+      "situation": "对方说压力大 banyak pikiran",
       "relationship": "熟悉",
       "text": {
         "zh": "最近压在心上的事里，哪件最让你喘不过气？",
         "id": "Dari semua yang lagi kamu pikirin, mana yang paling berat buat kamu sekarang?"
       },
       "followUp": {
-        "expectedReply": "她说都很难 semuanya",
+        "expectedReply": "对方说都很难 semuanya",
         "text": {
           "zh": "那就先从今天发生的讲起吧，我听着。",
           "id": "Kalau gitu mulai dari yang terjadi hari ini aja. Aku dengerin."
@@ -2782,14 +2782,14 @@
     {
       "id": "chat-232",
       "category": "安慰和陪伴",
-      "situation": "她觉得没人注意付出",
+      "situation": "对方觉得没人注意付出",
       "relationship": "熟悉",
       "text": {
         "zh": "大家都夸最后的成果，有人问过你这几天是怎么熬过来的吗？",
         "id": "Semua orang muji hasilnya. Ada yang sempat nanya kamu ngelewatin beberapa hari ini gimana?"
       },
       "followUp": {
-        "expectedReply": "她说没有 nggak ada",
+        "expectedReply": "对方说没有 nggak ada",
         "text": {
           "zh": "那我想听听，最难的是哪一段？",
           "id": "Kalau kamu mau cerita, aku pengen tahu bagian yang paling berat buat kamu."
@@ -2799,14 +2799,14 @@
     {
       "id": "chat-233",
       "category": "安慰和陪伴",
-      "situation": "她说想哭 pengen nangis",
+      "situation": "对方说想哭 pengen nangis",
       "relationship": "熟悉",
       "text": {
         "zh": "想哭就哭一会儿吧。你不用一边难过一边还想着怎么回我。",
         "id": "Kalau pengen nangis, nangis aja dulu. Lagi sedih gini nggak usah mikirin harus balas apa ke aku."
       },
       "followUp": {
-        "expectedReply": "她说谢谢 makasih",
+        "expectedReply": "对方说谢谢 makasih",
         "text": {
           "zh": "嗯，我在。等你想聊了再说。",
           "id": "Iya, aku di sini. Nanti kalau mau ngobrol, bilang aja."
@@ -2816,14 +2816,14 @@
     {
       "id": "chat-234",
       "category": "安慰和陪伴",
-      "situation": "她怕麻烦你 ngerepotin",
+      "situation": "对方怕麻烦你 ngerepotin",
       "relationship": "熟悉",
       "text": {
         "zh": "谢谢你还替我考虑。我能帮多少会直接告诉你，你先说说需要什么吧。",
         "id": "Makasih udah mikirin aku juga. Nanti aku bilang terus terang aku bisa bantu sejauh apa. Kamu butuh apa?"
       },
       "followUp": {
-        "expectedReply": "她说陪一下 temenin",
+        "expectedReply": "对方说陪一下 temenin",
         "text": {
           "zh": "好，想打个电话还是就在这里聊？",
           "id": "Boleh. Mau teleponan atau lewat chat aja?"
@@ -2833,7 +2833,7 @@
     {
       "id": "chat-235",
       "category": "安慰和陪伴",
-      "situation": "她道歉说负能量多 curhat",
+      "situation": "对方道歉说负能量多 curhat",
       "relationship": "初识",
       "text": {
         "zh": "你愿意跟我说这些，我挺珍惜的。今天不用特意找开心的话题。",
@@ -2853,7 +2853,7 @@
     {
       "id": "chat-237",
       "category": "安慰和陪伴",
-      "situation": "她说想家 kangen rumah",
+      "situation": "对方说想家 kangen rumah",
       "relationship": "熟悉",
       "text": {
         "zh": "今天是突然想家了，还是碰到了什么特别像家里的东西？",
@@ -2863,7 +2863,7 @@
     {
       "id": "chat-238",
       "category": "安慰和陪伴",
-      "situation": "她担心明天紧张 deg-degan",
+      "situation": "对方担心明天紧张 deg-degan",
       "relationship": "熟悉",
       "text": {
         "zh": "明天最让你紧张的是哪一段？你想的话，我可以陪你先练一遍。",
@@ -2883,7 +2883,7 @@
     {
       "id": "chat-240",
       "category": "安慰和陪伴",
-      "situation": "她终于能休息了 lega",
+      "situation": "对方终于能休息了 lega",
       "relationship": "熟悉",
       "text": {
         "zh": "听你说终于能松口气了，我也跟着轻松了点。",
@@ -2893,14 +2893,14 @@
     {
       "id": "chat-241",
       "category": "一点暧昧",
-      "situation": "她问 kok masih ingat 怎么还记得",
+      "situation": "对方问 kok masih ingat 怎么还记得",
       "relationship": "暧昧",
       "text": {
         "zh": "我也奇怪，印尼语单词背了就忘，你随口说的倒记得挺牢。",
         "id": "Aku juga heran. Kosakata bahasa Indonesia cepat banget lupa, tapi omongan kamu yang sambil lalu malah nempel. 😂"
       },
       "followUp": {
-        "expectedReply": "她说那我教你吧",
+        "expectedReply": "对方说那我教你吧",
         "text": {
           "zh": "成交，那第一课就从你最常说的那句开始。",
           "id": "Deal. Pelajaran pertama mulai dari kalimat yang paling sering kamu pakai ya."
@@ -2910,14 +2910,14 @@
     {
       "id": "chat-242",
       "category": "一点暧昧",
-      "situation": "她笑你会说情话 gombal",
+      "situation": "对方笑你会说情话 gombal",
       "relationship": "暧昧",
       "text": {
         "zh": "好，土味情话先收起来。刚才那句听起来有几分真诚？😄",
         "id": "Oke, aku simpan dulu gombalannya. Tadi kedengarannya seberapa tulus? 😄"
       },
       "followUp": {
-        "expectedReply": "她说一点点 dikit",
+        "expectedReply": "对方说一点点 dikit",
         "text": {
           "zh": "那下次我当面说，你看表情打分。",
           "id": "Lain kali aku bilang langsung deh, biar kamu bisa nilai dari ekspresiku."
@@ -2927,14 +2927,14 @@
     {
       "id": "chat-243",
       "category": "一点暧昧",
-      "situation": "她说你猜 tebak",
+      "situation": "对方说你猜 tebak",
       "relationship": "暧昧",
       "text": {
         "zh": "我有两个答案，一个比较安全，一个是我希望听到的。你想听哪个？",
         "id": "Aku punya dua jawaban. Satu yang aman, satu lagi yang aku harap benar. Mau dengar yang mana?"
       },
       "followUp": {
-        "expectedReply": "她问你希望什么",
+        "expectedReply": "对方问你希望什么",
         "text": {
           "zh": "我希望你是想约我出去。😄",
           "id": "Aku sih berharap kamu mau ngajak aku jalan. 😄"
@@ -2944,14 +2944,14 @@
     {
       "id": "chat-244",
       "category": "一点暧昧",
-      "situation": "她问 lagi apa 在干嘛",
+      "situation": "对方问 lagi apa 在干嘛",
       "relationship": "暧昧",
       "text": {
         "zh": "正琢磨下次见面带你吃点什么。给个线索，甜的还是咸的？",
         "id": "Lagi mikirin enaknya ngajak kamu makan apa pas ketemu nanti. Kasih petunjuk dong, manis atau gurih?"
       },
       "followUp": {
-        "expectedReply": "她说都行 bebas",
+        "expectedReply": "对方说都行 bebas",
         "text": {
           "zh": "那先吃咸的，甜点留给你选。",
           "id": "Kalau gitu makan yang gurih dulu, dessert kamu yang pilih."
@@ -2961,7 +2961,7 @@
     {
       "id": "chat-245",
       "category": "一点暧昧",
-      "situation": "她说害羞 salting",
+      "situation": "对方说害羞 salting",
       "relationship": "暧昧",
       "text": {
         "zh": "那就好，我还以为只有我在对着手机傻笑。",
@@ -2971,7 +2971,7 @@
     {
       "id": "chat-246",
       "category": "一点暧昧",
-      "situation": "她问为什么喜欢跟她聊天",
+      "situation": "对方问为什么喜欢跟对方聊天",
       "relationship": "暧昧",
       "text": {
         "zh": "跟你聊天，有时候刚说完再见，我就又想起一件想告诉你的事。",
@@ -2981,7 +2981,7 @@
     {
       "id": "chat-247",
       "category": "一点暧昧",
-      "situation": "她说附近有好吃的",
+      "situation": "对方说附近有好吃的",
       "relationship": "暧昧",
       "text": {
         "zh": "你这么一说，我现在有两个理由去那边了。另一个正在给我发消息。",
@@ -2991,7 +2991,7 @@
     {
       "id": "chat-248",
       "category": "一点暧昧",
-      "situation": "她问我有什么特别的",
+      "situation": "对方问我有什么特别的",
       "relationship": "暧昧",
       "text": {
         "zh": "别人问我今天怎么样，我会说“还行”。你问的话，我就想从早上开始讲。",
@@ -3001,7 +3001,7 @@
     {
       "id": "chat-249",
       "category": "一点暧昧",
-      "situation": "她说你今天很安静 kok diam",
+      "situation": "对方说你今天很安静 kok diam",
       "relationship": "暧昧",
       "text": {
         "zh": "刚才在想一句好听的话，想了半天，还是直接说想你吧。",
@@ -3011,7 +3011,7 @@
     {
       "id": "chat-250",
       "category": "一点暧昧",
-      "situation": "她开玩笑说要收费 bayar",
+      "situation": "对方开玩笑说要收费 bayar",
       "relationship": "暧昧",
       "text": {
         "zh": "能用一杯咖啡结账吗？最好能当面付。",
@@ -3028,7 +3028,7 @@
         "id": "Tadi aku agak kaget, baru pertama ketemu tapi ngobrolnya udah senyaman itu."
       },
       "followUp": {
-        "expectedReply": "她说我也是 aku juga",
+        "expectedReply": "对方说我也是 aku juga",
         "text": {
           "zh": "那下次见面，开场白也能省了。😄",
           "id": "Berarti lain kali ketemu bisa langsung lanjut cerita ya. 😄"
@@ -3045,7 +3045,7 @@
         "id": "Dari yang kita makan tadi, mana yang bikin kamu rela balik lagi cuma buat makan itu?"
       },
       "followUp": {
-        "expectedReply": "她说 sambalnya 辣椒酱",
+        "expectedReply": "对方说 sambalnya 辣椒酱",
         "text": {
           "zh": "下次先问能不能打包一罐带回家。",
           "id": "Lain kali kita tanya dulu sambalnya bisa dibawa pulang satu stoples nggak. 😂"
@@ -3062,7 +3062,7 @@
         "id": "Tadi kita jalan jauh banget sampai nggak kerasa. Kaki kamu masih aman? 😄"
       },
       "followUp": {
-        "expectedReply": "她说 pegal 腿酸",
+        "expectedReply": "对方说 pegal 腿酸",
         "text": {
           "zh": "下次换我挑路线，保证每隔一会儿就有地方坐。",
           "id": "Lain kali aku yang pilih rute deh. Aku pastiin banyak tempat duduknya. 😂"
@@ -3079,7 +3079,7 @@
         "id": "Tadi ada beberapa foto yang kelihatan natural banget. Mau aku kirim semua file aslinya atau aku pilihin dulu?"
       },
       "followUp": {
-        "expectedReply": "她说全都要 semua",
+        "expectedReply": "对方说全都要 semua",
         "text": {
           "zh": "好，连笑到模糊的那几张也算上。",
           "id": "Siap, termasuk yang blur gara-gara kita kebanyakan ketawa. 😂"
@@ -3089,7 +3089,7 @@
     {
       "id": "chat-255",
       "category": "见面之后",
-      "situation": "她特意绕路来见面",
+      "situation": "对方特意绕路来见面",
       "relationship": "初识",
       "text": {
         "zh": "谢谢你今天绕这么远过来。下次咱们选个离你近点的地方。",
@@ -3109,7 +3109,7 @@
     {
       "id": "chat-257",
       "category": "见面之后",
-      "situation": "她带你见朋友",
+      "situation": "对方带你见朋友",
       "relationship": "熟悉",
       "text": {
         "zh": "你朋友们挺有意思的，尤其是讲你以前那些事的时候。下次我得多听几段。😂",
@@ -3119,7 +3119,7 @@
     {
       "id": "chat-258",
       "category": "见面之后",
-      "situation": "她说见面时有点紧张 gugup",
+      "situation": "对方说见面时有点紧张 gugup",
       "relationship": "初识",
       "text": {
         "zh": "其实我也有点紧张，拿起菜单看了半天，一个菜名都没记住。",
@@ -3139,11 +3139,509 @@
     {
       "id": "chat-260",
       "category": "见面之后",
-      "situation": "她说下次换她请 gantian traktir",
+      "situation": "对方说下次换对方请 gantian traktir",
       "relationship": "熟悉",
       "text": {
         "zh": "好，下次你请。地方也交给你选，我想尝尝你平时爱吃的。",
         "id": "Boleh, lain kali giliran kamu. Tempatnya kamu juga yang pilih ya, aku pengen nyobain makanan favoritmu."
+      }
+    },
+    {
+      "id": "chat-261",
+      "category": "日常接话",
+      "situation": "天气很热 panas gerah",
+      "relationship": "初识",
+      "text": {
+        "zh": "今天这太阳也太敬业了。你现在是在吹空调，还是靠冰饮续命？",
+        "id": "Matahari hari ini rajin banget ya. Kamu sekarang lagi ngadem pakai AC atau bertahan hidup pakai minuman dingin? 😄"
+      },
+      "followUp": {
+        "expectedReply": "对方说喝冰茶 es teh",
+        "text": {
+          "zh": "冰茶永远的神！你是少糖派还是正常甜？",
+          "id": "Es teh emang penyelamat! Kamu tim less sugar atau manis normal?"
+        }
+      }
+    },
+    {
+      "id": "chat-262",
+      "category": "日常接话",
+      "situation": "突然停电或断网 mati lampu sinyal jelek",
+      "relationship": "初识",
+      "text": {
+        "zh": "一停电手机电量看着都掉得更快了。你那边现在黑着吗，还是还有备用电？",
+        "id": "Begitu mati lampu, baterai HP rasanya ikut cepat habis ya. Di tempat kamu gelap total atau masih ada genset?"
+      },
+      "followUp": {
+        "expectedReply": "对方说电量不多了",
+        "text": {
+          "zh": "那先省着点电，别回我啦，等来电了再跟我报个信。",
+          "id": "Kalau gitu hemat baterai dulu aja, nggak usah balas sekarang. Nanti kalau udah nyala baru kabarin ya."
+        }
+      }
+    },
+    {
+      "id": "chat-263",
+      "category": "日常接话",
+      "situation": "等外卖或摩的 nunggu GoFood ojol",
+      "relationship": "初识",
+      "text": {
+        "zh": "等外卖的时候，地图上那个小车图标真的像一动不动。今天点了什么好吃的？",
+        "id": "Kalau lagi lapar, lihat ikon driver di peta rasanya kayak nggak gerak-gerak ya. 😂 Hari ini pesan apa?"
+      },
+      "followUp": {
+        "expectedReply": "对方说了食物名字",
+        "text": {
+          "zh": "听着就香！要是这家好吃记得告诉我店名，我下次也点。",
+          "id": "Kedengarannya enak banget! Kalau ternyata mantap, kasih tahu nama tokonya ya, kapan-kapan aku mau coba."
+        }
+      }
+    },
+    {
+      "id": "chat-264",
+      "category": "日常接话",
+      "situation": "空调太冷 AC dingin",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "印尼室内的空调是不是都按企鹅的体质调的？你带外套了吗？",
+        "id": "AC ruangan di sini kayaknya disetel buat penguin ya. 😂 Kamu bawa jaket nggak?"
+      },
+      "followUp": {
+        "expectedReply": "对方说忘带了 lupa bawa",
+        "text": {
+          "zh": "那赶紧先点杯热的捂捂手，出去晒五分钟太阳回回血。",
+          "id": "Wah, cari minuman hangat dulu buat pegangan, atau keluar sebentar cari matahari lima menit."
+        }
+      }
+    },
+    {
+      "id": "chat-265",
+      "category": "日常接话",
+      "situation": "喝冰奶咖续命 es kopi susu ngopi",
+      "relationship": "初识",
+      "text": {
+        "zh": "这杯咖啡是用来提神的，还是纯粹给今天一点甜头？",
+        "id": "Kopi ini tugasnya buat bikin melek, atau cuma buat kasih hadiah manis buat hari ini? 😄"
+      },
+      "followUp": {
+        "expectedReply": "对方说两个都是 dua-duanya",
+        "text": {
+          "zh": "那这杯花得太值了，一杯顶两份工。",
+          "id": "Berarti worth it banget tuh, satu gelas kerja rangkap dua. 😂"
+        }
+      }
+    },
+    {
+      "id": "chat-266",
+      "category": "日常接话",
+      "situation": "对方问吃了吗 udah makan belum",
+      "relationship": "初识",
+      "text": {
+        "zh": "刚吃完，今天总算没糊弄肚子。你呢，吃过了还是还在挑？",
+        "id": "Baru aja selesai makan nih, hari ini lumayan niat makannya. Kamu gimana, udah makan atau masih pilih-pilih menu?"
+      },
+      "followUp": {
+        "expectedReply": "对方说还没吃 belum",
+        "text": {
+          "zh": "快去吃点东西，别饿过头了。今天想吃米饭还是面？",
+          "id": "Yuk makan dulu biar nggak masuk angin. Hari ini lagi pengen nasi atau mi?"
+        }
+      }
+    },
+    {
+      "id": "chat-267",
+      "category": "日常接话",
+      "situation": "早安问候 selamat pagi",
+      "relationship": "初识",
+      "text": {
+        "zh": "早呀！今天醒来是精神满满，还是还想跟枕头再续五分钟？",
+        "id": "Pagi! Bangun hari ini udah langsung segar, atau masih pengen nego lima menit lagi sama bantal? 😄"
+      }
+    },
+    {
+      "id": "chat-268",
+      "category": "日常接话",
+      "situation": "先去洗澡 mandi dulu",
+      "relationship": "初识",
+      "text": {
+        "zh": "去吧去吧，洗完澡整个人都轻松了，不急着回。",
+        "id": "Oke, mandi dulu aja biar segar lagi. Santai ya, nggak usah buru-buru balas."
+      }
+    },
+    {
+      "id": "chat-269",
+      "category": "轻松调侃",
+      "situation": "月底哭穷 tanggal tua bokek",
+      "relationship": "初识",
+      "text": {
+        "zh": "懂了，到了吃泡面都要纠结加不加蛋的尊贵时刻了。😂",
+        "id": "Paham, udah masuk fase makan mi instan aja mikir dulu mau pakai telur atau nggak ya. 😂"
+      },
+      "followUp": {
+        "expectedReply": "对方哈哈大笑 wkwk",
+        "text": {
+          "zh": "再撑几天，发工资那天你最想先吃哪顿补回来？",
+          "id": "Tahan dikit lagi! Begitu gajian nanti, makanan pertama yang mau kamu balas dendam apa?"
+        }
+      }
+    },
+    {
+      "id": "chat-270",
+      "category": "轻松调侃",
+      "situation": "对方在吃 seblak 或辣食",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "每次看到吃 seblak，我都怀疑你们的胃是不是签过免责协议。这次几级辣？",
+        "id": "Tiap lihat orang makan seblak pedas, aku curiga lambungnya udah tanda tangan surat kebal cabai. 😂 Ini level berapa?"
+      }
+    },
+    {
+      "id": "chat-271",
+      "category": "轻松调侃",
+      "situation": "对方说随便你选 terserah",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "“随便”可是最难的一道考题——要是我真随便选了，待会儿不许驳回哦。😄",
+        "id": "Kata “terserah” itu ujian paling susah lho. Kalau aku pilih beneran, nanti nggak boleh protes ya? 😄"
+      },
+      "followUp": {
+        "expectedReply": "对方说看你选什么 tergantung",
+        "text": {
+          "zh": "我就知道！那我报三个，你只要摇头或点头就行。",
+          "id": "Tuh kan! Oke, aku sebut tiga pilihan, kamu tinggal angguk atau geleng aja."
+        }
+      }
+    },
+    {
+      "id": "chat-272",
+      "category": "轻松调侃",
+      "situation": "对方夸你人很好 kamu baik banget",
+      "relationship": "初识",
+      "text": {
+        "zh": "这话我先截图存起来，以后要是哪天说错话了拿出来免死一次。😄",
+        "id": "Kalimat ini aku screenshot dulu ya, buat kartu bebas salah kalau suatu hari aku keseleo ngomong. 😄"
+      }
+    },
+    {
+      "id": "chat-273",
+      "category": "轻松调侃",
+      "situation": "对方说真的假的 masa sih",
+      "relationship": "初识",
+      "text": {
+        "zh": "你看我这表情（虽然你看不到），像是会编这种故事的人吗？😂",
+        "id": "Coba lihat ekspresiku sekarang—walau nggak kelihatan sih—masa iya tampang jujur gini ngarang? 😂"
+      }
+    },
+    {
+      "id": "chat-274",
+      "category": "夸人和欣赏",
+      "situation": "对方发穿搭问好不好看 cocok nggak",
+      "relationship": "初识",
+      "text": {
+        "zh": "这个颜色特别衬你，显得整个人很清爽，而且看起来一点都不刻意。",
+        "id": "Warnanya cocok banget di kamu, kelihatan segar dan effortlessly rapi gitu."
+      },
+      "followUp": {
+        "expectedReply": "对方说谢谢 makasih",
+        "text": {
+          "zh": "这套是你平时常穿的风格，还是今天专门搭的新尝试？",
+          "id": "Ini emang gaya andalan kamu sehari-hari, atau hari ini lagi coba mix-and-match baru?"
+        }
+      }
+    },
+    {
+      "id": "chat-275",
+      "category": "夸人和欣赏",
+      "situation": "对方展示自己做的东西或厨艺",
+      "relationship": "初识",
+      "text": {
+        "zh": "卖相也太稳了吧！最难把握火候的那一步你是怎么弄的？",
+        "id": "Tampilannya rapi banget kayak beli di luar! Bagian paling susah pas bikin ini tuh di sebelah mana?"
+      },
+      "followUp": {
+        "expectedReply": "对方讲了做法",
+        "text": {
+          "zh": "听你讲完觉得更厉害了，换我做大概在第二步就放弃点外卖了。😂",
+          "id": "Dengar prosesnya malah makin salut. Kalau aku yang bikin, kayaknya langkah kedua udah nyerah terus buka aplikasi pesan makan. 😂"
+        }
+      }
+    },
+    {
+      "id": "chat-276",
+      "category": "夸人和欣赏",
+      "situation": "对方熬过忙碌的一周",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "这周好几件事全挤在一起，你居然一件件都扛下来了，真的挺厉害的。",
+        "id": "Minggu ini urusan numpuk barengan gitu, tapi kamu bisa beresin satu-satu sampai tuntas. Keren banget sih kamu."
+      }
+    },
+    {
+      "id": "chat-277",
+      "category": "夸人和欣赏",
+      "situation": "喜欢对方聊天的感觉",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "我发现你有个优点，不管聊什么小事，你总能接得让人很舒服。",
+        "id": "Aku sadar satu hal dari kamu: ngobrolin hal receh pun sama kamu rasanya selalu nyambung dan adem."
+      }
+    },
+    {
+      "id": "chat-278",
+      "category": "夸人和欣赏",
+      "situation": "看到某样东西想起对方提过的喜好",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "今天路过看到这个，第一反应就是你上次说挺喜欢这种味道的，没记错吧？",
+        "id": "Tadi lewat lihat ini, langsung keinget kamu pernah bilang suka rasa yang kayak gini. Ingatanku bener kan? 😄"
+      }
+    },
+    {
+      "id": "chat-279",
+      "category": "安慰和陪伴",
+      "situation": "对方还在加班 lembur",
+      "relationship": "初识",
+      "text": {
+        "zh": "这个点还在盯工作，脑子肯定转不动了。先忙完手头的，不用分心回我。",
+        "id": "Jam segini masih berkutat sama kerjaan pasti udah penat banget. Fokus selesain dulu aja ya, nggak usah mikirin balas chat ini."
+      }
+    },
+    {
+      "id": "chat-280",
+      "category": "安慰和陪伴",
+      "situation": "对方加班终于快结束 lembur",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "今天真是硬仗啊。等会儿回去路上别想工作的事了，到家跟我报个平安就好。",
+        "id": "Hari ini perjuangan banget ya. Nanti di jalan pulang nggak usah mikirin kerjaan lagi, udah sampai rumah cukup kabarin singkat aja."
+      }
+    },
+    {
+      "id": "chat-281",
+      "category": "安慰和陪伴",
+      "situation": "对方被老板或客户气到 sebel sama bos klien",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "明明改来改去不是你的问题，最后却要你来兜底，换谁都会火大。",
+        "id": "Padahal yang plin-plan bukan kamu, tapi kamu yang harus beresin ujungnya. Siapa pun di posisi kamu pasti bakal kesel banget."
+      },
+      "followUp": {
+        "expectedReply": "对方继续吐槽 iya bener",
+        "text": {
+          "zh": "骂出来痛快点，今天我站你这边，不用讲道理。",
+          "id": "Keluarin aja semuanya biar lega. Malam ini aku 100% di kubu kamu, nggak pakai ceramah."
+        }
+      }
+    },
+    {
+      "id": "chat-282",
+      "category": "安慰和陪伴",
+      "situation": "对方身体不舒服 sakit nggak enak badan",
+      "relationship": "初识",
+      "text": {
+        "zh": "不舒服的时候连看手机屏幕都累。你把手机放一边好好睡一觉，醒了再说。",
+        "id": "Kalau lagi nggak enak badan, lihat layar HP aja suka bikin makin pusing. Taruh dulu HP-nya, tidur yang enak ya."
+      }
+    },
+    {
+      "id": "chat-283",
+      "category": "安慰和陪伴",
+      "situation": "对方心情低落不想多说",
+      "relationship": "初识",
+      "text": {
+        "zh": "今天状态不好也没关系，不用勉强自己打起精神。想安静还是想闲聊我都配合。",
+        "id": "Nggak apa-apa kok kalau hari ini lagi nggak semangat, nggak usah dipaksa ceria. Mau tenang dulu atau ngobrol ngalor-ngidul, aku ikut aja."
+      }
+    },
+    {
+      "id": "chat-284",
+      "category": "一点暧昧",
+      "situation": "对方发自拍或好看照片",
+      "relationship": "暧昧",
+      "text": {
+        "zh": "你这样突然发一张过来，我刚才想好的正经话全忘光了。😄",
+        "id": "Kalau kamu tiba-tiba kirim foto kayak gini, kalimat serius yang udah aku siapin barusan langsung bubar semua. 😄"
+      }
+    },
+    {
+      "id": "chat-285",
+      "category": "一点暧昧",
+      "situation": "晚安前留一点念想",
+      "relationship": "暧昧",
+      "text": {
+        "zh": "去睡吧。明天醒来看到的第一条消息，我先提前预定一下位置。",
+        "id": "Tidur gih. Buat pesan pertama yang kamu lihat pas bangun besok pagi, boleh aku booking tempatnya dari sekarang? 😄"
+      }
+    },
+    {
+      "id": "chat-286",
+      "category": "一点暧昧",
+      "situation": "雨天或冷天聊共同场景",
+      "relationship": "暧昧",
+      "text": {
+        "zh": "这种天气最适合两个人找家安静的小店，点两杯热的坐一下午。下次下雨我们试试？",
+        "id": "Cuaca kayak gini paling pas duduk berdua di kafe tenang sambil minum yang hangat. Hujan berikutnya kita cobain yuk?"
+      }
+    },
+    {
+      "id": "chat-287",
+      "category": "一点暧昧",
+      "situation": "对方道谢说谢谢你陪我",
+      "relationship": "暧昧",
+      "text": {
+        "zh": "别人找我可能叫帮忙，你找我的话，我这儿算私心。😊",
+        "id": "Kalau orang lain mungkin hitungannya aku bantuin, tapi kalau buat kamu sih emang akunya yang pengen. 😊"
+      }
+    },
+    {
+      "id": "chat-288",
+      "category": "一点暧昧",
+      "situation": "对方说梦到你了 mimpi",
+      "relationship": "暧昧",
+      "text": {
+        "zh": "看来我连在梦里都很懂事，知道去哪儿找你。梦里我没惹你生气吧？😄",
+        "id": "Ternyata versi mimpi aku lumayan tahu diri ya, tahu harus nyamperin siapa. Di mimpi itu aku nggak bikin kamu kesel kan? 😄"
+      }
+    },
+    {
+      "id": "chat-289",
+      "category": "道歉和和好",
+      "situation": "对方道歉说刚看到消息 maaf baru balas",
+      "relationship": "初识",
+      "text": {
+        "zh": "完全没事呀，先忙正事最重要。现在忙完了吗？",
+        "id": "Santai aja kali, nggak apa-apa banget! Urusan kamu lebih penting. Sekarang udah beres semua?"
+      }
+    },
+    {
+      "id": "chat-290",
+      "category": "道歉和和好",
+      "situation": "自己忙完回晚了解释",
+      "relationship": "初识",
+      "text": {
+        "zh": "不好意思刚才一直在忙手头的事，现在才静下来看手机。你刚说的那件后来怎么样了？",
+        "id": "Maaf ya tadi lagi fokus beresin urusan dulu, baru sekarang bisa tenang pegang HP. Cerita kamu tadi kelanjutannya gimana?"
+      }
+    },
+    {
+      "id": "chat-291",
+      "category": "日常接话",
+      "situation": "对方跟你说谢谢 makasih",
+      "relationship": "初识",
+      "text": {
+        "zh": "客气啥呀，举手之劳。能帮上一点忙我也挺开心的。",
+        "id": "Sama-sama, santai aja! Senang kok kalau bisa bantu dikit."
+      }
+    },
+    {
+      "id": "chat-292",
+      "category": "日常接话",
+      "situation": "对方跟你说谢谢（熟人调侃）",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "先别急着谢，我先记在小本本上，攒够三次换一杯冰咖啡。😄",
+        "id": "Jangan buru-buru makasih, aku catat dulu nih. Kalau udah ngumpul tiga kali boleh ditukar es kopi ya. 😄"
+      }
+    },
+    {
+      "id": "chat-293",
+      "category": "分享好消息",
+      "situation": "对方解决了棘手的事",
+      "relationship": "初识",
+      "text": {
+        "zh": "太棒了！这口气终于能松下来了。今晚准备吃点什么好的庆祝一下？",
+        "id": "Mantap banget! Akhirnya bisa napas lega ya. Malam ini mau makan enak apa buat ngerayain kecil-kecilan?"
+      }
+    },
+    {
+      "id": "chat-294",
+      "category": "回复动态",
+      "situation": "对方发夜景或下班路上的照片",
+      "relationship": "初识",
+      "text": {
+        "zh": "这张晚上的灯光拍得好有感觉。是刚忙完在回家的路上吗？",
+        "id": "Lampu malam di foto kamu barusan cakep banget suasananya. Ini baru kelar urusan terus lagi jalan pulang?"
+      }
+    },
+    {
+      "id": "chat-295",
+      "category": "回复动态",
+      "situation": "对方转发搞笑视频或梗图",
+      "relationship": "初识",
+      "text": {
+        "zh": "救命，我刚喝水差点笑呛到。你平时刷到的都是这种宝藏吗？😂",
+        "id": "Ya ampun, untung aku nggak lagi minum pas lihat story kamu, hampir keselek ketawa. 😂 Algoritma kamu isinya selucu ini terus ya?"
+      }
+    },
+    {
+      "id": "chat-296",
+      "category": "邀约见面",
+      "situation": "顺着美食话题自然邀约",
+      "relationship": "初识",
+      "text": {
+        "zh": "光聊吃的越聊越馋。这周末你要是没别的安排，咱们直接去现场尝尝？",
+        "id": "Ngomongin makanan dari tadi malah bikin makin ngiler. Akhir pekan ini kalau kamu belum ada acara, kita cobain langsung ke tempatnya yuk?"
+      },
+      "followUp": {
+        "expectedReply": "对方说可以呀 boleh",
+        "text": {
+          "zh": "太好了！你周六还是周日更方便？时间按你舒服的来。",
+          "id": "Asyik! Kamu lebih santai hari Sabtu atau Minggu? Jamnya ikut yang paling nyaman buat kamu aja."
+        }
+      }
+    },
+    {
+      "id": "chat-297",
+      "category": "邀约见面",
+      "situation": "给对方无压力的短时间邀约",
+      "relationship": "初识",
+      "text": {
+        "zh": "我刚好这周要去你那边附近办点事。你要是有空，我请你喝杯咖啡，坐半小时就走，不耽误你休息。",
+        "id": "Minggu ini aku kebetulan ada urusan dekat daerah kamu. Kalau kamu pas luang, ngopi sebentar 30 menit yuk, aku yang traktir—biar nggak ganggu waktu istirahatmu."
+      }
+    },
+    {
+      "id": "chat-298",
+      "category": "主动开场",
+      "situation": "印尼甜咸宵夜二选一 martabak",
+      "relationship": "初识",
+      "text": {
+        "zh": "严肃请教一个印尼美食问题：晚上吃 Martabak，你是甜派（巧克力芝士）还是咸派（鸡蛋肉末）？",
+        "id": "Mau tanya pertanyaan penting soal kuliner malam: kalau beli martabak, kamu tim martabak manis keju cokelat atau tim martabak telur? 😄"
+      },
+      "followUp": {
+        "expectedReply": "对方选了其中一个",
+        "text": {
+          "zh": "懂行！每次说只吃一块，最后不知不觉就少了一半。",
+          "id": "Pilihan mantap! Masalahnya tiap bilang mau makan satu potong aja, tahu-tahu setengah kotak udah hilang. 😂"
+        }
+      }
+    },
+    {
+      "id": "chat-299",
+      "category": "主动开场",
+      "situation": "周末充电方式二选一",
+      "relationship": "初识",
+      "text": {
+        "zh": "到了休息日，你是出门逛街才算回血，还是在家躺一天谁也不见才算充电？",
+        "id": "Kalau pas hari libur, baterai kamu keisi lagi kalau jalan keluar atau justru rebahan seharian di rumah tanpa ketemu orang?"
+      },
+      "followUp": {
+        "expectedReply": "对方回答后",
+        "text": {
+          "zh": "哈哈很真实！那这周的休息日你打算怎么安排？",
+          "id": "Relate banget! Nah kalau libur minggu ini rencananya mau dipakai buat apa?"
+        }
+      }
+    },
+    {
+      "id": "chat-300",
+      "category": "聊得更深",
+      "situation": "聊最近让人觉得值得的小瞬间",
+      "relationship": "熟悉",
+      "text": {
+        "zh": "最近有没有哪一个很小的瞬间，让你突然觉得“今天过得还挺值的”？",
+        "id": "Belakangan ini ada nggak satu momen kecil yang tiba-tiba bikin kamu mikir, “hari ini lumayan menyenangkan juga ya”?"
       }
     }
   ]

@@ -40,10 +40,10 @@
   const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${PATHS[n] || PATHS.chat}"/></svg>`;
 
   const TONE_CLASS = {
-    '体贴': 'tone-green', '关心': 'tone-green', '尊重': 'tone-green', '安全': 'tone-green', '放心': 'tone-green', '温和': 'tone-green', '温柔': 'tone-green', '接受': 'tone-green', '认同': 'tone-green', '自然': 'tone-green', '简短': 'tone-green', '坦诚': 'tone-green', '关怀': 'tone-green',
-    '共情': 'tone-purple', '陪伴': 'tone-purple', '倾听': 'tone-purple', '走心': 'tone-purple', '暖心': 'tone-purple', '支持': 'tone-purple', '收尾': 'tone-purple', '闲聊': 'tone-purple', '换话题': 'tone-purple',
-    '有趣': 'tone-coral', '轻松': 'tone-coral', '调侃': 'tone-coral', '互动': 'tone-coral', '游戏': 'tone-coral', '好奇': 'tone-coral', '想象': 'tone-coral', '认可': 'tone-coral',
-    '暧昧': 'tone-rose', '亲密': 'tone-rose', '直球': 'tone-rose', '欣赏': 'tone-rose', '夸奖': 'tone-rose'
+    '体贴': 'tone-green', '关心': 'tone-green', '尊重': 'tone-green', '安全': 'tone-green', '放心': 'tone-green', '温和': 'tone-green', '温柔': 'tone-green', '接受': 'tone-green', '认同': 'tone-green', '自然': 'tone-green', '简短': 'tone-green', '坦诚': 'tone-green', '关怀': 'tone-green', '理解': 'tone-green', '诚实': 'tone-green',
+    '共情': 'tone-purple', '陪伴': 'tone-purple', '倾听': 'tone-purple', '走心': 'tone-purple', '暖心': 'tone-purple', '支持': 'tone-purple', '收尾': 'tone-purple', '闲聊': 'tone-purple', '换话题': 'tone-purple', '站队': 'tone-purple', '请教': 'tone-purple', '怀念': 'tone-purple',
+    '有趣': 'tone-coral', '轻松': 'tone-coral', '调侃': 'tone-coral', '互动': 'tone-coral', '游戏': 'tone-coral', '好奇': 'tone-coral', '想象': 'tone-coral', '认可': 'tone-coral', '庆祝': 'tone-coral',
+    '暧昧': 'tone-rose', '亲密': 'tone-rose', '直球': 'tone-rose', '欣赏': 'tone-rose', '夸奖': 'tone-rose', '细节': 'tone-rose', '真诚': 'tone-rose'
   };
 
   // State
@@ -138,6 +138,13 @@
   }
 
   // Persistence (backward-compatible with liaoliangju-id-v1)
+  function migrateCustomItem(x) {
+    if (x && typeof x === 'object' && x.cat === '她回得很短') {
+      return { ...x, cat: '回得很短' };
+    }
+    return x;
+  }
+
   function isValidCustom(x) {
     return x &&
       typeof x.id === 'string' &&
@@ -156,11 +163,12 @@
   }
 
   function mergeBackup(obj) {
-    if (!obj || obj.format !== STORAGE_KEY || !Array.isArray(obj.custom) || !obj.custom.every(isValidCustom) || !Array.isArray(obj.stars)) {
+    const migratedCustom = Array.isArray(obj?.custom) ? obj.custom.map(migrateCustomItem) : null;
+    if (!obj || obj.format !== STORAGE_KEY || !migratedCustom || !migratedCustom.every(isValidCustom) || !Array.isArray(obj.stars)) {
       throw new Error('invalid backup format');
     }
     const existingCustom = new Set(custom.map(x => x.id));
-    for (const x of obj.custom) {
+    for (const x of migratedCustom) {
       if (!existingCustom.has(x.id)) {
         custom.push(x);
         existingCustom.add(x.id);
