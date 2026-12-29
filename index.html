@@ -20,7 +20,7 @@
 <div id="toast" role="status" hidden></div>
 <script>
 let base=[];
-const $=s=>document.querySelector(s), cats=['主动开场','久未联系','日常接话','她回得很短','轻松调侃','夸人和欣赏','安慰和陪伴','一点暧昧','聊得更深','邀约见面','自然收尾'], levels=['初识','熟悉','暧昧'], fields=['title','zh','indo','when','nextid','nextzh'],key='liaoliangju-id-v1', esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const $=s=>document.querySelector(s); let cats=[]; const levels=['初识','熟悉','暧昧'], fields=['title','zh','indo','when','nextid','nextzh'],key='liaoliangju-id-v1', esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const paths={
 grid:'M3 3H10V10H3Z M14 3H21V10H14Z M3 14H10V21H3Z M14 14H21V21H14Z',
 plus:'M5 12H19M12 5V19',star:'M12 3C8-1 1 4 3 10Q4 14 12 21Q20 14 21 10C23 4 16-1 12 3Z',
@@ -51,9 +51,7 @@ function merge(obj){
 const backup=()=>({format:key,custom,stars:[...stars]});
 function save(){try{localStorage.setItem(key,JSON.stringify(backup()));persist=true}catch{persist=false}}
 function toast(msg){clearTimeout(timer);$('#toast').textContent=msg;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,2300)}
-const menu=['全部话术','我的新增',...cats], signs=['grid','book','chat','clock','sun','reply','smile','spark','cup','star','wave','pin','moon'];
-$('#mobile').innerHTML=menu.map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('');
-$('#edit [name=cat]').innerHTML=cats.map(s=>'<option>'+s+'</option>').join('');
+let menu=[]; const signs=['grid','book','chat','clock','sun','reply','smile','spark','cup','star','wave','pin','moon'];
 for (const [sel,n] of [['#add','plus'],['#backup','save'],['#shuffle','dice'],['#mag','search'],['#favonly','star']])$(sel).insertAdjacentHTML('afterbegin',icon(n));
 function go(i){category=i?menu[i]:'';$('#q').value='';$('#level').value='';fav=next=false;randomID=null;render();window.scrollTo(0,0)}
 $('#mobile').onchange=e=>go(+e.target.value);
@@ -67,7 +65,7 @@ if((fav&&!stars.has(x.id))||(next&&!x.when)||(category&&(category==='我的新�
 const s=norm([x.cat,x.level,...fields.map(k=>x[k])].join(' '));return terms.every(t=>s.includes(t))}).sort((a,b)=>{const rank=x=>terms.filter(t=>norm(x.title+' '+x.cat).includes(t)).length;return rank(b)-rank(a)})}
 function render(){
  const list=all();const idx=category?menu.indexOf(category):0;
- $('#nav').innerHTML=menu.map((s,i)=>(i===2?'<div class="caption">聊天场景</div>':'')+'<button data-index="'+i+'" class="'+(idx===i?'selected':'')+'">'+icon(signs[i])+s+'<small>'+(i===0?list.length:i===1?custom.length:list.filter(x=>x.cat===s).length)+'</small></button>').join('');
+ $('#nav').innerHTML=menu.map((s,i)=>(i===2?'<div class="caption">聊天场景</div>':'')+'<button data-index="'+i+'" class="'+(idx===i?'selected':'')+'">'+icon(signs[i]||'chat')+s+'<small>'+(i===0?list.length:i===1?custom.length:list.filter(x=>x.cat===s).length)+'</small></button>').join('');
  $('#mobile').value=idx;$('#heading').textContent=menu[idx];$('#desc').textContent=persist?cats.length+' 个场景 · '+list.length+' 组双语话术 · '+stars.size+' 条收藏':'临时模式 · 请在关闭前导出个人备份';
  for(const [id,on] of [['#nextonly',next],['#favonly',fav]]){$(id).classList.toggle('selected',on);$(id).setAttribute('aria-pressed',on)}
  const found=matches();if(!found.some(x=>x.id===randomID))randomID=null;
@@ -126,12 +124,18 @@ async function start(){
   const response=await fetch('./data/chat-phrases.json');
   if(!response.ok)throw Error('data fetch failed');
   const documentData=await response.json();
-  if(documentData.schemaVersion!==1||!Array.isArray(documentData.phrases))throw Error('unsupported data schema');
+  if(documentData.schemaVersion!==1||!Array.isArray(documentData.phrases)||!Array.isArray(documentData.categories))throw Error('unsupported data schema');
+  if(new Set(documentData.categories).size!==documentData.categories.length)throw Error('duplicate categories');
+  cats=documentData.categories;
+  menu=['全部话术','我的新增',...cats];
+  $('#mobile').innerHTML=menu.map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('');
+  $('#edit [name=cat]').innerHTML=cats.map(s=>'<option>'+s+'</option>').join('');
   base=documentData.phrases.map(p=>({
    id:p.id,cat:p.category,title:p.situation,level:p.relationship,zh:p.text.zh,indo:p.text.id,
    when:p.followUp?.expectedReply||'',nextzh:p.followUp?.text.zh||'',nextid:p.followUp?.text.id||''
   }));
   if(new Set(base.map(x=>x.id)).size!==base.length)throw Error('duplicate phrase IDs');
+  if(base.some(x=>!cats.includes(x.cat)||!x.zh||!x.indo))throw Error('invalid phrase data');
   try{const v=localStorage.getItem(key);if(v)merge(JSON.parse(v));localStorage.setItem(key+'check','1');localStorage.removeItem(key+'check')}catch{persist=false}
   render();
  }catch(err){

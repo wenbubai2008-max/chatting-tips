@@ -21,3 +21,16 @@
 公共话术保存在 data/chat-phrases.json。每条内容包含稳定 ID、场景、关系阶段、中文与印尼语正文，后续接话为可选字段。数据使用 schemaVersion 标记结构版本，方便未来复用在移动应用或其他客户端中。
 
 页面目前不依赖框架、构建工具或后端服务。
+
+## 给 AI 的话术增补规则
+
+请优先只修改 data/chat-phrases.json：
+
+1. 在 phrases 数组末尾增加一条记录，使用尚未占用的稳定 ID，例如 chat-111。
+2. 必填字段是 id、category、situation、relationship 和 text.zh、text.id。
+3. category 必须出现在文件顶层的 categories 列表中。新增场景时，先把场景名加入 categories。
+4. followUp 可省略。需要后续接话时，按现有记录填写 expectedReply 和 text.zh、text.id。
+5. 保持 JSON 有效，不要覆盖现有记录或重复使用 ID。页面会从 categories 读取场景列表，无需为新增场景修改 index.html。
+6. 修改完成后，检查记录 ID 唯一、必填字段齐全，并通过 PR 提交。
+
+页面里的「新增话术」只保存在本机浏览器。要让所有访问者看到新增内容，需要把记录写入仓库的 JSON 文件。
