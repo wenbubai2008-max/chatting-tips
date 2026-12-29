@@ -7,15 +7,51 @@
       "subtitle": "自然开场，不尴尬、不冒犯",
       "icon": "wave",
       "options": [
-        { "ref": "chat-001", "tone": "好奇", "level": 1 },
-        { "ref": "chat-002", "tone": "轻松", "level": 1 },
-        { "ref": "chat-006", "tone": "好奇", "level": 1 },
-        { "ref": "chat-007", "tone": "自然", "level": 1 },
-        { "ref": "chat-161", "tone": "有趣", "level": 1 },
-        { "ref": "chat-162", "tone": "有趣", "level": 1 },
-        { "ref": "chat-081", "tone": "走心", "level": 1 },
-        { "ref": "chat-214", "tone": "互动", "level": 1 },
-        { "ref": "chat-219", "tone": "轻松", "level": 1 },
+        {
+          "ref": "chat-001",
+          "tone": "好奇",
+          "level": 1
+        },
+        {
+          "ref": "chat-002",
+          "tone": "轻松",
+          "level": 1
+        },
+        {
+          "ref": "chat-006",
+          "tone": "好奇",
+          "level": 1
+        },
+        {
+          "ref": "chat-007",
+          "tone": "自然",
+          "level": 1
+        },
+        {
+          "ref": "chat-161",
+          "tone": "有趣",
+          "level": 1
+        },
+        {
+          "ref": "chat-162",
+          "tone": "有趣",
+          "level": 1
+        },
+        {
+          "ref": "chat-081",
+          "tone": "走心",
+          "level": 1
+        },
+        {
+          "ref": "chat-214",
+          "tone": "互动",
+          "level": 1
+        },
+        {
+          "ref": "chat-219",
+          "tone": "轻松",
+          "level": 1
+        },
         {
           "optionId": "open-new-01",
           "level": 1,
@@ -29,6 +65,28 @@
           "tone": "有趣",
           "id": "Kalau hari ini kamu dikasih waktu kosong 2 jam tanpa gangguan, paling pengen ngapain?",
           "zh": "如果今天白给你两小时完全没人打扰的时间，你最想干嘛？"
+        },
+        {
+          "ref": "chat-298",
+          "tone": "有趣",
+          "level": 1
+        },
+        {
+          "ref": "chat-299",
+          "tone": "轻松",
+          "level": 1
+        },
+        {
+          "ref": "chat-136",
+          "tone": "请教",
+          "level": 1
+        },
+        {
+          "optionId": "open-new-03",
+          "level": 3,
+          "tone": "暧昧",
+          "id": "Dari sekian banyak orang yang baru kenal, entah kenapa ngobrol sama kamu rasanya paling nggak perlu jaim. 😄",
+          "zh": "明明才认识不久，不知道为什么跟你聊天就是最不用端着。"
         }
       ]
     },
@@ -38,16 +96,56 @@
       "subtitle": "轻松重新搭话，不责备、不尴尬",
       "icon": "clock",
       "options": [
-        { "ref": "chat-011", "tone": "自然", "level": 1 },
-        { "ref": "chat-014", "tone": "坦诚", "level": 1 },
-        { "ref": "chat-013", "tone": "关心", "level": 2 },
-        { "ref": "chat-016", "tone": "体贴", "level": 1 },
-        { "ref": "chat-018", "tone": "坦诚", "level": 2 },
-        { "ref": "chat-019", "tone": "有趣", "level": 2 },
-        { "ref": "chat-201", "tone": "好奇", "level": 2 },
-        { "ref": "chat-202", "tone": "互动", "level": 2 },
-        { "ref": "chat-017", "tone": "关心", "level": 2 },
-        { "ref": "chat-020", "tone": "直球", "level": 3 },
+        {
+          "ref": "chat-011",
+          "tone": "自然",
+          "level": 1
+        },
+        {
+          "ref": "chat-014",
+          "tone": "坦诚",
+          "level": 1
+        },
+        {
+          "ref": "chat-013",
+          "tone": "关心",
+          "level": 2
+        },
+        {
+          "ref": "chat-016",
+          "tone": "体贴",
+          "level": 1
+        },
+        {
+          "ref": "chat-018",
+          "tone": "坦诚",
+          "level": 2
+        },
+        {
+          "ref": "chat-019",
+          "tone": "有趣",
+          "level": 2
+        },
+        {
+          "ref": "chat-201",
+          "tone": "好奇",
+          "level": 2
+        },
+        {
+          "ref": "chat-202",
+          "tone": "互动",
+          "level": 2
+        },
+        {
+          "ref": "chat-017",
+          "tone": "关心",
+          "level": 2
+        },
+        {
+          "ref": "chat-020",
+          "tone": "直球",
+          "level": 3
+        },
         {
           "optionId": "open-rec-01",
           "level": 1,
@@ -61,6 +159,23 @@
           "tone": "好奇",
           "id": "Tiba-tiba keinget kita udah lama nggak chat. Belakangan lagi ada hal seru apa?",
           "zh": "突然想起咱们好久没聊天了。最近有什么好玩的事吗？"
+        },
+        {
+          "ref": "chat-278",
+          "tone": "走心",
+          "level": 2
+        },
+        {
+          "ref": "chat-015",
+          "tone": "怀念",
+          "level": 2
+        },
+        {
+          "optionId": "open-rec-03",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang, baru beberapa jam nggak chat aja rasanya udah kayak lama banget. Kerjaan kamu udah agak longgar belum?",
+          "zh": "宝贝，才几个小时没聊怎么感觉过了好久。你手头忙得差不多了吗？"
         }
       ]
     },
@@ -70,16 +185,56 @@
       "subtitle": "找个轻松好玩的话题延续感情",
       "icon": "sun",
       "options": [
-        { "ref": "chat-003", "tone": "有趣", "level": 2 },
-        { "ref": "chat-005", "tone": "有趣", "level": 2 },
-        { "ref": "chat-211", "tone": "互动", "level": 1 },
-        { "ref": "chat-215", "tone": "有趣", "level": 2 },
-        { "ref": "chat-216", "tone": "有趣", "level": 1 },
-        { "ref": "chat-217", "tone": "轻松", "level": 2 },
-        { "ref": "chat-084", "tone": "走心", "level": 1 },
-        { "ref": "chat-088", "tone": "暖心", "level": 2 },
-        { "ref": "chat-008", "tone": "暧昧", "level": 3 },
-        { "ref": "chat-220", "tone": "暧昧", "level": 3 },
+        {
+          "ref": "chat-003",
+          "tone": "有趣",
+          "level": 2
+        },
+        {
+          "ref": "chat-005",
+          "tone": "有趣",
+          "level": 2
+        },
+        {
+          "ref": "chat-211",
+          "tone": "互动",
+          "level": 1
+        },
+        {
+          "ref": "chat-215",
+          "tone": "有趣",
+          "level": 2
+        },
+        {
+          "ref": "chat-216",
+          "tone": "有趣",
+          "level": 1
+        },
+        {
+          "ref": "chat-217",
+          "tone": "轻松",
+          "level": 2
+        },
+        {
+          "ref": "chat-084",
+          "tone": "走心",
+          "level": 1
+        },
+        {
+          "ref": "chat-088",
+          "tone": "暖心",
+          "level": 2
+        },
+        {
+          "ref": "chat-008",
+          "tone": "暧昧",
+          "level": 3
+        },
+        {
+          "ref": "chat-220",
+          "tone": "暧昧",
+          "level": 3
+        },
         {
           "optionId": "open-daily-01",
           "level": 1,
@@ -93,6 +248,26 @@
           "tone": "亲密",
           "id": "Sayang, hari ini ada cerita seru atau hal kecil yang bikin kamu senyum nggak?",
           "zh": "宝贝，今天有没有什么好玩的事，或者让你笑出来的小瞬间？"
+        },
+        {
+          "ref": "chat-298",
+          "tone": "有趣",
+          "level": 1
+        },
+        {
+          "ref": "chat-299",
+          "tone": "好奇",
+          "level": 1
+        },
+        {
+          "ref": "chat-300",
+          "tone": "走心",
+          "level": 2
+        },
+        {
+          "ref": "chat-277",
+          "tone": "欣赏",
+          "level": 2
         }
       ]
     },
@@ -102,16 +277,56 @@
       "subtitle": "顺着照片、朋友圈自然接话",
       "icon": "spark",
       "options": [
-        { "ref": "chat-009", "tone": "自然", "level": 1 },
-        { "ref": "chat-030", "tone": "好奇", "level": 1 },
-        { "ref": "chat-171", "tone": "自然", "level": 1 },
-        { "ref": "chat-172", "tone": "好奇", "level": 1 },
-        { "ref": "chat-174", "tone": "有趣", "level": 1 },
-        { "ref": "chat-175", "tone": "好奇", "level": 1 },
-        { "ref": "chat-177", "tone": "欣赏", "level": 1 },
-        { "ref": "chat-173", "tone": "有趣", "level": 2 },
-        { "ref": "chat-176", "tone": "走心", "level": 2 },
-        { "ref": "chat-178", "tone": "有趣", "level": 2 },
+        {
+          "ref": "chat-009",
+          "tone": "自然",
+          "level": 1
+        },
+        {
+          "ref": "chat-030",
+          "tone": "好奇",
+          "level": 1
+        },
+        {
+          "ref": "chat-171",
+          "tone": "自然",
+          "level": 1
+        },
+        {
+          "ref": "chat-172",
+          "tone": "好奇",
+          "level": 1
+        },
+        {
+          "ref": "chat-174",
+          "tone": "有趣",
+          "level": 1
+        },
+        {
+          "ref": "chat-175",
+          "tone": "好奇",
+          "level": 1
+        },
+        {
+          "ref": "chat-177",
+          "tone": "欣赏",
+          "level": 1
+        },
+        {
+          "ref": "chat-173",
+          "tone": "有趣",
+          "level": 2
+        },
+        {
+          "ref": "chat-176",
+          "tone": "走心",
+          "level": 2
+        },
+        {
+          "ref": "chat-178",
+          "tone": "有趣",
+          "level": 2
+        },
         {
           "optionId": "open-story-01",
           "level": 1,
@@ -125,6 +340,26 @@
           "tone": "亲密",
           "id": "Story kamu barusan bikin aku senyum sendiri. Kapan-kapan ajak aku ke sana juga dong sayang.",
           "zh": "刚看你发的动态我都跟着笑了。宝贝，改天也带我去那儿逛逛呗。"
+        },
+        {
+          "ref": "chat-294",
+          "tone": "自然",
+          "level": 1
+        },
+        {
+          "ref": "chat-295",
+          "tone": "有趣",
+          "level": 1
+        },
+        {
+          "ref": "chat-274",
+          "tone": "欣赏",
+          "level": 1
+        },
+        {
+          "ref": "chat-284",
+          "tone": "暧昧",
+          "level": 3
         }
       ]
     },
@@ -134,12 +369,36 @@
       "subtitle": "自然提出邀约，给对方留余地",
       "icon": "cup",
       "options": [
-        { "ref": "chat-091", "tone": "自然", "level": 1 },
-        { "ref": "chat-092", "tone": "体贴", "level": 1 },
-        { "ref": "chat-094", "tone": "轻松", "level": 2 },
-        { "ref": "chat-095", "tone": "体贴", "level": 2 },
-        { "ref": "chat-093", "tone": "体贴", "level": 2 },
-        { "ref": "chat-212", "tone": "有趣", "level": 2 },
+        {
+          "ref": "chat-091",
+          "tone": "自然",
+          "level": 1
+        },
+        {
+          "ref": "chat-092",
+          "tone": "体贴",
+          "level": 1
+        },
+        {
+          "ref": "chat-094",
+          "tone": "轻松",
+          "level": 2
+        },
+        {
+          "ref": "chat-095",
+          "tone": "体贴",
+          "level": 2
+        },
+        {
+          "ref": "chat-093",
+          "tone": "体贴",
+          "level": 2
+        },
+        {
+          "ref": "chat-212",
+          "tone": "有趣",
+          "level": 2
+        },
         {
           "optionId": "open-date-01",
           "level": 1,
@@ -167,6 +426,26 @@
           "tone": "亲密",
           "id": "Sayang, weekend ini aku pengen habisin waktu bareng kamu. Kamu lagi pengen makan apa atau ke mana?",
           "zh": "宝贝，这周末想跟你一起过。你最近想吃什么，或者想去哪儿逛？"
+        },
+        {
+          "ref": "chat-296",
+          "tone": "自然",
+          "level": 1
+        },
+        {
+          "ref": "chat-297",
+          "tone": "体贴",
+          "level": 1
+        },
+        {
+          "ref": "chat-140",
+          "tone": "尊重",
+          "level": 1
+        },
+        {
+          "ref": "chat-286",
+          "tone": "暧昧",
+          "level": 3
         }
       ]
     },

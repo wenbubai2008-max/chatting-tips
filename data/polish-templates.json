@@ -154,6 +154,13 @@
           "tone": "亲密",
           "id": "Sayang masih bangun? Kalau udah di kasur dan ngantuk, langsung tidur aja ya, nggak usah dipaksa balas.",
           "zh": "宝贝还醒着吗？要是躺下了又困，直接睡就好，别勉强回我。"
+        },
+        {
+          "optionId": "pol-sleep-05",
+          "level": 1,
+          "tone": "自然",
+          "id": "Cuma mau nyapa pelan, kalau kamu udah tidur nggak apa-apa banget dibalas besok pagi ya.",
+          "zh": "轻轻问一声在不在，要是已经睡着了明早再回就好。"
         }
       ]
     },
@@ -207,6 +214,20 @@
           "tone": "亲密",
           "id": "Sayang, aku kangen banget sama kamu hari ini. Pengen cepat-cepat ketemu.",
           "zh": "宝贝，今天特别想你，好想快点见到你。"
+        },
+        {
+          "optionId": "pol-miss-06",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Tiba-tiba keinget cerita lucu kamu waktu itu, jadi pengen ngobrol lagi nih.",
+          "zh": "突然想起你上次讲的趣事，又想找你聊两句了。"
+        },
+        {
+          "optionId": "pol-miss-07",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Udah beberapa hari nggak dengar cerita kamu, rasanya ada yang kurang seru nih.",
+          "zh": "好几天没听你讲近况了，总觉得日常少了点乐子。"
         }
       ]
     },
@@ -301,6 +322,13 @@
           "tone": "亲密",
           "id": "Sayang, hari ini pasti capek ya. Kalau lagi nggak ada tenaga buat ngetik panjang, cukup kirim satu emoji aja.",
           "zh": "宝贝今天肯定累了吧。要是懒得打字，回我一个表情就行。"
+        },
+        {
+          "optionId": "pol-tired-05",
+          "level": 1,
+          "tone": "自然",
+          "id": "Hari ini kerjaan kamu lancar, atau lumayan menguras tenaga?",
+          "zh": "今天事情还顺手吗，还是挺耗精力的？"
         }
       ]
     },
@@ -347,6 +375,13 @@
           "tone": "亲密",
           "id": "Sayang udah kelar kerja? Kalau udah sampai rumah dan sempat, kabarin aku ya.",
           "zh": "宝贝下班了吗？到家有空的话跟我报个平安。"
+        },
+        {
+          "optionId": "pol-off-05",
+          "level": 1,
+          "tone": "自然",
+          "id": "Jam segini udah waktunya pulang, atau hari ini masih harus lembur sebentar?",
+          "zh": "这个点已经能收工了，还是今天还得再忙一会儿？"
         }
       ]
     },
@@ -400,6 +435,13 @@
           "tone": "亲密",
           "id": "Selamat tidur sayang, jangan begadang lagi ya. Besok aku chat lagi.",
           "zh": "晚安宝贝，别再熬夜啦，明天醒了再找你。"
+        },
+        {
+          "optionId": "pol-gn-06",
+          "level": 1,
+          "tone": "自然",
+          "id": "Malam ini istirahat yang cukup ya, semoga segala lelah hari ini hilang pas bangun besok.",
+          "zh": "今晚睡个饱觉，希望今天的疲惫明早醒来全消掉。"
         }
       ]
     },
@@ -506,6 +548,421 @@
           "tone": "走心",
           "id": "Udah lama nggak ketemu, tadi tiba-tiba keinget kamu. Kapan-kapan kalau sempat, ngobrol lagi yuk.",
           "zh": "好久不见，刚才突然想起你了。改天有空咱们再聊聊吧。"
+        },
+        {
+          "optionId": "pol-lt-05",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Halo! Tiba-tiba sadar kita udah lama nggak tukar kabar. Minggu ini kamu lagi sibuk apa?",
+          "zh": "嗨！突然发现咱们好久没互通近况了，这周在忙些什么呢？"
+        },
+        {
+          "optionId": "pol-lt-06",
+          "level": 3,
+          "tone": "暧昧",
+          "id": "Udah lama nggak ngobrol, jujur agak kangen dengar cerita-cerita seru kamu.",
+          "zh": "好久没聊了，老实说还真有点想念听你讲各种好玩的事。"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "label": "早安",
+      "example": "早安",
+      "keys": [
+        "早安",
+        "早上好",
+        "早呀",
+        "早",
+        "起床了吗",
+        "selamat pagi",
+        "pagi",
+        "good morning",
+        "met pagi"
+      ],
+      "options": [
+        {
+          "optionId": "pol-mrn-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Selamat pagi! Semoga hari ini semua urusan kamu dimudahkan dan mood-nya bagus terus ya.",
+          "zh": "早安！希望你今天事事顺手，一整天都有好心情。"
+        },
+        {
+          "optionId": "pol-mrn-02",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Pagi! Hari ini bangun dengan penuh semangat, atau masih pengen peluk bantal lima menit lagi? 😄",
+          "zh": "早呀！今天醒来是元气满满，还是还想抱着枕头赖五分钟？"
+        },
+        {
+          "optionId": "pol-mrn-03",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Pagi! Jangan lupa sarapan atau ngopi dulu sebelum mulai sibuk hari ini ya.",
+          "zh": "早上好！开始忙之前记得先吃口早饭或者喝杯咖啡。"
+        },
+        {
+          "optionId": "pol-mrn-04",
+          "level": 3,
+          "tone": "暧昧",
+          "id": "Selamat pagi! Baru melek langsung pengen nyapa kamu duluan biar hari ini mulai dengan senyum. 😊",
+          "zh": "早安！刚睁眼就想先跟你打个招呼，给今天开个好头。"
+        },
+        {
+          "optionId": "pol-mrn-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Selamat pagi sayangku! Semalam tidurnya nyenyak? Semangat ya hari ini, nanti siang kita kabar-kabaran lagi.",
+          "zh": "早安我家宝贝！昨晚睡得香吗？今天加油，中午空了再聊。"
+        }
+      ]
+    },
+    {
+      "id": "safe_trip",
+      "label": "路上小心",
+      "example": "路上小心，到了告诉我",
+      "keys": [
+        "路上小心",
+        "注意安全",
+        "到家告诉我",
+        "到了说一声",
+        "开车小心",
+        "慢点开",
+        "hati-hati di jalan",
+        "hati hati",
+        "kabarin kalau udah sampai",
+        "safe flight"
+      ],
+      "options": [
+        {
+          "optionId": "pol-safe-01",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Hati-hati di jalan ya! Fokus jalan dulu aja, HP-nya disimpan sampai kamu tiba dengan aman.",
+          "zh": "路上注意安全！先专心看路，把手机收好，平安到了再说。"
+        },
+        {
+          "optionId": "pol-safe-02",
+          "level": 1,
+          "tone": "自然",
+          "id": "Semoga perjalanan pulangnya lancar dan nggak kena macet parah ya.",
+          "zh": "祝你回去一路顺畅，别碰上大堵车。"
+        },
+        {
+          "optionId": "pol-safe-03",
+          "level": 1,
+          "tone": "关心",
+          "id": "Pelan-pelan aja di jalan, nggak usah buru-buru. Nanti kalau udah sampai dan sempat, kabarin ya.",
+          "zh": "路上慢慢走不着急，到了安顿好有空再跟我报个信。"
+        },
+        {
+          "optionId": "pol-safe-04",
+          "level": 3,
+          "tone": "暖心",
+          "id": "Hati-hati ya! Kabarin aku kalau udah sampai rumah biar aku ikutan tenang.",
+          "zh": "路上小心哦！到家跟我说一声，我也能放心。"
+        },
+        {
+          "optionId": "pol-safe-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Hati-hati di jalan sayang, jangan ngebut ya. Begitu nyampe rumah langsung kabarin aku.",
+          "zh": "路上小心宝贝，别开太快，一到家记得马上告诉我。"
+        }
+      ]
+    },
+    {
+      "id": "take_care",
+      "label": "多喝热水 / 注意身体",
+      "example": "多喝热水，照顾好自己",
+      "keys": [
+        "多喝热水",
+        "多喝水",
+        "照顾好自己",
+        "注意身体",
+        "别太累了",
+        "早点休息",
+        "吃药了吗",
+        "jaga kesehatan",
+        "jangan kecapekan",
+        "minum air hangat",
+        "cepat sembuh",
+        "gws"
+      ],
+      "options": [
+        {
+          "optionId": "pol-care-01",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Hari ini jangan terlalu diforsir ya. Minum yang hangat terus istirahat lebih awal malam ini.",
+          "zh": "今天别硬撑太久啦，喝点温热的，今晚早点歇着。"
+        },
+        {
+          "optionId": "pol-care-02",
+          "level": 1,
+          "tone": "共情",
+          "id": "Lagi kurang fit gitu pasti nggak nyaman banget. Kerjaan yang bisa ditunda besok, taruh dulu aja ya.",
+          "zh": "身体不舒服肯定很难受，能留到明天再做的事就先放一放吧。"
+        },
+        {
+          "optionId": "pol-care-03",
+          "level": 1,
+          "tone": "自然",
+          "id": "Jangan lupa makan dikit terus minum obat kalau perlu ya. Semoga cepat enakan badannya!",
+          "zh": "记得先垫点东西，需要吃药别忘了，希望快点好起来！"
+        },
+        {
+          "optionId": "pol-care-04",
+          "level": 3,
+          "tone": "暖心",
+          "id": "Jaga diri baik-baik ya, aku nggak suka dengar kamu tumbang kecapekan gini. Istirahat total dulu malam ini.",
+          "zh": "好好照顾自己呀，听你累倒不舒服还挺揪心的，今晚彻底歇一歇。"
+        },
+        {
+          "optionId": "pol-care-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang jangan bandel ya, sekarang taruh HP-nya, minum air hangat terus langsung tidur. Besok pagi kabarin aku kondisi kamu.",
+          "zh": "宝贝听话，现在放下手机喝口温水马上睡觉，明早起来告诉我好点没。"
+        }
+      ]
+    },
+    {
+      "id": "where_are_you",
+      "label": "你在哪",
+      "example": "你在哪？",
+      "keys": [
+        "你在哪",
+        "在哪呢",
+        "你现在在哪",
+        "还在外面吗",
+        "到哪了",
+        "kamu di mana",
+        "lagi di mana",
+        "posisi di mana",
+        "masih di luar"
+      ],
+      "options": [
+        {
+          "optionId": "pol-whr-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Kamu sekarang masih di luar atau udah nyampe rumah?",
+          "zh": "你现在还在外面忙，还是已经到家啦？"
+        },
+        {
+          "optionId": "pol-whr-02",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Lagi nyaman rebahan di rumah nih, atau hari ini lagi jalan-jalan ke luar?",
+          "zh": "今天是在家舒服躺着，还是出门溜达去啦？"
+        },
+        {
+          "optionId": "pol-whr-03",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Perjalanan kamu udah sampai mana? Nggak usah buru-buru balas kalau masih di jalan ya.",
+          "zh": "你走到哪一段啦？要是还在车上不用急着打字回我。"
+        },
+        {
+          "optionId": "pol-whr-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang lagi di mana sekarang? Masih ramai nggak di situ?",
+          "zh": "宝贝现在在哪儿呢？那边人多不多？"
+        }
+      ]
+    },
+    {
+      "id": "praise_look",
+      "label": "你真好看 / 夸照片",
+      "example": "你真好看",
+      "keys": [
+        "你真好看",
+        "你好漂亮",
+        "你好帅",
+        "真美",
+        "照片很好看",
+        "今天很好看",
+        "kamu cantik",
+        "kamu ganteng",
+        "cakep banget",
+        "fotonya bagus"
+      ],
+      "options": [
+        {
+          "optionId": "pol-prs-01",
+          "level": 1,
+          "tone": "欣赏",
+          "id": "Foto ini kelihatan natural banget, senyum sama suasananya pas—bikin yang lihat ikut adem.",
+          "zh": "这张看着特别自然，笑容和氛围都刚刚好，看着很舒服。"
+        },
+        {
+          "optionId": "pol-prs-02",
+          "level": 1,
+          "tone": "细节",
+          "id": "Gaya sama warna baju kamu hari ini cocok banget, kelihatan segar dan rapi.",
+          "zh": "你今天这身穿搭和颜色太衬你了，显得特别清爽精神。"
+        },
+        {
+          "optionId": "pol-prs-03",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Ini difotoin orang secara candid atau emang sekali jepret langsung sebagus ini? 😄",
+          "zh": "这是别人抓拍的，还是随手一拍就这么上镜呀？"
+        },
+        {
+          "optionId": "pol-prs-04",
+          "level": 3,
+          "tone": "暧昧",
+          "id": "Bahaya nih kalau kamu kirim foto sebagus ini, konsentrasi aku hari ini langsung buyar. 😄",
+          "zh": "你发这么好看的照片可太犯规了，我今天的注意力直接归零。"
+        },
+        {
+          "optionId": "pol-prs-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayangku cakep banget sih hari ini, jadi makin nggak sabar pengen ketemu langsung.",
+          "zh": "我家宝贝今天也太好看了吧，看得我更想马上见到真人了。"
+        }
+      ]
+    },
+    {
+      "id": "cheer_up",
+      "label": "别难过了 / 安慰心情",
+      "example": "别难过了，开心点",
+      "keys": [
+        "别难过了",
+        "别伤心",
+        "开心点",
+        "别生气了",
+        "别烦了",
+        "不要不开心",
+        "jangan sedih",
+        "jangan marah",
+        "semangat ya",
+        "jangan bete"
+      ],
+      "options": [
+        {
+          "optionId": "pol-chr-01",
+          "level": 1,
+          "tone": "共情",
+          "id": "Nggak apa-apa kok kalau sekarang rasanya masih kesel atau sedih, nggak perlu maksa langsung ceria. Aku di sini kalau mau cerita.",
+          "zh": "现在心里还难受或者生气都没关系，不用强迫自己马上开心起来，想说了我随时听。"
+        },
+        {
+          "optionId": "pol-chr-02",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Hari ini emang berat buat kamu. Malam ini lupain dulu hal yang bikin pusing, kasih waktu buat diri kamu istirahat ya.",
+          "zh": "今天确实让你受委屈了。今晚先把烦心事关在门外，给自己放个假。"
+        },
+        {
+          "optionId": "pol-chr-03",
+          "level": 1,
+          "tone": "陪伴",
+          "id": "Mau ditemenin ngobrol hal lain biar agak lupa, atau mau aku dengerin kamu ngomel sampai lega?",
+          "zh": "想让我陪你聊点别的转移下注意力，还是听你痛痛快快吐槽完？"
+        },
+        {
+          "optionId": "pol-chr-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang, urusan hari ini udah lewat. Nanti kita cari makanan kesukaan kamu yuk biar mood-nya balik pelan-pelan.",
+          "zh": "宝贝，今天的不开心都翻篇啦，回头带你去吃你最爱吃的好不好？"
+        }
+      ]
+    },
+    {
+      "id": "sorry_late",
+      "label": "不好意思回晚了",
+      "example": "不好意思，刚看到消息",
+      "keys": [
+        "不好意思刚看到",
+        "回晚了",
+        "刚才在忙",
+        "对不起现在才回",
+        "刚忙完",
+        "抱歉回慢了",
+        "maaf baru balas",
+        "sorry telat balas",
+        "tadi lagi sibuk"
+      ],
+      "options": [
+        {
+          "optionId": "pol-sry-01",
+          "level": 1,
+          "tone": "坦诚",
+          "id": "Maaf ya baru sempat pegang HP, tadi lagi fokus beresin kerjaan dulu. Sekarang udah senggang nih, tadi kamu cerita apa?",
+          "zh": "抱歉刚腾出手看手机，刚才一直专心把活赶完。现在空下来啦，你刚说的那件事怎么样了？"
+        },
+        {
+          "optionId": "pol-sry-02",
+          "level": 1,
+          "tone": "自然",
+          "id": "Sorry telat balas ya, baru aja kelar urusan mendadak tadi. Kamu sekarang masih bangun atau lagi sibuk?",
+          "zh": "不好意思回晚啦，刚处理完一件临时事。你现在还空着吗？"
+        },
+        {
+          "optionId": "pol-sry-03",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Maaf bikin nunggu balasan ya! Akhirnya kerjaan hari ini beres juga. Hari kamu sendiri tadi gimana?",
+          "zh": "久等啦不好意思！手头这摊事总算忙完了，你今天过得怎么样？"
+        },
+        {
+          "optionId": "pol-sry-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Maaf ya sayang baru balas, tadi rapatnya molor terus. Sekarang aku udah full free buat kamu nih.",
+          "zh": "抱歉呀宝贝现在才回，刚才一直拖堂忙到现在。现在时间全归你啦。"
+        }
+      ]
+    },
+    {
+      "id": "thank_you",
+      "label": "谢谢你",
+      "example": "谢谢你",
+      "keys": [
+        "谢谢你",
+        "太感谢了",
+        "麻烦你了",
+        "辛苦你了",
+        "多亏有你",
+        "makasih banyak",
+        "terima kasih",
+        "makasih udah bantu"
+      ],
+      "options": [
+        {
+          "optionId": "pol-thx-01",
+          "level": 1,
+          "tone": "真诚",
+          "id": "Makasih banyak ya udah luangin waktu buat bantu aku hari ini, beneran sangat menolong!",
+          "zh": "太谢谢你今天特意花时间帮我了，真的帮了大忙！"
+        },
+        {
+          "optionId": "pol-thx-02",
+          "level": 1,
+          "tone": "暖心",
+          "id": "Makasih udah mau dengerin cerita aku tadi ya, rasanya jauh lebih lega habis ngobrol sama kamu.",
+          "zh": "谢谢你刚才耐心听我讲这么多，跟你聊完整个人轻松多了。"
+        },
+        {
+          "optionId": "pol-thx-03",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Untung ada kamu yang kasih tahu! Lain kali giliran aku traktir kopi buat tanda terima kasih ya. 😄",
+          "zh": "幸亏有你提醒我！下次换我请你喝杯咖啡当谢礼。"
+        },
+        {
+          "optionId": "pol-thx-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Makasih ya sayang selalu sabar dan ada buat aku. Beruntung banget rasanya punya kamu.",
+          "zh": "谢谢宝贝一直这么耐心陪着我，有你在真的觉得特别踏实。"
         }
       ]
     }
