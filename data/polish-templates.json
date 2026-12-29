@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "intents": [
+    {
+      "id": "doing",
+      "label": "在干嘛",
+      "example": "你在干嘛？",
+      "keys": [
+        "你在干嘛",
+        "在干嘛",
+        "干嘛呢",
+        "你在做什么",
+        "在做什么",
+        "在忙什么",
+        "干啥呢",
+        "lagi apa",
+        "lagi ngapain",
+        "ngapain",
+        "kamu lagi apa"
+      ],
+      "options": [
+        {
+          "optionId": "pol-doing-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Kamu sekarang lagi sibuk, atau akhirnya udah dapat waktu santai sendiri?",
+          "zh": "你现在是在忙，还是终于有点自己的时间了？"
+        },
+        {
+          "optionId": "pol-doing-02",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Biar aku tebak, kamu sekarang lagi pura-pura sibuk ya? 😄",
+          "zh": "让我猜猜，你现在是不是正在假装很忙？"
+        },
+        {
+          "optionId": "pol-doing-03",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Lagi ngerjain sesuatu yang seru, atau lagi pengen kabur sebentar dari rutinitas?",
+          "zh": "正在忙什么好玩的事，还是想先从日常里摸鱼一会儿？"
+        },
+        {
+          "optionId": "pol-doing-04",
+          "level": 3,
+          "tone": "暧昧",
+          "id": "Tadi sempat cari alasan buat chat kamu, terus mikir ngapain pakai alasan segala. 😄",
+          "zh": "刚才想找个理由跟你聊天，后来决定省略找理由这一步。"
+        },
+        {
+          "optionId": "pol-doing-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang lagi sibuk nggak? Aku cuma pengen mampir sebentar buat dengar kabar kamu.",
+          "zh": "宝贝现在忙不忙？我就过来晃一下，听听你在干嘛。"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "label": "吃了吗",
+      "example": "吃了吗？",
+      "keys": [
+        "吃了吗",
+        "吃饭了吗",
+        "吃了没",
+        "吃过饭了吗",
+        "吃晚饭了吗",
+        "吃午饭了吗",
+        "吃早餐了吗",
+        "udah makan",
+        "sudah makan",
+        "makan apa",
+        "udah makan belum"
+      ],
+      "options": [
+        {
+          "optionId": "pol-eat-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Hari ini udah sempat makan enak belum?",
+          "zh": "今天吃上什么好吃的了吗？"
+        },
+        {
+          "optionId": "pol-eat-02",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Menu makan kamu hari ini menang telak, atau cuma asal kenyang? 😄",
+          "zh": "你今天这顿是吃得超满足，还是随便垫垫肚子？"
+        },
+        {
+          "optionId": "pol-eat-03",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Jangan lupa makan ya. Kalau udah makan, tadi milih menu apa?",
+          "zh": "记得按时吃饭呀。要是吃过了，刚才挑了什么菜？"
+        },
+        {
+          "optionId": "pol-eat-04",
+          "level": 2,
+          "tone": "轻松",
+          "id": "Aku lagi butuh inspirasi menu nih. Tadi kamu makan apa?",
+          "zh": "我正缺吃饭灵感呢，你刚才吃的啥？"
+        },
+        {
+          "optionId": "pol-eat-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang udah makan belum? Kalau belum, aku ikutan mikirin menu buat kamu nih.",
+          "zh": "宝贝吃饭了没？没吃的话我帮你一起想菜单。"
+        }
+      ]
+    },
+    {
+      "id": "sleep_check",
+      "label": "睡了吗",
+      "example": "睡了吗？",
+      "keys": [
+        "睡了吗",
+        "睡了没",
+        "还没睡吗",
+        "在睡觉吗",
+        "准备睡了吗",
+        "udah tidur",
+        "belum tidur",
+        "masih bangun",
+        "udah tidur belum"
+      ],
+      "options": [
+        {
+          "optionId": "pol-sleep-01",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Masih melek atau udah siap-siap tidur? Kalau udah ngantuk, balas besok aja ya.",
+          "zh": "还醒着还是准备睡了？要是困了明天再回就行。"
+        },
+        {
+          "optionId": "pol-sleep-02",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Malam ini tim tidur cepat atau tim masih scroll HP? 😄",
+          "zh": "今晚你是早睡派，还是还在刷手机派？"
+        },
+        {
+          "optionId": "pol-sleep-03",
+          "level": 2,
+          "tone": "轻松",
+          "id": "Cuma mau cek, jam segini biasanya kamu udah di alam mimpi atau baru mulai santai?",
+          "zh": "顺口问一句，这个点你平时已经睡了，还是才刚进入放松模式？"
+        },
+        {
+          "optionId": "pol-sleep-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang masih bangun? Kalau udah di kasur dan ngantuk, langsung tidur aja ya, nggak usah dipaksa balas.",
+          "zh": "宝贝还醒着吗？要是躺下了又困，直接睡就好，别勉强回我。"
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "label": "想你了",
+      "example": "想你了",
+      "keys": [
+        "想你了",
+        "我想你",
+        "好想你",
+        "有点想你",
+        "挺想你的",
+        "aku kangen",
+        "kangen kamu",
+        "rindu kamu",
+        "kangen"
+      ],
+      "options": [
+        {
+          "optionId": "pol-miss-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Tadi tiba-tiba kepikiran obrolan kita, jadi pengen nyapa kamu sebentar.",
+          "zh": "刚才突然想起咱俩聊过的话，就想过来跟你打个招呼。"
+        },
+        {
+          "optionId": "pol-miss-02",
+          "level": 2,
+          "tone": "走心",
+          "id": "Entah kenapa hari ini rasanya pengen banget ngobrol sama kamu.",
+          "zh": "不知道为什么，今天特别想跟你聊会儿天。"
+        },
+        {
+          "optionId": "pol-miss-03",
+          "level": 3,
+          "tone": "有趣",
+          "id": "Gawat nih, hari ini kamu muncul di pikiran aku tanpa izin lagi. 😄",
+          "zh": "完了，你今天又没打招呼就跑进我脑子里了。"
+        },
+        {
+          "optionId": "pol-miss-04",
+          "level": 3,
+          "tone": "暧昧",
+          "id": "Jujur aja, aku lagi kangen ngobrol sama kamu. Kamu lagi apa sekarang?",
+          "zh": "老实说，我现在有点想跟你聊天了。你在干嘛呢？"
+        },
+        {
+          "optionId": "pol-miss-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang, aku kangen banget sama kamu hari ini. Pengen cepat-cepat ketemu.",
+          "zh": "宝贝，今天特别想你，好想快点见到你。"
+        }
+      ]
+    },
+    {
+      "id": "how_are_you",
+      "label": "最近怎么样",
+      "example": "最近怎么样？",
+      "keys": [
+        "最近怎么样",
+        "近来怎么样",
+        "最近好吗",
+        "过得怎么样",
+        "最近忙吗",
+        "近况如何",
+        "apa kabar",
+        "gimana kabarnya",
+        "belakangan gimana",
+        "gimana minggu ini"
+      ],
+      "options": [
+        {
+          "optionId": "pol-how-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Minggu ini hari-hari kamu berjalan lancar, atau lagi banyak kerjaan?",
+          "zh": "这周过得顺心吗，还是事情比较多？"
+        },
+        {
+          "optionId": "pol-how-02",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Kalau minggu ini dirangkum dalam satu kata, kata apa yang paling pas buat kamu?",
+          "zh": "如果要用一个词总结你这周，你会选哪个词？"
+        },
+        {
+          "optionId": "pol-how-03",
+          "level": 1,
+          "tone": "暖心",
+          "id": "Belakangan ini ada hal kecil yang bikin kamu senang nggak?",
+          "zh": "最近有没有什么让你开心的小事？"
+        },
+        {
+          "optionId": "pol-how-04",
+          "level": 2,
+          "tone": "体贴",
+          "id": "Semoga minggu ini ramah ya buat kamu. Lagi sibuk banget atau masih sempat istirahat?",
+          "zh": "希望这周对你温柔一点。最近很忙，还是还能抽空歇歇？"
+        }
+      ]
+    },
+    {
+      "id": "tired_check",
+      "label": "今天累吗",
+      "example": "今天累吗？",
+      "keys": [
+        "今天累吗",
+        "累不累",
+        "辛苦吗",
+        "今天辛苦吗",
+        "今天忙吗",
+        "累吗",
+        "capek nggak",
+        "hari ini capek",
+        "capek gak",
+        "sibuk nggak hari ini"
+      ],
+      "options": [
+        {
+          "optionId": "pol-tired-01",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Hari ini kegiatan kamu padat banget ya? Semoga sekarang udah bisa sedikit bernapas.",
+          "zh": "今天安排挺满的吧？希望你现在已经能稍微喘口气了。"
+        },
+        {
+          "optionId": "pol-tired-02",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Hari ini energi kamu masih sisa berapa persen? 😄",
+          "zh": "今天的电量还剩百分之多少呀？"
+        },
+        {
+          "optionId": "pol-tired-03",
+          "level": 2,
+          "tone": "共情",
+          "id": "Hari ini lebih banyak capek badan atau capek pikiran?",
+          "zh": "今天是身体累一点，还是脑子转得更累？"
+        },
+        {
+          "optionId": "pol-tired-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang, hari ini pasti capek ya. Kalau lagi nggak ada tenaga buat ngetik panjang, cukup kirim satu emoji aja.",
+          "zh": "宝贝今天肯定累了吧。要是懒得打字，回我一个表情就行。"
+        }
+      ]
+    },
+    {
+      "id": "offwork_check",
+      "label": "下班了吗",
+      "example": "下班了吗？",
+      "keys": [
+        "下班了吗",
+        "下班了没",
+        "收工了吗",
+        "回家了吗",
+        "到家了吗",
+        "udah pulang kerja",
+        "udah kelar kerja",
+        "udah selesai kerja",
+        "udah pulang"
+      ],
+      "options": [
+        {
+          "optionId": "pol-off-01",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Udah selesai kerja atau masih di jalan? Hati-hati pulangnya ya.",
+          "zh": "下班了吗还是还在路上？回去注意安全。"
+        },
+        {
+          "optionId": "pol-off-02",
+          "level": 1,
+          "tone": "有趣",
+          "id": "Udah resmi bebas dari kerjaan hari ini belum? 😄",
+          "zh": "今天已经正式从工作里解放出来了吗？"
+        },
+        {
+          "optionId": "pol-off-03",
+          "level": 2,
+          "tone": "轻松",
+          "id": "Begitu keluar kantor hari ini, hal pertama yang paling kamu pengen apa—makan enak atau langsung rebahan?",
+          "zh": "今天一收工，你最想干的第一件事是吃顿好的，还是直接躺平？"
+        },
+        {
+          "optionId": "pol-off-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang udah kelar kerja? Kalau udah sampai rumah dan sempat, kabarin aku ya.",
+          "zh": "宝贝下班了吗？到家有空的话跟我报个平安。"
+        }
+      ]
+    },
+    {
+      "id": "goodnight",
+      "label": "晚安",
+      "example": "晚安",
+      "keys": [
+        "晚安",
+        "早点睡",
+        "好好休息",
+        "睡个好觉",
+        "做个好梦",
+        "selamat tidur",
+        "good night",
+        "met tidur",
+        "selamat malam"
+      ],
+      "options": [
+        {
+          "optionId": "pol-gn-01",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Selamat istirahat ya, semoga tidur kamu nyenyak dan besok bangun lebih segar.",
+          "zh": "晚安，好好休息，希望明天醒来精神满满。"
+        },
+        {
+          "optionId": "pol-gn-02",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Hari ini kita tutup dulu ya. Selamat tidur, sampai ngobrol lagi besok!",
+          "zh": "今天就先聊到这儿啦。晚安，明天接着聊！"
+        },
+        {
+          "optionId": "pol-gn-03",
+          "level": 2,
+          "tone": "暖心",
+          "id": "Makasih udah nemenin ngobrol hari ini. Selamat tidur, semoga mimpinya bagus.",
+          "zh": "谢谢你今天陪我聊天。晚安，祝你做个好梦。"
+        },
+        {
+          "optionId": "pol-gn-04",
+          "level": 3,
+          "tone": "有趣",
+          "id": "Selamat tidur ya! Jangan lupa kasih jatah satu adegan buat aku di mimpi kamu. 😄",
+          "zh": "晚安呀！别忘了在梦里给我留一个镜头。"
+        },
+        {
+          "optionId": "pol-gn-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Selamat tidur sayang, jangan begadang lagi ya. Besok aku chat lagi.",
+          "zh": "晚安宝贝，别再熬夜啦，明天醒了再找你。"
+        }
+      ]
+    },
+    {
+      "id": "weekend",
+      "label": "周末有空吗",
+      "example": "周末有空吗？",
+      "keys": [
+        "周末有空吗",
+        "周末干嘛",
+        "周末有什么安排",
+        "这周末有空吗",
+        "周末一起",
+        "周末约吗",
+        "weekend kosong",
+        "weekend ada acara",
+        "akhir pekan",
+        "sabtu minggu"
+      ],
+      "options": [
+        {
+          "optionId": "pol-wknd-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Akhir pekan ini kamu udah ada rencana, atau masih kosong?",
+          "zh": "这周末你已经有安排了，还是还空着呢？"
+        },
+        {
+          "optionId": "pol-wknd-02",
+          "level": 1,
+          "tone": "体贴",
+          "id": "Weekend ini kamu lebih pengen istirahat di rumah, atau ada waktu santai buat ketemu sebentar?",
+          "zh": "这周末你是更想在家休息，还是刚好有空出来坐一会儿？"
+        },
+        {
+          "optionId": "pol-wknd-06",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Sabtu atau Minggu ini kamu udah ada acara seru, atau masih santai aja?",
+          "zh": "这周末你已经有好玩的安排了，还是打算轻松歇着？"
+        },
+        {
+          "optionId": "pol-wknd-03",
+          "level": 2,
+          "tone": "轻松",
+          "id": "Kalau weekend ini kamu belum ada agenda, mau ngopi atau cari makan enak bareng nggak?",
+          "zh": "要是这周末你还没安排，要不要一起喝杯咖啡或者找点好吃的？"
+        },
+        {
+          "optionId": "pol-wknd-04",
+          "level": 3,
+          "tone": "有趣",
+          "id": "Jadwal weekend kamu masih ada satu slot kosong buat aku nggak? 😄",
+          "zh": "你这周末的日程表里，还能给我留一个空位吗？"
+        },
+        {
+          "optionId": "pol-wknd-05",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang, weekend ini kosong nggak? Aku pengen banget jalan bareng kamu.",
+          "zh": "宝贝，这周末有空吗？好想跟你一起出去逛逛。"
+        }
+      ]
+    },
+    {
+      "id": "long_time",
+      "label": "好久不见",
+      "example": "好久不见",
+      "keys": [
+        "好久不见",
+        "好久没聊",
+        "很久没联系",
+        "好久没见",
+        "好久没说话",
+        "lama nggak ketemu",
+        "lama nggak ngobrol",
+        "udah lama banget"
+      ],
+      "options": [
+        {
+          "optionId": "pol-lt-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Udah lama banget nggak ngobrol! Belakangan ini kamu lagi sibuk apa aja?",
+          "zh": "好久没聊啦！你最近都在忙什么呢？"
+        },
+        {
+          "optionId": "pol-lt-02",
+          "level": 1,
+          "tone": "暖心",
+          "id": "Lama nggak dengar kabar kamu. Semoga semuanya berjalan baik ya belakangan ini.",
+          "zh": "好久没听见你的近况了，希望你这阵子一切都顺顺利利的。"
+        },
+        {
+          "optionId": "pol-lt-03",
+          "level": 2,
+          "tone": "有趣",
+          "id": "Kayaknya kita udah ketinggalan banyak cerita nih. Mau mulai update dari yang mana dulu? 😄",
+          "zh": "感觉咱们攒了好多近况没同步，你想先从哪件开始讲？"
+        },
+        {
+          "optionId": "pol-lt-04",
+          "level": 2,
+          "tone": "走心",
+          "id": "Udah lama nggak ketemu, tadi tiba-tiba keinget kamu. Kapan-kapan kalau sempat, ngobrol lagi yuk.",
+          "zh": "好久不见，刚才突然想起你了。改天有空咱们再聊聊吧。"
+        }
+      ]
+    }
+  ]
+}

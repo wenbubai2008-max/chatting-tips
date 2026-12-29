@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "scenarios": [
+    {
+      "id": "new",
+      "label": "刚刚认识",
+      "subtitle": "自然开场，不尴尬、不冒犯",
+      "icon": "wave",
+      "options": [
+        { "ref": "chat-001", "tone": "好奇", "level": 1 },
+        { "ref": "chat-002", "tone": "轻松", "level": 1 },
+        { "ref": "chat-006", "tone": "好奇", "level": 1 },
+        { "ref": "chat-007", "tone": "自然", "level": 1 },
+        { "ref": "chat-161", "tone": "有趣", "level": 1 },
+        { "ref": "chat-162", "tone": "有趣", "level": 1 },
+        { "ref": "chat-081", "tone": "走心", "level": 1 },
+        { "ref": "chat-214", "tone": "互动", "level": 1 },
+        { "ref": "chat-219", "tone": "轻松", "level": 1 },
+        {
+          "optionId": "open-new-01",
+          "level": 1,
+          "tone": "自然",
+          "id": "Halo! Senang bisa kenalan sama kamu. Minggu ini lagi sibuk apa nih?",
+          "zh": "你好呀！很高兴认识你。这周都在忙些什么呢？"
+        },
+        {
+          "optionId": "open-new-02",
+          "level": 2,
+          "tone": "有趣",
+          "id": "Kalau hari ini kamu dikasih waktu kosong 2 jam tanpa gangguan, paling pengen ngapain?",
+          "zh": "如果今天白给你两小时完全没人打扰的时间，你最想干嘛？"
+        }
+      ]
+    },
+    {
+      "id": "reconnect",
+      "label": "久未联系",
+      "subtitle": "轻松重新搭话，不责备、不尴尬",
+      "icon": "clock",
+      "options": [
+        { "ref": "chat-011", "tone": "自然", "level": 1 },
+        { "ref": "chat-014", "tone": "坦诚", "level": 1 },
+        { "ref": "chat-013", "tone": "关心", "level": 2 },
+        { "ref": "chat-016", "tone": "体贴", "level": 1 },
+        { "ref": "chat-018", "tone": "坦诚", "level": 2 },
+        { "ref": "chat-019", "tone": "有趣", "level": 2 },
+        { "ref": "chat-201", "tone": "好奇", "level": 2 },
+        { "ref": "chat-202", "tone": "互动", "level": 2 },
+        { "ref": "chat-017", "tone": "关心", "level": 2 },
+        { "ref": "chat-020", "tone": "直球", "level": 3 },
+        {
+          "optionId": "open-rec-01",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Halo, udah lama nggak ngobrol! Semoga belakangan ini hari-hari kamu lancar ya.",
+          "zh": "嗨，好久没聊啦！希望你这阵子过得都挺顺的。"
+        },
+        {
+          "optionId": "open-rec-02",
+          "level": 1,
+          "tone": "好奇",
+          "id": "Tiba-tiba keinget kita udah lama nggak chat. Belakangan lagi ada hal seru apa?",
+          "zh": "突然想起咱们好久没聊天了。最近有什么好玩的事吗？"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "label": "日常聊天",
+      "subtitle": "找个轻松好玩的话题延续感情",
+      "icon": "sun",
+      "options": [
+        { "ref": "chat-003", "tone": "有趣", "level": 2 },
+        { "ref": "chat-005", "tone": "有趣", "level": 2 },
+        { "ref": "chat-211", "tone": "互动", "level": 1 },
+        { "ref": "chat-215", "tone": "有趣", "level": 2 },
+        { "ref": "chat-216", "tone": "有趣", "level": 1 },
+        { "ref": "chat-217", "tone": "轻松", "level": 2 },
+        { "ref": "chat-084", "tone": "走心", "level": 1 },
+        { "ref": "chat-088", "tone": "暖心", "level": 2 },
+        { "ref": "chat-008", "tone": "暧昧", "level": 3 },
+        { "ref": "chat-220", "tone": "暧昧", "level": 3 },
+        {
+          "optionId": "open-daily-01",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Hari ini kalau dikasih nilai 1 sampai 10, sejauh ini dapat angka berapa?",
+          "zh": "如果给今天打 1 到 10 分，到现在为止能打几分？"
+        },
+        {
+          "optionId": "open-daily-02",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang, hari ini ada cerita seru atau hal kecil yang bikin kamu senyum nggak?",
+          "zh": "宝贝，今天有没有什么好玩的事，或者让你笑出来的小瞬间？"
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "label": "回复动态",
+      "subtitle": "顺着照片、朋友圈自然接话",
+      "icon": "spark",
+      "options": [
+        { "ref": "chat-009", "tone": "自然", "level": 1 },
+        { "ref": "chat-030", "tone": "好奇", "level": 1 },
+        { "ref": "chat-171", "tone": "自然", "level": 1 },
+        { "ref": "chat-172", "tone": "好奇", "level": 1 },
+        { "ref": "chat-174", "tone": "有趣", "level": 1 },
+        { "ref": "chat-175", "tone": "好奇", "level": 1 },
+        { "ref": "chat-177", "tone": "欣赏", "level": 1 },
+        { "ref": "chat-173", "tone": "有趣", "level": 2 },
+        { "ref": "chat-176", "tone": "走心", "level": 2 },
+        { "ref": "chat-178", "tone": "有趣", "level": 2 },
+        {
+          "optionId": "open-story-01",
+          "level": 1,
+          "tone": "欣赏",
+          "id": "Foto barusan kelihatan tenang banget suasananya. Itu diambil di mana?",
+          "zh": "刚才那张照片氛围看着好舒服，是在哪儿拍的呀？"
+        },
+        {
+          "optionId": "open-story-02",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Story kamu barusan bikin aku senyum sendiri. Kapan-kapan ajak aku ke sana juga dong sayang.",
+          "zh": "刚看你发的动态我都跟着笑了。宝贝，改天也带我去那儿逛逛呗。"
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "label": "想约见面",
+      "subtitle": "自然提出邀约，给对方留余地",
+      "icon": "cup",
+      "options": [
+        { "ref": "chat-091", "tone": "自然", "level": 1 },
+        { "ref": "chat-092", "tone": "体贴", "level": 1 },
+        { "ref": "chat-094", "tone": "轻松", "level": 2 },
+        { "ref": "chat-095", "tone": "体贴", "level": 2 },
+        { "ref": "chat-093", "tone": "体贴", "level": 2 },
+        { "ref": "chat-212", "tone": "有趣", "level": 2 },
+        {
+          "optionId": "open-date-01",
+          "level": 1,
+          "tone": "轻松",
+          "id": "Aku lagi pengen coba tempat kopi baru minggu ini. Kalau kamu sempat dan lagi santai, mau ikut sekalian?",
+          "zh": "这周我想去试一家新咖啡馆。你要是刚好有空又想出门，要不要一起？"
+        },
+        {
+          "optionId": "open-date-02",
+          "level": 2,
+          "tone": "自然",
+          "id": "Akhir pekan ini kamu ada rencana belum? Kalau kosong, aku pengen ajak kamu makan bareng.",
+          "zh": "这周末你有安排了吗？要是空着，想约你一起吃顿饭。"
+        },
+        {
+          "optionId": "open-date-03",
+          "level": 3,
+          "tone": "暧昧",
+          "id": "Kayaknya kita udah cukup lama ngobrol lewat chat. Minggu ini pindah ke meja kopi beneran, gimana? 😄",
+          "zh": "感觉咱们在手机里聊够久啦。这周换到真正的咖啡桌对面聊，怎么样？"
+        },
+        {
+          "optionId": "open-date-04",
+          "level": 4,
+          "tone": "亲密",
+          "id": "Sayang, weekend ini aku pengen habisin waktu bareng kamu. Kamu lagi pengen makan apa atau ke mana?",
+          "zh": "宝贝，这周末想跟你一起过。你最近想吃什么，或者想去哪儿逛？"
+        }
+      ]
+    },
+    {
+      "id": "random",
+      "label": "随便来一句",
+      "subtitle": "随机挑几句有趣又好接的开场",
+      "icon": "dice",
+      "randomPool": true,
+      "options": []
+    }
+  ]
+}
