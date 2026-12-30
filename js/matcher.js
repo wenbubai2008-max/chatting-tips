@@ -303,6 +303,17 @@
       if (facts.has('cancelled_meet')) {
         eventState = 'cancelled';
       }
+      if (facts.has('meet_pre_nervous')) {
+        facts.delete('meet_after');
+        if (eventState === 'unknown') eventState = 'planned';
+      }
+      if (facts.has('meet_en_route')) {
+        facts.delete('meet_after');
+        if (eventState === 'unknown' || eventState === 'planned') eventState = 'ongoing';
+      }
+      if (facts.has('meet_after') && !facts.has('meet_pre_nervous')) {
+        eventState = 'completed';
+      }
       if (facts.has('not_offwork')) {
         facts.delete('offwork');
       }
@@ -865,15 +876,20 @@
           disableSurprise: Boolean(ctx?.disableSurprise)
         });
         const boundaryBoost = (isBoundary && opt.contentType === 'noReply') ? 15 : 0;
+        const inFacts = ctx?.inputFacts?.facts;
+        const hasSpecificReqMatch = Boolean(
+          inFacts && opt.requires && opt.requires.some(r => inFacts.has(r) && /^(?:compound_|invite_|ask_home_|ask_busy_|partner_|asked_)/.test(String(r)))
+        );
         return {
           ...opt,
+          _hasSpecificReqMatch: hasSpecificReqMatch,
           _score: sc.total + boundaryBoost,
           _scenarioFit: sc.scenarioScore,
           _inSweetSpot: (opt.surprise ?? 45) >= target.lo && (opt.surprise ?? 45) <= target.hi
         };
       });
 
-      enriched.sort((a, b) => (b._score - a._score) || String(a.id).localeCompare(String(b.id)));
+      enriched.sort((a, b) => (Number(b._hasSpecificReqMatch) - Number(a._hasSpecificReqMatch)) || (b._score - a._score) || String(a.id).localeCompare(String(b.id)));
       const rankMs = performance.now() - tRank0;
 
       return { ranked: enriched, isSensitive, isBoundary, target, factRejected, filterMs, rankMs };
@@ -920,7 +936,9 @@
 
       function pickForDirection(dirName) {
         const dirSpec = scoring.directionSpecs?.[dirName] || {};
-        const eligibleAll = unseen.filter(cand => !chosenIds.has(cand.id));
+        const eligibleRaw = unseen.filter(cand => !chosenIds.has(cand.id));
+        const specificPool = eligibleRaw.filter(cand => cand._hasSpecificReqMatch);
+        const eligibleAll = specificPool.length ? specificPool : eligibleRaw;
         const hasNonQAll = eligibleAll.some(u => !isQuestionText(u.primary) && !isQuestionText(u.secondary));
         const qFiltered = eligibleAll.filter(cand => {
           const candIsQ = isQuestionText(cand.primary) || isQuestionText(cand.secondary);

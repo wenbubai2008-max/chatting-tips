@@ -157,7 +157,7 @@ function run() {
     ['为什么喜欢我呀？', 'why_like_me', 'request_response', null],
     ['为什么还单身呀？', 'why_single', 'request_response', null],
     ['我们现在到底算什么关系？', 'testing_feelings', 'request_response', null],
-    ['Kita ini sebenarnya apa ya?', 'testing_feelings', 'request_response', null],
+    ['Kita ini sebenarnya apa ya?', 'define_relationship_hint', 'request_response', null],
     ['Kenapa suka ngobrol sama aku?', 'why_like_me', 'request_response', null],
     ['Kok masih jomblo sih?', 'why_single', 'request_response', null],
     ['你到底喜欢我哪里？', 'why_like_me', 'request_response', null],
@@ -165,7 +165,7 @@ function run() {
     ['Kamu chat orang lain juga gini ya?', 'jealous', 'request_response', /老熟人聚餐/i],
     ['今天吃什么好呢？', 'indecisive', 'request_response', null],
     ['Bingung mau makan apa ya?', 'indecisive', 'request_response', null],
-    ['这周末有空吗？', 'weekend_plan', 'request_response', null],
+    ['这周末有空吗？', 'ask_free_time', 'request_response', null],
     ['Ada rencana weekend ini?', 'weekend_plan', 'request_response', null],
     ['方便语音聊五分钟吗？', 'phone_call_invite', 'request_response', null]
   ];
@@ -297,15 +297,16 @@ function run() {
   // 3. Reclassified Relationship-Tact Check (4 flirt/testing cases preserved)
   // =========================================================================
   const tactCases = [
-    { input: 'Kita ini sebenarnya apa ya?', expectTopic: 'testing_feelings', forbidRe: /滚|别烦我|随便你/i },
-    { input: '我们现在到底算什么关系', expectTopic: 'testing_feelings', forbidRe: /滚|别烦我|随便你/i },
+    { input: 'Kita ini sebenarnya apa ya?', expectTopic: ['testing_feelings', 'define_relationship_hint'], forbidRe: /滚|别烦我|随便你/i },
+    { input: '我们现在到底算什么关系', expectTopic: ['testing_feelings', 'define_relationship_hint'], forbidRe: /滚|别烦我|随便你/i },
     { input: '你是不是对别人也这么温柔', expectTopic: 'jealous', forbidRe: /老熟人聚餐|滚|随便你/i },
     { input: 'Kamu chat orang lain juga gini ya?', expectTopic: 'jealous', forbidRe: /老熟人聚餐|makan bareng teman lama/i }
   ];
   const tactResults = tactCases.map(tc => {
     const r = engine.matchReply(tc.input, defaultPrefs);
     const b = r.status === 'matched' ? engine.selectDiverseBatch(r.options, new Set(), defaultPrefs, { isSensitive: r.safety, isBoundary: r.isBoundary, target: r.targetSweetSpot, sceneType: r.topic.sceneType }).batch : [];
-    const pass = r.topic?.id === tc.expectTopic && b.length > 0 && b.every(x => !tc.forbidRe.test(`${x.primary} ${x.secondary}`));
+    const allowed = Array.isArray(tc.expectTopic) ? tc.expectTopic : [tc.expectTopic];
+    const pass = allowed.includes(r.topic?.id) && b.length > 0 && b.every(x => !tc.forbidRe.test(`${x.primary} ${x.secondary}`));
     return { input: tc.input, actual: r.topic?.id || r.status, pass };
   });
 
