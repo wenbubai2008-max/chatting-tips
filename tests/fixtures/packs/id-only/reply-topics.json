@@ -981,6 +981,98 @@
         "text": {
           "id": "Kalau belum sarapan, cari yang simpel dan gampang dulu nggak apa-apa. Yang penting perut terisi."
         }
+      },
+      {
+        "optionId": "rep-dinner-miss-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "dinner"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "mealType": "dinner",
+        "text": {
+          "id": "Belum makan malam ya. Jangan ditunda terlalu lama, sempatin cari makan hangat dulu."
+        }
+      },
+      {
+        "optionId": "rep-dinner-miss-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "dinner"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "mealType": "dinner",
+        "text": {
+          "id": "Malam gini perutnya pasti udah kasih kode nih. Lagi pengen makan berat atau yang simpel aja?"
+        }
+      },
+      {
+        "optionId": "rep-dinner-miss-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "dinner"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "mealType": "dinner",
+        "text": {
+          "id": "Capek juga kan kalau malam belum makan. Pilih yang gampang dan bikin kenyang aja ya."
+        }
+      },
+      {
+        "optionId": "rep-lunch-miss-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "lunch"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "mealType": "lunch",
+        "text": {
+          "id": "Belum makan siang ya. Sempatin istirahat sebentar biar siang ini nggak lemas."
+        }
       }
     ]
   },
@@ -1382,6 +1474,72 @@
         ],
         "text": {
           "id": "Semangat buat shift pagi besok ya. Jangan lupa pasang alarm biar pagi nggak keburu-buru."
+        }
+      },
+      {
+        "optionId": "rep-about-offwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "about_to_offwork"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Sebentar lagi pulang kerja ya. Tahan sedikit lagi, nanti langsung bisa istirahat."
+        }
+      },
+      {
+        "optionId": "rep-about-offwork-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "about_to_offwork"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Hitungan mundur jam pulang udah mulai nih! Hati-hati jangan sampai kebawa kerjaan pas udah beres."
+        }
+      },
+      {
+        "optionId": "rep-about-offwork-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "about_to_offwork"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Semangat buat menit-menit terakhir hari ini ya. Habis ini langsung pulang dan santai."
         }
       }
     ]
@@ -3464,7 +3622,12 @@
         ],
         "excludes": [
           "no_night_shift",
-          "not_sleep_yet"
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
         ],
         "text": {
           "id": "Syukur deh kalau aman-aman aja. Kadang hari yang tenang tanpa drama justru paling enak ya. 😄"
@@ -3628,6 +3791,342 @@
         ],
         "text": {
           "id": "Nggak apa-apa kok, santai dulu aja. Nanti kalau udah mulai ngantuk baru istirahat."
+        }
+      },
+      {
+        "optionId": "rep-dont-work-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_work"
+        ],
+        "excludes": [
+          "monday"
+        ],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wajar banget ada hari yang rasanya malas kerja. Pelan-pelan aja, yang penting beresin yang paling perlu dulu."
+        }
+      },
+      {
+        "optionId": "rep-dont-work-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_work"
+        ],
+        "excludes": [
+          "monday"
+        ],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Kayaknya baterai semangat kerjanya lagi mode hemat daya nih. Mulai dari yang paling gampang dulu aja."
+        }
+      },
+      {
+        "optionId": "rep-dont-work-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_work"
+        ],
+        "excludes": [
+          "monday"
+        ],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok merasa nggak semangat kerja. Jangan terlalu dipaksa, sisihin waktu buat istirahat sebentar."
+        }
+      },
+      {
+        "optionId": "rep-dont-eat-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_eat"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oke, kalau lagi nggak pengen makan nggak usah dipaksa dulu. Nanti kalau udah mulai lapar baru makan."
+        }
+      },
+      {
+        "optionId": "rep-dont-eat-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_eat"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Sip, selera makannya lagi cuti sebentar ya. Minum air putih dulu aja biar tetap segar."
+        }
+      },
+      {
+        "optionId": "rep-dont-eat-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_eat"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak masalah kok kalau belum selera. Dengerin badanmu aja, nanti pas pengen makan baru cari yang ringan."
+        }
+      },
+      {
+        "optionId": "rep-neg-sick-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "negated_sick"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh syukur deh kalau bukan sakit! Tadi aku kira kamu lagi kurang enak badan."
+        }
+      },
+      {
+        "optionId": "rep-neg-sick-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "negated_sick"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Haha oke, alarm khawatirnya langsung aku matiin. Syukur badanmu aman-aman aja."
+        }
+      },
+      {
+        "optionId": "rep-neg-sick-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "negated_sick"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukurlah kalau kamu sehat. Tetap jaga kondisi ya, jangan sampai kecapekan."
+        }
+      },
+      {
+        "optionId": "rep-neg-tired-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "negated_tired"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh oke, berarti aku yang salah tangkap tadi. Syukur deh kalau energimu masih aman."
+        }
+      },
+      {
+        "optionId": "rep-neg-tired-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "negated_tired"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Siap, ralat diterima! Berarti bateraimu masih penuh nih."
+        }
+      },
+      {
+        "optionId": "rep-neg-tired-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "negated_tired"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukur deh kalau nggak capek. Jadi bisa lanjut aktivitas dengan nyaman."
+        }
+      },
+      {
+        "optionId": "rep-cancel-sleep-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_sleep"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh nggak jadi tidur dulu ya. Santai aja, masih mau ngobrol atau ada yang lagi dikerjain?"
+        }
+      },
+      {
+        "optionId": "rep-cancel-sleep-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_sleep"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Wah jadwal tidurnya batal mendadak nih. Aman, aku masih bisa nemenin ngobrol santai dulu."
+        }
+      },
+      {
+        "optionId": "rep-cancel-sleep-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_sleep"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok kalau belum jadi tidur. Ikutin ritmemu aja, nanti kalau udah ngantuk baru istirahat."
         }
       }
     ]
@@ -8630,6 +9129,72 @@
         "text": {
           "id": "Iya iya, nggak bilang kangen kok. Cuma agak kepikiran sedikit aja kali ya?"
         }
+      },
+      {
+        "optionId": "rep-not-miss-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Iya deh, aku percaya kok. Tadi cuma bercanda aja biar nggak terlalu kaku."
+        }
+      },
+      {
+        "optionId": "rep-not-miss-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Oke oke, aku tarik lagi tuduhannya. Tapi kalau tiba-tiba kangen boleh banget bilang kok."
+        }
+      },
+      {
+        "optionId": "rep-not-miss-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Haha nggak apa-apa, aku nggak maksa kok. Ngobrol santai kayak gini juga udah enak banget."
+        }
       }
     ]
   },
@@ -9274,6 +9839,72 @@
         ],
         "text": {
           "id": "Baik, aku terima keputusanmu. Jaga diri baik-baik ya."
+        }
+      },
+      {
+        "optionId": "rep-cancel-meet-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_meet"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oke, nggak apa-apa kok kalau nggak jadi ketemu. Makasih udah kabarin dari sekarang."
+        }
+      },
+      {
+        "optionId": "rep-cancel-meet-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_meet"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak masalah sama sekali. Fokus aja sama urusanmu hari ini, nanti kita atur lagi kalau memang pas."
+        }
+      },
+      {
+        "optionId": "rep-cancel-meet-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_meet"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Siap, aku mengerti kok. Semoga sisa harimu berjalan lancar ya."
         }
       }
     ]
@@ -10670,7 +11301,10 @@
     ],
     "options": [
       {
-        "ref": "chat-337"
+        "ref": "chat-337",
+        "requires": [
+          "monday"
+        ]
       },
       {
         "ref": "chat-664"
@@ -10734,6 +11368,9 @@
           "empathy",
           "recognition"
         ],
+        "requires": [
+          "monday"
+        ],
         "text": {
           "id": "Semangat ya buat hari Senin ini, jangan lupa beli minuman enak buat naikin mood."
         }
@@ -10792,6 +11429,9 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "requires": [
+          "monday"
         ],
         "text": {
           "id": "Hari Senin memang selalu butuh pemanasan dulu. Pelan-pelan aja ya mulainya."

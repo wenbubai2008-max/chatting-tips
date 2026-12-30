@@ -1263,7 +1263,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {
@@ -1451,7 +1456,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "not_miss"
+      ]
     },
     {
       "id": "chat-044",
@@ -2296,7 +2304,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {
@@ -6081,7 +6094,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {
@@ -6143,7 +6161,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "not_miss"
+      ]
     },
     {
       "id": "chat-190",
@@ -7457,7 +7478,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "not_miss"
+      ]
     },
     {
       "id": "chat-228",
@@ -12602,7 +12626,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {
@@ -12920,7 +12949,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {
@@ -13118,7 +13152,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {
@@ -16792,7 +16831,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {
@@ -24992,7 +25036,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "cancelled_meet"
+      ]
     },
     {
       "id": "chat-763",
@@ -25089,7 +25136,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "cancelled_meet"
+      ]
     },
     {
       "id": "chat-766",
@@ -27553,7 +27603,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "not_miss"
+      ]
     },
     {
       "id": "chat-843",
@@ -27711,7 +27764,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "not_miss"
+      ]
     },
     {
       "id": "chat-848",
@@ -27801,7 +27857,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "not_miss"
+      ]
     },
     {
       "id": "chat-851",
@@ -27933,7 +27992,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ]
     },
     {

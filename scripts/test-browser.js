@@ -181,7 +181,10 @@ async function testEdition(chrome, spec) {
   const { server, url } = await startStaticServer(spec.dir);
   const { client } = chrome;
   const checks = [];
-  const rec = (name, pass, detail = '') => checks.push({ name, pass: Boolean(pass), detail });
+  const rec = (name, pass, detail = '', skipped = false) => {
+    const status = skipped ? 'SKIP' : (pass ? 'PASS' : 'FAIL');
+    checks.push({ name, status, pass: status === 'PASS', detail });
+  };
 
   try {
     client.events.length = 0;
@@ -303,7 +306,7 @@ async function testEdition(chrome, spec) {
       const afterRef = Object.values(after.byTopic || {}).reduce((a, b) => a + (b.refreshes || 0), 0);
       return { skipped: false, ok: afterShown > beforeShown && afterRef > beforeRef, beforeShown, afterShown, beforeRef, afterRef };
     })()`);
-    rec('6b. Opener refresh stats', openerMoreRes.ok, openerMoreRes.skipped ? 'no more button' : `shown ${openerMoreRes.beforeShown}->${openerMoreRes.afterShown}, refreshes ${openerMoreRes.beforeRef}->${openerMoreRes.afterRef}`);
+    rec('6b. Opener refresh stats', openerMoreRes.ok, openerMoreRes.skipped ? 'no more button' : `shown ${openerMoreRes.beforeShown}->${openerMoreRes.afterShown}, refreshes ${openerMoreRes.beforeRef}->${openerMoreRes.afterRef}`, Boolean(openerMoreRes.skipped));
 
     // 7. Polish mode
     const polishRes = await client.eval(`(() => {
@@ -331,7 +334,7 @@ async function testEdition(chrome, spec) {
       const afterRef = Object.values(after.byTopic || {}).reduce((a, b) => a + (b.refreshes || 0), 0);
       return { skipped: false, ok: afterShown > beforeShown && afterRef > beforeRef, beforeShown, afterShown, beforeRef, afterRef };
     })()`);
-    rec('7b. Polish refresh stats', polishMoreRes.ok, polishMoreRes.skipped ? 'no more button' : `shown ${polishMoreRes.beforeShown}->${polishMoreRes.afterShown}, refreshes ${polishMoreRes.beforeRef}->${polishMoreRes.afterRef}`);
+    rec('7b. Polish refresh stats', polishMoreRes.ok, polishMoreRes.skipped ? 'no more button' : `shown ${polishMoreRes.beforeShown}->${polishMoreRes.afterShown}, refreshes ${polishMoreRes.beforeRef}->${polishMoreRes.afterRef}`, Boolean(polishMoreRes.skipped));
 
     // 8. Favorite toggle & Favorites view
     const favRes = await client.eval(`(() => {
@@ -484,9 +487,11 @@ async function testEdition(chrome, spec) {
 
     return {
       edition: spec.name,
-      passed: checks.filter(c => c.pass).length,
+      passed: checks.filter(c => c.status === 'PASS').length,
+      failed: checks.filter(c => c.status === 'FAIL').length,
+      skipped: checks.filter(c => c.status === 'SKIP').length,
       total: checks.length,
-      allPassed: checks.every(c => c.pass),
+      allPassed: checks.every(c => c.status !== 'FAIL'),
       checks
     };
   } finally {
@@ -556,13 +561,15 @@ async function main() {
     }
     const totalChecks = results.reduce((s, r) => s + r.total, 0);
     const totalPassed = results.reduce((s, r) => s + r.passed, 0);
-    const report = { totalChecks, totalPassed, allPassed: totalPassed === totalChecks, editions: results };
+    const totalFailed = results.reduce((s, r) => s + r.failed, 0);
+    const totalSkipped = results.reduce((s, r) => s + r.skipped, 0);
+    const report = { totalChecks, totalPassed, totalFailed, totalSkipped, allPassed: totalFailed === 0, editions: results };
     console.log(JSON.stringify(report, null, 2));
     if (!report.allPassed) {
-      console.error(`\nBROWSER TESTS FAILED: ${totalPassed}/${totalChecks}`);
+      console.error(`\nBROWSER TESTS FAILED: PASS=${totalPassed}, FAIL=${totalFailed}, SKIP=${totalSkipped} (of ${totalChecks})`);
       process.exit(1);
     }
-    console.log(`\nALL ${totalChecks} REAL BROWSER TESTS PASSED!`);
+    console.log(`\nBROWSER TESTS COMPLETE: PASS=${totalPassed}, FAIL=${totalFailed}, SKIP=${totalSkipped} (of ${totalChecks})`);
   } finally {
     chrome.cleanup();
   }

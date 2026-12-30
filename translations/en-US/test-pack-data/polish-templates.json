@@ -70,6 +70,60 @@
             "reversal",
             "flirting"
           ]
+        },
+        {
+          "optionId": "en-pol-doing-4",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 34,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "primary": "What has been keeping you busy today?"
+          }
+        },
+        {
+          "optionId": "en-pol-doing-5",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 50,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "primary": "Are we in productive mode today or just surviving on vibes?"
+          }
+        },
+        {
+          "optionId": "en-pol-doing-6",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "primary": "Just checking in on you—hope your day is going smoothly."
+          }
         }
       ]
     },

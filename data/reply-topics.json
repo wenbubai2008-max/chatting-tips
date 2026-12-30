@@ -1076,6 +1076,102 @@
         "requires": [
           "breakfast"
         ]
+      },
+      {
+        "optionId": "rep-dinner-miss-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "dinner"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Belum makan malam ya. Jangan ditunda terlalu lama, sempatin cari makan hangat dulu.",
+          "zh": "还没吃晚饭呀，别拖太晚了，抽空去吃点热乎的吧。"
+        },
+        "mealType": "dinner"
+      },
+      {
+        "optionId": "rep-dinner-miss-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "dinner"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Malam gini perutnya pasti udah kasih kode nih. Lagi pengen makan berat atau yang simpel aja?",
+          "zh": "晚饭可不能省呀，今天想吃点丰盛的，还是随便来碗热汤面？"
+        },
+        "mealType": "dinner"
+      },
+      {
+        "optionId": "rep-dinner-miss-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "dinner"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Capek juga kan kalau malam belum makan. Pilih yang gampang dan bikin kenyang aja ya.",
+          "zh": "忙到这么晚还没吃晚饭挺辛苦的，赶紧垫点东西别饿着胃。"
+        },
+        "mealType": "dinner"
+      },
+      {
+        "optionId": "rep-lunch-miss-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "lunch"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Belum makan siang ya. Sempatin istirahat sebentar biar siang ini nggak lemas.",
+          "zh": "还没吃午饭呀，先停下来吃口饭，不然下午容易没精神。"
+        },
+        "mealType": "lunch"
       }
     ]
   },
@@ -1507,6 +1603,75 @@
         "text": {
           "id": "Semangat buat shift pagi besok ya. Jangan lupa pasang alarm biar pagi nggak keburu-buru.",
           "zh": "明天白班加油呀，记得定好闹钟，早上不用那么赶。"
+        }
+      },
+      {
+        "optionId": "rep-about-offwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "about_to_offwork"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Sebentar lagi pulang kerja ya. Tahan sedikit lagi, nanti langsung bisa istirahat.",
+          "zh": "快下班啦，再撑一小会儿就能收工歇着了。"
+        }
+      },
+      {
+        "optionId": "rep-about-offwork-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "about_to_offwork"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Hitungan mundur jam pulang udah mulai nih! Hati-hati jangan sampai kebawa kerjaan pas udah beres.",
+          "zh": "下班倒计时启动！收拾东西的节奏可以慢慢开始了。"
+        }
+      },
+      {
+        "optionId": "rep-about-offwork-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "about_to_offwork"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Semangat buat menit-menit terakhir hari ini ya. Habis ini langsung pulang dan santai.",
+          "zh": "今天最后一小段加油呀，下班后就好好放松一下。"
         }
       }
     ]
@@ -3761,7 +3926,12 @@
         ],
         "excludes": [
           "no_night_shift",
-          "not_sleep_yet"
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
         ]
       },
       {
@@ -3929,6 +4099,357 @@
         "text": {
           "id": "Nggak apa-apa kok, santai dulu aja. Nanti kalau udah mulai ngantuk baru istirahat.",
           "zh": "没关系，不想睡就先按自己的节奏来，等困意上来了再去歇着就好。"
+        }
+      },
+      {
+        "optionId": "rep-dont-work-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_work"
+        ],
+        "excludes": [
+          "monday"
+        ],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wajar banget ada hari yang rasanya malas kerja. Pelan-pelan aja, yang penting beresin yang paling perlu dulu.",
+          "zh": "总有那么几天不想上班的，正常啦。先挑最要紧的事慢慢弄就行。"
+        }
+      },
+      {
+        "optionId": "rep-dont-work-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_work"
+        ],
+        "excludes": [
+          "monday"
+        ],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Kayaknya baterai semangat kerjanya lagi mode hemat daya nih. Mulai dari yang paling gampang dulu aja.",
+          "zh": "今天的工作电量明显处于省电模式了，挑件最轻松的先混过去吧。"
+        }
+      },
+      {
+        "optionId": "rep-dont-work-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_work"
+        ],
+        "excludes": [
+          "monday"
+        ],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok merasa nggak semangat kerja. Jangan terlalu dipaksa, sisihin waktu buat istirahat sebentar.",
+          "zh": "不想上班很正常，不用太逼自己，抽空喘口气歇一会儿。"
+        }
+      },
+      {
+        "optionId": "rep-dont-eat-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_eat"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oke, kalau lagi nggak pengen makan nggak usah dipaksa dulu. Nanti kalau udah mulai lapar baru makan.",
+          "zh": "不想吃就先别勉强啦，等过会儿有胃口了再吃也一样。"
+        }
+      },
+      {
+        "optionId": "rep-dont-eat-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_eat"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Sip, selera makannya lagi cuti sebentar ya. Minum air putih dulu aja biar tetap segar.",
+          "zh": "好呀，胃口今天临时休假了，先喝口水润润嗓子也挺好。"
+        }
+      },
+      {
+        "optionId": "rep-dont-eat-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "dont_want_eat"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak masalah kok kalau belum selera. Dengerin badanmu aja, nanti pas pengen makan baru cari yang ringan.",
+          "zh": "没胃口也不用硬吃，先顺着身体状态来，想吃的时候再随便垫一点。"
+        }
+      },
+      {
+        "optionId": "rep-neg-sick-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "negated_sick"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh syukur deh kalau bukan sakit! Tadi aku kira kamu lagi kurang enak badan.",
+          "zh": "原来不是生病呀，那就放心啦，刚刚差点误会了。"
+        }
+      },
+      {
+        "optionId": "rep-neg-sick-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "negated_sick"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Haha oke, alarm khawatirnya langsung aku matiin. Syukur badanmu aman-aman aja.",
+          "zh": "哈哈那就好，我的担心警报立刻解除，人没事最重要。"
+        }
+      },
+      {
+        "optionId": "rep-neg-sick-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "negated_sick"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukurlah kalau kamu sehat. Tetap jaga kondisi ya, jangan sampai kecapekan.",
+          "zh": "不是生病我就安心多啦，平时还是照顾好自己。"
+        }
+      },
+      {
+        "optionId": "rep-neg-tired-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "negated_tired"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh oke, berarti aku yang salah tangkap tadi. Syukur deh kalau energimu masih aman.",
+          "zh": "原来不是累了呀，是我刚才理解偏了，状态还不错就好。"
+        }
+      },
+      {
+        "optionId": "rep-neg-tired-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "negated_tired"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Siap, ralat diterima! Berarti bateraimu masih penuh nih.",
+          "zh": "收到，更正完毕！看来你的电量还稳稳的。"
+        }
+      },
+      {
+        "optionId": "rep-neg-tired-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "negated_tired"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukur deh kalau nggak capek. Jadi bisa lanjut aktivitas dengan nyaman.",
+          "zh": "没累着就挺好的，继续保持轻松的节奏呀。"
+        }
+      },
+      {
+        "optionId": "rep-cancel-sleep-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_sleep"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh nggak jadi tidur dulu ya. Santai aja, masih mau ngobrol atau ada yang lagi dikerjain?",
+          "zh": "好呀，原来先不睡了。那你这会儿是随便歇歇，还是还有点事？"
+        }
+      },
+      {
+        "optionId": "rep-cancel-sleep-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_sleep"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Wah jadwal tidurnya batal mendadak nih. Aman, aku masih bisa nemenin ngobrol santai dulu.",
+          "zh": "睡觉计划临时取消啦？没关系，刚好我也还醒着，陪你聊会儿。"
+        }
+      },
+      {
+        "optionId": "rep-cancel-sleep-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_sleep"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok kalau belum jadi tidur. Ikutin ritmemu aja, nanti kalau udah ngantuk baru istirahat.",
+          "zh": "不想睡就先放松一会儿，不用强迫自己立刻睡着。"
         }
       }
     ]
@@ -9366,6 +9887,75 @@
         "technique": [
           "teasing"
         ]
+      },
+      {
+        "optionId": "rep-not-miss-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Iya deh, aku percaya kok. Tadi cuma bercanda aja biar nggak terlalu kaku.",
+          "zh": "好啦好啦，我信你没说，刚才就是顺口逗你一下。"
+        }
+      },
+      {
+        "optionId": "rep-not-miss-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Oke oke, aku tarik lagi tuduhannya. Tapi kalau tiba-tiba kangen boleh banget bilang kok.",
+          "zh": "行行行，撤回刚才的猜测！不过以后要是真想了也可以直接说呀。"
+        }
+      },
+      {
+        "optionId": "rep-not-miss-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Haha nggak apa-apa, aku nggak maksa kok. Ngobrol santai kayak gini juga udah enak banget.",
+          "zh": "没关系呀，不逗你了，像现在这样轻松聊聊也挺舒服的。"
+        }
       }
     ]
   },
@@ -10061,6 +10651,75 @@
         "technique": [
           "respect"
         ]
+      },
+      {
+        "optionId": "rep-cancel-meet-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_meet"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oke, nggak apa-apa kok kalau nggak jadi ketemu. Makasih udah kabarin dari sekarang.",
+          "zh": "好呀，没关系，不去了也没事。谢谢你提前告诉我一声。"
+        }
+      },
+      {
+        "optionId": "rep-cancel-meet-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_meet"
+        ],
+        "excludes": [],
+        "surprise": 46,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak masalah sama sekali. Fokus aja sama urusanmu hari ini, nanti kita atur lagi kalau memang pas.",
+          "zh": "完全没关系，先忙好你自己的安排就行，以后时间合适再说。"
+        }
+      },
+      {
+        "optionId": "rep-cancel-meet-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "cancelled_meet"
+        ],
+        "excludes": [],
+        "surprise": 42,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Siap, aku mengerti kok. Semoga sisa harimu berjalan lancar ya.",
+          "zh": "明白，尊重你的安排，希望你今天一切顺利。"
+        }
       }
     ]
   },
@@ -11583,7 +12242,10 @@
     ],
     "options": [
       {
-        "ref": "chat-337"
+        "ref": "chat-337",
+        "requires": [
+          "monday"
+        ]
       },
       {
         "ref": "chat-664"
@@ -11652,6 +12314,9 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "requires": [
+          "monday"
         ]
       },
       {
@@ -11714,6 +12379,9 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "requires": [
+          "monday"
         ]
       },
       {
