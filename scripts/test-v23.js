@@ -64,8 +64,9 @@ function run() {
     ['Aku lagi makan', 'currently_eating', 'partner_state', null],
     ['Aku lagi sarapan', 'currently_eating', 'partner_state', /晚饭|makan malam/i],
     ['Aku baru mau berangkat kerja', 'busy', 'partner_state', /刚下班|终于下班/i],
-    ['Aku belum pulang kerja', 'overtime', 'partner_state', /终于下班|刚下班/i],
-    ['Aku belum selesai kerja', 'overtime', 'partner_state', /终于下班|刚下班/i],
+    // V2.3.2 correction: not off work yet != overtime
+    ['Aku belum pulang kerja', 'busy', 'partner_state', /终于下班|刚下班/i],
+    ['Aku belum selesai kerja', 'busy', 'partner_state', /终于下班|刚下班/i],
     ['Aku capek banget', 'tired', 'partner_state', null],
     ['Aku ngantuk nih', 'sleepy', 'partner_state', null],
     ['Aku lapar banget', 'hungry', 'partner_state', null],
@@ -88,8 +89,9 @@ function run() {
     ['我正在吃晚饭', 'currently_eating', 'partner_state', /早饭|sarapan/i],
     ['我刚吃过早饭', 'ate', 'partner_state', /晚饭|makan malam/i],
     ['我准备去上班了', 'busy', 'partner_state', /终于下班/i],
-    ['我还没有下班', 'overtime', 'partner_state', /终于下班/i],
-    ['我还没下班呢', 'overtime', 'partner_state', /终于下班/i],
+    // V2.3.2 correction: not off work yet != overtime
+    ['我还没有下班', 'busy', 'partner_state', /终于下班/i],
+    ['我还没下班呢', 'busy', 'partner_state', /终于下班/i],
     ['我已经到家啦', 'home', 'partner_state', null],
     ['我刚下班准备回家', 'offwork', 'partner_state', null],
     ['我今天好困呀', 'sleepy', 'partner_state', null],
@@ -201,12 +203,13 @@ function run() {
     ['我今天休息，不上夜班。', 'did_nothing', /硬撑到天亮|正在上夜班|semangat shift malamnya/i],
     ['我没说想你。', 'teasing_you', /想念程度1到10分/i],
     ['我不是不喜欢你。', 'flirt_back', null],
-    ['我还没有下班。', 'overtime', /终于下班|刚下班/i],
+    // V2.3.2 correction: not off work yet != overtime
+    ['我还没有下班。', 'busy', /终于下班|刚下班/i],
     ['今天不用上班。', 'did_nothing', /正在上班|加油工作/i],
     ['我已经不累了。', 'fine', /今天是身体累|太辛苦了/i],
     ['Aku gak mau diganggu dulu.', 'space', /kapan-kapan kita ketemu/i],
     ['Aku nggak masuk kerja hari ini.', 'did_nothing', /正在上班|加班/i],
-    ['Aku belum selesai kerja.', 'overtime', /终于下班|刚下班/i],
+    ['Aku belum selesai kerja.', 'busy', /终于下班|刚下班/i],
     ['Aku belum jadi pergi.', 'fine', null],
 
     // Day off / rest variations (20)
@@ -219,7 +222,7 @@ function run() {
       'Nggak ada jadwal kerja hari ini', '今天休息啦不想动', '这周调休不上班'
     ].map(input => [input, 'did_nothing', /硬撑到天亮|正在上夜班|semangat shift/i])),
 
-    // Not off work yet (20)
+    // Not off work yet (20) — V2.3.2 correction: only explicit 加班 expects overtime, rest expect busy
     ...([
       '我还没下班好烦', '现在还没有下班', '今天还没下班呢', '晚上还没下班在忙',
       '加班还没下班', '还没下班肚子饿了', '我也还没下班', '现在依然还没下班',
@@ -227,7 +230,7 @@ function run() {
       'Belum kelar kerja dari tadi', 'Sekarang masih belum pulang kerja', 'Hari ini belum selesai kerja',
       'Aku belum pulang kerja capek', 'Kerjaan belum kelar belum pulang', 'Aku masih di kantor belum pulang kerja',
       'Udah malam belum selesai kerja', '还没下班呢晚点聊', '忙到还没下班'
-    ].map(input => [input, 'overtime', /终于下班|刚下班|selamat terbebas/i])),
+    ].map(input => [input, /加班|\blembur\b/i.test(input) ? 'overtime' : 'busy', /终于下班|刚下班|selamat terbebas/i])),
 
     // Meals: breakfast, lunch, dinner, late snack x planned/ongoing/completed (40)
     ...([

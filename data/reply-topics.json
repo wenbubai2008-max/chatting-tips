@@ -1006,6 +1006,76 @@
         "technique": [
           "empathy"
         ]
+      },
+      {
+        "optionId": "rep-bkfst-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "mealType": "breakfast",
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Belum sarapan ya. Sempatin isi perut dulu biar energinya nggak langsung drop pagi ini.",
+          "zh": "还没吃早饭呀，先抽空垫两口，不然一上午会没精神的。"
+        },
+        "requires": [
+          "breakfast"
+        ]
+      },
+      {
+        "optionId": "rep-bkfst-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "mealType": "breakfast",
+        "surprise": 58,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Pagi-pagi gini jangan dibiarin kosong perutnya. Lebih pengen roti, bubur, atau sarapan yang anget nih?",
+          "zh": "早上可别空着肚子呀，想吃点热乎的粥面，还是随便来点面包垫垫？"
+        },
+        "requires": [
+          "breakfast"
+        ]
+      },
+      {
+        "optionId": "rep-bkfst-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "mealType": "breakfast",
+        "surprise": 50,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "care"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Kalau belum sarapan, cari yang simpel dan gampang dulu nggak apa-apa. Yang penting perut terisi.",
+          "zh": "没吃早饭的话随便找点简单好消化的先吃上，别把胃饿着啦。"
+        },
+        "requires": [
+          "breakfast"
+        ]
       }
     ]
   },
@@ -1290,6 +1360,154 @@
         "technique": [
           "empathy"
         ]
+      },
+      {
+        "optionId": "rep-not-offwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_offwork"
+        ],
+        "excludes": [
+          "overtime"
+        ],
+        "surprise": 32,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "relief"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Belum pulang kerja ya. Fokus beresin dulu aja, nggak usah buru-buru balas.",
+          "zh": "还没下班呀。先把手头的事弄完，不用急着回我。"
+        }
+      },
+      {
+        "optionId": "rep-not-offwork-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_offwork"
+        ],
+        "excludes": [
+          "overtime"
+        ],
+        "surprise": 48,
+        "warmth": 74,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "playful",
+          "relief"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Masih di mode kerja ternyata. Semangat beresin sisanya, nanti kalau udah kelar langsung kabarin.",
+          "zh": "看来还在工作模式里呢。先把剩下的搞定，忙完记得冒个泡。"
+        }
+      },
+      {
+        "optionId": "rep-not-offwork-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_offwork"
+        ],
+        "excludes": [
+          "overtime"
+        ],
+        "surprise": 34,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Belum selesai ya, pasti capek nunggu jam pulang. Jangan lupa minum air dulu sebentar.",
+          "zh": "还没忙完呀，辛苦啦。顺手喝口水缓一下，弄完早点回家。"
+        }
+      },
+      {
+        "optionId": "rep-day-shift-plan-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "day_shift"
+        ],
+        "eventState": "planned",
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Oke, besok masuk shift pagi ya. Malam ini istirahat lebih awal biar besok nggak ngantuk.",
+          "zh": "好呀，明天上白班呢。今晚早点休息，明天精神会好一点。"
+        }
+      },
+      {
+        "optionId": "rep-day-shift-plan-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "day_shift"
+        ],
+        "eventState": "planned",
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 76,
+        "reward": [
+          "playful",
+          "warmth"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Sip, jadwalnya shift pagi berarti malam ini aman buat tidur lebih cepat.",
+          "zh": "挺好的，明天白班意味着今晚不用熬着，可以安心早睡啦。"
+        }
+      },
+      {
+        "optionId": "rep-day-shift-plan-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "day_shift"
+        ],
+        "eventState": "planned",
+        "surprise": 36,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 70,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Semangat buat shift pagi besok ya. Jangan lupa pasang alarm biar pagi nggak keburu-buru.",
+          "zh": "明天白班加油呀，记得定好闹钟，早上不用那么赶。"
+        }
       }
     ]
   },
@@ -2183,7 +2401,11 @@
     ],
     "options": [
       {
-        "ref": "chat-237"
+        "ref": "chat-237",
+        "excludes": [
+          "missing_mom",
+          "missing_dad"
+        ]
       },
       {
         "ref": "chat-681"
@@ -2219,6 +2441,9 @@
         "technique": [
           "empathy",
           "detail"
+        ],
+        "requires": [
+          "long_distance"
         ]
       },
       {
@@ -2240,6 +2465,10 @@
         "technique": [
           "empathy",
           "imagination"
+        ],
+        "excludes": [
+          "missing_mom",
+          "missing_dad"
         ]
       },
       {
@@ -2261,7 +2490,147 @@
         "technique": [
           "recognition",
           "detail"
+        ],
+        "excludes": [
+          "missing_mom",
+          "missing_dad"
         ]
+      },
+      {
+        "optionId": "rep-miss-mom-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_mom"
+        ],
+        "surprise": 34,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Pasti kangen banget sama ibu ya. Kalau lagi sempat, coba kirim pesan atau telepon ibu sebentar.",
+          "zh": "肯定是特别想妈妈啦。方便的话可以给她发个消息，或者打个电话听听声音。"
+        }
+      },
+      {
+        "optionId": "rep-miss-mom-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "missing_mom"
+        ],
+        "surprise": 36,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Kangen ibu itu wajar banget. Cerita aja kalau ada momen tentang ibu yang lagi kamu inget.",
+          "zh": "想妈妈是很自然的事呀。要是突然想起和她的什么小事，也可以跟我说说。"
+        }
+      },
+      {
+        "optionId": "rep-miss-mom-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_mom"
+        ],
+        "surprise": 32,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 70,
+        "reward": [
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Suara ibu memang suka bikin hati langsung tenang. Nggak ada salahnya nyapa ibu hari ini.",
+          "zh": "妈妈的声音确实最容易让人安心，今天有空顺手问候她一下也挺好。"
+        }
+      },
+      {
+        "optionId": "rep-miss-dad-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_dad"
+        ],
+        "surprise": 34,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Lagi kangen sama ayah ya. Kalau ada waktu luang, boleh banget nyapa atau telepon ayah sebentar.",
+          "zh": "突然想爸爸了呀。有空的话给爸爸打个电话，哪怕简单聊两句也会踏实很多。"
+        }
+      },
+      {
+        "optionId": "rep-miss-dad-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "missing_dad"
+        ],
+        "surprise": 36,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Kangen ayah itu bikin hangat sekaligus haru ya. Lagi keinget sesuatu tentang ayah?",
+          "zh": "想爸爸的感觉又暖又有点酸呢，是刚才突然想到他的什么事了吗？"
+        }
+      },
+      {
+        "optionId": "rep-miss-dad-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_dad"
+        ],
+        "surprise": 32,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 70,
+        "reward": [
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Kadang ayah jarang banyak ngomong, tapi perhatiannya selalu kerasa. Semoga bisa segera ketemu atau ngobrol ya.",
+          "zh": "爸爸们有时候话不多，但一想起来心里就挺踏实的。有空记得跟他说两句话呀。"
+        }
       }
     ]
   },
@@ -3132,6 +3501,50 @@
           "teasing",
           "reversal"
         ]
+      },
+      {
+        "optionId": "rep-not-home-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_home"
+        ],
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Oke, hati-hati di jalan ya. Nggak usah sibuk pegang HP, nanti pas udah nyampe rumah baru kabarin.",
+          "zh": "好呀，路上注意安全。不用一直看手机，到家了再跟我说一声就行。"
+        }
+      },
+      {
+        "optionId": "rep-not-home-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_home"
+        ],
+        "surprise": 36,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Pelan-pelan aja di jalan, yang penting sampai rumah dengan selamat.",
+          "zh": "慢慢来不用赶，平平安安到家最重要。"
+        }
       }
     ],
     "safety": true
@@ -3345,6 +3758,10 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "no_night_shift",
+          "not_sleep_yet"
         ]
       },
       {
@@ -3369,6 +3786,150 @@
         "technique": [
           "detail"
         ]
+      },
+      {
+        "optionId": "rep-no-ns-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "no_night_shift"
+        ],
+        "excludes": [
+          "day_shift"
+        ],
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "relief",
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wah lumayan banget nggak perlu shift malam. Malam bisa istirahat dengan tenang.",
+          "zh": "不用上夜班真挺舒心的，晚上终于能踏实休息了。"
+        }
+      },
+      {
+        "optionId": "rep-no-ns-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "no_night_shift"
+        ],
+        "excludes": [
+          "day_shift"
+        ],
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 76,
+        "reward": [
+          "playful",
+          "relief"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Kabar bagus tuh nggak ada shift malam. Jadi bisa tidur di jam normal tanpa begadang.",
+          "zh": "不用熬夜班算个好消息呀，至少晚上能按正常时间歇着了。"
+        }
+      },
+      {
+        "optionId": "rep-no-ns-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "no_night_shift"
+        ],
+        "excludes": [
+          "day_shift"
+        ],
+        "surprise": 36,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "relief"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Syukur deh nggak kena shift malam. Jadi ada waktu lebih buat istirahat dan atur napas.",
+          "zh": "挺好的，少熬一个夜班，身体也能稍微缓一口气。"
+        }
+      },
+      {
+        "optionId": "rep-not-sleep-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_sleep_yet"
+        ],
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "mirror"
+        ],
+        "text": {
+          "id": "Oke, belum mau tidur dulu ya. Lagi santai aja atau masih ada yang pengen dikerjain?",
+          "zh": "好呀，先不急着睡。你现在是在放松一下，还是还有点事没弄完？"
+        }
+      },
+      {
+        "optionId": "rep-not-sleep-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_sleep_yet"
+        ],
+        "surprise": 50,
+        "warmth": 74,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Sip, jam tidurnya masih ditunda nih. Aku masih bisa temenin ngobrol santai dulu.",
+          "zh": "收到，睡觉计划暂时推迟。刚好我这会儿也没睡，可以陪你随便聊会儿。"
+        }
+      },
+      {
+        "optionId": "rep-not-sleep-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_sleep_yet"
+        ],
+        "surprise": 36,
+        "warmth": 82,
+        "clarity": 95,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok, santai dulu aja. Nanti kalau udah mulai ngantuk baru istirahat.",
+          "zh": "没关系，不想睡就先按自己的节奏来，等困意上来了再去歇着就好。"
+        }
       }
     ]
   },
@@ -4494,6 +5055,9 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "requires": [
+          "overtime"
         ]
       },
       {
@@ -8647,6 +9211,77 @@
       },
       {
         "ref": "chat-640"
+      },
+      {
+        "optionId": "rep-ns-planned-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "night_shift_ongoing"
+        ],
+        "eventState": "planned",
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Besok ada shift malam ya. Siapin tenaga dari sekarang, besok siangnya bisa istirahat dulu.",
+          "zh": "明天要上夜班呀，提前把精力养好，明天白天能歇一会儿就歇会儿。"
+        }
+      },
+      {
+        "optionId": "rep-ns-planned-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "night_shift_ongoing"
+        ],
+        "eventState": "planned",
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 76,
+        "reward": [
+          "playful",
+          "warmth"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Besok giliran jaga malam lagi ya. Jangan lupa simpan cemilan biar nggak bosan pas shift.",
+          "zh": "明天轮到你守夜班啦，记得提前备点小零食，免得熬得太苦。"
+        }
+      },
+      {
+        "optionId": "rep-ns-planned-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "night_shift_ongoing"
+        ],
+        "eventState": "planned",
+        "surprise": 36,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "id": "Semangat buat shift malam besok ya. Atur waktu tidur dari besok biar badannya tetap fit.",
+          "zh": "明天夜班提前加油呀，把作息稍微调一下，别太耗体力了。"
+        }
       }
     ]
   },
@@ -9760,6 +10395,10 @@
         ],
         "technique": [
           "detail"
+        ],
+        "excludes": [
+          "friday_tomorrow_off",
+          "day_shift"
         ]
       },
       {
@@ -9783,6 +10422,10 @@
         ],
         "technique": [
           "teasing"
+        ],
+        "excludes": [
+          "friday_tomorrow_off",
+          "day_shift"
         ]
       },
       {
@@ -9806,6 +10449,10 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "excludes": [
+          "friday_tomorrow_off",
+          "day_shift"
         ]
       }
     ]

@@ -79,9 +79,25 @@
       "priority": 82
     },
     {
+      "id": "bargain_amount_id",
+      "pattern": "(?:tawar\\w*\\s+(?:harga|jadi|dapat|dapet)|dapet\\s+murah|dapat\\s+murah|diskon\\s+(?:gede|besar|setengah|50%)|potongan\\s+harga)",
+      "flags": "i",
+      "targetTopicId": "bargain_success",
+      "score": 38,
+      "priority": 82
+    },
+    {
       "id": "family_sick_zh",
       "pattern": "(?:我爸|我妈|爸爸|妈妈|爸妈|父母|家人|长辈|外婆|奶奶|爷爷|弟弟|妹妹|哥哥|姐姐).{0,10}(?:生病|住院|发烧|不舒服|复查|医院|手术|检查|体检|化验|治疗|陪护|康复|出院|休养)|家里出事",
       "flags": "",
+      "targetTopicId": "family_sick",
+      "score": 42,
+      "priority": 98
+    },
+    {
+      "id": "family_sick_id",
+      "pattern": "\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b.{0,28}\\b(?:sakit|dirawat|rawat\\s+inap|rumah\\s+sakit|rs|demam|kontrol\\w*|operasi|periksa|pemeriksaan|check\\s*up|terapi|sembuh|berobat|klinik|kurang\\s+sehat|hasil\\s+(?:lab|cek|periksa|pemeriksaan|kontrol))\\b",
+      "flags": "i",
       "targetTopicId": "family_sick",
       "score": 42,
       "priority": 98
@@ -93,6 +109,30 @@
       "targetTopicId": "read_no_reply",
       "score": 35,
       "priority": 75
+    },
+    {
+      "id": "sick_body_id",
+      "pattern": "\\bbadan\\b.{0,14}\\bnggak\\s+enak\\b",
+      "flags": "i",
+      "targetTopicId": "sick",
+      "score": 42,
+      "priority": 92
+    },
+    {
+      "id": "salary_raise_id",
+      "pattern": "\\bgaji\\b.{0,18}\\bnaik\\b",
+      "flags": "i",
+      "targetTopicId": "salary_raise",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "task_done_id",
+      "pattern": "\\b(?:proyek|tugas|kerja)\\b.{0,28}\\b(?:kelar|selesai|beres)\\b",
+      "flags": "i",
+      "targetTopicId": "task_done",
+      "score": 40,
+      "priority": 82
     },
     {
       "id": "task_done_zh",
@@ -125,6 +165,14 @@
       "targetTopicId": "reject_date",
       "score": 42,
       "priority": 88
+    },
+    {
+      "id": "read_no_reply_id",
+      "pattern": "\\b(?:cuma\\s+read|read\\s+chat|di\\s*read\\s+doang)\\b",
+      "flags": "i",
+      "targetTopicId": "read_no_reply",
+      "score": 38,
+      "priority": 80
     },
     {
       "id": "cooling_down_pat",
@@ -396,7 +444,7 @@
       "flags": "i",
       "targetTopicId": "night_shift_done",
       "score": 48,
-      "priority": 92
+      "priority": 96
     },
     {
       "id": "ask_you_tired_pat",
@@ -455,6 +503,22 @@
       "priority": 88
     },
     {
+      "id": "overtime_numpuk_guard",
+      "pattern": "\\blelah\\s+pol\\b",
+      "flags": "i",
+      "targetTopicId": "tired",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "family_sick_id_rev",
+      "pattern": "\\b(?:operasi|kontrol\\w*|dirawat|sakit|check\\s*up|hasil\\s+(?:lab|cek|periksa|pemeriksaan|kontrol))\\b.{0,22}\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b",
+      "flags": "i",
+      "targetTopicId": "family_sick",
+      "score": 44,
+      "priority": 98
+    },
+    {
       "id": "no_promotion_zh2",
       "pattern": "升职.{0,4}(?:没戏|失败|黄了|落空)",
       "flags": "",
@@ -503,12 +567,28 @@
       "priority": 84
     },
     {
+      "id": "compliment_id2",
+      "pattern": "bahasa\\s+indonesia\\s+kamu.{0,12}(?:bagus|lancar)",
+      "flags": "i",
+      "targetTopicId": "compliment_you",
+      "score": 40,
+      "priority": 80
+    },
+    {
       "id": "apology_zh2",
       "pattern": "是我不对|跟你道歉",
       "flags": "",
       "targetTopicId": "apology_received",
       "score": 38,
       "priority": 80
+    },
+    {
+      "id": "woke_groggy_id",
+      "pattern": "\\bbaru\\s+bangun\\s+tidur\\b",
+      "flags": "i",
+      "targetTopicId": "woke",
+      "score": 44,
+      "priority": 92
     },
     {
       "id": "cold_after_rain_id",
@@ -551,6 +631,14 @@
       "priority": 84
     },
     {
+      "id": "ask_where_id_extra",
+      "pattern": "\\bposisi\\s+di\\s+mana\\b|\\bdi\\s+mana\\s+sekarang\\b",
+      "flags": "i",
+      "targetTopicId": "ask_you_where",
+      "score": 42,
+      "priority": 82
+    },
+    {
       "id": "busy_working_id_zh",
       "pattern": "\\blagi\\s+kerja\\b|在上班|在公司上班|在公司工作|上班呢|忙得不可开交",
       "flags": "i",
@@ -575,11 +663,35 @@
       "priority": 86
     },
     {
+      "id": "pet_subject_guard",
+      "pattern": "\\b(?:kucing|anjing|anabul)\\b.{0,18}\\b(?:manja|lucu|gemes|tidur|makan)\\b",
+      "flags": "i",
+      "targetTopicId": "pet_share",
+      "score": 44,
+      "priority": 88
+    },
+    {
       "id": "travel_plan_zh_extra",
       "pattern": "(?:打算|计划|准备).{0,8}(?:旅游|旅行)",
       "flags": "",
       "targetTopicId": "travel_plan",
       "score": 40,
+      "priority": 78
+    },
+    {
+      "id": "friday_vibes_id_extra",
+      "pattern": "\\bjumat\\b.{0,16}\\b(?:akhirnya|datang|asik|senang|libur)\\b",
+      "flags": "i",
+      "targetTopicId": "friday_vibes",
+      "score": 40,
+      "priority": 78
+    },
+    {
+      "id": "monday_blues_id_extra",
+      "pattern": "\\bsenin\\b.{0,16}\\b(?:malas|mager|capek|berat)\\b",
+      "flags": "i",
+      "targetTopicId": "monday_blues",
+      "score": 42,
       "priority": 78
     },
     {
@@ -591,6 +703,14 @@
       "priority": 82
     },
     {
+      "id": "shopping_id_extra",
+      "pattern": "\\bbelanja\\s+banyak\\b",
+      "flags": "i",
+      "targetTopicId": "shopping_spree",
+      "score": 40,
+      "priority": 76
+    },
+    {
       "id": "work_rant_general_zh",
       "pattern": "(?:老板|领导|主管|上司|同事|客户).{0,10}(?:态度|太差|费劲|画饼|画大饼|开会|会议|糟心|烦|气|崩溃|离谱|难缠)|工作.{0,6}(?:糟心|破事|太烦|崩溃)|职场.{0,6}(?:破事|烦)",
       "flags": "",
@@ -599,9 +719,25 @@
       "priority": 96
     },
     {
+      "id": "work_rant_general_id",
+      "pattern": "\\b(?:atasan|bos|klien|rekan\\s+kerja)\\b.{0,18}\\b(?:bad\\s+mood|nyebelin|ribet|bikin\\s+pusing|parah|malesin|stres)\\b",
+      "flags": "i",
+      "targetTopicId": "work_rant",
+      "score": 44,
+      "priority": 96
+    },
+    {
       "id": "jealous_general_zh",
       "pattern": "对谁都.{0,4}(?:这么|这样)|跟很多人.{0,4}聊|对别人也.{0,6}(?:这样|这么|温柔|甜|好)",
       "flags": "",
+      "targetTopicId": "jealous",
+      "score": 42,
+      "priority": 84
+    },
+    {
+      "id": "jealous_general_id",
+      "pattern": "\\b(?:perhatian|manis|baik)\\s+ke\\s+orang\\s+lain\\b|\\bchat\\s+orang\\s+lain\\b",
+      "flags": "i",
       "targetTopicId": "jealous",
       "score": 42,
       "priority": 84
@@ -639,20 +775,20 @@
       "priority": 86
     },
     {
-      "id": "not_offwork_overtime_id_zh",
+      "id": "not_offwork_busy_id_zh",
       "pattern": "\\bbelum\\s+pulang\\s+kerja\\b|\\bbelum\\s+selesai\\s+kerja\\b|\\bbelum\\s+kelar\\s+kerja\\b|\\bbelum\\s+kelar\\b.{0,12}\\bbelum\\s+pulang\\b|还没(?:有)?下班|没下班呢",
       "flags": "i",
-      "targetTopicId": "overtime",
+      "targetTopicId": "busy",
       "score": 46,
-      "priority": 94
+      "priority": 92
     },
     {
       "id": "day_off_rest_id_zh",
-      "pattern": "今天休息|我休息|不用上班|不上班|没上班|没去上班|调休|没班|不用去公司|不上夜班|取消夜班|不用上夜班|放假|\\bnggak\\s+masuk\\s+(?:kerja|kantor|shift\\s+malam)\\b|\\bnggak\\s+kerja\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+      "pattern": "今天休息|本周休息|明天休息|今天放假|放假休息|我休息|不用上班|不上班|没上班|没去上班|调休|没班|不用去公司|\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bnggak\\s+kerja\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
       "flags": "i",
       "targetTopicId": "did_nothing",
       "score": 48,
-      "priority": 98
+      "priority": 96
     },
     {
       "id": "space_dont_disturb_id_zh",
@@ -831,6 +967,14 @@
       "priority": 82
     },
     {
+      "id": "missyou_rindu_id",
+      "pattern": "\\brindu\\s+(?:banget\\s+)?(?:sama\\s+)?kamu\\b|\\baku\\s+rindu\\b|\\brindu\\s+banget\\b",
+      "flags": "i",
+      "targetTopicId": "missyou",
+      "score": 44,
+      "priority": 84
+    },
+    {
       "id": "traffic_jam_macet",
       "pattern": "(?<!masih\\s+di\\s+jalan\\s+)\\bmacet\\s+parah\\b|\\bkejebak\\s+macet\\b|堵车堵到|堵死了",
       "flags": "i",
@@ -845,6 +989,78 @@
       "targetTopicId": "broke_month_end",
       "score": 44,
       "priority": 82
+    },
+    {
+      "id": "bedtime_mau_tidur_id",
+      "pattern": "\\bmau\\s+tidur\\b|\\btidur\\s+duluan\\b",
+      "flags": "i",
+      "targetTopicId": "bedtime",
+      "score": 46,
+      "priority": 86
+    },
+    {
+      "id": "no_night_shift_neutral_id_zh",
+      "pattern": "不上夜班|不用上夜班|取消夜班|没夜班|\\bnggak\\s+masuk\\s+shift\\s+malam\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 48,
+      "priority": 95
+    },
+    {
+      "id": "day_shift_planned_id_zh",
+      "pattern": "上白班|上早班|\\bshift\\s+pagi\\b|\\bshift\\s+siang\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 50,
+      "priority": 99
+    },
+    {
+      "id": "not_sleep_yet_id_zh",
+      "pattern": "不想睡|先不睡|还没打算睡|晚点睡|\\bnggak\\s+mau\\s+tidur\\b|\\bbelum\\s+mau\\s+tidur\\b|\\bnggak\\s+tidur\\s+dulu\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 50,
+      "priority": 98
+    },
+    {
+      "id": "belum_sarapan_hungry_id_zh",
+      "pattern": "还没吃早饭|没吃早饭|还没吃早餐|没吃早餐|\\bbelum\\s+sarapan\\b|\\bbelum\\s+makan\\s+pagi\\b",
+      "flags": "i",
+      "targetTopicId": "hungry",
+      "score": 48,
+      "priority": 95
+    },
+    {
+      "id": "friday_tomorrow_off_id_zh",
+      "pattern": "(?:周五|星期五|礼拜五|jumat).{0,12}(?:放假|休息|libur)|(?:明天|besok).{0,4}(?:放假|libur)",
+      "flags": "i",
+      "targetTopicId": "friday_vibes",
+      "score": 52,
+      "priority": 99
+    },
+    {
+      "id": "missing_parent_homesick_id_zh",
+      "pattern": "想妈妈|想我妈|想母亲|想爸爸|想我爸|想父亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap|ayah|papa|papah|bapak|bokap)\\w*\\b",
+      "flags": "i",
+      "targetTopicId": "homesick",
+      "score": 50,
+      "priority": 98
+    },
+    {
+      "id": "shift_rotation_id_zh",
+      "pattern": "倒班|轮班|白班.{0,8}夜班|夜班.{0,8}白班|\\bganti\\s+shift\\b|\\bshift\\s+pagi.{0,12}malam\\b|\\bshift\\s+malam.{0,12}pagi\\b",
+      "flags": "i",
+      "targetTopicId": "night_shift_work",
+      "score": 52,
+      "priority": 100
+    },
+    {
+      "id": "explicit_overtime_id_zh",
+      "pattern": "加班|\\blembur\\b",
+      "flags": "i",
+      "targetTopicId": "overtime",
+      "score": 48,
+      "priority": 95
     }
   ],
   "ambiguousShortInputs": {
@@ -1216,7 +1432,7 @@
       },
       {
         "id": "day_off",
-        "pattern": "今天休息|我休息|不用上班|不上班|没上班|没去上班|调休|没班|不用去公司|不上夜班|取消夜班|不用上夜班|放假|\\bnggak\\s+masuk\\s+(?:kerja|kantor|shift\\s+malam)\\b|\\bnggak\\s+kerja\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+        "pattern": "今天休息|本周休息|明天休息|今天放假|放假休息|我休息|不用上班|不上班|没上班|没去上班|调休|没班|不用去公司|\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bnggak\\s+kerja\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
         "flags": "i"
       },
       {
@@ -1267,6 +1483,51 @@
       {
         "id": "not_overtime",
         "pattern": "不用加班|不加班|没加班|取消加班|\\bnggak\\s+jadi\\s+lembur\\b|\\bnggak\\s+lembur\\b|\\bbatal\\s+lembur\\b",
+        "flags": "i"
+      },
+      {
+        "id": "motorcycle",
+        "pattern": "摩托|骑车|骑电瓶车|电动车|头盔|\\bmotor\\b|\\bnaik\\s+motor\\b|\\bhelm\\b",
+        "flags": "i"
+      },
+      {
+        "id": "shift_rotation",
+        "pattern": "倒班|轮班|白班.{0,8}夜班|夜班.{0,8}白班|\\bganti\\s+shift\\b|\\bshift\\s+pagi.{0,12}malam\\b|\\bshift\\s+malam.{0,12}pagi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "day_shift",
+        "pattern": "白班|早班|\\bshift\\s+pagi\\b|\\bshift\\s+siang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "no_night_shift",
+        "pattern": "不上夜班|不用上夜班|取消夜班|没夜班|\\bnggak\\s+masuk\\s+shift\\s+malam\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_sleep_yet",
+        "pattern": "不想睡|先不睡|还没打算睡|晚点睡|\\bnggak\\s+mau\\s+tidur\\b|\\bbelum\\s+mau\\s+tidur\\b|\\bnggak\\s+tidur\\s+dulu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "missing_mom",
+        "pattern": "想妈妈|想我妈|想母亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap)\\w*\\b",
+        "flags": "i"
+      },
+      {
+        "id": "missing_dad",
+        "pattern": "想爸爸|想我爸|想父亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ayah|papa|papah|bapak|bokap)\\w*\\b",
+        "flags": "i"
+      },
+      {
+        "id": "missing_home",
+        "pattern": "想家|\\bkangen\\s+rumah\\b|\\bkangen\\s+kampung\\b",
+        "flags": "i"
+      },
+      {
+        "id": "friday_tomorrow_off",
+        "pattern": "(?:周五|星期五|礼拜五|jumat).{0,12}(?:放假|休息|libur)|(?:明天|besok).{0,4}(?:放假|libur)",
         "flags": "i"
       }
     ],

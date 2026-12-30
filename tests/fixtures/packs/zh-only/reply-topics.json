@@ -929,6 +929,73 @@
         "text": {
           "zh": "饿了就别硬扛着啦，快去吃点东西，别把胃饿坏了。"
         }
+      },
+      {
+        "optionId": "rep-bkfst-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "mealType": "breakfast",
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "requires": [
+          "breakfast"
+        ],
+        "text": {
+          "zh": "还没吃早饭呀，先抽空垫两口，不然一上午会没精神的。"
+        }
+      },
+      {
+        "optionId": "rep-bkfst-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "mealType": "breakfast",
+        "surprise": 58,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "requires": [
+          "breakfast"
+        ],
+        "text": {
+          "zh": "早上可别空着肚子呀，想吃点热乎的粥面，还是随便来点面包垫垫？"
+        }
+      },
+      {
+        "optionId": "rep-bkfst-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "mealType": "breakfast",
+        "surprise": 50,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "care"
+        ],
+        "technique": [
+          "care"
+        ],
+        "requires": [
+          "breakfast"
+        ],
+        "text": {
+          "zh": "没吃早饭的话随便找点简单好消化的先吃上，别把胃饿着啦。"
+        }
       }
     ]
   },
@@ -1191,6 +1258,148 @@
         ],
         "text": {
           "zh": "你先专心忙吧，希望一切顺利，别把自己累着了。"
+        }
+      },
+      {
+        "optionId": "rep-not-offwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_offwork"
+        ],
+        "excludes": [
+          "overtime"
+        ],
+        "surprise": 32,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "relief"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "还没下班呀。先把手头的事弄完，不用急着回我。"
+        }
+      },
+      {
+        "optionId": "rep-not-offwork-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_offwork"
+        ],
+        "excludes": [
+          "overtime"
+        ],
+        "surprise": 48,
+        "warmth": 74,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "playful",
+          "relief"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "看来还在工作模式里呢。先把剩下的搞定，忙完记得冒个泡。"
+        }
+      },
+      {
+        "optionId": "rep-not-offwork-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_offwork"
+        ],
+        "excludes": [
+          "overtime"
+        ],
+        "surprise": 34,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "还没忙完呀，辛苦啦。顺手喝口水缓一下，弄完早点回家。"
+        }
+      },
+      {
+        "optionId": "rep-day-shift-plan-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "day_shift"
+        ],
+        "eventState": "planned",
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "好呀，明天上白班呢。今晚早点休息，明天精神会好一点。"
+        }
+      },
+      {
+        "optionId": "rep-day-shift-plan-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "day_shift"
+        ],
+        "eventState": "planned",
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 76,
+        "reward": [
+          "playful",
+          "warmth"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "挺好的，明天白班意味着今晚不用熬着，可以安心早睡啦。"
+        }
+      },
+      {
+        "optionId": "rep-day-shift-plan-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "day_shift"
+        ],
+        "eventState": "planned",
+        "surprise": 36,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 70,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "明天白班加油呀，记得定好闹钟，早上不用那么赶。"
         }
       }
     ]
@@ -2012,7 +2221,11 @@
     ],
     "options": [
       {
-        "ref": "chat-237"
+        "ref": "chat-237",
+        "excludes": [
+          "missing_mom",
+          "missing_dad"
+        ]
       },
       {
         "ref": "chat-681"
@@ -2045,6 +2258,9 @@
           "empathy",
           "detail"
         ],
+        "requires": [
+          "long_distance"
+        ],
         "text": {
           "zh": "一个人在外面确实容易突然特别想家。是想家里的饭菜了，还是想家里的氛围了？"
         }
@@ -2064,6 +2280,10 @@
         "technique": [
           "empathy",
           "imagination"
+        ],
+        "excludes": [
+          "missing_mom",
+          "missing_dad"
         ],
         "text": {
           "zh": "想家的话可以跟我聊聊你的家乡呀，我很喜欢听。"
@@ -2085,8 +2305,142 @@
           "recognition",
           "detail"
         ],
+        "excludes": [
+          "missing_mom",
+          "missing_dad"
+        ],
         "text": {
           "zh": "有空的话给家里打个视频吧，听听家人的声音心里会踏实很多。"
+        }
+      },
+      {
+        "optionId": "rep-miss-mom-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_mom"
+        ],
+        "surprise": 34,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "肯定是特别想妈妈啦。方便的话可以给她发个消息，或者打个电话听听声音。"
+        }
+      },
+      {
+        "optionId": "rep-miss-mom-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "missing_mom"
+        ],
+        "surprise": 36,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "想妈妈是很自然的事呀。要是突然想起和她的什么小事，也可以跟我说说。"
+        }
+      },
+      {
+        "optionId": "rep-miss-mom-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_mom"
+        ],
+        "surprise": 32,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 70,
+        "reward": [
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "妈妈的声音确实最容易让人安心，今天有空顺手问候她一下也挺好。"
+        }
+      },
+      {
+        "optionId": "rep-miss-dad-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_dad"
+        ],
+        "surprise": 34,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "突然想爸爸了呀。有空的话给爸爸打个电话，哪怕简单聊两句也会踏实很多。"
+        }
+      },
+      {
+        "optionId": "rep-miss-dad-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "missing_dad"
+        ],
+        "surprise": 36,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "想爸爸的感觉又暖又有点酸呢，是刚才突然想到他的什么事了吗？"
+        }
+      },
+      {
+        "optionId": "rep-miss-dad-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "missing_dad"
+        ],
+        "surprise": 32,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 70,
+        "reward": [
+          "comfort"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "爸爸们有时候话不多，但一想起来心里就挺踏实的。有空记得跟他说两句话呀。"
         }
       }
     ]
@@ -2900,6 +3254,48 @@
         "text": {
           "zh": "这是真在路上了，还是还在找钥匙版本的“在路上”呀？"
         }
+      },
+      {
+        "optionId": "rep-not-home-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_home"
+        ],
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "好呀，路上注意安全。不用一直看手机，到家了再跟我说一声就行。"
+        }
+      },
+      {
+        "optionId": "rep-not-home-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_home"
+        ],
+        "surprise": 36,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "慢慢来不用赶，平平安安到家最重要。"
+        }
       }
     ],
     "safety": true
@@ -3095,6 +3491,10 @@
           "teasing",
           "reversal"
         ],
+        "excludes": [
+          "no_night_shift",
+          "not_sleep_yet"
+        ],
         "text": {
           "zh": "平安顺心就好啦，有时候平平淡淡没有波折的一天反而是最舒服的。"
         }
@@ -3119,6 +3519,144 @@
         ],
         "text": {
           "zh": "原来还没去成呀，没关系的，等时间合适再去也一样。"
+        }
+      },
+      {
+        "optionId": "rep-no-ns-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "no_night_shift"
+        ],
+        "excludes": [
+          "day_shift"
+        ],
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "relief",
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "不用上夜班真挺舒心的，晚上终于能踏实休息了。"
+        }
+      },
+      {
+        "optionId": "rep-no-ns-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "no_night_shift"
+        ],
+        "excludes": [
+          "day_shift"
+        ],
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 76,
+        "reward": [
+          "playful",
+          "relief"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "不用熬夜班算个好消息呀，至少晚上能按正常时间歇着了。"
+        }
+      },
+      {
+        "optionId": "rep-no-ns-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "no_night_shift"
+        ],
+        "excludes": [
+          "day_shift"
+        ],
+        "surprise": 36,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "relief"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "挺好的，少熬一个夜班，身体也能稍微缓一口气。"
+        }
+      },
+      {
+        "optionId": "rep-not-sleep-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_sleep_yet"
+        ],
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "mirror"
+        ],
+        "text": {
+          "zh": "好呀，先不急着睡。你现在是在放松一下，还是还有点事没弄完？"
+        }
+      },
+      {
+        "optionId": "rep-not-sleep-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_sleep_yet"
+        ],
+        "surprise": 50,
+        "warmth": 74,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "收到，睡觉计划暂时推迟。刚好我这会儿也没睡，可以陪你随便聊会儿。"
+        }
+      },
+      {
+        "optionId": "rep-not-sleep-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_sleep_yet"
+        ],
+        "surprise": 36,
+        "warmth": 82,
+        "clarity": 95,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "没关系，不想睡就先按自己的节奏来，等困意上来了再去歇着就好。"
         }
       }
     ]
@@ -4159,6 +4697,9 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "requires": [
+          "overtime"
         ],
         "text": {
           "zh": "还有多少没弄完呀？就算加班也别忘了吃晚饭哦。"
@@ -8004,6 +8545,74 @@
       },
       {
         "ref": "chat-640"
+      },
+      {
+        "optionId": "rep-ns-planned-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "night_shift_ongoing"
+        ],
+        "eventState": "planned",
+        "surprise": 34,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "明天要上夜班呀，提前把精力养好，明天白天能歇一会儿就歇会儿。"
+        }
+      },
+      {
+        "optionId": "rep-ns-planned-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "night_shift_ongoing"
+        ],
+        "eventState": "planned",
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 76,
+        "reward": [
+          "playful",
+          "warmth"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "明天轮到你守夜班啦，记得提前备点小零食，免得熬得太苦。"
+        }
+      },
+      {
+        "optionId": "rep-ns-planned-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "night_shift_ongoing"
+        ],
+        "eventState": "planned",
+        "surprise": 36,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "warmth",
+          "understanding"
+        ],
+        "technique": [
+          "care"
+        ],
+        "text": {
+          "zh": "明天夜班提前加油呀，把作息稍微调一下，别太耗体力了。"
+        }
       }
     ]
   },
@@ -9035,6 +9644,10 @@
         "technique": [
           "detail"
         ],
+        "excludes": [
+          "friday_tomorrow_off",
+          "day_shift"
+        ],
         "text": {
           "zh": "今天休息太舒服啦，好好享受假期，先别想工作的事。"
         }
@@ -9057,6 +9670,10 @@
         "technique": [
           "teasing"
         ],
+        "excludes": [
+          "friday_tomorrow_off",
+          "day_shift"
+        ],
         "text": {
           "zh": "休息日模式正式启动！今天打算彻底躺平还是出门逛逛？"
         }
@@ -9078,6 +9695,10 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "excludes": [
+          "friday_tomorrow_off",
+          "day_shift"
         ],
         "text": {
           "zh": "终于能好好歇一天真好，你这段时间也辛苦了，今天安心给自己充充电吧。"

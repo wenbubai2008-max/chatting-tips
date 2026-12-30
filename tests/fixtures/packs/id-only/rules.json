@@ -791,7 +791,7 @@
       "flags": "i",
       "targetTopicId": "night_shift_done",
       "score": 48,
-      "priority": 92
+      "priority": 96
     },
     {
       "id": "ask_you_tired_pat",
@@ -962,20 +962,20 @@
       "priority": 86
     },
     {
-      "id": "not_offwork_overtime_id_zh",
+      "id": "not_offwork_busy_id_zh",
       "pattern": "\\bbelum\\s+pulang\\s+kerja\\b|\\bbelum\\s+selesai\\s+kerja\\b|\\bbelum\\s+kelar\\s+kerja\\b|\\bbelum\\s+kelar\\b.{0,12}\\bbelum\\s+pulang\\b",
       "flags": "i",
-      "targetTopicId": "overtime",
+      "targetTopicId": "busy",
       "score": 46,
-      "priority": 94
+      "priority": 92
     },
     {
       "id": "day_off_rest_id_zh",
-      "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor|shift\\s+malam)\\b|\\bnggak\\s+kerja\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+      "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bnggak\\s+kerja\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
       "flags": "i",
       "targetTopicId": "did_nothing",
       "score": 48,
-      "priority": 98
+      "priority": 96
     },
     {
       "id": "space_dont_disturb_id_zh",
@@ -1080,6 +1080,70 @@
       "targetTopicId": "bedtime",
       "score": 46,
       "priority": 86
+    },
+    {
+      "id": "no_night_shift_neutral_id_zh",
+      "pattern": "\\bnggak\\s+masuk\\s+shift\\s+malam\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 48,
+      "priority": 95
+    },
+    {
+      "id": "day_shift_planned_id_zh",
+      "pattern": "\\bshift\\s+pagi\\b|\\bshift\\s+siang\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 50,
+      "priority": 99
+    },
+    {
+      "id": "shift_rotation_id_zh",
+      "pattern": "\\bganti\\s+shift\\b|\\bshift\\s+pagi.{0,12}malam\\b|\\bshift\\s+malam.{0,12}pagi\\b",
+      "flags": "i",
+      "targetTopicId": "night_shift_work",
+      "score": 52,
+      "priority": 100
+    },
+    {
+      "id": "not_sleep_yet_id_zh",
+      "pattern": "\\bnggak\\s+mau\\s+tidur\\b|\\bbelum\\s+mau\\s+tidur\\b|\\bnggak\\s+tidur\\s+dulu\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 50,
+      "priority": 98
+    },
+    {
+      "id": "belum_sarapan_hungry_id_zh",
+      "pattern": "\\bbelum\\s+sarapan\\b|\\bbelum\\s+makan\\s+pagi\\b",
+      "flags": "i",
+      "targetTopicId": "hungry",
+      "score": 48,
+      "priority": 95
+    },
+    {
+      "id": "friday_tomorrow_off_id_zh",
+      "pattern": "\\bjumat\\b.{0,12}\\blibur\\b|\\bbesok\\s+libur\\b",
+      "flags": "i",
+      "targetTopicId": "friday_vibes",
+      "score": 52,
+      "priority": 99
+    },
+    {
+      "id": "missing_parent_homesick_id_zh",
+      "pattern": "\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap|ayah|papa|papah|bapak|bokap)\\w*\\b",
+      "flags": "i",
+      "targetTopicId": "homesick",
+      "score": 50,
+      "priority": 98
+    },
+    {
+      "id": "explicit_overtime_id_zh",
+      "pattern": "\\blembur\\b",
+      "flags": "i",
+      "targetTopicId": "overtime",
+      "score": 48,
+      "priority": 95
     }
   ],
   "ambiguousShortInputs": {
@@ -1431,7 +1495,7 @@
       },
       {
         "id": "day_off",
-        "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor|shift\\s+malam)\\b|\\bnggak\\s+kerja\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+        "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bnggak\\s+kerja\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
         "flags": "i"
       },
       {
@@ -1482,6 +1546,51 @@
       {
         "id": "not_overtime",
         "pattern": "\\bnggak\\s+jadi\\s+lembur\\b|\\bnggak\\s+lembur\\b|\\bbatal\\s+lembur\\b",
+        "flags": "i"
+      },
+      {
+        "id": "motorcycle",
+        "pattern": "\\bmotor\\b|\\bnaik\\s+motor\\b|\\bhelm\\b",
+        "flags": "i"
+      },
+      {
+        "id": "shift_rotation",
+        "pattern": "\\bganti\\s+shift\\b|\\bshift\\s+pagi.{0,12}malam\\b|\\bshift\\s+malam.{0,12}pagi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "day_shift",
+        "pattern": "\\bshift\\s+pagi\\b|\\bshift\\s+siang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "no_night_shift",
+        "pattern": "\\bnggak\\s+masuk\\s+shift\\s+malam\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_sleep_yet",
+        "pattern": "\\bnggak\\s+mau\\s+tidur\\b|\\bbelum\\s+mau\\s+tidur\\b|\\bnggak\\s+tidur\\s+dulu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "missing_mom",
+        "pattern": "\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap)\\w*\\b",
+        "flags": "i"
+      },
+      {
+        "id": "missing_dad",
+        "pattern": "\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ayah|papa|papah|bapak|bokap)\\w*\\b",
+        "flags": "i"
+      },
+      {
+        "id": "missing_home",
+        "pattern": "\\bkangen\\s+rumah\\b|\\bkangen\\s+kampung\\b",
+        "flags": "i"
+      },
+      {
+        "id": "friday_tomorrow_off",
+        "pattern": "\\bjumat\\b.{0,12}\\blibur\\b|\\bbesok\\s+libur\\b",
         "flags": "i"
       }
     ],

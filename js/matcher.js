@@ -242,12 +242,21 @@
         facts.delete('work_ongoing');
         facts.delete('overtime');
       }
+      if (facts.has('no_night_shift')) {
+        facts.delete('night_shift_ongoing');
+      }
       if (facts.has('not_offwork')) {
         facts.delete('offwork');
       }
       if (facts.has('breakfast')) {
         facts.delete('dinner');
         facts.delete('late_snack');
+        if (/还没|没吃|\bbelum\b/i.test(combined)) {
+          facts.add('meal_planned');
+        }
+      }
+      if (eventState === 'unknown' && (relativeTime === 'tomorrow' || relativeTime === 'future')) {
+        eventState = 'planned';
       }
 
       if (eventState !== 'unknown') {
@@ -304,6 +313,8 @@
         facts.has('no_promotion') ||
         facts.has('not_tired') ||
         facts.has('day_off') ||
+        facts.has('no_night_shift') ||
+        facts.has('not_sleep_yet') ||
         facts.has('not_home') ||
         facts.has('not_overtime')
       ) ? 'negative' : 'affirmative';
@@ -621,11 +632,13 @@
         fit += 10;
       }
 
-      // eventState / resultState / relativeTime exact alignment bonuses
+      // eventState / resultState / relativeTime / mealType / timeOfDay exact alignment bonuses
       const optEvent = normalizeEventState(opt.eventState || opt.timeState || 'any');
       if (optEvent !== 'any' && optEvent === inputFacts.eventState) fit += 14;
       if (opt.resultState && opt.resultState !== 'any' && opt.resultState === inputFacts.resultState) fit += 18;
       if (opt.relativeTime && opt.relativeTime !== 'any' && opt.relativeTime === inputFacts.relativeTime) fit += 12;
+      if (opt.mealType && opt.mealType !== 'any' && opt.mealType === inputFacts.mealType) fit += 16;
+      if (opt.timeOfDay && opt.timeOfDay !== 'any' && opt.timeOfDay === inputFacts.timeOfDay) fit += 10;
 
       // Lexical / situation overlap with actual input tokens (up to +10)
       if (rawNorm && opt._searchBlob) {
@@ -1085,11 +1098,29 @@
 
       // 3b. Hard local-negation topic suppression (prevents negated event from matching affirmative topic)
       if (inputFacts) {
-        if (inputFacts.facts.has('day_off')) {
+        if (inputFacts.facts.has('day_off') && !inputFacts.facts.has('day_shift')) {
           for (const suppressId of ['night_shift_work', 'busy', 'overtime']) {
             const sIdx = topicById.get(suppressId);
             if (sIdx !== undefined) hits.delete(sIdx);
           }
+        }
+        if (inputFacts.facts.has('no_night_shift')) {
+          const nsIdx = topicById.get('night_shift_work');
+          if (nsIdx !== undefined) hits.delete(nsIdx);
+        }
+        if (inputFacts.facts.has('day_shift') && inputFacts.facts.has('no_night_shift')) {
+          for (const suppressId of ['did_nothing', 'night_shift_work']) {
+            const sIdx = topicById.get(suppressId);
+            if (sIdx !== undefined) hits.delete(sIdx);
+          }
+        }
+        if (inputFacts.facts.has('friday_tomorrow_off')) {
+          const dIdx = topicById.get('did_nothing');
+          if (dIdx !== undefined) hits.delete(dIdx);
+        }
+        if (inputFacts.facts.has('not_sleep_yet')) {
+          const bIdx = topicById.get('bedtime');
+          if (bIdx !== undefined) hits.delete(bIdx);
         }
         if (inputFacts.facts.has('not_home')) {
           const hIdx = topicById.get('home');

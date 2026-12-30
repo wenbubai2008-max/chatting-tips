@@ -289,6 +289,22 @@ async function testEdition(chrome, spec) {
     })()`);
     rec('6. Opener mode', openerRes.count >= 1 && openerRes.firstText.length > 0, `cards=${openerRes.count}`);
 
+    // 6b. Opener refresh stats (V2.3.2)
+    const openerMoreRes = await client.eval(`(() => {
+      const fbKey = Object.keys(localStorage).find(k => k.endsWith('-feedback-v1'));
+      const before = fbKey ? JSON.parse(localStorage.getItem(fbKey) || '{}') : {};
+      const beforeShown = before.bySource?.opener?.shown || 0;
+      const beforeRef = Object.values(before.byTopic || {}).reduce((a, b) => a + (b.refreshes || 0), 0);
+      const moreBtn = document.querySelector('#opener-more');
+      if (!moreBtn) return { skipped: true, ok: true, beforeShown, afterShown: beforeShown, beforeRef, afterRef: beforeRef };
+      moreBtn.click();
+      const after = fbKey ? JSON.parse(localStorage.getItem(fbKey) || '{}') : {};
+      const afterShown = after.bySource?.opener?.shown || 0;
+      const afterRef = Object.values(after.byTopic || {}).reduce((a, b) => a + (b.refreshes || 0), 0);
+      return { skipped: false, ok: afterShown > beforeShown && afterRef > beforeRef, beforeShown, afterShown, beforeRef, afterRef };
+    })()`);
+    rec('6b. Opener refresh stats', openerMoreRes.ok, openerMoreRes.skipped ? 'no more button' : `shown ${openerMoreRes.beforeShown}->${openerMoreRes.afterShown}, refreshes ${openerMoreRes.beforeRef}->${openerMoreRes.afterRef}`);
+
     // 7. Polish mode
     const polishRes = await client.eval(`(() => {
       document.querySelector('.mode-btn[data-mode="polish"]').click();
@@ -300,6 +316,22 @@ async function testEdition(chrome, spec) {
       return { count: cards.length, firstText: cards[0]?.querySelector('.card-id')?.textContent || '' };
     })()`);
     rec('7. Polish mode', polishRes.count >= 1 && polishRes.firstText.length > 0, `cards=${polishRes.count}`);
+
+    // 7b. Polish refresh stats (V2.3.2)
+    const polishMoreRes = await client.eval(`(() => {
+      const fbKey = Object.keys(localStorage).find(k => k.endsWith('-feedback-v1'));
+      const before = fbKey ? JSON.parse(localStorage.getItem(fbKey) || '{}') : {};
+      const beforeShown = before.bySource?.polish?.shown || 0;
+      const beforeRef = Object.values(before.byTopic || {}).reduce((a, b) => a + (b.refreshes || 0), 0);
+      const moreBtn = document.querySelector('#polish-more');
+      if (!moreBtn) return { skipped: true, ok: true, beforeShown, afterShown: beforeShown, beforeRef, afterRef: beforeRef };
+      moreBtn.click();
+      const after = fbKey ? JSON.parse(localStorage.getItem(fbKey) || '{}') : {};
+      const afterShown = after.bySource?.polish?.shown || 0;
+      const afterRef = Object.values(after.byTopic || {}).reduce((a, b) => a + (b.refreshes || 0), 0);
+      return { skipped: false, ok: afterShown > beforeShown && afterRef > beforeRef, beforeShown, afterShown, beforeRef, afterRef };
+    })()`);
+    rec('7b. Polish refresh stats', polishMoreRes.ok, polishMoreRes.skipped ? 'no more button' : `shown ${polishMoreRes.beforeShown}->${polishMoreRes.afterShown}, refreshes ${polishMoreRes.beforeRef}->${polishMoreRes.afterRef}`);
 
     // 8. Favorite toggle & Favorites view
     const favRes = await client.eval(`(() => {
