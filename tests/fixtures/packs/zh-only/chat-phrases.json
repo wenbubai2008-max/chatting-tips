@@ -1202,7 +1202,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "挺平常的一天也不错。我今天倒有件小事想跟你讲。"
@@ -1384,6 +1389,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "zh": "我先问清楚，有吃的能让你温柔几分钟？"
       }
@@ -2189,7 +2197,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "好，我不追问。以后你想说了，我愿意听。"
@@ -5789,7 +5802,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "嗯，知道了。要不要聊点轻松的？"
@@ -5849,6 +5867,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "zh": "哈哈，被逮到了。这题你可以跳过。"
       }
@@ -7089,6 +7110,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "zh": "你比较喜欢提前约好打电话，还是想聊了就发消息问一声？"
       }
@@ -11993,7 +12017,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "‘还好’一般藏着半句没说完的话，是平平淡淡的那种还好，还是有点小烦？"
@@ -12299,7 +12328,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "在你的词典里，‘还行’通常代表其实挺不错，我没猜错吧？"
@@ -12483,7 +12517,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "要是今天状态一般，不用勉强自己找话题，想吐槽或者安静待会儿我都可以陪你。"
@@ -15973,7 +16012,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "平平淡淡也挺好的呀，能每天听你碎碎念这些日常，我就觉得很踏实。"
@@ -23842,6 +23886,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "cancelled_meet"
+      ],
       "text": {
         "zh": "完全没关系，这周好好在家休息最重要，不用觉得抱歉，祝你周末歇得痛快。"
       }
@@ -23929,6 +23976,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "cancelled_meet"
+      ],
       "text": {
         "zh": "真没关系，状态不好硬撑着出门反而更累。你安心在家歇着，不用跟我过意不去。"
       },
@@ -26291,6 +26341,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "zh": "那是初见限定皮肤，等熟一点自动掉成搞笑款。"
       }
@@ -26436,6 +26489,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "zh": "那倒不是，主要是你接梗太顺手，让我显得像个专业选手。"
       },
@@ -26529,6 +26585,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "zh": "没事，笑话可以冷，只要你愿意接着吐槽我，这局就算我没输。"
       }
@@ -26647,7 +26706,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "zh": "嘴上说没事的人，一般最需要有人陪着说点废话。我先来，今天哪件事惹你了？"

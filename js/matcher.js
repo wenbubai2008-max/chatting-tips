@@ -245,13 +245,40 @@
       if (facts.has('no_night_shift')) {
         facts.delete('night_shift_ongoing');
       }
+      if (facts.has('night_shift_done')) {
+        facts.delete('night_shift_ongoing');
+        if (!/倒班|轮班|\bganti\s+shift\b|\btukar\s+shift\b/i.test(combined)) {
+          facts.delete('shift_rotation');
+        }
+        eventState = 'completed';
+      }
+      if (facts.has('about_to_offwork')) {
+        facts.delete('offwork');
+        if (eventState === 'unknown') eventState = 'planned';
+      }
+      if (facts.has('negated_sick')) {
+        facts.delete('sick');
+      }
+      if (facts.has('negated_tired')) {
+        facts.delete('not_tired');
+      }
+      if (facts.has('dont_want_eat')) {
+        facts.delete('meal_planned');
+      }
+      if (facts.has('cancelled_sleep')) {
+        facts.add('not_sleep_yet');
+        eventState = 'cancelled';
+      }
+      if (facts.has('cancelled_meet')) {
+        eventState = 'cancelled';
+      }
       if (facts.has('not_offwork')) {
         facts.delete('offwork');
       }
       if (facts.has('breakfast')) {
         facts.delete('dinner');
         facts.delete('late_snack');
-        if (/还没|没吃|\bbelum\b/i.test(combined)) {
+        if (/还没|没吃|\bbelum\b/i.test(combined) && !facts.has('dont_want_eat')) {
           facts.add('meal_planned');
         }
       }
@@ -315,6 +342,12 @@
         facts.has('day_off') ||
         facts.has('no_night_shift') ||
         facts.has('not_sleep_yet') ||
+        facts.has('dont_want_eat') ||
+        facts.has('dont_want_work') ||
+        facts.has('negated_sick') ||
+        facts.has('negated_tired') ||
+        facts.has('cancelled_sleep') ||
+        facts.has('cancelled_meet') ||
         facts.has('not_home') ||
         facts.has('not_overtime')
       ) ? 'negative' : 'affirmative';
@@ -480,8 +513,8 @@
           intent: option.intent || base.intent || 'share',
           contentType: option.contentType || base.contentType || 'reply',
           adviceText: resolveAdviceText(option) || base.adviceText || '',
-          requires: option.requires || base.requires || [],
-          excludes: option.excludes || base.excludes || [],
+          requires: [...new Set([...(base.requires || []), ...(option.requires || [])])],
+          excludes: [...new Set([...(base.excludes || []), ...(option.excludes || [])])],
           _searchBlob: base._searchBlob
         };
       }
@@ -1118,9 +1151,31 @@
           const dIdx = topicById.get('did_nothing');
           if (dIdx !== undefined) hits.delete(dIdx);
         }
-        if (inputFacts.facts.has('not_sleep_yet')) {
+        if (inputFacts.facts.has('not_sleep_yet') || inputFacts.facts.has('cancelled_sleep')) {
           const bIdx = topicById.get('bedtime');
           if (bIdx !== undefined) hits.delete(bIdx);
+        }
+        if (inputFacts.facts.has('night_shift_done')) {
+          const nsIdx = topicById.get('night_shift_work');
+          if (nsIdx !== undefined) hits.delete(nsIdx);
+        }
+        if (inputFacts.facts.has('dont_want_work') && !inputFacts.facts.has('monday')) {
+          const mbIdx = topicById.get('monday_blues');
+          if (mbIdx !== undefined) hits.delete(mbIdx);
+        }
+        if (inputFacts.facts.has('dont_want_eat')) {
+          for (const suppressId of ['morning', 'hungry', 'ate', 'currently_eating']) {
+            const sIdx = topicById.get(suppressId);
+            if (sIdx !== undefined) hits.delete(sIdx);
+          }
+        }
+        if (inputFacts.facts.has('negated_sick')) {
+          const sIdx = topicById.get('sick');
+          if (sIdx !== undefined) hits.delete(sIdx);
+        }
+        if (inputFacts.facts.has('negated_tired')) {
+          const tIdx = topicById.get('tired');
+          if (tIdx !== undefined) hits.delete(tIdx);
         }
         if (inputFacts.facts.has('not_home')) {
           const hIdx = topicById.get('home');
@@ -1186,7 +1241,7 @@
 
       const matchMs = performance.now() - tMatch0;
       const resolved = bestTopic.options.map(o => resolveOption(o, 'reply', bestTopic.name)).filter(Boolean);
-      const { ranked, isSensitive, isBoundary, target, factRejected, filterMs, rankMs } = filterAndRank(resolved, prefs, {
+      let { ranked, isSensitive, isBoundary, target, factRejected, filterMs, rankMs } = filterAndRank(resolved, prefs, {
         sceneType: bestTopic.sceneType || 'daily',
         safety: Boolean(bestTopic.safety),
         targetRewards: bestTopic.targetRewards || [],
@@ -1195,11 +1250,57 @@
         disableSurprise: Boolean(opts?.disableSurprise)
       });
 
+      let chosenTopic = bestTopic;
+      // Unified safe fallback: NEVER return status='matched' with 0 candidates!
+      if (!ranked.length) {
+        for (const altEntry of rankedTopics.slice(1, 5)) {
+          const altTopic = topics[altEntry[0]];
+          const altResolved = (altTopic.options || []).map(o => resolveOption(o, 'reply', altTopic.name)).filter(Boolean);
+          const altOut = filterAndRank(altResolved, prefs, {
+            sceneType: altTopic.sceneType || 'daily',
+            safety: Boolean(altTopic.safety),
+            targetRewards: altTopic.targetRewards || [],
+            inputFacts,
+            rawNorm: normalized,
+            disableSurprise: Boolean(opts?.disableSurprise)
+          });
+          if (altOut.ranked.length > 0) {
+            chosenTopic = altTopic;
+            ranked = altOut.ranked;
+            isSensitive = altOut.isSensitive;
+            isBoundary = altOut.isBoundary;
+            target = altOut.target;
+            factRejected += altOut.factRejected;
+            filterMs += altOut.filterMs;
+            rankMs += altOut.rankMs;
+            break;
+          }
+        }
+      }
+
+      if (!ranked.length) {
+        return {
+          status: 'no_applicable_candidates',
+          manual: false,
+          confidence: 'low',
+          topic: bestTopic,
+          suggestions: rankedTopics.slice(0, 6).map(e => topics[e[0]]),
+          facts: inputFacts,
+          targetSweetSpot: target,
+          safety: isSensitive,
+          isBoundary,
+          factRejected,
+          reason: settings.ui?.noApplicableTitle || '当前事实或关系条件下暂无适用话术，请尝试切换情境。',
+          timing: { matchMs, filterMs, rankMs },
+          options: []
+        };
+      }
+
       return {
         status: 'matched',
         manual: false,
         confidence,
-        topic: bestTopic,
+        topic: chosenTopic,
         secondaryTopics: rankedTopics.slice(1, 3).map(e => topics[e[0]]),
         facts: inputFacts,
         targetSweetSpot: target,

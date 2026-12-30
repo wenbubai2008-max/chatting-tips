@@ -19,6 +19,60 @@
         {
           "ref": "en-013",
           "direction": "heartfelt"
+        },
+        {
+          "optionId": "en-op-new-4",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "primary": "Hey! How has your week been treating you so far?"
+          }
+        },
+        {
+          "optionId": "en-op-new-5",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 52,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "primary": "Quick question to break the ice: coffee person or tea person?"
+          }
+        },
+        {
+          "optionId": "en-op-new-6",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "primary": "Glad we matched—hope today has been an easy one for you."
+          }
         }
       ]
     },

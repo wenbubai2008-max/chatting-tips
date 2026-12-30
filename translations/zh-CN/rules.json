@@ -88,7 +88,7 @@
     },
     {
       "id": "family_sick_zh",
-      "pattern": "(?:我爸|我妈|爸爸|妈妈|爸妈|父母|家人|长辈|外婆|奶奶|爷爷|弟弟|妹妹|哥哥|姐姐).{0,10}(?:生病|住院|发烧|不舒服|复查|医院|手术|检查|体检|化验|治疗|陪护|康复|出院|休养)|家里出事",
+      "pattern": "(?:我爸|我妈|爸爸|妈妈|爸妈|父母|家人|长辈|外婆|奶奶|爷爷|弟弟|妹妹|哥哥|姐姐).{0,10}(?:生病|住院|发烧|不舒服|不太舒服|复查|医院|手术|检查|体检|化验|治疗|陪护|康复|出院|休养)|家里出事",
       "flags": "",
       "targetTopicId": "family_sick",
       "score": 42,
@@ -392,11 +392,11 @@
     },
     {
       "id": "stop_contact_pat",
-      "pattern": "别再联系我|不要再(?:给我)?发(?:消息|微信)|别再(?:给我)?发(?:消息|微信)|不要再联系我|别再找我|别再发消息打扰|\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b",
+      "pattern": "别再联系我|不要再联系|不想再联系|不要再给我发(?:消息|微信|短信)|别再给我发(?:消息|微信|短信)|别再发(?:消息|微信|短信)|不要再发(?:消息|微信|短信)|不要再找我|别再找我|(?<!先)别找我了|不要联系我|\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b|\\bjangan\\s+cari\\s+aku\\s+lagi\\b|\\bjangan\\s+gangguin\\s+aku\\s+lagi\\b",
       "flags": "i",
       "targetTopicId": "stop_contact",
-      "score": 50,
-      "priority": 100
+      "score": 60,
+      "priority": 102
     },
     {
       "id": "reject_meet_pat",
@@ -440,11 +440,11 @@
     },
     {
       "id": "night_shift_done_pat",
-      "pattern": "\\b(?:baru\\s+selesai|habis|kelar|pulang)\\s+shift\\s+malam\\b|刚下夜班|刚结束夜班|夜班结束了",
+      "pattern": "刚下夜班|刚结束夜班|夜班.{0,6}(?:结束|下班|熬完|收工)|上完夜班|下夜班了|\\b(?:baru|udah|sudah|habis)\\s+(?:selesai|kelar)\\s+(?:kerja\\s+|jaga\\s+)?shift\\s+malam\\b|\\bhabis\\s+shift\\s+malam\\b|\\bpulang\\s+shift\\s+malam\\b|\\bselesai\\s+shift\\s+malam\\b",
       "flags": "i",
       "targetTopicId": "night_shift_done",
-      "score": 48,
-      "priority": 96
+      "score": 55,
+      "priority": 101
     },
     {
       "id": "ask_you_tired_pat",
@@ -1040,7 +1040,7 @@
     },
     {
       "id": "missing_parent_homesick_id_zh",
-      "pattern": "想妈妈|想我妈|想母亲|想爸爸|想我爸|想父亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap|ayah|papa|papah|bapak|bokap)\\w*\\b",
+      "pattern": "想念?妈妈|想念?我妈|想念?母亲|想念?爸爸|想念?我爸|想念?父亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap|ayah|papa|papah|bapak|bokap)\\w*\\b",
       "flags": "i",
       "targetTopicId": "homesick",
       "score": 50,
@@ -1048,7 +1048,7 @@
     },
     {
       "id": "shift_rotation_id_zh",
-      "pattern": "倒班|轮班|白班.{0,8}夜班|夜班.{0,8}白班|\\bganti\\s+shift\\b|\\bshift\\s+pagi.{0,12}malam\\b|\\bshift\\s+malam.{0,12}pagi\\b",
+      "pattern": "倒班|轮班|白班.{0,8}夜班|夜班.{0,8}白班|\\bganti\\s+shift\\b|\\btukar\\s+shift\\b|\\bshift\\s+pagi\\s+(?:ke|dan|sama)\\s+(?:shift\\s+)?malam\\b",
       "flags": "i",
       "targetTopicId": "night_shift_work",
       "score": 52,
@@ -1061,6 +1061,78 @@
       "targetTopicId": "overtime",
       "score": 48,
       "priority": 95
+    },
+    {
+      "id": "about_to_offwork_id_zh",
+      "pattern": "马上下班|快下班|快要下班|准备下班|待会儿下班|马上.{0,4}下班|\\b(?:bentar|sebentar)\\s+lagi\\s+(?:jam\\s+)?pulang\\s*(?:kerja|kantor)?\\b|\\bmau\\s+pulang\\s+kerja\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 50,
+      "priority": 96
+    },
+    {
+      "id": "dont_want_work_id_zh",
+      "pattern": "不想上班|不想去上班|不想干活|不想工作|\\bmalas\\s+kerja\\b|\\bnggak\\s+mau\\s+kerja\\b|\\bmales\\s+masuk\\s+kerja\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 50,
+      "priority": 96
+    },
+    {
+      "id": "monday_explicit_id_zh",
+      "pattern": "(?:周一|星期一|礼拜一|\\bsenin\\b).{0,12}(?:不想上班|好累|上班|kerja|males|capek)",
+      "flags": "i",
+      "targetTopicId": "monday_blues",
+      "score": 52,
+      "priority": 98
+    },
+    {
+      "id": "dont_want_eat_id_zh",
+      "pattern": "(?:不太想吃|不想去吃|不想吃)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|\\bnggak\\s+mau\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 52,
+      "priority": 98
+    },
+    {
+      "id": "not_eaten_meal_id_zh",
+      "pattern": "(?:还没吃|没吃)(?:早饭|早餐|午饭|午餐|晚饭|晚餐)|\\bbelum\\s+(?:makan\\s+(?:pagi|siang|malam)|sarapan)\\b",
+      "flags": "i",
+      "targetTopicId": "hungry",
+      "score": 50,
+      "priority": 96
+    },
+    {
+      "id": "negated_sick_id_zh",
+      "pattern": "没说(?:我|自己)?(?:在)?生病|不是生病|没有生病|\\bnggak\\s+bilang\\s+(?:aku\\s+|lagi\\s+)?sakit\\b|\\bbukan\\s+sakit\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 54,
+      "priority": 99
+    },
+    {
+      "id": "negated_tired_id_zh",
+      "pattern": "没说(?:我|自己)?(?:很|好)?累|不是累|\\bnggak\\s+bilang\\s+(?:aku\\s+|lagi\\s+)?capek\\b|\\bbukan\\s+capek\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 54,
+      "priority": 99
+    },
+    {
+      "id": "cancelled_sleep_id_zh",
+      "pattern": "不睡了|不想睡了|先不睡了|取消睡觉|\\bnggak\\s+jadi\\s+tidur\\b|\\bbatal\\s+tidur\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 54,
+      "priority": 99
+    },
+    {
+      "id": "cancelled_meet_id_zh",
+      "pattern": "取消见面|没法见面|见不了了|\\bnggak\\s+jadi\\s+ketemu\\b|\\bbatal\\s+ketemu\\b|\\bnggak\\s+jadi\\s+datang\\b",
+      "flags": "i",
+      "targetTopicId": "reject_date",
+      "score": 54,
+      "priority": 99
     }
   ],
   "ambiguousShortInputs": {
@@ -1247,7 +1319,7 @@
       },
       {
         "id": "night_shift_done",
-        "pattern": "刚下夜班|刚结束夜班|夜班结束|下夜班|\\bbaru\\s+selesai\\s+shift\\s+malam\\b|\\bhabis\\s+shift\\s+malam\\b|\\bkelar\\s+shift\\s+malam\\b|\\bpulang\\s+shift\\s+malam\\b",
+        "pattern": "刚下夜班|刚结束夜班|夜班.{0,6}(?:结束|下班|熬完|收工)|上完夜班|下夜班了|\\b(?:baru|udah|sudah|habis)\\s+(?:selesai|kelar)\\s+(?:kerja\\s+|jaga\\s+)?shift\\s+malam\\b|\\bhabis\\s+shift\\s+malam\\b|\\bpulang\\s+shift\\s+malam\\b|\\bselesai\\s+shift\\s+malam\\b",
         "flags": "i"
       },
       {
@@ -1297,7 +1369,7 @@
       },
       {
         "id": "stop_contact",
-        "pattern": "别再联系我|不要再给我发消息|别再给我发消息|别找我了|不要联系我|\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b",
+        "pattern": "别再联系我|不要再联系|不想再联系|不要再给我发(?:消息|微信|短信)|别再给我发(?:消息|微信|短信)|别再发(?:消息|微信|短信)|不要再发(?:消息|微信|短信)|不要再找我|别再找我|(?<!先)别找我了|不要联系我|\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b|\\bjangan\\s+cari\\s+aku\\s+lagi\\b|\\bjangan\\s+gangguin\\s+aku\\s+lagi\\b",
         "flags": "i"
       },
       {
@@ -1417,7 +1489,7 @@
       },
       {
         "id": "meal_planned",
-        "pattern": "准备吃|要去吃|想吃|打算吃|\\bmau\\s+(?:makan|sarapan)\\b|\\bbakal\\s+makan\\b",
+        "pattern": "准备吃|要去吃|想吃|打算吃|(?<!nggak\\s)(?<!belum\\s)\\bmau\\s+(?:makan|sarapan)\\b|\\bbakal\\s+makan\\b",
         "flags": "i"
       },
       {
@@ -1492,7 +1564,7 @@
       },
       {
         "id": "shift_rotation",
-        "pattern": "倒班|轮班|白班.{0,8}夜班|夜班.{0,8}白班|\\bganti\\s+shift\\b|\\bshift\\s+pagi.{0,12}malam\\b|\\bshift\\s+malam.{0,12}pagi\\b",
+        "pattern": "倒班|轮班|白班.{0,8}夜班|夜班.{0,8}白班|\\bganti\\s+shift\\b|\\btukar\\s+shift\\b|\\bshift\\s+pagi\\s+(?:ke|dan|sama)\\s+(?:shift\\s+)?malam\\b",
         "flags": "i"
       },
       {
@@ -1512,12 +1584,12 @@
       },
       {
         "id": "missing_mom",
-        "pattern": "想妈妈|想我妈|想母亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap)\\w*\\b",
+        "pattern": "想念?妈妈|想念?我妈|想念?母亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ibu|mama|mamah|emak|nyokap)\\w*\\b",
         "flags": "i"
       },
       {
         "id": "missing_dad",
-        "pattern": "想爸爸|想我爸|想父亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ayah|papa|papah|bapak|bokap)\\w*\\b",
+        "pattern": "想念?爸爸|想念?我爸|想念?父亲|\\bkangen\\s+(?:banget\\s+)?(?:sama\\s+)?(?:ayah|papa|papah|bapak|bokap)\\w*\\b",
         "flags": "i"
       },
       {
@@ -1528,6 +1600,46 @@
       {
         "id": "friday_tomorrow_off",
         "pattern": "(?:周五|星期五|礼拜五|jumat).{0,12}(?:放假|休息|libur)|(?:明天|besok).{0,4}(?:放假|libur)",
+        "flags": "i"
+      },
+      {
+        "id": "monday",
+        "pattern": "周一|星期一|礼拜一|\\bsenin\\b",
+        "flags": "i"
+      },
+      {
+        "id": "about_to_offwork",
+        "pattern": "马上下班|快下班|快要下班|准备下班|待会儿下班|马上.{0,4}下班|\\b(?:bentar|sebentar)\\s+lagi\\s+(?:jam\\s+)?pulang\\s*(?:kerja|kantor)?\\b|\\bmau\\s+pulang\\s+kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "dont_want_work",
+        "pattern": "不想上班|不想去上班|不想干活|不想工作|\\bmalas\\s+kerja\\b|\\bnggak\\s+mau\\s+kerja\\b|\\bmales\\s+masuk\\s+kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "dont_want_eat",
+        "pattern": "(?:不太想吃|不想去吃|不想吃)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|\\bnggak\\s+mau\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+        "flags": "i"
+      },
+      {
+        "id": "negated_sick",
+        "pattern": "没说(?:我|自己)?(?:在)?生病|不是生病|没有生病|\\bnggak\\s+bilang\\s+(?:aku\\s+|lagi\\s+)?sakit\\b|\\bbukan\\s+sakit\\b",
+        "flags": "i"
+      },
+      {
+        "id": "negated_tired",
+        "pattern": "没说(?:我|自己)?(?:很|好)?累|不是累|\\bnggak\\s+bilang\\s+(?:aku\\s+|lagi\\s+)?capek\\b|\\bbukan\\s+capek\\b",
+        "flags": "i"
+      },
+      {
+        "id": "cancelled_sleep",
+        "pattern": "不睡了|不想睡了|先不睡了|取消睡觉|\\bnggak\\s+jadi\\s+tidur\\b|\\bbatal\\s+tidur\\b",
+        "flags": "i"
+      },
+      {
+        "id": "cancelled_meet",
+        "pattern": "取消见面|没法见面|见不了了|不去了|\\bnggak\\s+jadi\\s+ketemu\\b|\\bbatal\\s+ketemu\\b|\\bnggak\\s+jadi\\s+datang\\b",
         "flags": "i"
       }
     ],

@@ -1202,7 +1202,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Hari yang biasa-biasa aja juga enak kok. Aku ada cerita kecil nih."
@@ -1384,6 +1389,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "id": "Aku tanya dulu deh, kalau dikasih camilan bisa kalem berapa menit? 😂"
       }
@@ -2189,7 +2197,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Oke, aku nggak tanya-tanya lagi. Kalau nanti kamu mau cerita, aku siap dengerin."
@@ -5789,7 +5802,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Oke, aku ngerti. Mau ngobrol yang ringan-ringan aja?"
@@ -5849,6 +5867,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "id": "Wkwk ketahuan deh aku kepo. Yang ini boleh kamu skip kok."
       }
@@ -7089,6 +7110,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "id": "Kamu lebih suka janjian dulu buat teleponan atau langsung ditanya lewat chat pas lagi pengen ngobrol?"
       }
@@ -11993,7 +12017,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Biasanya jawaban 'biasa aja' itu ada lanjutannya lho—ini tenang-tenang aja atau lagi ada yang bikin agak suntuk?"
@@ -12299,7 +12328,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Di kamus kamu, kata 'lumayan' biasanya artinya udah bagus banget kan? Bener nggak tebakanku?"
@@ -12483,7 +12517,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Kalau hari ini mood kamu lagi biasa aja, nggak usah maksain cari topik ya. Mau cerita atau cuma pengen santai juga nggak apa-apa, aku nemenin."
@@ -15973,7 +16012,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Hari yang biasa-biasa aja juga enak kok, bisa dengerin cerita harianmu tiap hari tuh bikin aku ngerasa tenang."
@@ -23842,6 +23886,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "cancelled_meet"
+      ],
       "text": {
         "id": "Nggak masalah sama sekali, istirahat di rumah lebih penting kok. Nggak usah ngerasa nggak enak ya, selamat beristirahat di akhir pekan."
       }
@@ -23929,6 +23976,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "cancelled_meet"
+      ],
       "text": {
         "id": "Beneran nggak apa-apa kok, kalau lagi nggak fit dipaksain keluar malah makin capek. Istirahat aja di rumah, jangan ngerasa bersalah ya."
       },
@@ -26291,6 +26341,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "id": "Itu cuma skin edisi baru kenal, nanti kalau udah makin akrab otomatis berubah jadi versi receh."
       }
@@ -26436,6 +26489,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "id": "Nggak juga kok, sebenernya karena kamu enak diajak tektokan aja, jadi aku kelihatan kayak jago ngobrol."
       },
@@ -26529,6 +26585,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_miss"
+      ],
       "text": {
         "id": "Nggak apa-apa, jokes-nya boleh garing, selama kamu masih mau ledekin balik, ronde ini aku belum kalah."
       }
@@ -26647,7 +26706,12 @@
       "intent": "share",
       "excludes": [
         "no_night_shift",
-        "not_sleep_yet"
+        "not_sleep_yet",
+        "dont_want_work",
+        "dont_want_eat",
+        "negated_sick",
+        "negated_tired",
+        "cancelled_sleep"
       ],
       "text": {
         "id": "Biasanya yang bilang nggak apa-apa justru paling butuh ditemenin ngobrol santai. Aku mulai duluan deh, hari ini hal apa yang bikin kamu kesel?"
