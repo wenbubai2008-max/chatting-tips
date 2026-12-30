@@ -187,8 +187,8 @@ function run() {
   if (exactDuplicates.length > 0) {
     errors.push(`Found ${exactDuplicates.length} exact duplicate phrases`);
   }
-  if (totalBytes > 2 * 1024 * 1024) {
-    warnings.push(`Total data size ${(totalBytes / 1024 / 1024).toFixed(2)} MB exceeds 2 MB target`);
+  if (totalBytes > 3.5 * 1024 * 1024) {
+    warnings.push(`Total data size ${(totalBytes / 1024 / 1024).toFixed(2)} MB exceeds 3.5 MB target`);
   }
 
   const report = {

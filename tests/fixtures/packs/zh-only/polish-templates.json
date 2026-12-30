@@ -136,6 +136,66 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-doing-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这会儿手头忙吗？我就是顺路晃过来打个招呼，不急着回。"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-doing-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "这会儿是在认真搞大事，还是表面忙得要命其实在偷吃零食？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "teasing",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-doing-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "刚停下来歇了口气，脑子里第一个冒出来的就是你在干嘛。"
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
         }
       ]
     },
@@ -268,6 +328,66 @@
           "reward": [
             "specialness",
             "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-eat-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "垫上肚子了没？希望你今天这顿刚好合胃口。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-eat-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "你这顿是味道赢了，还是纯靠饿极了所以吃啥都香？"
+          },
+          "surprise": 66,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "reversal",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-eat-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "今天再忙也别把饭省了，认真吃一顿才有力气应付剩下的事。"
+          },
+          "surprise": 38,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
           ],
           "technique": [
             "empathy",
@@ -408,6 +528,66 @@
           "technique": [
             "empathy",
             "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "已经躺下了吧？消息先放这儿，明天睡醒再看也完全不晚。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "说实话，你是真睡着了，还是又在跟手机约定再看五分钟？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "teasing",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "不是故意吵你睡觉，只是想确认你今晚能安安静静歇下来。"
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
           ]
         }
       ]
@@ -564,6 +744,66 @@
             "flirting",
             "imagination"
           ]
+        },
+        {
+          "optionId": "pol-miss-08",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "刚才难得闲下来一会儿，突然发现还挺久没跟你聊两句了。"
+          },
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-miss-09",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "今天总觉得缺了点什么，想半天发现是还没刷到你的消息。"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-miss-10",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "其实也没什么大事，就是突然很想念跟你聊天时那种舒服劲儿。"
+          },
+          "surprise": 46,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
         }
       ]
     },
@@ -698,6 +938,66 @@
             "security",
             "understanding",
             "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-how-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "最近这段时间节奏还算从容，还是被事情推着跑？"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "understanding"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-how-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "要是给这周打个分，勉强算及格线以上，还是得申请重开一局？"
+          },
+          "surprise": 70,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "expression"
+          ],
+          "technique": [
+            "exaggeration",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-how-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "希望你这几天睡得踏实点，别光顾着忙那些耗神的事。"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
           ],
           "technique": [
             "empathy",
@@ -842,6 +1142,66 @@
             "empathy",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-tired-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "听着今天排得挺满的，忙完记得给自己留点发呆的时间。"
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-tired-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "今天的累还能靠一杯奶茶救回来，还是已经需要立刻放假三天？"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "understanding"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-tired-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "能把今天这一整天扛下来已经很厉害了，今晚先什么都别管。"
+          },
+          "surprise": 42,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "recognition",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "empathy"
+          ]
         }
       ]
     },
@@ -978,6 +1338,66 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-off-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "今天收工了吧？希望你回去一路顺顺当当的，别碰上堵车。"
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-off-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "恭喜，今天的打工人皮肤终于可以正式下线了。"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "reversal",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-off-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "出了门就把工作全留在公司吧，剩下的时间都归你自己。"
+          },
+          "surprise": 42,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "contrast"
+          ]
         }
       ]
     },
@@ -1113,6 +1533,66 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-gn-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "早点休息呀，希望你今晚一觉安稳睡到天亮。"
+          },
+          "surprise": 32,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-gn-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "晚安啦，今天没想通的事统统甩给明天的自己去操心。"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "reversal",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-gn-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "临睡前能跟你聊上几句，整晚都觉得踏实了不少。晚安。"
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
         }
       ]
     },
@@ -1176,7 +1656,7 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "zh": "这周末你已经有好玩的安排了，还是打算轻松歇着？"
+            "zh": "周六周日你平时习惯提前定计划，还是看当天心情随缘？"
           },
           "surprise": 42,
           "warmth": 80,
@@ -1249,6 +1729,66 @@
           "technique": [
             "detail",
             "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这周末安排已经排满了吗，还是暂时留着空档？"
+          },
+          "surprise": 36,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "这周末你是准备睡到天荒地老，还是打算出门透透气？"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "要是这周末你不太累，咱们约个不赶时间的地方随便坐坐也挺好。"
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "imagination"
           ]
         }
       ]
@@ -1385,6 +1925,66 @@
             "callback",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-lt-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "好久没互相问候了，希望你这阵子过得还挺顺心的。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-lt-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "好久没动静，我都快以为你悄悄换了个星球生活。最近忙啥呢？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-lt-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "虽然隔了一阵没联系，想起你的时候还是觉得挺亲切的。最近还好吗？"
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "empathy",
+            "callback"
+          ]
         }
       ]
     },
@@ -1513,6 +2113,66 @@
           "engagement": 84,
           "reward": [
             "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "早呀，希望你今天一路顺风顺水，别碰上突发状况。"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "早安，魂儿已经全部归位了，还是还有一半黏在被窝里？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "早上好呀，今天慢慢来就行，不用一睁眼就绷那么紧。"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
             "security"
           ],
           "technique": [
@@ -1655,6 +2315,66 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-safe-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "路上看路别看手机，安稳到了再说，不用急着回我。"
+          },
+          "surprise": 34,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-safe-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "祝你今天一路绿灯，路上碰到的全是脾气最好的司机。"
+          },
+          "surprise": 62,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "imagination",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-safe-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "路上别赶时间，平安到了给我发个小信号我就放心了。"
+          },
+          "surprise": 40,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -1680,7 +2400,7 @@
           "stageMin": 1,
           "direction": "support",
           "text": {
-            "zh": "今天别硬撑太久啦，喝点温热的，今晚早点歇着。"
+            "zh": "今天别硬撑着了，实在累了就早点歇着，慢慢缓过来。"
           },
           "surprise": 24,
           "warmth": 90,
@@ -1720,7 +2440,7 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "zh": "记得先垫点东西，需要吃药别忘了，希望快点好起来！"
+            "zh": "不舒服就别折腾自己了，能睡就多睡会儿，希望快点好起来！"
           },
           "surprise": 24,
           "warmth": 88,
@@ -1779,7 +2499,7 @@
           "stageMin": 4,
           "direction": "accompany",
           "text": {
-            "zh": "宝贝听话，现在放下手机喝口温水马上睡觉，明早起来告诉我好点没。"
+            "zh": "宝贝今天先别管手机了，好好睡一觉，明早醒来告诉我好点没。"
           },
           "surprise": 26,
           "warmth": 96,
@@ -1789,6 +2509,66 @@
             "security",
             "specialness",
             "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-care-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "zh": "身体不舒服的时候只想躺着太正常了，千万别硬撑着干活。"
+          },
+          "surprise": 24,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-care-08",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "zh": "现在别管别的啦，怎么舒服怎么来，好好歇着比什么都重要。"
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-care-09",
+          "stageMin": 2,
+          "direction": "accompany",
+          "text": {
+            "zh": "不用勉强回我，安心养着就行，你想说话的时候我都在。"
+          },
+          "surprise": 26,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "specialness"
           ],
           "technique": [
             "empathy",
@@ -1930,6 +2710,66 @@
             "detail",
             "curiosity"
           ]
+        },
+        {
+          "optionId": "pol-whr-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "已经回到家了，还是还在外面办事情呢？"
+          },
+          "surprise": 34,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-whr-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "这会儿是在家里的安全区窝着，还是在外面四处探险呢？"
+          },
+          "surprise": 64,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "imagination",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-whr-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "就是想确认你待在舒服的地方，要是在路上就等停下来再回。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -2066,6 +2906,66 @@
             "flirting",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-prs-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "你今天整个人的气色特别好，一看就很有精气神。"
+          },
+          "surprise": 38,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-prs-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "确定没偷偷开什么氛围滤镜吗？随手一拍都像刚拍完杂志。"
+          },
+          "surprise": 68,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-prs-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "不只是好看，你这种松弛又自在的神态才是最耐看的。"
+          },
+          "surprise": 48,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
         }
       ]
     },
@@ -2089,7 +2989,7 @@
           "stageMin": 1,
           "direction": "understanding",
           "text": {
-            "zh": "现在心里还难受或者生气都没关系，不用强迫自己马上开心起来，想说了我随时听。"
+            "zh": "现在难受或生气都没关系，不用逼自己马上开心，想说了我听着。"
           },
           "surprise": 20,
           "warmth": 92,
@@ -2204,6 +3104,66 @@
             "empathy",
             "imagination"
           ]
+        },
+        {
+          "optionId": "pol-chr-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "zh": "今天觉得撑不住也没关系，你不用一直强装没事。"
+          },
+          "surprise": 24,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-chr-08",
+          "stageMin": 2,
+          "direction": "support",
+          "text": {
+            "zh": "换作是我碰到这事也会难受很久，慢慢来，不用急着好起来。"
+          },
+          "surprise": 26,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "recognition"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-chr-09",
+          "stageMin": 2,
+          "direction": "accompany",
+          "text": {
+            "zh": "想倒苦水或者只想安静待着都行，我跟着你的节奏来。"
+          },
+          "surprise": 24,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "choice"
+          ]
         }
       ]
     },
@@ -2228,7 +3188,7 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "zh": "抱歉刚腾出手看手机，刚才一直专心把活赶完。现在空下来啦，你刚说的那件事怎么样了？"
+            "zh": "抱歉刚腾出手看手机，刚才一直赶着把活弄完。现在空下来啦，久等了。"
           },
           "surprise": 24,
           "warmth": 86,
@@ -2328,7 +3288,7 @@
           "stageMin": 4,
           "direction": "accompany",
           "text": {
-            "zh": "抱歉呀宝贝现在才回，刚才一直拖堂忙到现在。现在时间全归你啦。"
+            "zh": "抱歉呀宝贝现在才回，刚才实在脱不开身。现在忙完啦，时间归你。"
           },
           "surprise": 28,
           "warmth": 95,
@@ -2341,6 +3301,66 @@
           "technique": [
             "detail",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-sry-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "不好意思现在才腾出手回你，刚才一直脱不开身，久等了。"
+          },
+          "surprise": 20,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-sry-08",
+          "stageMin": 2,
+          "direction": "understanding",
+          "text": {
+            "zh": "抱歉让你干等了这么久，没及时说一声是我的问题，现在有空好好聊了。"
+          },
+          "surprise": 24,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sry-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "不好意思回晚了，刚才太乱不想敷衍你，特意等空下来才认真回。"
+          },
+          "surprise": 28,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -2479,6 +3499,66 @@
             "recognition",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-thx-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "太谢谢你特意抽空帮忙，今天真是帮了我一个大忙。"
+          },
+          "surprise": 34,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-thx-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "谢啦今天的救星，没你搭把手我估计现在还在原地打转。"
+          },
+          "surprise": 64,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-thx-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "谢谢你连这种小细节都放在心上，真的让我觉得很暖。"
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
         }
       ]
     },
@@ -2603,7 +3683,7 @@
           "stageMin": 4,
           "direction": "heartfelt",
           "text": {
-            "zh": "宝贝醒了吗？快先喝口温水再吃早饭，不然撑不到下午呀。"
+            "zh": "宝贝醒了吗？早上先吃口顺嘴的早饭，上午才更有精神呀。"
           },
           "surprise": 42,
           "warmth": 95,
@@ -2612,6 +3692,66 @@
           "reward": [
             "specialness",
             "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "起来了吧？随便垫两口早饭再出门，不然一上午容易没劲。"
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "今早的闹钟是一回合把你叫醒的，还是被你按掉了好几次？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "希望你昨晚睡得够沉，趁还没开始忙先好好吃口热的。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
           ],
           "technique": [
             "empathy",
@@ -2642,7 +3782,7 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "zh": "我发现一家氛围特别舒服的咖啡馆。这周你要是有空，要不要一起去试试？"
+            "zh": "这周你要是有空，要不要一起找家氛围舒服的咖啡馆坐坐？"
           },
           "surprise": 42,
           "warmth": 82,
@@ -2662,7 +3802,7 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "zh": "我正缺一位搭档帮我鉴定那家新咖啡馆是真好喝，还是只适合拍照。要不要一起？"
+            "zh": "想找个搭档一起挑家新咖啡馆，看看是真好喝还是只适合拍照，去吗？"
           },
           "surprise": 64,
           "warmth": 80,
@@ -2756,6 +3896,66 @@
             "detail",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-cof-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这周要是有哪个傍晚空着，要不要约杯咖啡随便坐会儿？"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cof-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "我收藏了两家看着很不错的咖啡店，正好缺一位靠谱评委，要不要一起去尝尝？"
+          },
+          "surprise": 68,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "imagination",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-cof-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "光发消息就聊得这么顺，越来越想约你面对面喝杯咖啡慢慢聊了。"
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
         }
       ]
     },
@@ -2799,7 +3999,7 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "zh": "这周想去看部新片，但不想散场后一个人憋着没处吐槽。要不要当我的观影搭子？"
+            "zh": "这周想看部新片，但不想散场后一个人没处吐槽。要不要当我的观影搭子？"
           },
           "surprise": 64,
           "warmth": 82,
@@ -2819,7 +4019,7 @@
           "stageMin": 1,
           "direction": "heartfelt",
           "text": {
-            "zh": "最近有部片子看着特别合你口味。周末你要是刚好有空，咱们一起去看吧。"
+            "zh": "周末你要是刚好有空，咱们一起挑部合胃口的电影去看吧。"
           },
           "surprise": 46,
           "warmth": 86,
@@ -2893,6 +4093,66 @@
             "imagination",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-mov-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "最近院线有没有你想看的片子？要是刚好撞口味，咱们一起去看呗。"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "participation",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-mov-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "要不要一起看场电影？你负责挑片子，我负责保证爆米花管够。"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-mov-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "总觉得再好看的电影，散场后能跟你一边走一边聊才算完整。"
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "imagination",
+            "flirting"
+          ]
         }
       ]
     },
@@ -2957,7 +4217,7 @@
           "stageMin": 1,
           "direction": "heartfelt",
           "text": {
-            "zh": "如果今天脑子被工作塞满了，傍晚慢慢走一走、随便聊几句应该很解压。你要不要一起？"
+            "zh": "要是今天被工作塞满脑子了，傍晚慢慢走走、随便聊几句挺解压的，去吗？"
           },
           "surprise": 44,
           "warmth": 88,
@@ -3030,6 +4290,66 @@
           "technique": [
             "detail",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "看今天傍晚风挺舒服的，你要是有空，咱们出来随便走走？"
+          },
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "陪我装一下自律达人吧，傍晚散步半小时，走完想吃啥都行。"
+          },
+          "surprise": 70,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "reversal",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "其实去哪儿都不重要，就是想跟你沿着街慢慢走、随便聊聊天。"
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
           ]
         }
       ]
@@ -3169,6 +4489,66 @@
             "empathy",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-cal-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "要是你现在周围安静也方便，要不要打十分钟语音，聊起来省劲儿。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cal-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "这事打字讲得写出一篇长文，能不能申请切语音直接给你汇报？"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "exaggeration",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-cal-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "今晚忙完要是还不困，想直接听你声音，把今天的事讲给我听。"
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
         }
       ]
     },
@@ -3253,7 +4633,7 @@
           "stageMin": 2,
           "direction": "natural",
           "text": {
-            "zh": "我先去开大概一小时会。你要是有想说的先发过来，我出来逐条看。"
+            "zh": "我先去处理点事，大概忙一阵。你有想说的先发过来，我忙完逐条看。"
           },
           "surprise": 36,
           "warmth": 86,
@@ -3305,6 +4685,66 @@
           "technique": [
             "teasing",
             "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-brb-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "我先去处理点急事，弄完第一时间回来接着跟你聊。"
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-brb-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "先暂离一会儿去当个靠谱成年人，把活干完立马回来报到。"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "reversal",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-brb-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "我先把眼下这摊事收个尾，回头就能安安心心专心回你消息。"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -3441,6 +4881,65 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-hom-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "我到家啦，一路挺顺的。你这会儿也歇下来了吧？"
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-hom-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "汇报一下，人已精准降落到家里沙发，今天顺利通关。"
+          },
+          "surprise": 64,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "exaggeration",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-hom-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "刚推开家门换完鞋，第一个念头就是先跟你说一声我到了。"
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
         }
       ]
     },
@@ -3576,6 +5075,66 @@
             "flirting",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-voc-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "要是懒得打字直接发语音就行，我还挺喜欢听你说话的。"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-voc-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "看你打字已经够有意思了，总觉得语音版效果能直接翻倍，能点播一条吗？"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "appreciation"
+          ],
+          "technique": [
+            "exaggeration",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-voc-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "你的声音有种让人瞬间静下来的魔力，今天特别想听一听。"
+          },
+          "surprise": 48,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
         }
       ]
     },
@@ -3640,7 +5199,7 @@
           "stageMin": 1,
           "direction": "respect",
           "text": {
-            "zh": "如果刚才那句话冒犯到你，真的很抱歉。我绝对没有恶意，以后一定会更注意分寸。"
+            "zh": "如果刚才那句话冒犯到你，真的很抱歉。我绝没有恶意，以后更注意分寸。"
           },
           "surprise": 16,
           "warmth": 88,
@@ -3660,7 +5219,7 @@
           "stageMin": 2,
           "direction": "understanding",
           "text": {
-            "zh": "刚才那事我一直心里过意不去。你能告诉我哪一句最让你不舒服吗，我以后一定改。"
+            "zh": "刚才那事我心里一直过意不去，哪一句最让你不舒服可以告诉我吗，我改。"
           },
           "surprise": 20,
           "warmth": 90,
@@ -3680,7 +5239,7 @@
           "stageMin": 3,
           "direction": "accompany",
           "text": {
-            "zh": "真的很抱歉，把你的好心情弄坏了我特别过意不去。你先缓一缓，想聊的时候我都在。"
+            "zh": "真抱歉把你的好心情弄坏了，我特别过意不去。你先缓一缓，想聊我都在。"
           },
           "surprise": 18,
           "warmth": 94,
@@ -3700,7 +5259,7 @@
           "stageMin": 4,
           "direction": "accompany",
           "text": {
-            "zh": "宝贝，刚才是我错了，真心跟你道歉，我最不想让你难过。让我好好听你说，补偿你好不好？"
+            "zh": "宝贝，刚才是我错了，真心道歉，最不想让你难过。让我好好听你说好吗？"
           },
           "surprise": 20,
           "warmth": 96,
@@ -3709,6 +5268,66 @@
           "reward": [
             "security",
             "specialness",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apm-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "zh": "这事确实是我处理得太草率，没顾及到你的感受，真心跟你说声对不起。"
+          },
+          "surprise": 20,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apm-08",
+          "stageMin": 2,
+          "direction": "support",
+          "text": {
+            "zh": "这事纯粹是我不够细心，你生气完全应该，我以后一定记牢不再犯。"
+          },
+          "surprise": 22,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-apm-09",
+          "stageMin": 3,
+          "direction": "respect",
+          "text": {
+            "zh": "对不起把你心情弄糟了，你要是还需要缓一缓，我等你愿意聊的时候。"
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
             "understanding"
           ],
           "technique": [
@@ -3739,7 +5358,7 @@
           "stageMin": 1,
           "direction": "support",
           "text": {
-            "zh": "真的非常抱歉，突然冒出件走不开的急事。这么临时改期太不好意思了——下周我们重新约一次，我来迁就你的时间可以吗？"
+            "zh": "真抱歉突然有走不开的急事只能改期。下周重新约一次，我迁就你的时间？"
           },
           "surprise": 20,
           "warmth": 88,
@@ -3759,7 +5378,7 @@
           "stageMin": 1,
           "direction": "understanding",
           "text": {
-            "zh": "太抱歉因为我打乱了你的安排。你特意空出时间我很珍惜，下次一定由我来安排好请你。"
+            "zh": "太抱歉打乱你的安排，你特意空出时间我很珍惜，下次一定由我安排好请你。"
           },
           "surprise": 18,
           "warmth": 90,
@@ -3779,7 +5398,7 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "zh": "真不好意思，今天实在碰上突发状况只能改期。你平时哪天更方便，我先把下次补上？"
+            "zh": "真不好意思，今天碰上突发状况只能改期。你哪天更方便，我先把下次补上？"
           },
           "surprise": 20,
           "warmth": 86,
@@ -3799,7 +5418,7 @@
           "stageMin": 2,
           "direction": "support",
           "text": {
-            "zh": "临时取消咱们的约会我特别过意不去。作为赔罪，下次见面咖啡和饭都必须我来请。"
+            "zh": "临时取消咱们的约会我特别过意不去，下次见面咖啡和饭都必须我来请。"
           },
           "surprise": 24,
           "warmth": 90,
@@ -3819,7 +5438,7 @@
           "stageMin": 3,
           "direction": "heartfelt",
           "text": {
-            "zh": "我本来今天特别期待见到你的，真抱歉只能推迟。等这摊急事一完，我第一时间把约会补上。"
+            "zh": "今天我本来特别期待见到你的，真抱歉只能推迟。忙完这摊急事我立刻补上。"
           },
           "surprise": 26,
           "warmth": 92,
@@ -3843,6 +5462,66 @@
           },
           "surprise": 26,
           "warmth": 95,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apc-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "zh": "真抱歉临时放你鸽子，知道你特意空了时间，下次全按你方便的日子来。"
+          },
+          "surprise": 22,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apc-08",
+          "stageMin": 2,
+          "direction": "support",
+          "text": {
+            "zh": "突然冒出急事实在走不开，心里挺过意不去的，下次安排都交给我来定。"
+          },
+          "surprise": 24,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-apc-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "其实今天我比你还期待见面，只能改期真的抱歉，忙完立刻补上。"
+          },
+          "surprise": 26,
+          "warmth": 92,
           "clarity": 96,
           "engagement": 82,
           "reward": [
@@ -3916,7 +5595,7 @@
           "stageMin": 1,
           "direction": "support",
           "text": {
-            "zh": "抱歉惹你生气了。你直接告诉我现在怎么做，能让你觉得舒服一点、被重视一点。"
+            "zh": "抱歉惹你生气了。你直接告诉我现在怎么做，能让你觉得舒服一点。"
           },
           "surprise": 18,
           "warmth": 90,
@@ -3936,7 +5615,7 @@
           "stageMin": 2,
           "direction": "accompany",
           "text": {
-            "zh": "我知道光说一句对不起有时候不够。我是真想跟你一起把问题解决好，不是敷衍让你翻篇。"
+            "zh": "我知道光说对不起不够，我是真想跟你一起解决好，不是敷衍让你翻篇。"
           },
           "surprise": 18,
           "warmth": 92,
@@ -3986,6 +5665,66 @@
             "specialness",
             "security",
             "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cox-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "zh": "我懂你为什么气，这事确实不小。我不找借口，先认真听你说。"
+          },
+          "surprise": 20,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cox-08",
+          "stageMin": 2,
+          "direction": "respect",
+          "text": {
+            "zh": "如果这会儿还在气头上不想多聊也没关系，我就在这儿等你。"
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cox-09",
+          "stageMin": 3,
+          "direction": "accompany",
+          "text": {
+            "zh": "不想看你一个人憋着气，哪里让你最委屈都告诉我，咱们慢慢理顺。"
+          },
+          "surprise": 24,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness"
           ],
           "technique": [
             "empathy",
@@ -4131,6 +5870,66 @@
             "recognition",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-cng-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "太棒了恭喜你，折腾这么久总算拿下了，这波实至名归。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "joy"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cng-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "恭喜正式升级，今天允许你适度凡尔赛一下，我全程鼓掌。"
+          },
+          "surprise": 70,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "reversal",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-cng-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "听见这个消息真替你松了口气又开心，你一路熬过来太不容易了。"
+          },
+          "surprise": 42,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
         }
       ]
     },
@@ -4271,6 +6070,66 @@
             "recognition",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-glk-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "祝你今天一切顺顺利利的，按你平时的节奏发挥就稳了。"
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "recognition",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-glk-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "放轻松就当日常热身，反正结束之后不管怎样都值得犒劳一顿。"
+          },
+          "surprise": 62,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "reversal",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-glk-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "别给自己加太大压力，尽力就好，不管什么结果我都站你这边。"
+          },
+          "surprise": 40,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
         }
       ]
     },
@@ -4373,7 +6232,7 @@
           "stageMin": 3,
           "direction": "heartfelt",
           "text": {
-            "zh": "稍微坦白一点点，看你跟别人聊那么开心我其实会有点小吃醋——因为我很喜欢咱俩单独聊天的感觉。"
+            "zh": "坦白一点点，看你跟别人聊那么开心我有点小吃醋，因为喜欢咱俩单独聊。"
           },
           "surprise": 56,
           "warmth": 90,
@@ -4406,6 +6265,67 @@
           "technique": [
             "teasing",
             "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-jel-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "听你讲得这么开心，我都有点眼红了，下次也带我凑个热闹呗。"
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-jel-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "我可没吃醋，只是例行核对一下自己在你这儿的排名掉没掉。"
+          },
+          "surprise": 72,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-jel-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "老实讲我还是会有点小介意，大概是因为太喜欢咱俩单独待着了。"
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "flirting",
+            "empathy"
           ]
         }
       ]
@@ -4544,6 +6464,66 @@
             "detail",
             "recognition"
           ]
+        },
+        {
+          "optionId": "pol-cnf-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "跟你聊天有种很难得的自然感，怎么接话都不会觉得别扭。"
+          },
+          "surprise": 42,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "你是不是偷偷练过什么让人上头的本事，我现在老惦记着看你消息。"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "我不急着赶进度，只是越了解你，越喜欢你对待生活的那份认真。"
+          },
+          "surprise": 48,
+          "warmth": 94,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "recognition"
+          ],
+          "technique": [
+            "recognition",
+            "flirting"
+          ]
         }
       ]
     },
@@ -4587,7 +6567,7 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "zh": "让我猜猜：放假的时候，你是更容易沉迷追剧听歌、到处找吃的，还是往户外跑？"
+            "zh": "让我猜猜：放假时你是更容易追剧听歌、到处找吃的，还是往户外跑？"
           },
           "surprise": 62,
           "warmth": 80,
@@ -4682,6 +6662,67 @@
           "technique": [
             "imagination",
             "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-hby-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "难得一整天什么安排都没有的时候，你通常最先想干嘛？"
+          },
+          "surprise": 38,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "curiosity",
+            "expression"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-hby-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "你有没有那种听起来很小众、但一做就特别解压的小癖好？"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity",
+            "expression"
+          ],
+          "technique": [
+            "curiosity",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-hby-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "听别人聊自己真心喜欢的事特别有意思，什么事能让你一做就忘掉累？"
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "appreciation",
+            "expression"
+          ],
+          "technique": [
+            "empathy",
+            "curiosity"
           ]
         }
       ]
@@ -4817,6 +6858,66 @@
           "technique": [
             "callback",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "刚过去的周末按计划玩了吗，还是临时改成了在家躺平？"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "总觉得这周末眨个眼就没了，你赶在周一杀回来之前都干啥了？"
+          },
+          "surprise": 66,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "understanding"
+          ],
+          "technique": [
+            "exaggeration",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "希望刚过去这两天让你好好充了次电，新的一周能轻松一点。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -4956,6 +7057,66 @@
             "flirting",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-pho-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这张的氛围感太舒服了，色调柔和，你整个人也看着很松弛。"
+          },
+          "surprise": 40,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-pho-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "你这手机镜头是不是偏心呀，怎么一拍到你就自带大片效果。"
+          },
+          "surprise": 70,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "reversal",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-pho-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "刷到你这张照片心情一下子就亮了，谢谢你把这么好的瞬间分给我看。"
+          },
+          "surprise": 46,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
         }
       ]
     },
@@ -4999,7 +7160,7 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "zh": "印尼语老师打扰一下，我卡在一个词上了——我这么说听起来会不会很像机器人？"
+            "zh": "印尼语老师打扰一下，我卡在一个词上了，这么说听起来会不会像机器人？"
           },
           "surprise": 62,
           "warmth": 82,
@@ -5092,6 +7253,66 @@
           ],
           "technique": [
             "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-lng-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这句话要是平时跟朋友随口聊，你们一般怎么说更地道呀？"
+          },
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "curiosity",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-lng-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "救救我这口教科书腔吧，这句话用你们平时最顺嘴的说法该咋讲？"
+          },
+          "surprise": 68,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-lng-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "跟你学最容易记住，因为你讲得特别接地气，再请教一句呗？"
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "recognition",
             "detail"
           ]
         }
@@ -5217,7 +7438,7 @@
           "stageMin": 4,
           "direction": "gentle_close",
           "text": {
-            "zh": "宝贝我先收拾一下，忙完再找你。记得喝水休息哦。"
+            "zh": "宝贝我先去忙一阵，等手头空下来再找你聊呀。"
           },
           "surprise": 38,
           "warmth": 94,
@@ -5230,6 +7451,65 @@
           "technique": [
             "detail",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-end-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "我先去把眼前这点活清掉，你忙你的，咱们回头接着唠。"
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-end-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "今天这一集先播到这儿，留个悬念咱们下回接着更新。"
+          },
+          "surprise": 64,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "imagination",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-end-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "今天聊这会儿特别开心，你也注意歇着，咱们下次再聊。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -5314,7 +7594,7 @@
           "stageMin": 2,
           "direction": "natural",
           "text": {
-            "zh": "刚进家门就想起咱们刚才聊到的那家店。下次一定得去打卡！"
+            "zh": "刚进家门还在回味今天的聊天，下次再挑个舒服的地方接着聊吧。"
           },
           "surprise": 48,
           "warmth": 86,
@@ -5368,6 +7648,66 @@
           "technique": [
             "flirting",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-aft-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "我平安到家啦，希望你也顺顺利利到了，谢谢你今天抽空出来。"
+          },
+          "surprise": 34,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-aft-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "刚进家门还在回味，今天时间过得也太快了，下次必须安排第二回合。"
+          },
+          "surprise": 62,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "appreciation"
+          ],
+          "technique": [
+            "callback",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-aft-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "今天从见面到分别一直觉得特别轻松，真高兴能面对面跟你待一会儿。"
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -5493,7 +7833,7 @@
           "stageMin": 4,
           "direction": "heartfelt",
           "text": {
-            "zh": "宝贝外面雨挺大的，千万别硬淋着走——哪怕沾了点雨，到家也马上去洗个热水澡。"
+            "zh": "宝贝外面雨挺大的，别硬淋着走，等雨小点或者打车回去更稳妥。"
           },
           "surprise": 40,
           "warmth": 96,
@@ -5502,6 +7842,66 @@
           "reward": [
             "specialness",
             "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rai-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "我这边下得挺急的，你那边要是也下雨，出门走路小心滑。"
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-rai-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "这种下雨天简直是老天爷催人煮热汤面窝在家的信号，希望你已在室内。"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "attention"
+          ],
+          "technique": [
+            "exaggeration",
+            "imagination"
+          ]
+        },
+        {
+          "optionId": "pol-rai-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "要是没带伞就先找个屋檐避避雨，等小点再走，别为了赶路着凉。"
+          },
+          "surprise": 38,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
           ],
           "technique": [
             "empathy",
@@ -5629,7 +8029,7 @@
           "stageMin": 4,
           "direction": "accompany",
           "text": {
-            "zh": "宝贝夜班辛苦啦。我等会可能先睡了，但明早你下班时，我的加油消息肯定在这儿等着你。"
+            "zh": "宝贝夜班辛苦啦，我等会儿先睡了，明早你下班肯定能看到我的消息。"
           },
           "surprise": 36,
           "warmth": 96,
@@ -5642,6 +8042,66 @@
           "technique": [
             "empathy",
             "imagination"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "熬夜班挺费神的，希望你今晚顺顺当当的，别冒出突发活儿。"
+          },
+          "surprise": 34,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "夜班选手撑住，祝你今晚咖啡管用到天亮，时间偷偷走快两倍。"
+          },
+          "surprise": 62,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "明早下班一到家就把消息全静音踏实补觉，别的什么都没睡好重要。"
+          },
+          "surprise": 38,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -5667,7 +8127,7 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "zh": "嗨！刚才路过一个地方，突然想起咱们以前聊过的话，就过来打个招呼。这周还顺利吗？"
+            "zh": "嗨！突然想起咱们以前聊过的话题，就过来打个招呼。这周还顺利吗？"
           },
           "surprise": 38,
           "warmth": 82,
@@ -5707,7 +8167,7 @@
           "stageMin": 1,
           "direction": "understanding",
           "text": {
-            "zh": "最近感觉咱俩都各忙各的。不是想打扰你，就是顺口问候一句，希望你一切都好。"
+            "zh": "最近感觉咱俩各忙各的，不是想打扰你，顺口问候一句，希望你一切都好。"
           },
           "surprise": 32,
           "warmth": 88,
@@ -5727,7 +8187,7 @@
           "stageMin": 2,
           "direction": "natural",
           "text": {
-            "zh": "突然刷到一个特别合你口味的东西。虽然最近聊得少了，但还是想顺手分享给你。"
+            "zh": "虽然最近聊得少了，但还是经常想起你，过来问候一声近况怎么样。"
           },
           "surprise": 42,
           "warmth": 84,
@@ -5747,7 +8207,7 @@
           "stageMin": 3,
           "direction": "heartfelt",
           "text": {
-            "zh": "老实说，最近安静下来才发现还挺想念跟你轻松聊天的。如果你有空，咱们再随便聊聊吧。"
+            "zh": "老实说，最近才发现还挺想念跟你轻松聊天的。有空的话，咱们随便聊聊？"
           },
           "surprise": 46,
           "warmth": 90,
@@ -5777,6 +8237,66 @@
             "specialness",
             "security",
             "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rst-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "嗨，好一阵没怎么聊了，突然想到你就顺手发个消息，希望你最近都顺利。"
+          },
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "callback",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rst-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "打扰一下，过来给咱俩落灰的对话框扫扫地，顺便露个脸。"
+          },
+          "surprise": 70,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "imagination",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-rst-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "没什么别的压力，就是你要是有空的时候，还挺想跟以前那样随便聊聊。"
+          },
+          "surprise": 42,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness"
           ],
           "technique": [
             "empathy",

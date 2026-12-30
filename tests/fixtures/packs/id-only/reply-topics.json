@@ -62,7 +62,7 @@
         "optionId": "rep-tired-01",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 40,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -82,7 +82,7 @@
         "optionId": "rep-tired-02",
         "stageMin": 2,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 44,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -117,6 +117,51 @@
         "text": {
           "id": "Hari ini lebih capek badan, atau capek pikiran?"
         }
+      },
+      {
+        "ref": "chat-1105"
+      },
+      {
+        "ref": "chat-1106"
+      },
+      {
+        "ref": "chat-1107"
+      },
+      {
+        "ref": "chat-1108"
+      },
+      {
+        "ref": "chat-1109"
+      },
+      {
+        "ref": "chat-1110"
+      },
+      {
+        "ref": "chat-1111"
+      },
+      {
+        "ref": "chat-1112"
+      },
+      {
+        "ref": "chat-1113"
+      },
+      {
+        "ref": "chat-1114"
+      },
+      {
+        "ref": "chat-1957"
+      },
+      {
+        "ref": "chat-1958"
+      },
+      {
+        "ref": "chat-1959"
+      },
+      {
+        "ref": "chat-1960"
+      },
+      {
+        "ref": "chat-1961"
       }
     ]
   },
@@ -182,6 +227,18 @@
       },
       {
         "ref": "chat-756"
+      },
+      {
+        "ref": "chat-1828"
+      },
+      {
+        "ref": "chat-1829"
+      },
+      {
+        "ref": "chat-1830"
+      },
+      {
+        "ref": "chat-1831"
       }
     ]
   },
@@ -305,6 +362,36 @@
         "text": {
           "id": "Nggak usah maksa balas kalau udah ngantuk. Istirahat yang cukup lebih penting."
         }
+      },
+      {
+        "ref": "chat-1086"
+      },
+      {
+        "ref": "chat-1087"
+      },
+      {
+        "ref": "chat-1088"
+      },
+      {
+        "ref": "chat-1089"
+      },
+      {
+        "ref": "chat-1090"
+      },
+      {
+        "ref": "chat-1091"
+      },
+      {
+        "ref": "chat-1092"
+      },
+      {
+        "ref": "chat-1093"
+      },
+      {
+        "ref": "chat-1094"
+      },
+      {
+        "ref": "chat-1095"
       }
     ]
   },
@@ -385,9 +472,9 @@
       },
       {
         "optionId": "rep-bed-nat2",
-        "direction": "natural",
+        "direction": "fun",
         "stageMin": 1,
-        "surprise": 22,
+        "surprise": 46,
         "warmth": 84,
         "clarity": 96,
         "engagement": 74,
@@ -399,7 +486,7 @@
           "empathy"
         ],
         "text": {
-          "id": "Oke, selamat tidur ya. Besok kalau udah bangun baru lanjut ngobrol lagi."
+          "id": "Oke, obrolan hari ini kita save dulu ya, sisanya lanjut besok."
         }
       },
       {
@@ -420,6 +507,51 @@
         "text": {
           "id": "Siap, istirahat yang nyenyak ya malam ini. Selamat tidur."
         }
+      },
+      {
+        "ref": "chat-1096"
+      },
+      {
+        "ref": "chat-1097"
+      },
+      {
+        "ref": "chat-1098"
+      },
+      {
+        "ref": "chat-1099"
+      },
+      {
+        "ref": "chat-1100"
+      },
+      {
+        "ref": "chat-1101"
+      },
+      {
+        "ref": "chat-1102"
+      },
+      {
+        "ref": "chat-1103"
+      },
+      {
+        "ref": "chat-1104"
+      },
+      {
+        "ref": "chat-2029"
+      },
+      {
+        "ref": "chat-2031"
+      },
+      {
+        "ref": "chat-2033"
+      },
+      {
+        "ref": "chat-2034"
+      },
+      {
+        "ref": "chat-2036"
+      },
+      {
+        "ref": "chat-2037"
       }
     ]
   },
@@ -495,7 +627,7 @@
         "optionId": "rep-insomnia-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -530,6 +662,24 @@
         "text": {
           "id": "Kalau belum ngantuk nggak apa-apa, aku masih bangun kok kalau kamu mau ngobrol pelan-pelan."
         }
+      },
+      {
+        "ref": "chat-1561"
+      },
+      {
+        "ref": "chat-1562"
+      },
+      {
+        "ref": "chat-1563"
+      },
+      {
+        "ref": "chat-1564"
+      },
+      {
+        "ref": "chat-1565"
+      },
+      {
+        "ref": "chat-1566"
       }
     ]
   },
@@ -586,14 +736,14 @@
           "curiosity"
         ],
         "text": {
-          "id": "Capek tapi nggak bisa tidur itu emang paling nyebelin. Coba taruh HP sebentar, tarik napas pelan dulu ya."
+          "id": "Badan udah capek tapi pikiran masih muter terus, rasanya nanggung dan nyiksa banget ya."
         }
       },
       {
         "optionId": "rep-tiredins-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -628,6 +778,24 @@
         "text": {
           "id": "Hari ini pasti berat banget sampai pikiran belum mau berhenti. Nggak perlu maksa tidur, aku temenin sebentar sampai kamu tenang ya."
         }
+      },
+      {
+        "ref": "chat-1567"
+      },
+      {
+        "ref": "chat-1568"
+      },
+      {
+        "ref": "chat-1569"
+      },
+      {
+        "ref": "chat-1570"
+      },
+      {
+        "ref": "chat-1571"
+      },
+      {
+        "ref": "chat-1572"
       }
     ],
     "safety": true
@@ -746,6 +914,39 @@
         "text": {
           "id": "Pagi, pelan-pelan aja bangunnya. Semoga hari ini terasa ringan buat kamu."
         }
+      },
+      {
+        "ref": "chat-1031"
+      },
+      {
+        "ref": "chat-1032"
+      },
+      {
+        "ref": "chat-1033"
+      },
+      {
+        "ref": "chat-1034"
+      },
+      {
+        "ref": "chat-1035"
+      },
+      {
+        "ref": "chat-1036"
+      },
+      {
+        "ref": "chat-1037"
+      },
+      {
+        "ref": "chat-1038"
+      },
+      {
+        "ref": "chat-1039"
+      },
+      {
+        "ref": "chat-1040"
+      },
+      {
+        "ref": "chat-1041"
       }
     ]
   },
@@ -1073,6 +1274,51 @@
         "text": {
           "id": "Belum makan siang ya. Sempatin istirahat sebentar biar siang ini nggak lemas."
         }
+      },
+      {
+        "ref": "chat-1126"
+      },
+      {
+        "ref": "chat-1127"
+      },
+      {
+        "ref": "chat-1128"
+      },
+      {
+        "ref": "chat-1129"
+      },
+      {
+        "ref": "chat-1130"
+      },
+      {
+        "ref": "chat-1131"
+      },
+      {
+        "ref": "chat-1132"
+      },
+      {
+        "ref": "chat-1133"
+      },
+      {
+        "ref": "chat-1134"
+      },
+      {
+        "ref": "chat-1135"
+      },
+      {
+        "ref": "chat-1962"
+      },
+      {
+        "ref": "chat-1963"
+      },
+      {
+        "ref": "chat-1964"
+      },
+      {
+        "ref": "chat-1965"
+      },
+      {
+        "ref": "chat-1966"
       }
     ]
   },
@@ -1170,6 +1416,54 @@
         "text": {
           "id": "Kalau lagi bosan gitu, aku senang kok nemenin kamu ngobrol santai sebentar."
         }
+      },
+      {
+        "ref": "chat-1210"
+      },
+      {
+        "ref": "chat-1211"
+      },
+      {
+        "ref": "chat-1212"
+      },
+      {
+        "ref": "chat-1213"
+      },
+      {
+        "ref": "chat-1214"
+      },
+      {
+        "ref": "chat-1215"
+      },
+      {
+        "ref": "chat-1216"
+      },
+      {
+        "ref": "chat-1217"
+      },
+      {
+        "ref": "chat-1218"
+      },
+      {
+        "ref": "chat-1219"
+      },
+      {
+        "ref": "chat-1220"
+      },
+      {
+        "ref": "chat-1972"
+      },
+      {
+        "ref": "chat-1973"
+      },
+      {
+        "ref": "chat-1974"
+      },
+      {
+        "ref": "chat-1975"
+      },
+      {
+        "ref": "chat-1976"
       }
     ]
   },
@@ -1541,6 +1835,105 @@
         "text": {
           "id": "Semangat buat menit-menit terakhir hari ini ya. Habis ini langsung pulang dan santai."
         }
+      },
+      {
+        "ref": "chat-1053"
+      },
+      {
+        "ref": "chat-1054"
+      },
+      {
+        "ref": "chat-1055"
+      },
+      {
+        "ref": "chat-1056"
+      },
+      {
+        "ref": "chat-1057"
+      },
+      {
+        "ref": "chat-1058"
+      },
+      {
+        "ref": "chat-1059"
+      },
+      {
+        "ref": "chat-1060"
+      },
+      {
+        "ref": "chat-1061"
+      },
+      {
+        "ref": "chat-1062"
+      },
+      {
+        "ref": "chat-1063"
+      },
+      {
+        "optionId": "rep-cmp-sleepwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_sleepy_must_work"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Berat banget sih kondisi ngantuk tapi masih ada kerjaan. Pelan-pelan beresin yang wajib dulu."
+        }
+      },
+      {
+        "optionId": "rep-cmp-sleepwork-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_sleepy_must_work"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Matanya udah mode malam tapi kerjaannya masih ngotot lembur. Coba cuci muka dulu sebentar."
+        }
+      },
+      {
+        "optionId": "rep-cmp-sleepwork-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_sleepy_must_work"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Pasti nggak nyaman banget nahan kantuk demi kerja. Nanti begitu kelar langsung istirahat penuh ya."
+        }
       }
     ]
   },
@@ -1630,7 +2023,7 @@
         "optionId": "rep-offw-fun1",
         "direction": "fun",
         "stageMin": 1,
-        "surprise": 48,
+        "surprise": 42,
         "warmth": 80,
         "clarity": 96,
         "engagement": 80,
@@ -1645,6 +2038,51 @@
         "text": {
           "id": "Selamat terbebas dari meja kerja! Mode santai resmi dibuka sekarang."
         }
+      },
+      {
+        "ref": "chat-1064"
+      },
+      {
+        "ref": "chat-1065"
+      },
+      {
+        "ref": "chat-1066"
+      },
+      {
+        "ref": "chat-1067"
+      },
+      {
+        "ref": "chat-1068"
+      },
+      {
+        "ref": "chat-1069"
+      },
+      {
+        "ref": "chat-1070"
+      },
+      {
+        "ref": "chat-1071"
+      },
+      {
+        "ref": "chat-1072"
+      },
+      {
+        "ref": "chat-1073"
+      },
+      {
+        "ref": "chat-1074"
+      },
+      {
+        "ref": "chat-1953"
+      },
+      {
+        "ref": "chat-1954"
+      },
+      {
+        "ref": "chat-1955"
+      },
+      {
+        "ref": "chat-1956"
       }
     ]
   },
@@ -1715,6 +2153,21 @@
         "text": {
           "id": "Kalau lagi bete banget nggak usah dipendem sendiri, mau cerita atau mau distraksi sebentar?"
         }
+      },
+      {
+        "ref": "chat-1751"
+      },
+      {
+        "ref": "chat-1752"
+      },
+      {
+        "ref": "chat-1753"
+      },
+      {
+        "ref": "chat-1754"
+      },
+      {
+        "ref": "chat-1755"
       }
     ]
   },
@@ -1785,6 +2238,21 @@
       },
       {
         "ref": "chat-714"
+      },
+      {
+        "ref": "chat-1746"
+      },
+      {
+        "ref": "chat-1747"
+      },
+      {
+        "ref": "chat-1748"
+      },
+      {
+        "ref": "chat-1749"
+      },
+      {
+        "ref": "chat-1750"
       }
     ]
   },
@@ -1865,6 +2333,87 @@
       },
       {
         "ref": "chat-730"
+      },
+      {
+        "ref": "chat-1756"
+      },
+      {
+        "ref": "chat-1757"
+      },
+      {
+        "ref": "chat-1758"
+      },
+      {
+        "ref": "chat-1759"
+      },
+      {
+        "ref": "chat-1760"
+      },
+      {
+        "optionId": "rep-cmp-sickwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_sick_must_work"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Badan lagi nggak enak tapi masih harus kerja pasti berat banget. Fokus yang paling penting aja ya."
+        }
+      },
+      {
+        "optionId": "rep-cmp-sickwork-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_sick_must_work"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Jangan dipaksain sampai ambruk ya. Sempatin minum air hangat dan makan dikit di sela kerja."
+        }
+      },
+      {
+        "optionId": "rep-cmp-sickwork-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_sick_must_work"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Kalau rasanya makin parah, nggak usah sungkan izin pulang dulu. Kesehatan tetap nomor satu."
+        }
       }
     ]
   },
@@ -2268,6 +2817,21 @@
         "text": {
           "id": "Semoga pemeriksaan dan semuanya berjalan lancar ya. Kamu juga jangan lupa istirahat setelah antar keluarga."
         }
+      },
+      {
+        "ref": "chat-1761"
+      },
+      {
+        "ref": "chat-1762"
+      },
+      {
+        "ref": "chat-1763"
+      },
+      {
+        "ref": "chat-1764"
+      },
+      {
+        "ref": "chat-1765"
       }
     ]
   },
@@ -2334,6 +2898,21 @@
       },
       {
         "ref": "chat-796"
+      },
+      {
+        "ref": "chat-1766"
+      },
+      {
+        "ref": "chat-1767"
+      },
+      {
+        "ref": "chat-1768"
+      },
+      {
+        "ref": "chat-1769"
+      },
+      {
+        "ref": "chat-1770"
       }
     ]
   },
@@ -2580,6 +3159,21 @@
         "text": {
           "id": "Kadang ayah jarang banyak ngomong, tapi perhatiannya selalu kerasa. Semoga bisa segera ketemu atau ngobrol ya."
         }
+      },
+      {
+        "ref": "chat-1771"
+      },
+      {
+        "ref": "chat-1772"
+      },
+      {
+        "ref": "chat-1773"
+      },
+      {
+        "ref": "chat-1774"
+      },
+      {
+        "ref": "chat-1775"
       }
     ]
   },
@@ -2677,6 +3271,54 @@
         "text": {
           "id": "Cuaca hujan begini tuh godaan terbesar buat rebahan sambil nyari makanan hangat."
         }
+      },
+      {
+        "ref": "chat-1179"
+      },
+      {
+        "ref": "chat-1180"
+      },
+      {
+        "ref": "chat-1181"
+      },
+      {
+        "ref": "chat-1182"
+      },
+      {
+        "ref": "chat-1183"
+      },
+      {
+        "ref": "chat-1184"
+      },
+      {
+        "ref": "chat-1185"
+      },
+      {
+        "ref": "chat-1186"
+      },
+      {
+        "ref": "chat-1187"
+      },
+      {
+        "ref": "chat-1188"
+      },
+      {
+        "ref": "chat-1189"
+      },
+      {
+        "ref": "chat-1967"
+      },
+      {
+        "ref": "chat-1968"
+      },
+      {
+        "ref": "chat-1969"
+      },
+      {
+        "ref": "chat-1970"
+      },
+      {
+        "ref": "chat-1971"
       }
     ]
   },
@@ -2741,7 +3383,7 @@
         "optionId": "rep-raincomm-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 40,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -2776,6 +3418,24 @@
         "text": {
           "id": "Nggak usah buru-buru balas chat ini, fokus ke jalan dulu. Nanti kalau udah sampai rumah dengan aman kabarin ya."
         }
+      },
+      {
+        "ref": "chat-1573"
+      },
+      {
+        "ref": "chat-1574"
+      },
+      {
+        "ref": "chat-1575"
+      },
+      {
+        "ref": "chat-1576"
+      },
+      {
+        "ref": "chat-1577"
+      },
+      {
+        "ref": "chat-1578"
       }
     ]
   },
@@ -2953,6 +3613,114 @@
         "text": {
           "id": "Aku juga senang banget bisa ngobrol lagi sama kamu hari ini."
         }
+      },
+      {
+        "ref": "chat-1301"
+      },
+      {
+        "ref": "chat-1302"
+      },
+      {
+        "ref": "chat-1303"
+      },
+      {
+        "ref": "chat-1304"
+      },
+      {
+        "ref": "chat-1305"
+      },
+      {
+        "ref": "chat-1306"
+      },
+      {
+        "ref": "chat-1307"
+      },
+      {
+        "ref": "chat-1308"
+      },
+      {
+        "ref": "chat-1309"
+      },
+      {
+        "ref": "chat-1310"
+      },
+      {
+        "ref": "chat-1982"
+      },
+      {
+        "ref": "chat-1983"
+      },
+      {
+        "ref": "chat-1984"
+      },
+      {
+        "ref": "chat-1985"
+      },
+      {
+        "optionId": "rep-cmp-missdisturb-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_miss_afraid_disturb"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak usah takut ganggu kok. Kalau lagi kangen, langsung chat aja—aku senang bacanya."
+        }
+      },
+      {
+        "optionId": "rep-cmp-missdisturb-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_miss_afraid_disturb"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Izin resminya keluar nih: kamu bebas ganggu aku kapan aja kalau lagi kangen."
+        }
+      },
+      {
+        "optionId": "rep-cmp-missdisturb-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_miss_afraid_disturb"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Makasih udah selalu mikirin waktuku. Tapi dengar kamu kangen itu justru bikin hariku terasa lebih hangat."
+        }
       }
     ]
   },
@@ -3088,6 +3856,24 @@
         "text": {
           "id": "Iya dong, ngobrol sama kamu selalu bikin suasana jadi lebih enak."
         }
+      },
+      {
+        "ref": "chat-1525"
+      },
+      {
+        "ref": "chat-1526"
+      },
+      {
+        "ref": "chat-1527"
+      },
+      {
+        "ref": "chat-1528"
+      },
+      {
+        "ref": "chat-1529"
+      },
+      {
+        "ref": "chat-1530"
       }
     ]
   },
@@ -3112,9 +3898,6 @@
     "options": [
       {
         "ref": "chat-244"
-      },
-      {
-        "ref": "chat-331"
       },
       {
         "ref": "chat-335"
@@ -3152,7 +3935,7 @@
         "optionId": "rep-doing-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -3266,6 +4049,54 @@
         "text": {
           "id": "Lagi santai nih, kebetulan pas banget kepikiran kamu terus chatmu masuk."
         }
+      },
+      {
+        "ref": "chat-1042"
+      },
+      {
+        "ref": "chat-1043"
+      },
+      {
+        "ref": "chat-1044"
+      },
+      {
+        "ref": "chat-1045"
+      },
+      {
+        "ref": "chat-1046"
+      },
+      {
+        "ref": "chat-1047"
+      },
+      {
+        "ref": "chat-1048"
+      },
+      {
+        "ref": "chat-1049"
+      },
+      {
+        "ref": "chat-1050"
+      },
+      {
+        "ref": "chat-1051"
+      },
+      {
+        "ref": "chat-1052"
+      },
+      {
+        "ref": "chat-1948"
+      },
+      {
+        "ref": "chat-1949"
+      },
+      {
+        "ref": "chat-1950"
+      },
+      {
+        "ref": "chat-1951"
+      },
+      {
+        "ref": "chat-1952"
       }
     ]
   },
@@ -3427,6 +4258,15 @@
         "text": {
           "id": "Pelan-pelan aja di jalan, yang penting sampai rumah dengan selamat."
         }
+      },
+      {
+        "ref": "chat-1832"
+      },
+      {
+        "ref": "chat-1833"
+      },
+      {
+        "ref": "chat-1834"
       }
     ],
     "safety": true
@@ -3557,6 +4397,33 @@
         "text": {
           "id": "Bahagia banget kalau ceritaku bisa bikin kamu senyum hari ini."
         }
+      },
+      {
+        "ref": "chat-1311"
+      },
+      {
+        "ref": "chat-1312"
+      },
+      {
+        "ref": "chat-1313"
+      },
+      {
+        "ref": "chat-1314"
+      },
+      {
+        "ref": "chat-1315"
+      },
+      {
+        "ref": "chat-1316"
+      },
+      {
+        "ref": "chat-1317"
+      },
+      {
+        "ref": "chat-1318"
+      },
+      {
+        "ref": "chat-1319"
       }
     ]
   },
@@ -3608,7 +4475,7 @@
         "optionId": "rep-fine-01",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -4128,6 +4995,87 @@
         "text": {
           "id": "Nggak apa-apa kok kalau belum jadi tidur. Ikutin ritmemu aja, nanti kalau udah ngantuk baru istirahat."
         }
+      },
+      {
+        "ref": "chat-1678"
+      },
+      {
+        "ref": "chat-1679"
+      },
+      {
+        "ref": "chat-1680"
+      },
+      {
+        "ref": "chat-1681"
+      },
+      {
+        "ref": "chat-1682"
+      },
+      {
+        "optionId": "rep-not-tired-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_tired"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukur deh kalau nggak capek! Berarti masih punya tenaga buat aktivitas hari ini."
+        }
+      },
+      {
+        "optionId": "rep-not-tired-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_tired"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Wah bateraimu kayaknya masih 100% nih, bagi sedikit dong semangatnya."
+        }
+      },
+      {
+        "optionId": "rep-not-tired-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_tired"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Seneng denger kamu masih seger. Tetap jaga ritme ya biar nggak mendadak drop."
+        }
       }
     ]
   },
@@ -4194,6 +5142,21 @@
         "text": {
           "id": "Senang deh kalau kita sepemikiran soal ini, ngobrolnya jadi makin nyambung."
         }
+      },
+      {
+        "ref": "chat-1683"
+      },
+      {
+        "ref": "chat-1684"
+      },
+      {
+        "ref": "chat-1685"
+      },
+      {
+        "ref": "chat-1686"
+      },
+      {
+        "ref": "chat-1687"
       }
     ]
   },
@@ -4373,6 +5336,39 @@
         "text": {
           "id": "Selamat makan ya, makan pelan-pelan dan dinikmati, nggak usah buru-buru balas."
         }
+      },
+      {
+        "ref": "chat-1136"
+      },
+      {
+        "ref": "chat-1137"
+      },
+      {
+        "ref": "chat-1138"
+      },
+      {
+        "ref": "chat-1139"
+      },
+      {
+        "ref": "chat-1140"
+      },
+      {
+        "ref": "chat-1141"
+      },
+      {
+        "ref": "chat-1142"
+      },
+      {
+        "ref": "chat-1143"
+      },
+      {
+        "ref": "chat-1144"
+      },
+      {
+        "ref": "chat-1145"
+      },
+      {
+        "ref": "chat-1146"
       }
     ]
   },
@@ -4408,9 +5404,6 @@
         "ref": "chat-514"
       },
       {
-        "ref": "chat-331"
-      },
-      {
         "optionId": "rep-ate-01",
         "stageMin": 1,
         "direction": "natural",
@@ -4434,7 +5427,7 @@
         "optionId": "rep-ate-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -4549,6 +5542,36 @@
         "text": {
           "id": "Kalau makanannya enak, lain kali kita harus cobain bareng dong! 😄"
         }
+      },
+      {
+        "ref": "chat-1147"
+      },
+      {
+        "ref": "chat-1148"
+      },
+      {
+        "ref": "chat-1149"
+      },
+      {
+        "ref": "chat-1150"
+      },
+      {
+        "ref": "chat-1151"
+      },
+      {
+        "ref": "chat-1152"
+      },
+      {
+        "ref": "chat-1153"
+      },
+      {
+        "ref": "chat-1154"
+      },
+      {
+        "ref": "chat-1155"
+      },
+      {
+        "ref": "chat-1156"
       }
     ]
   },
@@ -4577,26 +5600,6 @@
         "ref": "chat-266"
       },
       {
-        "ref": "chat-140"
-      },
-      {
-        "ref": "chat-219",
-        "excludes": [
-          "dinner",
-          "late_snack"
-        ]
-      },
-      {
-        "ref": "chat-342"
-      },
-      {
-        "ref": "chat-502",
-        "excludes": [
-          "breakfast",
-          "lunch"
-        ]
-      },
-      {
         "optionId": "rep-askeat-01",
         "stageMin": 1,
         "direction": "natural",
@@ -4613,14 +5616,14 @@
           "curiosity"
         ],
         "text": {
-          "id": "Udah barusan nih, makan yang simpel aja. Kamu sendiri udah makan belum?"
+          "id": "Lagi ngurusin urusan makan nih. Kamu sendiri gimana, hari ini makan enak apa?"
         }
       },
       {
         "optionId": "rep-askeat-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -4633,7 +5636,7 @@
           "reversal"
         ],
         "text": {
-          "id": "Belum nih, lagi nunggu inspirasi dari kamu. Menurut kamu enaknya makan apa hari ini? 😄"
+          "id": "Begitu kamu nanya perut langsung semangat nih, ada rekomendasi makanan enak hari ini nggak?"
         }
       },
       {
@@ -4653,7 +5656,7 @@
           "recognition"
         ],
         "text": {
-          "id": "Makasih udah nanyain ya, baru aja selesai makan. Kamu juga jangan sampai telat makan lho."
+          "id": "Makasih udah perhatian ya, kamu juga jangan lupa makan tepat waktu lho."
         }
       },
       {
@@ -4673,7 +5676,7 @@
           "reversal"
         ],
         "text": {
-          "id": "Udah dong, tapi kalau kamu yang ngajak makan lagi kayaknya perut masih bisa diajak kompromi. 😂"
+          "id": "Udah atau belum, kalau kamu yang kasih rekomendasi makanan enak, perutku selalu siap sedia kok."
         }
       },
       {
@@ -4693,7 +5696,7 @@
           "curiosity"
         ],
         "text": {
-          "id": "Baru mau cari makan nih. Kamu udah ada rekomendasi menu yang lagi enak banget?"
+          "id": "Makasih udah ngingetin soal urusan makan nih, kamu hari ini makannya gimana?"
         }
       },
       {
@@ -4713,7 +5716,7 @@
           "recognition"
         ],
         "text": {
-          "id": "Belum, lagi sedikit sibuk tadi. Begitu kamu nanya jadi langsung sadar ternyata udah jam makan."
+          "id": "Begitu kamu nanya baru sadar udah jam makan, makasih udah ngingetin ya, kamu udah makan?"
         }
       },
       {
@@ -4733,7 +5736,7 @@
           "recognition"
         ],
         "text": {
-          "id": "Udah kok, perhatian banget sih kamu. Hari ini kamu makan enak nggak?"
+          "id": "Kamu selalu perhatian deh nanyain gini, hari ini kamu makan enak nggak?"
         }
       },
       {
@@ -4752,8 +5755,41 @@
           "empathy"
         ],
         "text": {
-          "id": "Udah makan kok, tadi cukup kenyang. Kamu sendiri gimana, udah makan?"
+          "id": "Tenang, aku jaga pola makan kok. Kamu sendiri gimana, hari ini makan apa?"
         }
+      },
+      {
+        "ref": "chat-1157"
+      },
+      {
+        "ref": "chat-1158"
+      },
+      {
+        "ref": "chat-1159"
+      },
+      {
+        "ref": "chat-1160"
+      },
+      {
+        "ref": "chat-1161"
+      },
+      {
+        "ref": "chat-1162"
+      },
+      {
+        "ref": "chat-1163"
+      },
+      {
+        "ref": "chat-1164"
+      },
+      {
+        "ref": "chat-1165"
+      },
+      {
+        "ref": "chat-1166"
+      },
+      {
+        "ref": "chat-1167"
       }
     ]
   },
@@ -4777,9 +5813,6 @@
     "options": [
       {
         "ref": "chat-087"
-      },
-      {
-        "ref": "chat-277"
       },
       {
         "ref": "chat-864"
@@ -4811,7 +5844,7 @@
         "optionId": "rep-asktired-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -4866,6 +5899,81 @@
         "text": {
           "id": "Biasa aja kok, masih aman. Justru aku lebih penasaran hari kamu tadi gimana, berat nggak?"
         }
+      },
+      {
+        "ref": "chat-1688"
+      },
+      {
+        "ref": "chat-1689"
+      },
+      {
+        "ref": "chat-1690"
+      },
+      {
+        "ref": "chat-1691"
+      },
+      {
+        "ref": "chat-1692"
+      },
+      {
+        "optionId": "rep-ayt-sel-1",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Lumayan capek dikit sih hari ini, tapi masih aman kok. Kalau kamu sendiri gimana?"
+        }
+      },
+      {
+        "optionId": "rep-ayt-sel-2",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Baterai energinya sisa setengah, tapi masih semangat ngobrol sama kamu nih."
+        }
+      },
+      {
+        "optionId": "rep-ayt-sel-3",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Makasih udah nanya ya. Kalau capek mah tinggal istirahat bareng, kamu juga jangan diforsir."
+        }
       }
     ]
   },
@@ -4888,18 +5996,6 @@
       "baru nyampe rumah"
     ],
     "options": [
-      {
-        "ref": "chat-108"
-      },
-      {
-        "ref": "chat-495"
-      },
-      {
-        "ref": "chat-500"
-      },
-      {
-        "ref": "chat-641"
-      },
       {
         "ref": "chat-662"
       },
@@ -4960,7 +6056,7 @@
           "recognition"
         ],
         "text": {
-          "id": "Lega dengernya kamu udah sampai rumah. Malam ini nggak usah mikirin kerjaan lagi ya."
+          "id": "Syukur deh dengar kamu udah sampai rumah dengan aman. Akhirnya bisa santai dengan tenang."
         }
       },
       {
@@ -5019,6 +6115,120 @@
         "timeOfDay": "evening",
         "text": {
           "id": "Lega rasanya dengar kamu udah sampai. Semoga malam ini bisa istirahat nyenyak."
+        }
+      },
+      {
+        "ref": "chat-1075"
+      },
+      {
+        "ref": "chat-1076"
+      },
+      {
+        "ref": "chat-1077",
+        "timeOfDay": "evening"
+      },
+      {
+        "ref": "chat-1078"
+      },
+      {
+        "ref": "chat-1079"
+      },
+      {
+        "ref": "chat-1080"
+      },
+      {
+        "ref": "chat-1081"
+      },
+      {
+        "ref": "chat-1082",
+        "timeOfDay": "evening"
+      },
+      {
+        "ref": "chat-1083"
+      },
+      {
+        "ref": "chat-1084"
+      },
+      {
+        "ref": "chat-1085"
+      },
+      {
+        "ref": "chat-2030"
+      },
+      {
+        "ref": "chat-2032",
+        "timeOfDay": "evening"
+      },
+      {
+        "ref": "chat-2035"
+      },
+      {
+        "ref": "chat-2038"
+      },
+      {
+        "optionId": "rep-cmp-homerain-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_home_rain_stop"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wah pas banget timing-nya! Yang penting udah aman sampai rumah nggak kena hujan deras."
+        }
+      },
+      {
+        "optionId": "rep-cmp-homerain-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_home_rain_stop"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Hujannya kayak cuma nungguin kamu masuk rumah dulu baru resmi selesai tugas."
+        }
+      },
+      {
+        "optionId": "rep-cmp-homerain-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_home_rain_stop"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukur deh nggak kehujanan lama di jalan. Ganti baju kering dulu biar badan tetap hangat."
         }
       }
     ]
@@ -5094,6 +6304,15 @@
       },
       {
         "ref": "chat-783"
+      },
+      {
+        "ref": "chat-1839"
+      },
+      {
+        "ref": "chat-1840"
+      },
+      {
+        "ref": "chat-1841"
       }
     ]
   },
@@ -5205,6 +6424,105 @@
         ],
         "text": {
           "id": "Kamu udah kerja keras banget hari ini. Nggak usah buru-buru balas, fokus beresin dulu, nanti pulang hati-hati ya."
+        }
+      },
+      {
+        "ref": "chat-1115"
+      },
+      {
+        "ref": "chat-1116"
+      },
+      {
+        "ref": "chat-1117"
+      },
+      {
+        "ref": "chat-1118"
+      },
+      {
+        "ref": "chat-1119"
+      },
+      {
+        "ref": "chat-1120"
+      },
+      {
+        "ref": "chat-1121"
+      },
+      {
+        "ref": "chat-1122"
+      },
+      {
+        "ref": "chat-1123"
+      },
+      {
+        "ref": "chat-1124"
+      },
+      {
+        "ref": "chat-1125"
+      },
+      {
+        "optionId": "rep-cmp-rev1-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_revise_back_v1"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Astaga itu rasanya nyesek banget ya. Tapi setidaknya sekarang semua orang akhirnya yakin versi awal memang terbaik."
+        }
+      },
+      {
+        "optionId": "rep-cmp-rev1-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_revise_back_v1"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Revisi tujuh kali cuma buat ngasih perjalanan nostalgia ke versi pertama. Insting pertamamu emang juara."
+        }
+      },
+      {
+        "optionId": "rep-cmp-rev1-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_revise_back_v1"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Pasti capek banget tenaganya kebuang di revisi. Habis ini jangan lupa kasih diri sendiri waktu buat napas."
         }
       }
     ]
@@ -5379,6 +6697,36 @@
         "text": {
           "id": "Pasti nggak nyaman banget aktivitas pas panas terik. Semangat ya, jangan lupa minum."
         }
+      },
+      {
+        "ref": "chat-1190"
+      },
+      {
+        "ref": "chat-1191"
+      },
+      {
+        "ref": "chat-1192"
+      },
+      {
+        "ref": "chat-1193"
+      },
+      {
+        "ref": "chat-1194"
+      },
+      {
+        "ref": "chat-1195"
+      },
+      {
+        "ref": "chat-1196"
+      },
+      {
+        "ref": "chat-1197"
+      },
+      {
+        "ref": "chat-1198"
+      },
+      {
+        "ref": "chat-1199"
       }
     ]
   },
@@ -5514,6 +6862,36 @@
         "text": {
           "id": "Jangan sampai masuk angin ya. Pakai jaket atau minum sesuatu yang hangat."
         }
+      },
+      {
+        "ref": "chat-1200"
+      },
+      {
+        "ref": "chat-1201"
+      },
+      {
+        "ref": "chat-1202"
+      },
+      {
+        "ref": "chat-1203"
+      },
+      {
+        "ref": "chat-1204"
+      },
+      {
+        "ref": "chat-1205"
+      },
+      {
+        "ref": "chat-1206"
+      },
+      {
+        "ref": "chat-1207"
+      },
+      {
+        "ref": "chat-1208"
+      },
+      {
+        "ref": "chat-1209"
       }
     ]
   },
@@ -5571,7 +6949,7 @@
         "optionId": "rep-signal-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -5646,6 +7024,21 @@
         "text": {
           "id": "Aman kok, pesannya tetap masuk walau agak telat. Semoga cepat nyala lagi ya."
         }
+      },
+      {
+        "ref": "chat-1615"
+      },
+      {
+        "ref": "chat-1616"
+      },
+      {
+        "ref": "chat-1617"
+      },
+      {
+        "ref": "chat-1618"
+      },
+      {
+        "ref": "chat-1619"
       }
     ]
   },
@@ -5795,6 +7188,21 @@
         "text": {
           "id": "Nanti kalau udah datang langsung nikmatin dulu ya, nggak usah buru-buru balas."
         }
+      },
+      {
+        "ref": "chat-1620"
+      },
+      {
+        "ref": "chat-1621"
+      },
+      {
+        "ref": "chat-1622"
+      },
+      {
+        "ref": "chat-1623"
+      },
+      {
+        "ref": "chat-1624"
       }
     ]
   },
@@ -5841,6 +7249,24 @@
       },
       {
         "ref": "chat-589"
+      },
+      {
+        "ref": "chat-1625"
+      },
+      {
+        "ref": "chat-1626"
+      },
+      {
+        "ref": "chat-1627"
+      },
+      {
+        "ref": "chat-1628"
+      },
+      {
+        "ref": "chat-1629"
+      },
+      {
+        "ref": "chat-1630"
       }
     ]
   },
@@ -5965,6 +7391,24 @@
         "text": {
           "id": "Semangat puasanya! Nanti sore udah kepikiran mau takjil apa belum? 😄"
         }
+      },
+      {
+        "ref": "chat-1835"
+      },
+      {
+        "ref": "chat-1836",
+        "requires": [
+          "ramadan_iftar"
+        ]
+      },
+      {
+        "ref": "chat-1837",
+        "requires": [
+          "ramadan_iftar"
+        ]
+      },
+      {
+        "ref": "chat-1838"
       }
     ],
     "safety": true
@@ -5998,9 +7442,6 @@
         "ref": "chat-500"
       },
       {
-        "ref": "chat-641"
-      },
-      {
         "ref": "chat-653"
       },
       {
@@ -6027,7 +7468,7 @@
         "optionId": "rep-shower-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -6062,6 +7503,21 @@
         "text": {
           "id": "Habis mandi pasti badan langsung terasa lebih ringan ya. Nanti lanjut ngobrol kalau udah santai."
         }
+      },
+      {
+        "ref": "chat-1703"
+      },
+      {
+        "ref": "chat-1704"
+      },
+      {
+        "ref": "chat-1705"
+      },
+      {
+        "ref": "chat-1706"
+      },
+      {
+        "ref": "chat-1707"
       }
     ]
   },
@@ -6192,6 +7648,24 @@
         "text": {
           "id": "Sekarang udah aman di tempat tujuan kan? Nanti sempatin beli kopi biar melek."
         }
+      },
+      {
+        "ref": "chat-1585"
+      },
+      {
+        "ref": "chat-1586"
+      },
+      {
+        "ref": "chat-1587"
+      },
+      {
+        "ref": "chat-1588"
+      },
+      {
+        "ref": "chat-1589"
+      },
+      {
+        "ref": "chat-1590"
       }
     ]
   },
@@ -6313,6 +7787,36 @@
         "text": {
           "id": "Jangan merasa bersalah kalau lagi males gerak. Tubuhmu juga butuh jeda."
         }
+      },
+      {
+        "ref": "chat-1221"
+      },
+      {
+        "ref": "chat-1222"
+      },
+      {
+        "ref": "chat-1223"
+      },
+      {
+        "ref": "chat-1224"
+      },
+      {
+        "ref": "chat-1225"
+      },
+      {
+        "ref": "chat-1226"
+      },
+      {
+        "ref": "chat-1227"
+      },
+      {
+        "ref": "chat-1228"
+      },
+      {
+        "ref": "chat-1229"
+      },
+      {
+        "ref": "chat-1230"
       }
     ]
   },
@@ -6376,6 +7880,21 @@
         "text": {
           "id": "Biar gampang, kasih tahu aja satu hal yang pasti kamu nggak mau hari ini, sisanya aku bantuin pilih."
         }
+      },
+      {
+        "ref": "chat-1708"
+      },
+      {
+        "ref": "chat-1709"
+      },
+      {
+        "ref": "chat-1710"
+      },
+      {
+        "ref": "chat-1711"
+      },
+      {
+        "ref": "chat-1712"
       }
     ]
   },
@@ -6475,6 +7994,21 @@
         "text": {
           "id": "Beneran dong! Kalau nggak percaya nanti aku kasih buktinya pelan-pelan ya. 😄"
         }
+      },
+      {
+        "ref": "chat-1713"
+      },
+      {
+        "ref": "chat-1714"
+      },
+      {
+        "ref": "chat-1715"
+      },
+      {
+        "ref": "chat-1716"
+      },
+      {
+        "ref": "chat-1717"
       }
     ]
   },
@@ -6546,6 +8080,18 @@
         "text": {
           "id": "Nggak apa-apa sama sekali kok, santai aja. Yang penting sekarang urusan kamu udah beres kan?"
         }
+      },
+      {
+        "ref": "chat-1816"
+      },
+      {
+        "ref": "chat-1817"
+      },
+      {
+        "ref": "chat-1818"
+      },
+      {
+        "ref": "chat-1819"
       }
     ]
   },
@@ -6680,6 +8226,36 @@
         "text": {
           "id": "Nggak masalah sama sekali, senang kok bisa bantu sedikit."
         }
+      },
+      {
+        "ref": "chat-1320"
+      },
+      {
+        "ref": "chat-1321"
+      },
+      {
+        "ref": "chat-1322"
+      },
+      {
+        "ref": "chat-1323"
+      },
+      {
+        "ref": "chat-1324"
+      },
+      {
+        "ref": "chat-1325"
+      },
+      {
+        "ref": "chat-1326"
+      },
+      {
+        "ref": "chat-1327"
+      },
+      {
+        "ref": "chat-1328"
+      },
+      {
+        "ref": "chat-1329"
       }
     ]
   },
@@ -6786,6 +8362,117 @@
         "text": {
           "id": "Waduh jadi malu nih, makasih banyak atas pujiannya!"
         }
+      },
+      {
+        "ref": "chat-1330"
+      },
+      {
+        "ref": "chat-1331"
+      },
+      {
+        "ref": "chat-1332"
+      },
+      {
+        "ref": "chat-1333"
+      },
+      {
+        "ref": "chat-1334"
+      },
+      {
+        "ref": "chat-1335"
+      },
+      {
+        "ref": "chat-1336"
+      },
+      {
+        "ref": "chat-1337"
+      },
+      {
+        "ref": "chat-1338"
+      },
+      {
+        "ref": "chat-1339"
+      },
+      {
+        "ref": "chat-1986"
+      },
+      {
+        "ref": "chat-1987"
+      },
+      {
+        "ref": "chat-1988"
+      },
+      {
+        "ref": "chat-1989"
+      },
+      {
+        "ref": "chat-1990"
+      },
+      {
+        "optionId": "rep-cmp-photo100-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_photo_100_1"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Klasik banget! Tapi nggak apa-apa, yang penting dari seratus itu ada satu yang benar-benar juara."
+        }
+      },
+      {
+        "optionId": "rep-cmp-photo100-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_photo_100_1"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Rasio seleksi 1 dari 100 itu udah sekelas fotografer majalah nih! Penasaran sama yang terpilih."
+        }
+      },
+      {
+        "optionId": "rep-cmp-photo100-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_photo_100_1"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak rugi dong jepret banyak kalau hasilnya bikin senyum. Simpan baik-baik foto favoritmu itu."
+        }
       }
     ]
   },
@@ -6837,6 +8524,36 @@
       },
       {
         "ref": "chat-878"
+      },
+      {
+        "ref": "chat-1444"
+      },
+      {
+        "ref": "chat-1445"
+      },
+      {
+        "ref": "chat-1446"
+      },
+      {
+        "ref": "chat-1447"
+      },
+      {
+        "ref": "chat-1448"
+      },
+      {
+        "ref": "chat-2020"
+      },
+      {
+        "ref": "chat-2022"
+      },
+      {
+        "ref": "chat-2025"
+      },
+      {
+        "ref": "chat-2027"
+      },
+      {
+        "ref": "chat-2028"
       }
     ]
   },
@@ -6954,6 +8671,51 @@
         "text": {
           "id": "Pagi! Jangan lupa sarapan biar nggak lemas, semangat buat hari ini ya."
         }
+      },
+      {
+        "ref": "chat-1021"
+      },
+      {
+        "ref": "chat-1022"
+      },
+      {
+        "ref": "chat-1023"
+      },
+      {
+        "ref": "chat-1024"
+      },
+      {
+        "ref": "chat-1025"
+      },
+      {
+        "ref": "chat-1026"
+      },
+      {
+        "ref": "chat-1027"
+      },
+      {
+        "ref": "chat-1028"
+      },
+      {
+        "ref": "chat-1029"
+      },
+      {
+        "ref": "chat-1030"
+      },
+      {
+        "ref": "chat-1943"
+      },
+      {
+        "ref": "chat-1944"
+      },
+      {
+        "ref": "chat-1945"
+      },
+      {
+        "ref": "chat-1946"
+      },
+      {
+        "ref": "chat-1947"
       }
     ]
   },
@@ -7100,6 +8862,27 @@
         "text": {
           "id": "Kalau udah selesai nanti, coba istirahat sebentar dan lepasin dulu pikiran soal kerjaan. Jangan sampai kebawa stres terus."
         }
+      },
+      {
+        "ref": "chat-1542"
+      },
+      {
+        "ref": "chat-1543"
+      },
+      {
+        "ref": "chat-1544"
+      },
+      {
+        "ref": "chat-1545"
+      },
+      {
+        "ref": "chat-1546"
+      },
+      {
+        "ref": "chat-1547"
+      },
+      {
+        "ref": "chat-1548"
       }
     ],
     "safety": true
@@ -7123,9 +8906,6 @@
     ],
     "options": [
       {
-        "ref": "chat-108"
-      },
-      {
         "ref": "chat-244"
       },
       {
@@ -7145,14 +8925,14 @@
           "curiosity"
         ],
         "text": {
-          "id": "Udah sampai rumah dengan aman kok barusan. Kamu sendiri lagi di mana?"
+          "id": "Aku di sini aman-aman aja kok. Kamu sendiri lagi ngapain nih?"
         }
       },
       {
         "optionId": "rep-askwhere-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -7165,7 +8945,7 @@
           "reversal"
         ],
         "text": {
-          "id": "Baru aja mendarat di rumah dengan selamat! Lapor komandan, situasi aman terkendali. 😄"
+          "id": "Lapor komandan, orangnya aman dan online, situasi terkendali!"
         }
       },
       {
@@ -7185,7 +8965,7 @@
           "recognition"
         ],
         "text": {
-          "id": "Makasih udah ngecek ya, aku udah di rumah sekarang. Kamu juga udah santai kan?"
+          "id": "Makasih udah nanyain ya, aku aman kok di sini. Hari kamu gimana, lancar?"
         }
       },
       {
@@ -7205,7 +8985,7 @@
           "curiosity"
         ],
         "text": {
-          "id": "Masih di jalan pulang nih, sebentar lagi sampai. Nanti kalau udah di rumah aku kabarin ya."
+          "id": "Aku aman-aman aja kok, tumben nih nanyain lagi di mana?"
         }
       },
       {
@@ -7225,7 +9005,7 @@
           "reversal"
         ],
         "text": {
-          "id": "Lagi di luar sebentar cari angin, kenapa nih, mau nitip sesuatu? 😄"
+          "id": "Selalu siap dipanggil nih, kenapa? Ada rencana seru ya?"
         }
       },
       {
@@ -7245,8 +9025,23 @@
           "recognition"
         ],
         "text": {
-          "id": "Baru aja sampai. Senang sih kalau ada yang nanyain udah sampai apa belum."
+          "id": "Tenang aja, aku baik-baik aja kok. Senang deh rasanya ada yang peduli dan nanyain gini."
         }
+      },
+      {
+        "ref": "chat-1693"
+      },
+      {
+        "ref": "chat-1694"
+      },
+      {
+        "ref": "chat-1695"
+      },
+      {
+        "ref": "chat-1696"
+      },
+      {
+        "ref": "chat-1697"
       }
     ]
   },
@@ -7342,6 +9137,21 @@
         "text": {
           "id": "Kalau udah kekenyangan gini, biasanya tahap berikutnya langsung masuk mode ngantuk ya. 😄"
         }
+      },
+      {
+        "ref": "chat-1698"
+      },
+      {
+        "ref": "chat-1699"
+      },
+      {
+        "ref": "chat-1700"
+      },
+      {
+        "ref": "chat-1701"
+      },
+      {
+        "ref": "chat-1702"
       }
     ]
   },
@@ -7404,6 +9214,27 @@
       },
       {
         "ref": "chat-586"
+      },
+      {
+        "ref": "chat-1340"
+      },
+      {
+        "ref": "chat-1341"
+      },
+      {
+        "ref": "chat-1342"
+      },
+      {
+        "ref": "chat-1343"
+      },
+      {
+        "ref": "chat-1344"
+      },
+      {
+        "ref": "chat-1345"
+      },
+      {
+        "ref": "chat-1346"
       }
     ]
   },
@@ -7564,6 +9395,24 @@
         "text": {
           "id": "Aku ikut senang banget dengernya, kamu memang layak banget dapat kenaikan ini."
         }
+      },
+      {
+        "ref": "chat-1347"
+      },
+      {
+        "ref": "chat-1348"
+      },
+      {
+        "ref": "chat-1349"
+      },
+      {
+        "ref": "chat-1350"
+      },
+      {
+        "ref": "chat-1351"
+      },
+      {
+        "ref": "chat-1352"
       }
     ]
   },
@@ -7694,6 +9543,27 @@
         "text": {
           "id": "Semoga langkah baru ini bikin kamu makin berkembang dan tetap nikmatin prosesnya ya."
         }
+      },
+      {
+        "ref": "chat-1353"
+      },
+      {
+        "ref": "chat-1354"
+      },
+      {
+        "ref": "chat-1355"
+      },
+      {
+        "ref": "chat-1356"
+      },
+      {
+        "ref": "chat-1357"
+      },
+      {
+        "ref": "chat-1358"
+      },
+      {
+        "ref": "chat-1359"
       }
     ]
   },
@@ -7855,6 +9725,27 @@
         "text": {
           "id": "Lega banget pasti rasanya ya? Habis ini mau kasih reward apa nih buat diri sendiri?"
         }
+      },
+      {
+        "ref": "chat-1360"
+      },
+      {
+        "ref": "chat-1361"
+      },
+      {
+        "ref": "chat-1362"
+      },
+      {
+        "ref": "chat-1363"
+      },
+      {
+        "ref": "chat-1364"
+      },
+      {
+        "ref": "chat-1365"
+      },
+      {
+        "ref": "chat-1366"
       }
     ]
   },
@@ -7918,6 +9809,27 @@
         "text": {
           "id": "Keren banget! Dipuji di kerjaan itu bikin semua usaha sebelumnya terasa banget artinya ya."
         }
+      },
+      {
+        "ref": "chat-1367"
+      },
+      {
+        "ref": "chat-1368"
+      },
+      {
+        "ref": "chat-1369"
+      },
+      {
+        "ref": "chat-1370"
+      },
+      {
+        "ref": "chat-1371"
+      },
+      {
+        "ref": "chat-1372"
+      },
+      {
+        "ref": "chat-1373"
       }
     ]
   },
@@ -7997,6 +9909,93 @@
         "text": {
           "id": "Selamat menikmati hasil kerja keras sebulan penuh ya! Jangan lupa sisihin sedikit buat bahagiain diri sendiri."
         }
+      },
+      {
+        "ref": "chat-1374"
+      },
+      {
+        "ref": "chat-1375"
+      },
+      {
+        "ref": "chat-1376"
+      },
+      {
+        "ref": "chat-1377"
+      },
+      {
+        "ref": "chat-1378"
+      },
+      {
+        "ref": "chat-1379"
+      },
+      {
+        "ref": "chat-1380"
+      },
+      {
+        "optionId": "rep-cmp-paydayjob-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_payday_loves_job"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Efek tanggal muda memang ajaib ya. Semoga semangatnya bertahan lama bulan ini!"
+        }
+      },
+      {
+        "optionId": "rep-cmp-paydayjob-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_payday_loves_job"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Tiba-tiba semua drama kerjaan kelihatan kecil pas saldo baru masuk ya! Jangan lupa sisihin sedikit buat self-reward."
+        }
+      },
+      {
+        "optionId": "rep-cmp-paydayjob-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_payday_loves_job"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Seneng banget lihat kamu ikut lega pas gajian. Itu hasil kerja kerasmu sendiri, nikmati ya."
+        }
       }
     ]
   },
@@ -8061,6 +10060,27 @@
       },
       {
         "ref": "chat-582"
+      },
+      {
+        "ref": "chat-1381"
+      },
+      {
+        "ref": "chat-1382"
+      },
+      {
+        "ref": "chat-1383"
+      },
+      {
+        "ref": "chat-1384"
+      },
+      {
+        "ref": "chat-1385"
+      },
+      {
+        "ref": "chat-1386"
+      },
+      {
+        "ref": "chat-1387"
       }
     ]
   },
@@ -8158,6 +10178,24 @@
         "text": {
           "id": "Seru banget! Momen paling menegangkan pas lomba tadi di bagian mana nih?"
         }
+      },
+      {
+        "ref": "chat-1388"
+      },
+      {
+        "ref": "chat-1389"
+      },
+      {
+        "ref": "chat-1390"
+      },
+      {
+        "ref": "chat-1391"
+      },
+      {
+        "ref": "chat-1392"
+      },
+      {
+        "ref": "chat-1393"
       }
     ]
   },
@@ -8318,6 +10356,27 @@
         "text": {
           "id": "Aku ikut bangga banget sama kamu, semoga di tempat baru nanti jauh lebih nyaman dan berkembang."
         }
+      },
+      {
+        "ref": "chat-1394"
+      },
+      {
+        "ref": "chat-1395"
+      },
+      {
+        "ref": "chat-1396"
+      },
+      {
+        "ref": "chat-1397"
+      },
+      {
+        "ref": "chat-1398"
+      },
+      {
+        "ref": "chat-1399"
+      },
+      {
+        "ref": "chat-1400"
       }
     ]
   },
@@ -8382,6 +10441,27 @@
       },
       {
         "ref": "chat-550"
+      },
+      {
+        "ref": "chat-1401"
+      },
+      {
+        "ref": "chat-1402"
+      },
+      {
+        "ref": "chat-1403"
+      },
+      {
+        "ref": "chat-1404"
+      },
+      {
+        "ref": "chat-1405"
+      },
+      {
+        "ref": "chat-1406"
+      },
+      {
+        "ref": "chat-1407"
       }
     ]
   },
@@ -8439,6 +10519,36 @@
       },
       {
         "ref": "chat-329"
+      },
+      {
+        "ref": "chat-1673"
+      },
+      {
+        "ref": "chat-1674"
+      },
+      {
+        "ref": "chat-1675"
+      },
+      {
+        "ref": "chat-1676"
+      },
+      {
+        "ref": "chat-1677"
+      },
+      {
+        "ref": "chat-1991"
+      },
+      {
+        "ref": "chat-1992"
+      },
+      {
+        "ref": "chat-1994"
+      },
+      {
+        "ref": "chat-1996"
+      },
+      {
+        "ref": "chat-1999"
       }
     ]
   },
@@ -8487,7 +10597,7 @@
       {
         "optionId": "rep-readnr-01",
         "stageMin": 1,
-        "direction": "natural",
+        "direction": "support",
         "surprise": 34,
         "warmth": 78,
         "clarity": 92,
@@ -8503,6 +10613,21 @@
         "text": {
           "id": "Halo, santai aja ya kalau tadi lagi sibuk. Kebetulan aku lagi kepikiran sesuatu yang seru, mau cerita dikit."
         }
+      },
+      {
+        "ref": "chat-1647"
+      },
+      {
+        "ref": "chat-1648"
+      },
+      {
+        "ref": "chat-1649"
+      },
+      {
+        "ref": "chat-1650"
+      },
+      {
+        "ref": "chat-1651"
       }
     ],
     "safety": true
@@ -8548,6 +10673,24 @@
       },
       {
         "ref": "chat-374"
+      },
+      {
+        "ref": "chat-1652"
+      },
+      {
+        "ref": "chat-1653"
+      },
+      {
+        "ref": "chat-1654"
+      },
+      {
+        "ref": "chat-1655"
+      },
+      {
+        "ref": "chat-1656"
+      },
+      {
+        "ref": "chat-1657"
       }
     ]
   },
@@ -8599,6 +10742,18 @@
       },
       {
         "ref": "chat-404"
+      },
+      {
+        "ref": "chat-1658"
+      },
+      {
+        "ref": "chat-1659"
+      },
+      {
+        "ref": "chat-1660"
+      },
+      {
+        "ref": "chat-1661"
       }
     ]
   },
@@ -8647,6 +10802,24 @@
       },
       {
         "ref": "chat-415"
+      },
+      {
+        "ref": "chat-1662"
+      },
+      {
+        "ref": "chat-1663"
+      },
+      {
+        "ref": "chat-1664"
+      },
+      {
+        "ref": "chat-1665"
+      },
+      {
+        "ref": "chat-1666"
+      },
+      {
+        "ref": "chat-1667"
       }
     ],
     "safety": true
@@ -8705,6 +10878,21 @@
       },
       {
         "ref": "chat-442"
+      },
+      {
+        "ref": "chat-1668"
+      },
+      {
+        "ref": "chat-1669"
+      },
+      {
+        "ref": "chat-1670"
+      },
+      {
+        "ref": "chat-1671"
+      },
+      {
+        "ref": "chat-1672"
       }
     ]
   },
@@ -8782,6 +10970,39 @@
         "text": {
           "id": "Pencahayaan sama ekspresinya natural banget, kelihatan lagi happy ya hari ini."
         }
+      },
+      {
+        "ref": "chat-1449"
+      },
+      {
+        "ref": "chat-1450"
+      },
+      {
+        "ref": "chat-1451"
+      },
+      {
+        "ref": "chat-1452"
+      },
+      {
+        "ref": "chat-1453"
+      },
+      {
+        "ref": "chat-1454"
+      },
+      {
+        "ref": "chat-1455"
+      },
+      {
+        "ref": "chat-2021"
+      },
+      {
+        "ref": "chat-2023"
+      },
+      {
+        "ref": "chat-2024"
+      },
+      {
+        "ref": "chat-2026"
       }
     ]
   },
@@ -8859,6 +11080,24 @@
         "text": {
           "id": "Tampilannya menggoda banget! Ini di daerah mana, rasanya seenak tampilannya nggak?"
         }
+      },
+      {
+        "ref": "chat-1456"
+      },
+      {
+        "ref": "chat-1457"
+      },
+      {
+        "ref": "chat-1458"
+      },
+      {
+        "ref": "chat-1459"
+      },
+      {
+        "ref": "chat-1460"
+      },
+      {
+        "ref": "chat-1461"
       }
     ]
   },
@@ -8920,6 +11159,27 @@
       },
       {
         "ref": "chat-890"
+      },
+      {
+        "ref": "chat-1462"
+      },
+      {
+        "ref": "chat-1463"
+      },
+      {
+        "ref": "chat-1464"
+      },
+      {
+        "ref": "chat-1465"
+      },
+      {
+        "ref": "chat-1466"
+      },
+      {
+        "ref": "chat-1467"
+      },
+      {
+        "ref": "chat-1468"
       }
     ]
   },
@@ -8979,9 +11239,6 @@
         "ref": "chat-633"
       },
       {
-        "ref": "chat-634"
-      },
-      {
         "ref": "chat-639"
       },
       {
@@ -9017,7 +11274,7 @@
           "night_shift_ongoing"
         ],
         "eventState": "planned",
-        "surprise": 48,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 94,
         "engagement": 76,
@@ -9054,6 +11311,24 @@
         "text": {
           "id": "Semangat buat shift malam besok ya. Atur waktu tidur dari besok biar badannya tetap fit."
         }
+      },
+      {
+        "ref": "chat-1549"
+      },
+      {
+        "ref": "chat-1550"
+      },
+      {
+        "ref": "chat-1551"
+      },
+      {
+        "ref": "chat-1552"
+      },
+      {
+        "ref": "chat-1553"
+      },
+      {
+        "ref": "chat-1554"
       }
     ]
   },
@@ -9195,6 +11470,27 @@
         "text": {
           "id": "Haha nggak apa-apa, aku nggak maksa kok. Ngobrol santai kayak gini juga udah enak banget."
         }
+      },
+      {
+        "ref": "chat-1486"
+      },
+      {
+        "ref": "chat-1487"
+      },
+      {
+        "ref": "chat-1488"
+      },
+      {
+        "ref": "chat-1489"
+      },
+      {
+        "ref": "chat-1490"
+      },
+      {
+        "ref": "chat-1491"
+      },
+      {
+        "ref": "chat-1492"
       }
     ]
   },
@@ -9292,6 +11588,27 @@
         "text": {
           "id": "Wah mulai investigasi nih? 😄 Tenang aja, obrolan yang seru begini nggak gampang ditemuin kok."
         }
+      },
+      {
+        "ref": "chat-1493"
+      },
+      {
+        "ref": "chat-1494"
+      },
+      {
+        "ref": "chat-1495"
+      },
+      {
+        "ref": "chat-1496"
+      },
+      {
+        "ref": "chat-1497"
+      },
+      {
+        "ref": "chat-1498"
+      },
+      {
+        "ref": "chat-1499"
       }
     ]
   },
@@ -9413,6 +11730,27 @@
         "text": {
           "id": "Salah satunya karena ngobrol sama kamu nggak pernah terasa membosankan. 😄"
         }
+      },
+      {
+        "ref": "chat-1500"
+      },
+      {
+        "ref": "chat-1501"
+      },
+      {
+        "ref": "chat-1502"
+      },
+      {
+        "ref": "chat-1503"
+      },
+      {
+        "ref": "chat-1504"
+      },
+      {
+        "ref": "chat-1505"
+      },
+      {
+        "ref": "chat-1506"
       }
     ]
   },
@@ -9543,6 +11881,24 @@
         "text": {
           "id": "Selama ini fokus kerja sama nikmatin hidup dulu, jadi nggak pernah maksa harus cepat-cepat."
         }
+      },
+      {
+        "ref": "chat-1507"
+      },
+      {
+        "ref": "chat-1508"
+      },
+      {
+        "ref": "chat-1509"
+      },
+      {
+        "ref": "chat-1510"
+      },
+      {
+        "ref": "chat-1511"
+      },
+      {
+        "ref": "chat-1512"
       }
     ]
   },
@@ -9665,6 +12021,24 @@
         "text": {
           "id": "Aku ngerti kok perasaan kamu, makasih ya udah jujur. Buat aku kamu tetap spesial."
         }
+      },
+      {
+        "ref": "chat-1513"
+      },
+      {
+        "ref": "chat-1514"
+      },
+      {
+        "ref": "chat-1515"
+      },
+      {
+        "ref": "chat-1516"
+      },
+      {
+        "ref": "chat-1517"
+      },
+      {
+        "ref": "chat-1518"
       }
     ]
   },
@@ -9773,7 +12147,7 @@
           "reject_meet"
         ],
         "text": {
-          "id": "Oke, paham banget. Nanti kapan-kapan kalau kamu lagi longgar baru kita atur lagi ya."
+          "id": "Oke, paham banget kok. Fokus aja sama urusanmu dulu, nggak usah merasa nggak enak ya."
         }
       },
       {
@@ -9906,6 +12280,12 @@
         "text": {
           "id": "Siap, aku mengerti kok. Semoga sisa harimu berjalan lancar ya."
         }
+      },
+      {
+        "ref": "chat-1842"
+      },
+      {
+        "ref": "chat-1843"
       }
     ]
   },
@@ -9969,6 +12349,21 @@
       },
       {
         "ref": "chat-992"
+      },
+      {
+        "ref": "chat-1531"
+      },
+      {
+        "ref": "chat-1532"
+      },
+      {
+        "ref": "chat-1533"
+      },
+      {
+        "ref": "chat-1534"
+      },
+      {
+        "ref": "chat-1535"
       }
     ]
   },
@@ -10024,6 +12419,39 @@
       },
       {
         "ref": "chat-957"
+      },
+      {
+        "ref": "chat-1536"
+      },
+      {
+        "ref": "chat-1537"
+      },
+      {
+        "ref": "chat-1538"
+      },
+      {
+        "ref": "chat-1539"
+      },
+      {
+        "ref": "chat-1540"
+      },
+      {
+        "ref": "chat-1541"
+      },
+      {
+        "ref": "chat-2001"
+      },
+      {
+        "ref": "chat-2003"
+      },
+      {
+        "ref": "chat-2006"
+      },
+      {
+        "ref": "chat-2008"
+      },
+      {
+        "ref": "chat-2010"
       }
     ]
   },
@@ -10090,6 +12518,24 @@
         "text": {
           "id": "Rajin banget sih masak sendiri! Masakan rumah emang paling bikin badan dan hati hangat."
         }
+      },
+      {
+        "ref": "chat-1408"
+      },
+      {
+        "ref": "chat-1409"
+      },
+      {
+        "ref": "chat-1410"
+      },
+      {
+        "ref": "chat-1411"
+      },
+      {
+        "ref": "chat-1412"
+      },
+      {
+        "ref": "chat-1413"
       }
     ]
   },
@@ -10270,6 +12716,90 @@
         "text": {
           "id": "Syukurlah hari ini bisa istirahat. Kamu layak banget dapet waktu buat nge-charge diri sendiri."
         }
+      },
+      {
+        "ref": "chat-1641"
+      },
+      {
+        "ref": "chat-1642"
+      },
+      {
+        "ref": "chat-1643"
+      },
+      {
+        "ref": "chat-1644"
+      },
+      {
+        "ref": "chat-1645"
+      },
+      {
+        "ref": "chat-1646"
+      },
+      {
+        "optionId": "rep-cmp-restguilt-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_rest_guilt"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Istirahat itu bukan buang waktu kok. Badan sama otak juga butuh hari tenang buat pulih lagi."
+        }
+      },
+      {
+        "optionId": "rep-cmp-restguilt-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_rest_guilt"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Mode recharge penuh emang sering kelihatan kayak nggak ngapa-ngapain, padahal itu investasi biar besok nggak crash."
+        }
+      },
+      {
+        "optionId": "rep-cmp-restguilt-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_rest_guilt"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak usah merasa bersalah karena istirahat sehari. Kamu udah sering capek, wajar banget butuh jeda."
+        }
       }
     ]
   },
@@ -10317,6 +12847,24 @@
       },
       {
         "ref": "chat-869"
+      },
+      {
+        "ref": "chat-1414"
+      },
+      {
+        "ref": "chat-1415"
+      },
+      {
+        "ref": "chat-1416"
+      },
+      {
+        "ref": "chat-1417"
+      },
+      {
+        "ref": "chat-1418"
+      },
+      {
+        "ref": "chat-1419"
       }
     ]
   },
@@ -10383,6 +12931,24 @@
         "text": {
           "id": "Sesekali beli sesuatu buat nyenengin diri sendiri itu bagus kok, yang penting kamu happy pakainya."
         }
+      },
+      {
+        "ref": "chat-1420"
+      },
+      {
+        "ref": "chat-1421"
+      },
+      {
+        "ref": "chat-1422"
+      },
+      {
+        "ref": "chat-1423"
+      },
+      {
+        "ref": "chat-1424"
+      },
+      {
+        "ref": "chat-1425"
       }
     ]
   },
@@ -10494,6 +13060,39 @@
         "text": {
           "id": "Nikmati waktumu ya, kadang jeda kecil kayak gini paling ampuh balikin mood."
         }
+      },
+      {
+        "ref": "chat-1168"
+      },
+      {
+        "ref": "chat-1169"
+      },
+      {
+        "ref": "chat-1170"
+      },
+      {
+        "ref": "chat-1171"
+      },
+      {
+        "ref": "chat-1172"
+      },
+      {
+        "ref": "chat-1173"
+      },
+      {
+        "ref": "chat-1174"
+      },
+      {
+        "ref": "chat-1175"
+      },
+      {
+        "ref": "chat-1176"
+      },
+      {
+        "ref": "chat-1177"
+      },
+      {
+        "ref": "chat-1178"
       }
     ]
   },
@@ -10543,6 +13142,21 @@
       },
       {
         "ref": "chat-957"
+      },
+      {
+        "ref": "chat-1469"
+      },
+      {
+        "ref": "chat-1470"
+      },
+      {
+        "ref": "chat-1471"
+      },
+      {
+        "ref": "chat-1472"
+      },
+      {
+        "ref": "chat-1473"
       }
     ]
   },
@@ -10653,6 +13267,36 @@
         "text": {
           "id": "Aku suka dengar kamu cerita hal yang bikin kamu antusias gini. Seru rasanya."
         }
+      },
+      {
+        "ref": "chat-1231"
+      },
+      {
+        "ref": "chat-1232"
+      },
+      {
+        "ref": "chat-1233"
+      },
+      {
+        "ref": "chat-1234"
+      },
+      {
+        "ref": "chat-1235"
+      },
+      {
+        "ref": "chat-1236"
+      },
+      {
+        "ref": "chat-1237"
+      },
+      {
+        "ref": "chat-1238"
+      },
+      {
+        "ref": "chat-1239"
+      },
+      {
+        "ref": "chat-1240"
       }
     ]
   },
@@ -10712,6 +13356,24 @@
       },
       {
         "ref": "chat-1007"
+      },
+      {
+        "ref": "chat-1474"
+      },
+      {
+        "ref": "chat-1475"
+      },
+      {
+        "ref": "chat-1476"
+      },
+      {
+        "ref": "chat-1477"
+      },
+      {
+        "ref": "chat-1478"
+      },
+      {
+        "ref": "chat-1479"
       }
     ]
   },
@@ -10775,6 +13437,24 @@
         "text": {
           "id": "Kelihatan fresh banget! Bikin aura kamu makin cerah dan rapi deh."
         }
+      },
+      {
+        "ref": "chat-1426"
+      },
+      {
+        "ref": "chat-1427"
+      },
+      {
+        "ref": "chat-1428"
+      },
+      {
+        "ref": "chat-1429"
+      },
+      {
+        "ref": "chat-1430"
+      },
+      {
+        "ref": "chat-1431"
       }
     ]
   },
@@ -10833,7 +13513,7 @@
         "optionId": "rep-traffic-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -10888,6 +13568,24 @@
         "text": {
           "id": "Biasanya jam segini memang sering padat banget ya di rute itu?"
         }
+      },
+      {
+        "ref": "chat-1579"
+      },
+      {
+        "ref": "chat-1580"
+      },
+      {
+        "ref": "chat-1581"
+      },
+      {
+        "ref": "chat-1582"
+      },
+      {
+        "ref": "chat-1583"
+      },
+      {
+        "ref": "chat-1584"
       }
     ]
   },
@@ -11029,6 +13727,21 @@
         "text": {
           "id": "Untung cuma mimpi. Sekarang udah ada aku yang nemenin, semoga malam nanti tidurnya jauh lebih nyenyak ya."
         }
+      },
+      {
+        "ref": "chat-1776"
+      },
+      {
+        "ref": "chat-1777"
+      },
+      {
+        "ref": "chat-1778"
+      },
+      {
+        "ref": "chat-1779"
+      },
+      {
+        "ref": "chat-1780"
       }
     ]
   },
@@ -11195,6 +13908,24 @@
         "text": {
           "id": "Wah semoga itu pertanda hari ini bakal penuh hal-hal baik buat kita ya."
         }
+      },
+      {
+        "ref": "chat-1480"
+      },
+      {
+        "ref": "chat-1481"
+      },
+      {
+        "ref": "chat-1482"
+      },
+      {
+        "ref": "chat-1483"
+      },
+      {
+        "ref": "chat-1484"
+      },
+      {
+        "ref": "chat-1485"
       }
     ]
   },
@@ -11278,6 +14009,78 @@
         "text": {
           "id": "Apa pun rencanamu akhir pekan ini, yang penting kamu nyaman dan bahagia."
         }
+      },
+      {
+        "ref": "chat-1271"
+      },
+      {
+        "ref": "chat-1272"
+      },
+      {
+        "ref": "chat-1273"
+      },
+      {
+        "ref": "chat-1274"
+      },
+      {
+        "ref": "chat-1275"
+      },
+      {
+        "ref": "chat-1276"
+      },
+      {
+        "ref": "chat-1277"
+      },
+      {
+        "ref": "chat-1278"
+      },
+      {
+        "ref": "chat-1279"
+      },
+      {
+        "ref": "chat-1280"
+      },
+      {
+        "ref": "chat-1977"
+      },
+      {
+        "ref": "chat-1978"
+      },
+      {
+        "ref": "chat-1979"
+      },
+      {
+        "ref": "chat-1980"
+      },
+      {
+        "ref": "chat-1981"
+      },
+      {
+        "ref": "chat-2011"
+      },
+      {
+        "ref": "chat-2012"
+      },
+      {
+        "ref": "chat-2013"
+      },
+      {
+        "ref": "chat-2014"
+      },
+      {
+        "ref": "chat-2015"
+      },
+      {
+        "ref": "chat-2016"
+      },
+      {
+        "ref": "chat-2017"
+      },
+      {
+        "ref": "chat-2018"
+      },
+      {
+        "ref": "chat-2019"
       }
     ]
   },
@@ -11474,6 +14277,36 @@
         "text": {
           "id": "Nggak apa-apa mulai dengan langkah kecil dulu. Kamu pasti bisa lewat hari ini dengan baik."
         }
+      },
+      {
+        "ref": "chat-1291"
+      },
+      {
+        "ref": "chat-1292"
+      },
+      {
+        "ref": "chat-1293"
+      },
+      {
+        "ref": "chat-1294"
+      },
+      {
+        "ref": "chat-1295"
+      },
+      {
+        "ref": "chat-1296"
+      },
+      {
+        "ref": "chat-1297"
+      },
+      {
+        "ref": "chat-1298"
+      },
+      {
+        "ref": "chat-1299"
+      },
+      {
+        "ref": "chat-1300"
       }
     ]
   },
@@ -11608,6 +14441,36 @@
         "text": {
           "id": "Selamat menyambut akhir pekan ya, semoga dua hari ke depan terasa ringan."
         }
+      },
+      {
+        "ref": "chat-1281"
+      },
+      {
+        "ref": "chat-1282"
+      },
+      {
+        "ref": "chat-1283"
+      },
+      {
+        "ref": "chat-1284"
+      },
+      {
+        "ref": "chat-1285"
+      },
+      {
+        "ref": "chat-1286"
+      },
+      {
+        "ref": "chat-1287"
+      },
+      {
+        "ref": "chat-1288"
+      },
+      {
+        "ref": "chat-1289"
+      },
+      {
+        "ref": "chat-1290"
       }
     ]
   },
@@ -11657,6 +14520,18 @@
       },
       {
         "ref": "chat-1018"
+      },
+      {
+        "ref": "chat-1737"
+      },
+      {
+        "ref": "chat-1738"
+      },
+      {
+        "ref": "chat-1739"
+      },
+      {
+        "ref": "chat-1740"
       }
     ]
   },
@@ -11753,6 +14628,21 @@
         "text": {
           "id": "Happy birthday! Semoga hal-hal yang lagi kamu doain pelan-pelan terwujud satu per satu tahun ini."
         }
+      },
+      {
+        "ref": "chat-1741"
+      },
+      {
+        "ref": "chat-1742"
+      },
+      {
+        "ref": "chat-1743"
+      },
+      {
+        "ref": "chat-1744"
+      },
+      {
+        "ref": "chat-1745"
       }
     ]
   },
@@ -11788,7 +14678,10 @@
         "ref": "chat-805"
       },
       {
-        "ref": "chat-806"
+        "ref": "chat-806",
+        "requires": [
+          "stress"
+        ]
       },
       {
         "ref": "chat-807"
@@ -11821,6 +14714,18 @@
         "text": {
           "id": "Makasih udah jujur dan ngomong baik-baik ya, aku hargai banget. Sekarang kita santai lagi aja."
         }
+      },
+      {
+        "ref": "chat-1820"
+      },
+      {
+        "ref": "chat-1821"
+      },
+      {
+        "ref": "chat-1822"
+      },
+      {
+        "ref": "chat-1823"
       }
     ]
   },
@@ -11902,6 +14807,18 @@
         "text": {
           "id": "Yang penting sekarang kita udah saling ngerti lagi. Lain kali kalau ada yang ganjel langsung omongin pelan-pelan ya."
         }
+      },
+      {
+        "ref": "chat-1824"
+      },
+      {
+        "ref": "chat-1825"
+      },
+      {
+        "ref": "chat-1826"
+      },
+      {
+        "ref": "chat-1827"
       }
     ]
   },
@@ -11956,6 +14873,18 @@
       },
       {
         "ref": "chat-862"
+      },
+      {
+        "ref": "chat-1718"
+      },
+      {
+        "ref": "chat-1719"
+      },
+      {
+        "ref": "chat-1720"
+      },
+      {
+        "ref": "chat-1721"
       }
     ]
   },
@@ -11981,19 +14910,22 @@
       {
         "ref": "chat-223",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
         "ref": "chat-826",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
         "ref": "chat-827",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
@@ -12005,14 +14937,15 @@
       {
         "ref": "chat-830",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
         "optionId": "rep-missed-01",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -12025,10 +14958,11 @@
           "reversal"
         ],
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ],
         "text": {
-          "id": "Aduh kelewat nih teleponnya, HP tadi lagi diem-diem aja. Ada kabar seru apa nih?"
+          "id": "Aduh kelewat nih teleponnya, tadi nggak sempat keangkat. Ada kabar seru apa nih?"
         }
       },
       {
@@ -12048,7 +14982,8 @@
           "recognition"
         ],
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ],
         "text": {
           "id": "Maaf banget tadi belum sempat angkat. Sekarang aku udah senggang, mau aku telepon balik nggak?"
@@ -12119,6 +15054,153 @@
         "text": {
           "id": "Nggak apa-apa banget, kamu lanjut aja aktivitasnya. Kalau udah senggang baru chat lagi ya."
         }
+      },
+      {
+        "ref": "chat-1722"
+      },
+      {
+        "ref": "chat-1723"
+      },
+      {
+        "ref": "chat-1724"
+      },
+      {
+        "ref": "chat-1725"
+      },
+      {
+        "ref": "chat-1726"
+      },
+      {
+        "optionId": "rep-amc-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "asked_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Maaf ya, tadi HP-nya lagi di-silent atau jauh dari tangan. Sekarang aku udah senggang nih, ada apa?"
+        }
+      },
+      {
+        "optionId": "rep-amc-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "asked_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Sorry banget tadi nggak keangkat, bukan sengaja kok. Ada hal penting yang mau dibahas sekarang?"
+        }
+      },
+      {
+        "optionId": "rep-amc-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "asked_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh baru lihat ada panggilan tadi. Kalau masih sempat, sekarang aku bisa telepon balik."
+        }
+      },
+      {
+        "optionId": "rep-pmc-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok, santai aja! Tadi aku juga cuma mau nyapa bentar."
+        }
+      },
+      {
+        "optionId": "rep-pmc-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Aman kok, bukan telepon darurat. Yang penting sekarang kamu udah sempet balas."
+        }
+      },
+      {
+        "optionId": "rep-pmc-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Santai ya, nggak usah merasa bersalah. Aku ngerti kok kalau lagi sibuk."
+        }
       }
     ]
   },
@@ -12173,6 +15255,21 @@
       },
       {
         "ref": "chat-901"
+      },
+      {
+        "ref": "chat-1727"
+      },
+      {
+        "ref": "chat-1728"
+      },
+      {
+        "ref": "chat-1729"
+      },
+      {
+        "ref": "chat-1730"
+      },
+      {
+        "ref": "chat-1731"
       }
     ]
   },
@@ -12286,6 +15383,24 @@
         "text": {
           "id": "Lagi banyak hal yang kepikiran atau memang tugasnya agak bikin bosan?"
         }
+      },
+      {
+        "ref": "chat-1591"
+      },
+      {
+        "ref": "chat-1592"
+      },
+      {
+        "ref": "chat-1593"
+      },
+      {
+        "ref": "chat-1594"
+      },
+      {
+        "ref": "chat-1595"
+      },
+      {
+        "ref": "chat-1596"
       }
     ]
   },
@@ -12397,6 +15512,21 @@
         "text": {
           "id": "Wajar banget kalau lagi bad mood gara-gara ini. Yang penting kamu sendiri aman ya, barang masih bisa diusahain lagi."
         }
+      },
+      {
+        "ref": "chat-1781"
+      },
+      {
+        "ref": "chat-1782"
+      },
+      {
+        "ref": "chat-1783"
+      },
+      {
+        "ref": "chat-1784"
+      },
+      {
+        "ref": "chat-1785"
       }
     ]
   },
@@ -12442,6 +15572,87 @@
       },
       {
         "ref": "chat-736"
+      },
+      {
+        "ref": "chat-1786"
+      },
+      {
+        "ref": "chat-1787"
+      },
+      {
+        "ref": "chat-1788"
+      },
+      {
+        "ref": "chat-1789"
+      },
+      {
+        "ref": "chat-1790"
+      },
+      {
+        "optionId": "rep-cmp-interview-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_pre_interview_nervous"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wajar banget deg-degan sebelum interview. Tarik napas pelan dulu, anggap aja lagi ngobrol santai soal pengalamanmu."
+        }
+      },
+      {
+        "optionId": "rep-cmp-interview-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_pre_interview_nervous"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Sedikit grogi itu tanda kamu peduli sama hasilnya. Tinggal tunjukin versi tenangnya kamu aja."
+        }
+      },
+      {
+        "optionId": "rep-cmp-interview-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_pre_interview_nervous"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Kamu udah siapin semuanya dengan baik. Semoga lancar ya, aku doain hasilnya sesuai harapanmu."
+        }
       }
     ]
   },
@@ -12505,6 +15716,21 @@
         "text": {
           "id": "Malam memang kadang kerasa lebih sunyi dari biasanya. Nggak apa-apa, aku masih di sini kalau kamu butuh teman ngobrol."
         }
+      },
+      {
+        "ref": "chat-1791"
+      },
+      {
+        "ref": "chat-1792"
+      },
+      {
+        "ref": "chat-1793"
+      },
+      {
+        "ref": "chat-1794"
+      },
+      {
+        "ref": "chat-1795"
       }
     ]
   },
@@ -12633,6 +15859,24 @@
         "text": {
           "id": "Bahasa halus yang artinya cukup jelas ya. Aku senang banget dengarnya."
         }
+      },
+      {
+        "ref": "chat-1519"
+      },
+      {
+        "ref": "chat-1520"
+      },
+      {
+        "ref": "chat-1521"
+      },
+      {
+        "ref": "chat-1522"
+      },
+      {
+        "ref": "chat-1523"
+      },
+      {
+        "ref": "chat-1524"
       }
     ]
   },
@@ -12687,6 +15931,27 @@
       },
       {
         "ref": "chat-1010"
+      },
+      {
+        "ref": "chat-1732"
+      },
+      {
+        "ref": "chat-1733"
+      },
+      {
+        "ref": "chat-1734"
+      },
+      {
+        "ref": "chat-1735"
+      },
+      {
+        "ref": "chat-1736"
+      },
+      {
+        "ref": "chat-1003"
+      },
+      {
+        "ref": "chat-1008"
       }
     ]
   },
@@ -12840,6 +16105,36 @@
         "text": {
           "id": "Senang banget lihat kamu punya waktu buat ketemu teman. Bikin pikiran lebih segar kan."
         }
+      },
+      {
+        "ref": "chat-1251"
+      },
+      {
+        "ref": "chat-1252"
+      },
+      {
+        "ref": "chat-1253"
+      },
+      {
+        "ref": "chat-1254"
+      },
+      {
+        "ref": "chat-1255"
+      },
+      {
+        "ref": "chat-1256"
+      },
+      {
+        "ref": "chat-1257"
+      },
+      {
+        "ref": "chat-1258"
+      },
+      {
+        "ref": "chat-1259"
+      },
+      {
+        "ref": "chat-1260"
       }
     ]
   },
@@ -12937,6 +16232,21 @@
         "text": {
           "id": "Kalau memang lapar makan dikit aja biar perut nyaman dan bisa tidur nyenyak, jangan terlalu pedas ya."
         }
+      },
+      {
+        "ref": "chat-1631"
+      },
+      {
+        "ref": "chat-1632"
+      },
+      {
+        "ref": "chat-1633"
+      },
+      {
+        "ref": "chat-1634"
+      },
+      {
+        "ref": "chat-1635"
       }
     ]
   },
@@ -12979,7 +16289,7 @@
         "optionId": "rep-bat-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 64,
+        "surprise": 48,
         "warmth": 78,
         "clarity": 94,
         "engagement": 82,
@@ -13032,6 +16342,21 @@
       },
       {
         "ref": "chat-030"
+      },
+      {
+        "ref": "chat-1636"
+      },
+      {
+        "ref": "chat-1637"
+      },
+      {
+        "ref": "chat-1638"
+      },
+      {
+        "ref": "chat-1639"
+      },
+      {
+        "ref": "chat-1640"
       }
     ]
   },
@@ -13124,6 +16449,24 @@
       },
       {
         "ref": "chat-065"
+      },
+      {
+        "ref": "chat-1597"
+      },
+      {
+        "ref": "chat-1598"
+      },
+      {
+        "ref": "chat-1599"
+      },
+      {
+        "ref": "chat-1600"
+      },
+      {
+        "ref": "chat-1601"
+      },
+      {
+        "ref": "chat-1602"
       }
     ]
   },
@@ -13165,7 +16508,7 @@
         "optionId": "rep-fam-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 60,
+        "surprise": 48,
         "warmth": 80,
         "clarity": 94,
         "engagement": 84,
@@ -13218,6 +16561,39 @@
       },
       {
         "ref": "chat-030"
+      },
+      {
+        "ref": "chat-1261"
+      },
+      {
+        "ref": "chat-1262"
+      },
+      {
+        "ref": "chat-1263"
+      },
+      {
+        "ref": "chat-1264"
+      },
+      {
+        "ref": "chat-1265"
+      },
+      {
+        "ref": "chat-1266"
+      },
+      {
+        "ref": "chat-1267"
+      },
+      {
+        "ref": "chat-1268"
+      },
+      {
+        "ref": "chat-1269"
+      },
+      {
+        "ref": "chat-1270"
+      },
+      {
+        "ref": "chat-2039"
       }
     ]
   },
@@ -13310,6 +16686,24 @@
       },
       {
         "ref": "chat-065"
+      },
+      {
+        "ref": "chat-1603"
+      },
+      {
+        "ref": "chat-1604"
+      },
+      {
+        "ref": "chat-1605"
+      },
+      {
+        "ref": "chat-1606"
+      },
+      {
+        "ref": "chat-1607"
+      },
+      {
+        "ref": "chat-1608"
       }
     ]
   },
@@ -13352,8 +16746,8 @@
       {
         "optionId": "rep-car-02",
         "stageMin": 1,
-        "direction": "fun",
-        "surprise": 36,
+        "direction": "understanding",
+        "surprise": 34,
         "warmth": 86,
         "clarity": 95,
         "engagement": 76,
@@ -13372,8 +16766,8 @@
       {
         "optionId": "rep-car-03",
         "stageMin": 1,
-        "direction": "heartfelt",
-        "surprise": 22,
+        "direction": "accompany",
+        "surprise": 24,
         "warmth": 92,
         "clarity": 96,
         "engagement": 78,
@@ -13402,6 +16796,24 @@
       },
       {
         "ref": "chat-065"
+      },
+      {
+        "ref": "chat-1609"
+      },
+      {
+        "ref": "chat-1610"
+      },
+      {
+        "ref": "chat-1611"
+      },
+      {
+        "ref": "chat-1612"
+      },
+      {
+        "ref": "chat-1613"
+      },
+      {
+        "ref": "chat-1614"
       }
     ],
     "safety": true
@@ -13499,6 +16911,24 @@
       },
       {
         "ref": "chat-156"
+      },
+      {
+        "ref": "chat-1432"
+      },
+      {
+        "ref": "chat-1433"
+      },
+      {
+        "ref": "chat-1434"
+      },
+      {
+        "ref": "chat-1435"
+      },
+      {
+        "ref": "chat-1436"
+      },
+      {
+        "ref": "chat-1437"
       }
     ]
   },
@@ -13542,7 +16972,7 @@
         "optionId": "rep-bk-02",
         "stageMin": 1,
         "direction": "fun",
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 78,
         "clarity": 94,
         "engagement": 86,
@@ -13595,6 +17025,24 @@
       },
       {
         "ref": "chat-030"
+      },
+      {
+        "ref": "chat-1438"
+      },
+      {
+        "ref": "chat-1439"
+      },
+      {
+        "ref": "chat-1440"
+      },
+      {
+        "ref": "chat-1441"
+      },
+      {
+        "ref": "chat-1442"
+      },
+      {
+        "ref": "chat-1443"
       }
     ]
   },
@@ -13674,22 +17122,37 @@
         }
       },
       {
-        "ref": "chat-211"
+        "ref": "chat-1241"
       },
       {
-        "ref": "chat-844"
+        "ref": "chat-1242"
       },
       {
-        "ref": "chat-047"
+        "ref": "chat-1243"
       },
       {
-        "ref": "chat-214"
+        "ref": "chat-1244"
       },
       {
-        "ref": "chat-219"
+        "ref": "chat-1245"
       },
       {
-        "ref": "chat-847"
+        "ref": "chat-1246"
+      },
+      {
+        "ref": "chat-1247"
+      },
+      {
+        "ref": "chat-1248"
+      },
+      {
+        "ref": "chat-1249"
+      },
+      {
+        "ref": "chat-1250"
+      },
+      {
+        "ref": "chat-2040"
       }
     ]
   },
@@ -13819,6 +17282,9 @@
         "text": {
           "id": "Siap, aku berhenti sampai di sini ya. Jaga diri baik-baik."
         }
+      },
+      {
+        "ref": "chat-1844"
       }
     ]
   },
@@ -13901,6 +17367,93 @@
         ],
         "text": {
           "id": "Hebat banget bisa ngelewatin shift malam sampai pagi. Sekarang waktunya matiin notifikasi dan istirahat total."
+        }
+      },
+      {
+        "ref": "chat-1555"
+      },
+      {
+        "ref": "chat-1556"
+      },
+      {
+        "ref": "chat-1557"
+      },
+      {
+        "ref": "chat-1558"
+      },
+      {
+        "ref": "chat-1559"
+      },
+      {
+        "ref": "chat-1560"
+      },
+      {
+        "ref": "chat-641"
+      },
+      {
+        "optionId": "rep-cmp-nsquiet-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_ns_done_quiet"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wajar banget habis shift malam pengen diam dulu. Nggak usah dipaksa ngobrol, istirahat aja."
+        }
+      },
+      {
+        "optionId": "rep-cmp-nsquiet-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_ns_done_quiet"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Habis begadang satu malam pasti berat banget. Rebahin aja badanmu, aku nggak ganggu dulu."
+        }
+      },
+      {
+        "optionId": "rep-cmp-nsquiet-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_ns_done_quiet"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Sip, nggak perlu balas pesan ini. Nanti kalau udah bangun dan seger baru cerita lagi."
         }
       }
     ]
@@ -14008,6 +17561,21 @@
       {
         "ref": "chat-711",
         "direction": "support"
+      },
+      {
+        "ref": "chat-1796"
+      },
+      {
+        "ref": "chat-1797"
+      },
+      {
+        "ref": "chat-1798"
+      },
+      {
+        "ref": "chat-1799"
+      },
+      {
+        "ref": "chat-1800"
       }
     ]
   },
@@ -14114,6 +17682,21 @@
         "text": {
           "id": "Nggak apa-apa kok kalau hari ini masih kesal atau kecewa. Istirahat dulu aja, nanti pelan-pelan kita lihat langkah berikutnya."
         }
+      },
+      {
+        "ref": "chat-1801"
+      },
+      {
+        "ref": "chat-1802"
+      },
+      {
+        "ref": "chat-1803"
+      },
+      {
+        "ref": "chat-1804"
+      },
+      {
+        "ref": "chat-1805"
       }
     ]
   },
@@ -14201,6 +17784,21 @@
       {
         "ref": "chat-712",
         "direction": "accompany"
+      },
+      {
+        "ref": "chat-1806"
+      },
+      {
+        "ref": "chat-1807"
+      },
+      {
+        "ref": "chat-1808"
+      },
+      {
+        "ref": "chat-1809"
+      },
+      {
+        "ref": "chat-1810"
       }
     ]
   },
@@ -14291,6 +17889,21 @@
       {
         "ref": "chat-709",
         "direction": "support"
+      },
+      {
+        "ref": "chat-1811"
+      },
+      {
+        "ref": "chat-1812"
+      },
+      {
+        "ref": "chat-1813"
+      },
+      {
+        "ref": "chat-1814"
+      },
+      {
+        "ref": "chat-1815"
       }
     ]
   }

@@ -995,11 +995,11 @@
     },
     {
       "id": "not_tired_fine_zh_id",
-      "pattern": "\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b",
+      "pattern": "\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b|\\baku\\s+nggak\\s+capek\\b",
       "flags": "i",
       "targetTopicId": "fine",
-      "score": 46,
-      "priority": 96
+      "score": 48,
+      "priority": 97
     },
     {
       "id": "not_miss_tease_zh_id",
@@ -1216,6 +1216,118 @@
       "targetTopicId": "reject_date",
       "score": 54,
       "priority": 99
+    },
+    {
+      "id": "asked_missed_call_id_zh",
+      "pattern": "\\bkenapa\\s+(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b",
+      "flags": "i",
+      "targetTopicId": "missed_call",
+      "score": 60,
+      "priority": 103
+    },
+    {
+      "id": "partner_missed_call_id_extra",
+      "pattern": "(?:maaf|sorry|sry)\\s+(?:tadi\\s+)?nggak\\s+(?:angkat\\s+telepon|keangkat)",
+      "flags": "i",
+      "targetTopicId": "missed_call",
+      "score": 58,
+      "priority": 102
+    },
+    {
+      "id": "bargain_id_nawar_extra",
+      "pattern": "\\bnawar\\b.{0,18}\\bjadi\\b|\\bdari\\s+\\d+\\s*(?:rb|ribu|k)?\\s*(?:nawar|jadi)\\s*\\d+",
+      "flags": "i",
+      "targetTopicId": "bargain_success",
+      "score": 58,
+      "priority": 101
+    },
+    {
+      "id": "tired_insomnia_id_zh",
+      "pattern": "\\bcapek\\s+(?:banget\\s+)?tapi\\s+nggak\\s+bisa\\s+tidur\\b",
+      "flags": "i",
+      "targetTopicId": "tired_insomnia",
+      "score": 60,
+      "priority": 102
+    },
+    {
+      "id": "compound_home_rain_stop_pat",
+      "pattern": "\\b(?:baru\\s+)?sampai\\s+rumah.{0,12}hujan.{0,10}(?:berhenti|reda)\\b",
+      "flags": "i",
+      "targetTopicId": "home",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_ns_done_quiet_pat",
+      "pattern": "\\bhabis\\s+shift\\s+malam.{0,14}(?:nggak\\s+(?:pengen|mau)\\s+ngomong|capek)\\b",
+      "flags": "i",
+      "targetTopicId": "night_shift_done",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_sleepy_must_work_pat",
+      "pattern": "\\b(?:pengen|mau)\\s+tidur.{0,12}(?:masih\\s+)?(?:harus\\s+)?kerja\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_sick_must_work_pat",
+      "pattern": "\\bsakit.{0,14}(?:tetap\\s+|masih\\s+)?harus\\s+(?:masuk\\s+)?kerja\\b",
+      "flags": "i",
+      "targetTopicId": "sick",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_photo_100_1_pat",
+      "pattern": "\\bfoto\\s+\\d+\\s*(?:kali|foto).{0,16}(?:cuma|hanya)\\s+(?:satu|1)\\b",
+      "flags": "i",
+      "targetTopicId": "compliment_you",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_revise_back_v1_pat",
+      "pattern": "\\brevisi\\s+\\d+\\s*kali.{0,20}(?:versi\\s+pertama|awal)\\b",
+      "flags": "i",
+      "targetTopicId": "overtime",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_miss_afraid_disturb_pat",
+      "pattern": "\\bkangen.{0,14}takut\\s+ganggu\\b",
+      "flags": "i",
+      "targetTopicId": "missyou",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_rest_guilt_pat",
+      "pattern": "\\bseharian\\s+(?:istirahat|rebahan).{0,28}buang\\s+waktu\\b",
+      "flags": "i",
+      "targetTopicId": "did_nothing",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_pre_interview_nervous_pat",
+      "pattern": "\\b(?:deg-?degan|grogi|gugup).{0,24}interview\\b",
+      "flags": "i",
+      "targetTopicId": "scared_nervous",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_payday_loves_job_pat",
+      "pattern": "\\b(?:baru\\s+)?gajian.{0,16}kerjaan\\s+terasa\\b",
+      "flags": "i",
+      "targetTopicId": "payday",
+      "score": 62,
+      "priority": 104
     }
   ],
   "ambiguousShortInputs": {
@@ -1587,7 +1699,7 @@
       },
       {
         "id": "not_tired",
-        "pattern": "\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b",
+        "pattern": "\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b|\\baku\\s+nggak\\s+capek\\b",
         "flags": "i"
       },
       {
@@ -1602,7 +1714,7 @@
       },
       {
         "id": "partner_missed_call",
-        "pattern": "(?:maaf|sorry|sry)\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp).{0,22}missed\\s+call|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call",
+        "pattern": "(?:maaf|sorry|sry)\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp|tadi).{0,24}(?:missed\\s+call|nggak\\s+angkat\\s+telepon|nggak\\s+keangkat)|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call",
         "flags": "i"
       },
       {
@@ -1703,6 +1815,71 @@
       {
         "id": "cancelled_meet",
         "pattern": "\\bnggak\\s+jadi\\s+ketemu\\b|\\bbatal\\s+ketemu\\b|\\bnggak\\s+jadi\\s+datang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "stress",
+        "pattern": "\\bstres\\b|\\bstress\\b|\\btekanan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "ramadan_iftar",
+        "pattern": "\\bramadhan\\b|\\bramadan\\b|\\bbuka\\s+puasa\\b|\\bpuasa\\b|\\bsahur\\b",
+        "flags": "i"
+      },
+      {
+        "id": "asked_missed_call",
+        "pattern": "\\bkenapa\\s+(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_home_rain_stop",
+        "pattern": "\\b(?:baru\\s+)?sampai\\s+rumah.{0,12}hujan.{0,10}(?:berhenti|reda)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_ns_done_quiet",
+        "pattern": "\\bhabis\\s+shift\\s+malam.{0,14}(?:nggak\\s+(?:pengen|mau)\\s+ngomong|capek)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_sleepy_must_work",
+        "pattern": "\\b(?:pengen|mau)\\s+tidur.{0,12}(?:masih\\s+)?(?:harus\\s+)?kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_sick_must_work",
+        "pattern": "\\bsakit.{0,14}(?:tetap\\s+|masih\\s+)?harus\\s+(?:masuk\\s+)?kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_photo_100_1",
+        "pattern": "\\bfoto\\s+\\d+\\s*(?:kali|foto).{0,16}(?:cuma|hanya)\\s+(?:satu|1)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_revise_back_v1",
+        "pattern": "\\brevisi\\s+\\d+\\s*kali.{0,20}(?:versi\\s+pertama|awal)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_miss_afraid_disturb",
+        "pattern": "\\bkangen.{0,14}takut\\s+ganggu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_rest_guilt",
+        "pattern": "\\bseharian\\s+(?:istirahat|rebahan).{0,28}buang\\s+waktu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_pre_interview_nervous",
+        "pattern": "\\b(?:deg-?degan|grogi|gugup).{0,24}interview\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_payday_loves_job",
+        "pattern": "\\b(?:baru\\s+)?gajian.{0,16}kerjaan\\s+terasa\\b",
         "flags": "i"
       }
     ],

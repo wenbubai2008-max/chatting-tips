@@ -107,6 +107,27 @@
             "recognition",
             "flirting"
           ]
+        },
+        {
+          "ref": "chat-1845"
+        },
+        {
+          "ref": "chat-1846"
+        },
+        {
+          "ref": "chat-1847"
+        },
+        {
+          "ref": "chat-1848"
+        },
+        {
+          "ref": "chat-1849"
+        },
+        {
+          "ref": "chat-1850"
+        },
+        {
+          "ref": "chat-1851"
         }
       ]
     },
@@ -204,6 +225,27 @@
             "flirting",
             "detail"
           ]
+        },
+        {
+          "ref": "chat-1852"
+        },
+        {
+          "ref": "chat-1853"
+        },
+        {
+          "ref": "chat-1854"
+        },
+        {
+          "ref": "chat-1855"
+        },
+        {
+          "ref": "chat-1856"
+        },
+        {
+          "ref": "chat-1857"
+        },
+        {
+          "ref": "chat-1858"
         }
       ]
     },
@@ -300,6 +342,42 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "ref": "chat-1859"
+        },
+        {
+          "ref": "chat-1860"
+        },
+        {
+          "ref": "chat-1861"
+        },
+        {
+          "ref": "chat-1862"
+        },
+        {
+          "ref": "chat-1863"
+        },
+        {
+          "ref": "chat-1864"
+        },
+        {
+          "ref": "chat-1865"
+        },
+        {
+          "ref": "chat-1993"
+        },
+        {
+          "ref": "chat-1995"
+        },
+        {
+          "ref": "chat-1997"
+        },
+        {
+          "ref": "chat-1998"
+        },
+        {
+          "ref": "chat-2000"
         }
       ]
     },
@@ -380,6 +458,27 @@
             "detail",
             "curiosity"
           ]
+        },
+        {
+          "ref": "chat-1866"
+        },
+        {
+          "ref": "chat-1867"
+        },
+        {
+          "ref": "chat-1868"
+        },
+        {
+          "ref": "chat-1869"
+        },
+        {
+          "ref": "chat-1870"
+        },
+        {
+          "ref": "chat-1871"
+        },
+        {
+          "ref": "chat-1872"
         }
       ]
     },
@@ -461,6 +560,54 @@
             "contrast",
             "flirting"
           ]
+        },
+        {
+          "ref": "chat-1873"
+        },
+        {
+          "ref": "chat-1874"
+        },
+        {
+          "ref": "chat-1875"
+        },
+        {
+          "ref": "chat-1876"
+        },
+        {
+          "ref": "chat-1877"
+        },
+        {
+          "ref": "chat-1878"
+        },
+        {
+          "ref": "chat-1879"
+        },
+        {
+          "ref": "chat-2011"
+        },
+        {
+          "ref": "chat-2012"
+        },
+        {
+          "ref": "chat-2013"
+        },
+        {
+          "ref": "chat-2014"
+        },
+        {
+          "ref": "chat-2015"
+        },
+        {
+          "ref": "chat-2016"
+        },
+        {
+          "ref": "chat-2017"
+        },
+        {
+          "ref": "chat-2018"
+        },
+        {
+          "ref": "chat-2019"
         }
       ]
     },
@@ -518,7 +665,7 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "zh": "刚路过一个看着挺合你胃口的地方，顺手过来打个招呼。这周还顺利吗？"
+            "zh": "突然想起咱们好一阵没聊了，顺手过来打个招呼。这周过得还顺吗？"
           },
           "surprise": 40,
           "warmth": 80,
@@ -553,6 +700,27 @@
             "empathy",
             "detail"
           ]
+        },
+        {
+          "ref": "chat-1880"
+        },
+        {
+          "ref": "chat-1881"
+        },
+        {
+          "ref": "chat-1882"
+        },
+        {
+          "ref": "chat-1883"
+        },
+        {
+          "ref": "chat-1884"
+        },
+        {
+          "ref": "chat-1885"
+        },
+        {
+          "ref": "chat-1886"
         }
       ]
     },
@@ -610,6 +778,27 @@
         },
         {
           "ref": "chat-450"
+        },
+        {
+          "ref": "chat-1887"
+        },
+        {
+          "ref": "chat-1888"
+        },
+        {
+          "ref": "chat-1889"
+        },
+        {
+          "ref": "chat-1890"
+        },
+        {
+          "ref": "chat-1891"
+        },
+        {
+          "ref": "chat-1892"
+        },
+        {
+          "ref": "chat-1893"
         }
       ]
     },
@@ -704,6 +893,27 @@
             "empathy",
             "curiosity"
           ]
+        },
+        {
+          "ref": "chat-1894"
+        },
+        {
+          "ref": "chat-1895"
+        },
+        {
+          "ref": "chat-1896"
+        },
+        {
+          "ref": "chat-1897"
+        },
+        {
+          "ref": "chat-1898"
+        },
+        {
+          "ref": "chat-1899"
+        },
+        {
+          "ref": "chat-1900"
         }
       ]
     },
@@ -795,6 +1005,42 @@
             "teasing",
             "choice"
           ]
+        },
+        {
+          "ref": "chat-1901"
+        },
+        {
+          "ref": "chat-1902"
+        },
+        {
+          "ref": "chat-1903"
+        },
+        {
+          "ref": "chat-1904"
+        },
+        {
+          "ref": "chat-1905"
+        },
+        {
+          "ref": "chat-1906"
+        },
+        {
+          "ref": "chat-1907"
+        },
+        {
+          "ref": "chat-2002"
+        },
+        {
+          "ref": "chat-2004"
+        },
+        {
+          "ref": "chat-2005"
+        },
+        {
+          "ref": "chat-2007"
+        },
+        {
+          "ref": "chat-2009"
         }
       ]
     },
@@ -966,6 +1212,33 @@
             "empathy",
             "detail"
           ]
+        },
+        {
+          "ref": "chat-1908"
+        },
+        {
+          "ref": "chat-1909"
+        },
+        {
+          "ref": "chat-1910"
+        },
+        {
+          "ref": "chat-1911"
+        },
+        {
+          "ref": "chat-1912"
+        },
+        {
+          "ref": "chat-1913"
+        },
+        {
+          "ref": "chat-1914"
+        },
+        {
+          "ref": "chat-1915"
+        },
+        {
+          "ref": "chat-1916"
         }
       ]
     },
@@ -1023,6 +1296,27 @@
         },
         {
           "ref": "chat-899"
+        },
+        {
+          "ref": "chat-1917"
+        },
+        {
+          "ref": "chat-1918"
+        },
+        {
+          "ref": "chat-1919"
+        },
+        {
+          "ref": "chat-1920"
+        },
+        {
+          "ref": "chat-1921"
+        },
+        {
+          "ref": "chat-1922"
+        },
+        {
+          "ref": "chat-1923"
         }
       ]
     },
@@ -1086,6 +1380,27 @@
         },
         {
           "ref": "chat-1004"
+        },
+        {
+          "ref": "chat-1924"
+        },
+        {
+          "ref": "chat-1925"
+        },
+        {
+          "ref": "chat-1926"
+        },
+        {
+          "ref": "chat-1927"
+        },
+        {
+          "ref": "chat-1928"
+        },
+        {
+          "ref": "chat-1929"
+        },
+        {
+          "ref": "chat-1930"
         }
       ]
     },
@@ -1143,7 +1458,7 @@
           "stageMin": 1,
           "direction": "heartfelt",
           "text": {
-            "zh": "不知道为什么，今天遇到好玩的事，你总是我第一批想分享的人。"
+            "zh": "不知道为什么，每次遇到好玩的事，你总是我最先想分享的人。"
           },
           "surprise": 54,
           "warmth": 86,
@@ -1177,6 +1492,21 @@
             "reversal",
             "flirting"
           ]
+        },
+        {
+          "ref": "chat-1931"
+        },
+        {
+          "ref": "chat-1932"
+        },
+        {
+          "ref": "chat-1933"
+        },
+        {
+          "ref": "chat-1934"
+        },
+        {
+          "ref": "chat-1935"
         }
       ]
     },
@@ -1240,6 +1570,27 @@
         },
         {
           "ref": "chat-994"
+        },
+        {
+          "ref": "chat-1936"
+        },
+        {
+          "ref": "chat-1937"
+        },
+        {
+          "ref": "chat-1938"
+        },
+        {
+          "ref": "chat-1939"
+        },
+        {
+          "ref": "chat-1940"
+        },
+        {
+          "ref": "chat-1941"
+        },
+        {
+          "ref": "chat-1942"
         }
       ]
     },
