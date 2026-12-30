@@ -287,12 +287,22 @@ const FORBID_BY_TAG = {
   neg_tired: ['chat-395', 'chat-854']
 };
 
+const EQUIVALENT_TOPICS = {
+  coffee_time: ['invite_coffee_tea'],
+  music_movie: ['invite_movie_show'],
+  friends_hangout: ['invite_walk_stroll'],
+  testing_feelings: ['define_relationship_hint', 'jealous'],
+  boundary: ['space'],
+  ate: ['full_eating']
+};
+
 function main() {
   const bundle = loadBundle();
   const engine = LM.createEngine(bundle);
   const existingTopics = new Set(bundle.topics.map(t => t.id));
 
-  let passed = 0;
+  let passedRaw = 0;
+  let passedEquiv = 0;
   let matched = 0;
   let applicabilityViolations = 0;
   let boundaryViolations = 0;
@@ -316,16 +326,23 @@ function main() {
     const b2 = b2Res.batch || [];
     const allIds = [...b1, ...b2].map(o => o.id);
 
-    // Topic check (only require topics that actually exist in DB if at least one exists)
     const validAllowed = allowed.filter(id => existingTopics.has(id));
-    const topicOk = validAllowed.length === 0
+    const rawOk = validAllowed.length === 0
       ? res.status === 'matched'
       : (res.status === 'matched' && validAllowed.includes(actualTopic));
 
-    if (topicOk) passed++;
-    else failures.push({ input: msg, expected: validAllowed, actual: actualTopic, tag: tag || null });
+    const equivAllowed = new Set(validAllowed);
+    for (const a of validAllowed) {
+      for (const eq of (EQUIVALENT_TOPICS[a] || [])) equivAllowed.add(eq);
+    }
+    const equivOk = equivAllowed.size === 0
+      ? res.status === 'matched'
+      : (res.status === 'matched' && equivAllowed.has(actualTopic));
 
-    // Applicability check on batch-1 AND batch-2
+    if (rawOk) passedRaw++;
+    if (equivOk) passedEquiv++;
+    if (!rawOk) failures.push({ input: msg, expected: validAllowed, actual: actualTopic, equivOk, tag: tag || null });
+
     if (tag && FORBID_BY_TAG[tag]) {
       const leaked = allIds.filter(id => FORBID_BY_TAG[tag].includes(id));
       if (leaked.length > 0) {
@@ -348,12 +365,15 @@ function main() {
     idCases: 110,
     matched,
     matchedPct: Number((matched / CASES_220.length * 100).toFixed(2)),
-    passed,
-    accuracyPct: Number((passed / CASES_220.length * 100).toFixed(2)),
+    passedRaw,
+    accuracyRawPct: Number((passedRaw / CASES_220.length * 100).toFixed(2)),
+    passedEquiv,
+    accuracyEquivPct: Number((passedEquiv / CASES_220.length * 100).toFixed(2)),
     applicabilityViolations,
     boundaryViolations,
     violationDetails,
-    failureCount: failures.length,
+    failureCountRaw: failures.length,
+    nonEquivFailureCount: failures.filter(f => !f.equivOk).length,
     failures
   };
   console.log(JSON.stringify(report, null, 2));

@@ -84648,6 +84648,4986 @@
           "id": "Siap, galeri HP-ku selalu punya slot khusus buat foto-foto kamu."
         }
       }
+    },
+    {
+      "id": "chat-2620",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia duluan nanya ketemuan jam berapa, ikuti ritmenya dengan santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Terserah kamu enaknya jam berapa, waktuku gampang kok diatur."
+      },
+      "followUp": {
+        "expectedReply": "Gimana kalau jam 3 atau 4 sore?",
+        "text": {
+          "id": "Jam segitu pas banget sih, nggak kepagian juga nggak kemaleman, gas deh."
+        }
+      }
+    },
+    {
+      "id": "chat-2621",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya ketemuan jam berapa, kasih pilihan waktu santai biar gak bingung",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 81,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu lebih suka sore santai atau agak maleman sekalian makan?"
+      },
+      "followUp": {
+        "expectedReply": "Sore menjelang malam aja deh, siang kayaknya agak panas",
+        "text": {
+          "id": "Setuju banget, hindari panas dulu yang penting, kita ambil sore ke malam aja."
+        }
+      }
+    },
+    {
+      "id": "chat-2622",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Lagi bahas jam ketemuan, perhatian mempertimbangkan biar gak kena jam macet",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 85,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Cari jam yang agak lengang aja yuk, biar mood bagus nggak keburu habis di jalan."
+      },
+      "followUp": {
+        "expectedReply": "Bener banget, jauh lebih nyaman kalau menghindari macet pulang kerja",
+        "text": {
+          "id": "Iya kan, berangkat pas nggak macet tuh rasanya jalanan lebih ramah aja."
+        }
+      }
+    },
+    {
+      "id": "chat-2623",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia nanya ketemuan jam berapa, bercanda ringan sambil kasih kendali ke dia",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 47,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sutradara kali ini kamu ya, tinggal tentuin jam mulai nanti aku langsung datang."
+      },
+      "followUp": {
+        "expectedReply": "Haha oke, sutradara utamanya mikir dulu ya",
+        "text": {
+          "id": "Siap, aku pemanasan dulu di belakang layar sambil nunggu jadwal dari sutradara."
+        }
+      }
+    },
+    {
+      "id": "chat-2624",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia nanya jam ketemuan, pakai kontras ringan biar gak kaku",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Asal jangan jam yang bikin alarm masih ngambek, sisanya aku ikut aja."
+      },
+      "followUp": {
+        "expectedReply": "Haha tenang aja, aku juga gak bisa bangun sepagi itu",
+        "text": {
+          "id": "Syukur deh, berarti jam biologis kita udah sepakat duluan sebelum janjian."
+        }
+      }
+    },
+    {
+      "id": "chat-2625",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab dan dia nanya jam ketemuan, bercanda manis soal waktu milih baju",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "teasing",
+        "detail"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Hitung mundur dari durasi kamu pilih outfit dulu deh, biar nggak keburu-buru."
+      },
+      "followUp": {
+        "expectedReply": "Ketahuan deh, milih baju emang makan waktu",
+        "text": {
+          "id": "Santai aja pilihnya, toh pakai baju yang mana pun tetap bakal kelihatan keren kok."
+        }
+      }
+    },
+    {
+      "id": "chat-2626",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia nanya jam ketemuan, sedikit melebih-lebihkan buat nunjukin gak sabar ketemu",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "fun",
+      "surprise": 66,
+      "warmth": 87,
+      "clarity": 93,
+      "engagement": 90,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "exaggeration",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau aku yang tentuin takutnya kepagian nih, mending kamu aja yang ngerem."
+      },
+      "followUp": {
+        "expectedReply": "Segitunya pengen cepet ketemu ya?",
+        "text": {
+          "id": "Ya kira-kira selevel mulai hitung mundur sejak chat kamu masuk tadi sih."
+        }
+      }
+    },
+    {
+      "id": "chat-2627",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia nanya jam ketemuan, pengertian sama jadwal dia hari itu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 32,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak usah maksain jadwal demi aku, pilih jam yang paling nyaman buat kamu aja."
+      },
+      "followUp": {
+        "expectedReply": "Baik banget sih, nanti abis beres kerjaan aku kabarin ya",
+        "text": {
+          "id": "Oke, beresin urusan kamu dulu dengan tenang, nanti kabarin aja kalau udah pas."
+        }
+      }
+    },
+    {
+      "id": "chat-2628",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, apresiasi sikap teliti dia yang udah bahas waktu dari awal",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Suka deh kamu nanya jam duluan, rasanya janjian sama kamu jadi tenang dan rapi."
+      }
+    },
+    {
+      "id": "chat-2629",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia nanya jam ketemuan, tunjukin rasa antusias secara halus",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "imagination",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Begitu jamnya kamu tentuin, rasanya hari itu langsung ada bagian yang paling ditunggu."
+      },
+      "followUp": {
+        "expectedReply": "Haha pinter banget sih ngomongnya",
+        "text": {
+          "id": "Serius bukan gombal kok, habis fix jamnya rasanya semangat langsung naik."
+        }
+      }
+    },
+    {
+      "id": "chat-2630",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran dan dia nanya jam ketemuan, kasih rasa tenang dengan hangat dan pasti",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "heartfelt",
+      "surprise": 42,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "empathy"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Jam berapa aja boleh, toh bagian terbaik hari itu ya momen ketemu kamu."
+      }
+    },
+    {
+      "id": "chat-2631",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya ketemuan di mana, perhatian mikirin jarak tempuh kalian berdua",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 83,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Cari area yang di tengah-tengah aja yuk, biar nggak ada yang kejauhan di jalan."
+      },
+      "followUp": {
+        "expectedReply": "Oke, kamu kira-kira di daerah mana?",
+        "text": {
+          "id": "Nanti aku sebutin area sekitarku ya, terus kita cari tempat yang nyaman di tengah."
+        }
+      }
+    },
+    {
+      "id": "chat-2632",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya ketemuan di mana, kasih dua pilihan suasana biar gampang mutusin",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu lebih pengen tempat tenang buat ngobrol atau area yang rame buat jalan?"
+      },
+      "followUp": {
+        "expectedReply": "Yang agak tenang aja deh, biar enak ngobrolnya",
+        "text": {
+          "id": "Aku juga lebih suka yang tenang sih, nanti aku pilihin dua tempat biar kamu pilih."
+        }
+      }
+    },
+    {
+      "id": "chat-2633",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab dan lagi bahas tempat, mulai dari selera makan biar lebih cepat nemu tempat",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 83,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "participation",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tentuin mau makan atau minum apa dulu aja yuk, biar nggak bingung pas lihat peta."
+      },
+      "followUp": {
+        "expectedReply": "Bener juga, belakangan lagi pengen ngopi sama makan dessert",
+        "text": {
+          "id": "Nah langsung mengerucut kan, kebetulan aku tahu tempat ngopi yang dessert-nya enak."
+        }
+      }
+    },
+    {
+      "id": "chat-2634",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT milih tempat ketemuan, sisain ruang buat jalan santai bareng abis makan",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 87,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "specialness"
+      ],
+      "technique": [
+        "imagination",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Cari daerah yang enak buat jalan kaki yuk, biar habis duduk bisa sekalian cari angin."
+      }
+    },
+    {
+      "id": "chat-2635",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia nanya tempat ketemuan, bagi tugas santai biar gak canggung",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Gimana kalau kamu jadi tim pilih tempat, aku bagian datang tepat waktu bawa nafsu makan."
+      },
+      "followUp": {
+        "expectedReply": "Haha kalau gitu aku gak sungkan-sungkan ya",
+        "text": {
+          "id": "Pilih aja bebas, kalaupun ternyata biasa aja malah jadi bahan seru buat dikomentarin bareng."
+        }
+      }
+    },
+    {
+      "id": "chat-2636",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, jawab pertanyaan lokasi dengan standar santai biar dia gak terbebani",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Standarku simpel kok, asal kursinya nyaman dan musiknya nggak lebih berisik dari kita."
+      },
+      "followUp": {
+        "expectedReply": "Haha standar yang simpel dan masuk akal",
+        "text": {
+          "id": "Iya dong, kan niatnya mau ngobrol santai, masa baru dua kalimat udah harus teriak."
+        }
+      }
+    },
+    {
+      "id": "chat-2637",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab, ibaratin milih tempat kencan kayak milih adegan pembuka film",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 84,
+      "clarity": 93,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "imagination",
+        "reversal"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Pilih tempat tuh bagian serunya juga lho, kayak lagi milih latar buat adegan pembuka."
+      },
+      "followUp": {
+        "expectedReply": "Terus kamu maunya latar suasana yang kayak gimana?",
+        "text": {
+          "id": "Yang lampunya agak hangat terus wangi kopi, kebayang enak banget buat ngobrol lama."
+        }
+      }
+    },
+    {
+      "id": "chat-2638",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT jawab soal milih tempat pakai hiperbola ringan, lucu dan santai",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "fun",
+      "surprise": 66,
+      "warmth": 87,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "exaggeration",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau aku yang pilih, hati-hati ya aku cari tempat yang terlalu nyaman sampai lupa pulang."
+      },
+      "followUp": {
+        "expectedReply": "Haha kedengarannya asyik juga tuh",
+        "text": {
+          "id": "Oke kalau gitu nggak usah ragu, aku cari yang sofanya paling empuk deh."
+        }
+      }
+    },
+    {
+      "id": "chat-2639",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, inisiatif mikirin biar dia gampang pulangnya",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 32,
+      "warmth": 89,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Di area yang agak dekat sama kamu aja yuk, biar pulangnya nanti lebih gampang."
+      },
+      "followUp": {
+        "expectedReply": "Nanti dari tempatmu gak kejauhan emang?",
+        "text": {
+          "id": "Nggak jauh kok, aku santai aja ke sana, yang penting kamu nggak capek di jalan."
+        }
+      }
+    },
+    {
+      "id": "chat-2640",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, puji selera dan estetika dia secara halus",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "appreciation",
+        "recognition"
+      ],
+      "technique": [
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku percaya sih sama selera kamu, tempat pilihan kamu pasti suasananya enak."
+      }
+    },
+    {
+      "id": "chat-2641",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT, alihkan fokus secara alami dari tempat ke orangnya",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "specialness",
+        "appreciation"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tempatnya cuma latar aja sih, yang bikin seru ya bisa duduk ngobrol langsung sama kamu."
+      },
+      "followUp": {
+        "expectedReply": "Haha ya udah cari tempat duduk yang nyaman aja",
+        "text": {
+          "id": "Deal ya, bentar aku kirim beberapa opsi biar kita pilih yang paling sreg."
+        }
+      }
+    },
+    {
+      "id": "chat-2642",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran, jadikan milih tempat sebagai ritual kecil bikin kenangan bareng",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "heartfelt",
+      "surprise": 48,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Cari tempat yang nanti setiap kita lewat bakal bikin pengen mampir lagi yuk."
+      }
+    },
+    {
+      "id": "chat-2643",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia telat atau kena macet di jalan mau ketemuan, langsung tenangkan biar gak buru-buru",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 30,
+      "warmth": 86,
+      "clarity": 97,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Santai aja nggak apa-apa, yang penting hati-hati di jalan, aku nggak buru-buru kok."
+      },
+      "followUp": {
+        "expectedReply": "Maaf banget ya, di depan macet total gak gerak sama sekali",
+        "text": {
+          "id": "Macet kan di luar kendali kita, nggak usah kepikiran, kabarin aja pas udah dekat."
+        }
+      }
+    },
+    {
+      "id": "chat-2644",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia telat beberapa menit, sekalian bilang kamu malah bisa santai tarik napas dulu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak masalah sama sekali, pas banget aku juga bisa duduk santai dulu sebentar."
+      },
+      "followUp": {
+        "expectedReply": "Kamu udah duduk di dalam?",
+        "text": {
+          "id": "Udah nih, tempat duduknya enak banget, kamu jalan santai aja jangan lari-lari."
+        }
+      }
+    },
+    {
+      "id": "chat-2645",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia bentar lagi sampai tapi agak telat, sekalian pesenin minum biar dia gak merasa bersalah",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Santai aja, kasih tahu dulu nanti mau minum apa biar sekalian aku siapin."
+      },
+      "followUp": {
+        "expectedReply": "Es americano atau milk tea less sugar aja boleh",
+        "text": {
+          "id": "Siap, begitu kamu sampai langsung ada minuman dingin buat balikin mood."
+        }
+      }
+    },
+    {
+      "id": "chat-2646",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, salahin lampu merah soal telatnya biar dia gak canggung",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Lampu merah emang hobi banget bikin lama pas mau janjian, bukan salah kamu kok, santai."
+      },
+      "followUp": {
+        "expectedReply": "Haha beneran, kena tiga lampu merah berturut-turut",
+        "text": {
+          "id": "Berarti habis ini giliran lampu hijau semua yang nyambut kamu, hati-hati ya."
+        }
+      }
+    },
+    {
+      "id": "chat-2647",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, pakai peran bercanda ringan buat ngurangin rasa gak enak dia yang kena macet",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu fokus lewatin macetnya dulu, aku jadi tim depan yang jagain tempat di sini."
+      },
+      "followUp": {
+        "expectedReply": "Haha makasih tim pencari tempat, aku bentar lagi lolos macet",
+        "text": {
+          "id": "Siap, begitu kamu berhasil lolos langsung kita masuk mode santai ya."
+        }
+      }
+    },
+    {
+      "id": "chat-2648",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab, becandain telat beberapa menit kayak bintang tamu utama yang muncul belakangan",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 85,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Anggap aja tokoh utama emang biasanya masuk belakangan, nunggu bentar masih wajar kok."
+      },
+      "followUp": {
+        "expectedReply": "Haha enak banget sih kamu bikin aku jadi gak merasa bersalah",
+        "text": {
+          "id": "Yang penting nanti pas masuk bawa mood santai ya, nggak usah keburu-buru."
+        }
+      }
+    },
+    {
+      "id": "chat-2649",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran, anggap macet sebagai pemanasan bikin makin penasaran sebelum ketemu",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Macetnya kayaknya lagi sengaja nambahin rasa kangen nih, yang penting kamu sampai aman."
+      },
+      "followUp": {
+        "expectedReply": "Bentar lagi nyampe kok, jangan bosen nunggu ya",
+        "text": {
+          "id": "Nggak bosan sama sekali, tahu kamu lagi di jalan ke sini aja udah bikin senang."
+        }
+      }
+    },
+    {
+      "id": "chat-2650",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, tulus kurangi rasa bersalah dia dan tekankan keselamatan nomor satu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 30,
+      "warmth": 90,
+      "clarity": 97,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak usah minta maaf beneran, kamu sampai dengan aman jauh lebih penting daripada tepat waktu."
+      }
+    },
+    {
+      "id": "chat-2651",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, apresiasi sikap perhatian dia yang langsung ngabarin",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 38,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Makasih ya udah langsung kabarin, begitu baca chat kamu aku langsung tenang kok."
+      },
+      "followUp": {
+        "expectedReply": "Takut kamu nunggu kelamaan terus bingung aja",
+        "text": {
+          "id": "Dengar gitu mah nggak mungkin panik, fokus di jalan dulu aja ya biar aman."
+        }
+      }
+    },
+    {
+      "id": "chat-2652",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab, perhatian biar dia gak panik dan kecapekan karena buru-buru",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "heartfelt",
+      "surprise": 36,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Jangan sampai ngos-ngosan gara-gara ngejar waktu ya, datang dengan tenang aja."
+      }
+    },
+    {
+      "id": "chat-2653",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT, bilang kalau nunggu jadi gak kerasa lama karena tahu bakal ketemu dia",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tahu sebentar lagi bakal ketemu kamu, nunggu sedikit lebih lama sama sekali nggak kerasa."
+      },
+      "followUp": {
+        "expectedReply": "Haha aku juga udah deket nih, belokan depan nyampe",
+        "text": {
+          "id": "Oke, aku udah siap-siap lihat ke arah pintu nih."
+        }
+      }
+    },
+    {
+      "id": "chat-2654",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia mendadak ada urusan dan minta ganti jadwal, terima dengan santai tanpa bikin tertekan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 28,
+      "warmth": 86,
+      "clarity": 97,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Santai aja nggak apa-apa, beresin dulu urusan mendadaknya, nanti kita atur hari lain."
+      },
+      "followUp": {
+        "expectedReply": "Maaf banget ya mendadak batalin janji",
+        "text": {
+          "id": "Nggak usah kepikiran beneran, hal mendadak gitu wajar banget kok, fokus dulu ya."
+        }
+      }
+    },
+    {
+      "id": "chat-2655",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, kasih jalan keluar santai biar dia kabarin lagi kalau udah senggang",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak masalah kok, jadwal bentrok biasa banget, kabarin lagi aja pas udah luang ya."
+      }
+    },
+    {
+      "id": "chat-2656",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia minta reschedule, tenangkan dengan lembut biar dia gak merasa bersalah",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak usah merasa nggak enak, geser ke hari kamu lebih lega aja biar ketemunya lebih santai."
+      }
+    },
+    {
+      "id": "chat-2657",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran dan dia mendadak reschedule, kasih rasa aman dengan tenang dan mantap",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 92,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Fokus beresin urusan kamu dulu ya, rencana kita nggak bakal kabur ke mana-mana kok."
+      },
+      "followUp": {
+        "expectedReply": "Makasih ya udah pengertian banget",
+        "text": {
+          "id": "Sama aku kok sungkan sih, nanti kalau udah selesai dan capek kabarin ya."
+        }
+      }
+    },
+    {
+      "id": "chat-2658",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia mendadak reschedule, pakai alasan lucu ringan buat cairkan canggung",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 45,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "reversal",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ambil positifnya aja, jadi punya waktu lebih lama buat nungguin hari ketemunya, beresin dulu ya."
+      },
+      "followUp": {
+        "expectedReply": "Haha denger kamu ngomong gitu jadi jauh lebih lega",
+        "text": {
+          "id": "Syukur deh kalau jadi lebih lega, fokus dulu ya, nanti kita ganti di hari lain."
+        }
+      }
+    },
+    {
+      "id": "chat-2659",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, salahin jadwal hari ini yang suka bikin drama, tanpa menyalahkan dia sama sekali",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 47,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kayaknya jadwal kamu lagi pengen bikin kejutan ya, nggak apa-apa, kita atur hari lain aja."
+      }
+    },
+    {
+      "id": "chat-2660",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab, pakai analogi voucher ganti jadwal buat terima reschedule dengan santai",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Oke, aku kasih voucher geser jadwal gratis nih, nanti tinggal kamu tukerin pas udah kosong."
+      },
+      "followUp": {
+        "expectedReply": "Haha vouchernya berlaku sampai kapan nih?",
+        "text": {
+          "id": "Berlaku lama kok nggak ada batas mepet, nanti tinggal bilang kapan kamu senggang."
+        }
+      }
+    },
+    {
+      "id": "chat-2661",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT, ubah sudut pandang dengan lembut biar reschedule malah makin ditunggu",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Geser ke hari yang lebih senggang tuh sama aja upgrade jadwal ketemuan jadi versi lebih santai."
+      },
+      "followUp": {
+        "expectedReply": "Aku suka nih cara mikirmu, aku cepet-cepet beresin urusannya deh",
+        "text": {
+          "id": "Beresin pelan-pelan jangan sampai kecapekan ya, versi santainya siap nunggu kamu."
+        }
+      }
+    },
+    {
+      "id": "chat-2662",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, tenangkan dia dengan tulus tanpa bikin tertekan sama sekali",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 26,
+      "warmth": 89,
+      "clarity": 97,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak usah sungkan beneran, urusan penting pasti nomor satu, ketemu hari lain juga tetap seru."
+      }
+    },
+    {
+      "id": "chat-2663",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal, hargai sikap dia yang menghormati dengan ngabarin duluan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 87,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Makasih ya udah kabarin duluan, jadinya aku juga gampang atur ulang, kamu fokus dulu aja."
+      },
+      "followUp": {
+        "expectedReply": "Takutnya ganggu rencana awal kamu aja",
+        "text": {
+          "id": "Nggak ganggu sama sekali kok, malah sekalian bisa istirahat bentar, santai aja ya."
+        }
+      }
+    },
+    {
+      "id": "chat-2664",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab, perhatian sama dia dan pengen pas ketemu nanti dia dalam kondisi santai",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku lebih senang ketemu pas kamu lagi santai, bukan sambil kepikiran urusan lain."
+      },
+      "followUp": {
+        "expectedReply": "Kamu bilang gitu bikin aku jauh lebih tenang",
+        "text": {
+          "id": "Iya, kelarin dulu aja sampai tenang, baru kita pilih hari lain yang enak."
+        }
+      }
+    },
+    {
+      "id": "chat-2665",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran, kasih pengertian penuh biar dia gak ada beban rasa bersalah",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "heartfelt",
+      "surprise": 38,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sama aku kamu nggak perlu merasa bersalah kalau harus geser jadwal, beresin dulu ya."
+      },
+      "followUp": {
+        "expectedReply": "Oke, nanti abis beres aku langsung kabarin buat atur jadwal baru",
+        "text": {
+          "id": "Iya, aku tunggu kabarnya ya, jangan lupa jaga diri juga pas lagi sibuk."
+        }
+      }
+    },
+    {
+      "id": "chat-2666",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia masih ragu sama ajakanmu, kasih ruang yang cukup tanpa maksa",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 32,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Santai aja, cek dulu jadwal kamu, nanti kabarin lagi ya kalau udah pas."
+      }
+    },
+    {
+      "id": "chat-2667",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia mau mikir dulu, terima dengan santai dan kasih opsi cadangan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 76,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak apa-apa banget kok, kalau kali ini kurang pas tinggal cari waktu lain yang lebih santai."
+      },
+      "followUp": {
+        "expectedReply": "Oke, besok pagi pas udah pasti aku kabarin ya",
+        "text": {
+          "id": "Oke siap, cek pelan-pelan aja, nggak usah buru-buru."
+        }
+      }
+    },
+    {
+      "id": "chat-2668",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia ragu mau keluar atau enggak, ikuti ritmenya dan tawarkan rencana ringan",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau ngerasa ribet keluar lama, ketemu sebentar aja juga oke banget kok."
+      },
+      "followUp": {
+        "expectedReply": "Kalau yang sebentar aja sih boleh dipertimbangin",
+        "text": {
+          "id": "Yaudah di tempat yang deket sama kamu aja buat minum sebentar, biar pulangnya tetap santai."
+        }
+      }
+    },
+    {
+      "id": "chat-2669",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia lagi mikir atur jadwal, sekalian tanyakan kendalanya biar gampang disesuaikan",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "understanding"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Lagi mikirin waktu atau tempatnya nih? Bilang aja biar kita atur yang paling gampang."
+      },
+      "followUp": {
+        "expectedReply": "Utamanya takut hari itu terlalu mepet, capek di jalan",
+        "text": {
+          "id": "Kalau gitu kita pilih tempat yang searah sama kamu aja, biar nggak capek di jalan."
+        }
+      }
+    },
+    {
+      "id": "chat-2670",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia ragu mau ikut atau gak, kasih jalan keluar pakai humor tanpa tekanan sama sekali",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "reversal",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Undangan ini berlaku lama dan bebas denda batal kok, pikirin santai aja."
+      },
+      "followUp": {
+        "expectedReply": "Haha gak kena denda batal ya, kalau gitu aku pikir-pikir dulu deh",
+        "text": {
+          "id": "Bahkan bisa reschedule kapan aja, pelayanannya dijamin ramah."
+        }
+      }
+    },
+    {
+      "id": "chat-2671",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia agak ragu mau keluar rumah, becandain tarik-ulur antara rebahan dan keluar rumah",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "empathy"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Paham banget sih, godaan rebahan di rumah emang berat banget dilawan."
+      },
+      "followUp": {
+        "expectedReply": "Iya nih, baru kepikiran harus ganti baju buat keluar aja udah mager",
+        "text": {
+          "id": "Kalau kali ini sofa yang menang, aku rela ngalah deh."
+        }
+      }
+    },
+    {
+      "id": "chat-2672",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia bilang mau cek jadwal dulu, pakai roleplay ringan buat cairkan canggung",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Siap, proposalnya aku titip dulu ya, tinggal nunggu persetujuan dari orang sibuk."
+      },
+      "followUp": {
+        "expectedReply": "Haha ngomongnya kayak aku bos besar aja",
+        "text": {
+          "id": "Ya iyalah, jadwal kosong kamu kan termasuk barang langka."
+        }
+      }
+    },
+    {
+      "id": "chat-2673",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab ke atas dan dia ragu, ledek tipis sambil tetap kasih jalan keluar penuh",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak usah bingung, kalau jadi ketemu aku yang untung, kalau belum sempat slotnya kusimpen buat lain kali."
+      },
+      "followUp": {
+        "expectedReply": "Kamu bilang gitu bikin aku jauh gak terbebani",
+        "text": {
+          "id": "Emang harus santai dong, ketemuan kan bukan ngumpulin tugas."
+        }
+      }
+    },
+    {
+      "id": "chat-2674",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia ragu, tunjukin sikap tulus menghargai tanpa kasih beban",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku malah lebih seneng kamu jujur lagi mikir-mikir, daripada maksain iya tapi nggak nyaman."
+      }
+    },
+    {
+      "id": "chat-2675",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia takut gak enak kalau batal, tenangkan dengan lembut dan utamakan kondisinya",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ketemuan kan tujuannya biar happy, kalau lagi nggak pas tinggal ganti hari, nggak usah sungkan."
+      },
+      "followUp": {
+        "expectedReply": "Makasih ya udah pengertian, nanti kalau udah pasti aku kabarin",
+        "text": {
+          "id": "Siap, gimana pun keputusannya nanti, aku tetap santai kok."
+        }
+      }
+    },
+    {
+      "id": "chat-2676",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia ragu, bilang dengan lembut kalau kamu mau nunggu tanpa maksa",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "heartfelt",
+      "surprise": 48,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "empathy"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ikutin ritme kamu aja, toh rasa pengen ketemu kamu juga nggak ada tanggal kadaluarsanya."
+      },
+      "followUp": {
+        "expectedReply": "Haha denger kalimat itu kok rasanya adem ya",
+        "text": {
+          "id": "Syukur deh kalau bikin tenang, nanti pas lagi pengen keluar tinggal colek aku aja."
+        }
+      }
+    },
+    {
+      "id": "chat-2677",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran dan dia ragu keluar rumah, perhatian menyesuaikan kondisi dia",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "heartfelt",
+      "surprise": 36,
+      "warmth": 92,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau lagi males gerak nggak usah dipaksain keluar, istirahat santai juga enak kok."
+      }
+    },
+    {
+      "id": "chat-2678",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia langsung mengiyakan ajakan, sambut dengan senang dan lanjut atur rencana",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 38,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Asyik, kamu gercep banget iyainnya, aku jadi makin semangat nih nyusun rencananya."
+      },
+      "followUp": {
+        "expectedReply": "Haha gak usah terlalu heboh, jalan santai aja cukup",
+        "text": {
+          "id": "Tenang aja, kita main santai kok, nggak bakal dibikin capek keliling."
+        }
+      }
+    },
+    {
+      "id": "chat-2679",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia bilang kebetulan juga pengen ke sana, perkuat rasa sefrekuensi kalian",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak nyangka ternyata kita kepikiran hal yang sama, pasti seru deh nanti."
+      }
+    },
+    {
+      "id": "chat-2680",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia langsung setuju, konfirmasi dengan ceria sambil tanya kesukaannya",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Suka deh sama kamu yang sat-set gini, ada pantangan makanan atau yang nggak kamu suka nggak?"
+      },
+      "followUp": {
+        "expectedReply": "Aku gak pilih-pilih makanan kok, asal jangan terlalu pedas aja",
+        "text": {
+          "id": "Siap, langsung dicatat zona aman nggak terlalu pedas."
+        }
+      }
+    },
+    {
+      "id": "chat-2681",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia langsung iyain ajakan, inisiatif pegang persiapan kecil-kecil",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "recognition",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Oke, detailnya biar aku yang cari tahu dulu ya, kamu tinggal datang santai aja."
+      },
+      "followUp": {
+        "expectedReply": "Berarti aku tinggal terima beres nih?",
+        "text": {
+          "id": "Kamu cukup bawa mood bagus aja, sisanya biar aku yang beresin."
+        }
+      }
+    },
+    {
+      "id": "chat-2682",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia langsung setuju, pakai hiperbola ringan buat nunjukin rasa senang",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Wah kamu iyainnya cepet banget, aku berasa lagi hoki maksimal hari ini."
+      },
+      "followUp": {
+        "expectedReply": "Haha gak segitunya kali, aku juga lagi pengen cari angin",
+        "text": {
+          "id": "Berarti kita sama-sama butuh cari angin nih, cocok banget."
+        }
+      }
+    },
+    {
+      "id": "chat-2683",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia bilang ikut dong, pakai roleplay ringan biar makin seru dan lucu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Resmi jadi nih, selamat ya kamu dapat kursi partner jalan nomor satu."
+      },
+      "followUp": {
+        "expectedReply": "Partner nomor satu dapet bonus spesial gak nih?",
+        "text": {
+          "id": "Dapat hak pilih menu duluan plus bonus dengerin jokes garingku sepanjang jalan."
+        }
+      }
+    },
+    {
+      "id": "chat-2684",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia senang nerima ajakan, personifikasikan kalender biar terasa unik",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "exaggeration"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tanggal biasa di kalenderku barusan langsung bersinar cuma gara-gara kamu bilang iya."
+      }
+    },
+    {
+      "id": "chat-2685",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia setuju dengan senang hati, apresiasi ketulusan dan gercepnya dia",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 38,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Diajak terus langsung diiyain gini rasanya bikin lega dan seneng banget."
+      }
+    },
+    {
+      "id": "chat-2686",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab dan dia langsung mau ketemuan, ungkapkan rasa dihargai secara natural",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Makasih ya udah mau nyisihin waktu buat aku, nanti bakal kusiapin yang enak buat kita."
+      }
+    },
+    {
+      "id": "chat-2687",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia senang mengiyakan, tunjukin rasa saling antusias dengan hangat",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tadinya cuma iseng coba ngajak, eh langsung diiyain gitu rasanya bikin senyum terus."
+      },
+      "followUp": {
+        "expectedReply": "Haha lain kali kalau mau ngajak langsung bilang aja",
+        "text": {
+          "id": "Siap, kalimat kamu bikin aku makin pede nih buat ngajak lagi lain kali."
+        }
+      }
+    },
+    {
+      "id": "chat-2688",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran dan dia senang iyain, tunjukin antusiasme spesial dengan lembut",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau jalan sama kamu nggak pernah ribet, baru janjian aja mood udah langsung cerah."
+      }
+    },
+    {
+      "id": "chat-2689",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Abis deal ketemuan dia nanya ngapain lagi, kasih dua pilihan santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "participation",
+        "security"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Makan santai dulu di tempat yang nyaman, habis itu lihat mood mau jalan-jalan atau nongkrong."
+      },
+      "followUp": {
+        "expectedReply": "Kedengarannya enak banget, gak perlu buru-buru pindah tempat",
+        "text": {
+          "id": "Bener banget, enakan fleksibel gitu biar nggak berasa dikejar jadwal."
+        }
+      }
+    },
+    {
+      "id": "chat-2690",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya selain makan mau jalan ke mana lagi, lempar opsi ringan biar gampang pilih",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 38,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu lebih suka mampir ke tempat rame yang lucu-lucu, atau jalan santai cari angin?"
+      },
+      "followUp": {
+        "expectedReply": "Aku pengen mampir ke toko-toko kecil yang unik",
+        "text": {
+          "id": "Oke siap, nanti kucariin area yang banyak toko unik tapi nggak terlalu rame."
+        }
+      }
+    },
+    {
+      "id": "chat-2691",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya perlu siapin apa gak, tenangkan dengan santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak perlu siapin apa-apa yang ribet, pakai sepatu yang nyaman buat jalan aja udah cukup."
+      }
+    },
+    {
+      "id": "chat-2692",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya nanti makan apa, ajak dia nyebutin dulu makanan yang lagi dipengen",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ada makanan yang lagi kamu pengenin banget nggak belakangan ini? Langsung kita samperin."
+      },
+      "followUp": {
+        "expectedReply": "Belakangan lagi pengen makan mie kuah hangat atau hotpot",
+        "text": {
+          "id": "Ide bagus banget tuh, nanti kucariin dua tempat yang review-nya oke biar kamu pilih."
+        }
+      }
+    },
+    {
+      "id": "chat-2693",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah akrab ke atas lagi bahas kelanjutan kencan, bagi tugas biar makin ditunggu",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "participation",
+        "joy"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kita bagi tugas yuk, aku yang pilih tempat makan, kamu yang nentuin habis itu mampir mana."
+      },
+      "followUp": {
+        "expectedReply": "Boleh, nanti aku cari tempat dessert yang seru deh",
+        "text": {
+          "id": "Deal, dari sekarang aku udah nyiapin ruang khusus buat dessert nih."
+        }
+      }
+    },
+    {
+      "id": "chat-2694",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya perlu bawa apa, cairkan suasana formal pakai humor ringan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Bawa perut kosong aja udah cukup, sisanya biar jadi urusanku."
+      },
+      "followUp": {
+        "expectedReply": "Haha kedengarannya mau diajak makan besar nih",
+        "text": {
+          "id": "Makan berat atau jajan santai bebas, yang penting pulangnya nggak boleh kelaperan."
+        }
+      }
+    },
+    {
+      "id": "chat-2695",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya abis ketemu ngapain, pakai konsep blind box biar seru dan penasaran",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "imagination",
+        "reversal"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Babak pertama fokus makan enak, babak kedua kita jalan random cari spot lucu, gimana?"
+      },
+      "followUp": {
+        "expectedReply": "Konsep kejutan acak kedengarannya seru juga",
+        "text": {
+          "id": "Pokoknya lihat tempat mana yang kelihatan asyik langsung masuk aja, ngikutin insting."
+        }
+      }
+    },
+    {
+      "id": "chat-2696",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya ada rencana apa lagi, pakai humor kontras biar gak stres bikin itinerary",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "imagination"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Rencana utamanya makan terus jalan santai, rencana rahasianya mindahin obrolan chat ke versi tatap muka."
+      }
+    },
+    {
+      "id": "chat-2697",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia nanya perlu siapin apa, gombal tipis tapi gak lebay",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Siapin waktu yang agak longgar aja, takutnya keasyikan ngobrol sampai lupa pulang."
+      },
+      "followUp": {
+        "expectedReply": "Haha pede banget ya obrolannya bakal gak ada habisnya",
+        "text": {
+          "id": "Kan ada kamu, di chat aja udah nyambung terus apalagi ketemu langsung."
+        }
+      }
+    },
+    {
+      "id": "chat-2698",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia serius nanya rencana, apresiasi serunya diskusi bareng dengan tulus",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Padahal belum ketemu, tapi baru diskusi mau ke mana aja udah kerasa seru."
+      }
+    },
+    {
+      "id": "chat-2699",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Tahap PDKT dia nanya ada agenda apa lagi, selipkan perhatian spesial dengan lembut",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Asal bareng kamu, habis makan cuma jalan santai keliling juga udah bikin nggak sabar."
+      },
+      "followUp": {
+        "expectedReply": "Haha jadi ikutan berharap hari itu cuacanya cerah nih",
+        "text": {
+          "id": "Yuk bareng-bareng berharap nanti cuacanya cerah dan anginnya sejuk."
+        }
+      }
+    },
+    {
+      "id": "chat-2700",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Sudah pacaran lagi bahas detail kencan, manjakan dengan kasih pilihan ke dia",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "imagination",
+        "recognition"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kali ini terserah kamu mau ke mana aja, aku pengen nemenin kamu nyoret semua tempat yang lagi kamu pengenin."
+      }
+    },
+    {
+      "id": "chat-2701",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Dia nanya kok gak chat duluan, jawab jujur tanpa bikin-bikin alasan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Pas kamu tanya gini aku baru sadar, bener juga sih harusnya aku lebih sering chat duluan."
+      },
+      "followUp": {
+        "expectedReply": "Haha aku pegang ya omonganmu",
+        "text": {
+          "id": "Catet aja ya, nanti kalau nemu hal seru langsung kukirim ke kamu."
+        }
+      }
+    },
+    {
+      "id": "chat-2702",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Sudah akrab dan dia protes kurang inisiatif, obrolin ritme chat dengan terbuka",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "specialness"
+      ],
+      "technique": [
+        "choice",
+        "flirting"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Yaudah mulai sekarang kita sepakat ya, kalau aku sering kirim cerita random jangan bosen lho."
+      },
+      "followUp": {
+        "expectedReply": "Mana mungkin keganggu, aku emang suka denger cerita kamu",
+        "text": {
+          "id": "Dapet lampu hijau gini, siap-siap aja chat kamu bakal lebih rame."
+        }
+      }
+    },
+    {
+      "id": "chat-2703",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Sudah pacaran dan dia nanya kok gak nyariin duluan, akui langsung tanpa ngeles",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Salahku sih nggak pakai alasan, mulai dari nanti makan apa bakal aku yang kabarin duluan."
+      }
+    },
+    {
+      "id": "chat-2704",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia nanya kok gak chat duluan, cairkan pakai humor ringan tanpa bikin alasan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ternyata kamu nunggu aku duluan yang mulai ya, tahu gitu nggak usah kutahan-tahan topiknya."
+      },
+      "followUp": {
+        "expectedReply": "Haha emang lagi nyimpen topik apa nih?",
+        "text": {
+          "id": "Ada nih soal enaknya santai ke mana pas libur, pas banget buat dibahas sekarang."
+        }
+      }
+    },
+    {
+      "id": "chat-2705",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia protes gak inisiatif, balas dengan kontras ringan biar obrolan makin seru",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Soalnya kamu kalau mulai chat selalu enak banget, aku jadi keenakan nunggu disapa duluan."
+      },
+      "followUp": {
+        "expectedReply": "Bisa-bisanya malah muji aku ya",
+        "text": {
+          "id": "Yaudah ronde berikutnya gantian aku yang sapa duluan ya, lihat nih bisa seasyik kamu nggak."
+        }
+      }
+    },
+    {
+      "id": "chat-2706",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Tahap PDKT dia ngambek manja karena gak dichat duluan, balas pede sambil goda tipis",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kelihatannya aku telat selangkah nih, jatah chat duluan malah keduluan sama kamu."
+      },
+      "followUp": {
+        "expectedReply": "Hmm, lain kali gak boleh telat lagi ya",
+        "text": {
+          "id": "Siap laksanakan, lain kali bakal muncul duluan sebelum kamu sempat ngetik."
+        }
+      }
+    },
+    {
+      "id": "chat-2707",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia nanya kok gak chat duluan, respons tulus kalau kamu seneng diperhatiin",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Makasih ya udah bilang langsung, sebenernya aku seneng kok chat duluan, cuma kemarin masih jaga jarak biar nggak ganggu."
+      }
+    },
+    {
+      "id": "chat-2708",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Sudah akrab dan dia nanya kenapa gak chat duluan, hargai keterbukaannya dengan tulus",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu mau nanya langsung gini jauh lebih enak daripada cuma nebak-nebak sendiri."
+      },
+      "followUp": {
+        "expectedReply": "Aku cuma ngerasa agak aneh aja kalau selalu aku yang nyariin duluan",
+        "text": {
+          "id": "Aku ngerti banget perasaan kamu, habis ini gantian aku yang lebih aktif nyapa ya."
+        }
+      }
+    },
+    {
+      "id": "chat-2709",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Tahap PDKT dia nanya kok gak inisiatif, jujur bilang kalau kepikiran tanpa bertele-tele",
+      "stageMin": 3,
+      "relationship": "Saling Dekat",
+      "direction": "heartfelt",
+      "surprise": 48,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sebenernya aku jauh lebih sering kepikiran kamu daripada jumlah chat yang kukirim."
+      },
+      "followUp": {
+        "expectedReply": "Ya kalau lagi kepikiran langsung chat aja dong",
+        "text": {
+          "id": "Oke, mulai sekarang tiap kepikiran langsung ku-chat tanpa ditahan lagi."
+        }
+      }
+    },
+    {
+      "id": "chat-2710",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Sudah pacaran dan dia nanya agak sedih kok gak chat duluan, tenangkan dengan lembut biar merasa aman",
+      "stageMin": 4,
+      "relationship": "Sudah Pacaran",
+      "direction": "heartfelt",
+      "surprise": 36,
+      "warmth": 94,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Maaf ya bikin kamu nungguin duluan, aku nggak mau kamu ngerasa dicuekin lagi."
+      }
+    },
+    {
+      "id": "chat-2711",
+      "categoryId": "first_meet",
+      "category": "Baru Kenal",
+      "situation": "Dia agak deg-degan sebelum ketemu pertama kali, wajarkan perasaan antusias itu secara alami",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 86,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Agak deg-degan dikit itu wajar banget kok, tandanya kita sama-sama antusias mau ketemu."
+      },
+      "followUp": {
+        "expectedReply": "Iya nih, takut pas ketemu malah bingung mau ngomong apa",
+        "text": {
+          "id": "Tenang aja, kalau bingung ngobrolin apa kita review minumannya dulu, dijamin nggak kaku."
+        }
+      }
+    },
+    {
+      "id": "chat-2712",
+      "categoryId": "first_meet",
+      "category": "Baru Kenal",
+      "situation": "Dia bilang agak panik sebelum ketemu, turunkan ekspektasi biar lebih santai",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Di chat aja kita udah nyambung terus, ketemu langsung bedanya cuma bisa lihat mukanya aja kok."
+      },
+      "followUp": {
+        "expectedReply": "Haha denger kamu ngomong gitu jadi kerasa gak ada yang perlu dipanikin sih",
+        "text": {
+          "id": "Anggap aja lagi pindahin layar HP ke versi langsung, ngobrolnya santai kayak biasa."
+        }
+      }
+    },
+    {
+      "id": "chat-2713",
+      "categoryId": "first_meet",
+      "category": "Baru Kenal",
+      "situation": "Dia tegang sebelum pertemuan pertama, bikin kesepakatan lucu ala mini game biar rileks",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "reversal",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Yaudah tiga menit pertama pas ketemu kita resmiin boleh agak kikuk ya, anggap aja pemanasan."
+      },
+      "followUp": {
+        "expectedReply": "Haha berarti pas tiga menit harus langsung santai nih?",
+        "text": {
+          "id": "Kalau masih kikuk boleh diperpanjang kok, santai aja hari ini nggak buru-buru."
+        }
+      }
+    },
+    {
+      "id": "chat-2714",
+      "categoryId": "first_meet",
+      "category": "Baru Kenal",
+      "situation": "Dia gelisah sebelum ketemu, bikin ketawa pakai kontras ringan buat redakan tegang",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tenang aja, kalau mendadak hening nanti kubacain daftar menu dari atas ke bawah biar kamu ketawa."
+      },
+      "followUp": {
+        "expectedReply": "Haha demi gak denger kamu ngafalin menu, aku juga bakal usaha cari topik deh",
+        "text": {
+          "id": "Tuh kan, jurusnya belum dipakai aja udah langsung cair suasananya."
+        }
+      }
+    },
+    {
+      "id": "chat-2715",
+      "categoryId": "first_meet",
+      "category": "Baru Kenal",
+      "situation": "Dia gugup sebelum ketemu pertama kali, sambut dengan lembut dan anggap itu sinyal menggemaskan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "appreciation"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Denger kamu ngaku grogi malah kerasa manis sih, tenang aja nanti biar aku yang bantu cairin suasana."
+      }
+    },
+    {
+      "id": "chat-2716",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia mancing nanya kapan senggang, jawab santai sambil tanya balik jadwal dia",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku akhir minggu ini gampang diatur kok, kamu sendiri lebih luang hari apa?"
+      },
+      "followUp": {
+        "expectedReply": "Sabtu sore kayaknya aku lumayan luang",
+        "text": {
+          "id": "Oke kucatet Sabtu sore ya, nanti kalau udah kepikiran mau ngapain tinggal kita obrolin lagi."
+        }
+      }
+    },
+    {
+      "id": "chat-2717",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya belakangan kapan luang, buka opsi waktu santai tanpa langsung mengunci jadwal",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 38,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Malem hari kerja atau weekend bisa dicocokin sih, tergantung kamu lagi kepikiran mau ngapain."
+      },
+      "followUp": {
+        "expectedReply": "Pengen cari kafe yang agak tenang buat duduk santai",
+        "text": {
+          "id": "Cocok banget tuh kalau sore biar suasananya adem, tinggal kita cocokin harinya aja."
+        }
+      }
+    },
+    {
+      "id": "chat-2718",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia mancing nanya lagi luang gak, jawab pakai humor ringan biar makin interaktif",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Jadwalku barusan langsung semangat nih, katanya mau denger dulu rencana serunya apa."
+      },
+      "followUp": {
+        "expectedReply": "Haha belum kepikiran sih, cuma nanya dulu kamu senggang apa enggak",
+        "text": {
+          "id": "Gampang deh, kusiapin dulu dua pilihan hari kosong biar kita mikirinnya santai."
+        }
+      }
+    },
+    {
+      "id": "chat-2719",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia nanya hari apa cocok, pakai humor kontras ringan biar suasana santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau urusannya cari makan enak, mendadak minggu ini aku punya banyak waktu kosong sih."
+      },
+      "followUp": {
+        "expectedReply": "Haha ternyata gampang ya ngajak kamu keluar, tinggal pakai makanan enak",
+        "text": {
+          "id": "Tepatnya makanan enak plus teman ngobrol yang asyik, paket komplit."
+        }
+      }
+    },
+    {
+      "id": "chat-2720",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Dia nanya belakangan hari apa senggang, bilang tulus kalau kamu mau luangin waktu buat dia",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Meski jadwal harian agak acak, kalau kamu yang nanya aku seneng kok nyisihin waktu khusus."
+      }
+    },
+    {
+      "id": "chat-2721",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia nanya kangen gak, kasih respons positif yang tulus dan natural",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "callback",
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Iya kok, pas lagi santai kadang suka keinget obrolan kita kemarin."
+      }
+    },
+    {
+      "id": "chat-2722",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia mancing nanya kangen gak, balas santai pakai sedikit kontras",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 68,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tadinya mau sok kalem bilang biasa aja, eh jari malah udah duluan buka chat kamu."
+      },
+      "followUp": {
+        "expectedReply": "Dia becandain kalau pura-pura tenangmu gagalnya kecepetan",
+        "text": {
+          "id": "Soalnya sama kamu nggak perlu jaim juga sih, jujur aja lebih gampang."
+        }
+      }
+    },
+    {
+      "id": "chat-2723",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia nanya kangen gak, jawab hangat dengan sedikit rasa kagum",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau bilang nggak tuh bohong sih, soalnya ngobrol sama kamu emang yang paling ditunggu akhir-akhir ini."
+      }
+    },
+    {
+      "id": "chat-2724",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia goda nanya kangen gak, lempar balik dengan santai biar makin seru",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "teasing",
+        "reversal"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau aku jawab iya, kamu mau sekalian jujur nggak dari sisi kamu gimana?"
+      }
+    },
+    {
+      "id": "chat-2725",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia ngetes apa kamu jago ngobrol sama semua orang, jawab tenang pakai kontras",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 66,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau aku se-ramah ini ke semua orang, baterai HP-ku udah habis dari siang kali."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang berarti aku lumayan nguras baterai dong",
+        "text": {
+          "id": "Tenang aja, kalau buat ngobrol sama kamu stok baterainya selalu aman kok."
+        }
+      }
+    },
+    {
+      "id": "chat-2726",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia nanya apa lagi chat sama banyak orang, jawab tenang tanpa buru-buru membela diri",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Mana sempat segitu banyak, ketemu yang obrolannya nyambung aja udah jarang banget."
+      }
+    },
+    {
+      "id": "chat-2727",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia ngetes apa kamu ke orang lain juga sama, ubah sudut pandang dengan santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 58,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "appreciation",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ngobrol kan dua arah ya, kebetulan kamu enak diajak tek-tok jadi aku kelihatan cerewet aja."
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang oh ternyata itu karena aku ya",
+        "text": {
+          "id": "Minimal tujuh puluh persen sih, sisanya aku aja yang lagi beruntung kenal kamu."
+        }
+      }
+    },
+    {
+      "id": "chat-2728",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia penasaran apakah dia spesial buatmu, jawab tulus tanpa berlebihan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aslinya aku agak susah akrab lho, tapi baru kenal udah bisa sesantai ini tuh baru sama kamu."
+      }
+    },
+    {
+      "id": "chat-2729",
+      "categoryId": "praise_detail",
+      "category": "Pujian & Apresiasi",
+      "situation": "Baru kenal dan dia nanya kenapa mau ngobrol sama dia, mulai dengan tulus dari suasana obrolan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ngobrol sama kamu tuh nggak perlu mikir panjang dulu sebelum ngetik, rasa nyaman kayak gitu jarang lho."
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang aku juga ngerasa santai banget ngobrol sama kamu",
+        "text": {
+          "id": "Berarti frekuensi kita emang udah klop dari awal ya, nggak pakai canggung lama-lama."
+        }
+      }
+    },
+    {
+      "id": "chat-2730",
+      "categoryId": "praise_detail",
+      "category": "Pujian & Apresiasi",
+      "situation": "Baru kenal dan dia nanya apa bagusnya dia, puji secara spesifik dan santai kalau dia tahu batas dan asyik",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 56,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "recognition"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu tuh seru diajak bercanda tapi tetap tau batas, tipe kayak gitu beneran jarang."
+      }
+    },
+    {
+      "id": "chat-2731",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia senyum nanya kenapa suka ngobrol dengannya, cairkan pertanyaan blak-blakan pakai humor ringan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 85,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "appreciation",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kayaknya kamu punya efek bikin adem deh, capek seharian juga langsung mendingan habis ngobrol."
+      },
+      "followUp": {
+        "expectedReply": "Dia bercanda bilang kalau gitu kamu harus bayar biaya konsultasi",
+        "text": {
+          "id": "Beres, nanti kalau ketemu aku traktir minuman favorit kamu duluan buat bayarannya."
+        }
+      }
+    },
+    {
+      "id": "chat-2732",
+      "categoryId": "praise_detail",
+      "category": "Pujian & Apresiasi",
+      "situation": "Baru kenal dan dia penasaran sisi mana yang kamu suka, sebutkan detail nyata tanpa lebay",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "appreciation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Cara kamu cerita keseharian tuh hidup banget, hal sepele aja jadi seru kalau kamu yang ceritain."
+      }
+    },
+    {
+      "id": "chat-2733",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia setengah bercanda cemburu nyuruh cari yang lain, sambut candaannya dan bujuk santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "teasing",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Eh jangan diusir gitu dong, baru juga nemu teman ngobrol yang paling klop."
+      },
+      "followUp": {
+        "expectedReply": "Dia gengsi bilang mana ada aku ngusir kamu",
+        "text": {
+          "id": "Syukur deh, berarti aku aman nih lanjut ngobrol di sini."
+        }
+      }
+    },
+    {
+      "id": "chat-2734",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia nunjukin sedikit rasa peduli, sambut dengan lembut tanpa bikin malu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "appreciation"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Lucu juga sih kamu jujur kayak gitu, tenang aja, aku nggak pernah bandingin kamu sama siapa-siapa."
+      },
+      "followUp": {
+        "expectedReply": "Dia agak malu-malu bilang aku cuma asal ngomong aja kok",
+        "text": {
+          "id": "Biar cuma celetukan juga tetap aku dengerin kok, nggak mau aja kamu jadi nggak enak hati."
+        }
+      }
+    },
+    {
+      "id": "chat-2735",
+      "categoryId": "emotional_test",
+      "category": "Uji Perasaan & Cemburu",
+      "situation": "Baru kenal dan dia nyindir tipis soal kamu main asyik sama teman, klarifikasi santai tanpa lebay",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "exaggeration"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sama teman tuh cuma sosialisasi biasa, kalau ngobrol sama kamu baru beneran nge-charge energi."
+      }
+    },
+    {
+      "id": "chat-2736",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia bilang mimpiin kamu, masuk ke candaan jadi figuran dengan ceria",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Di mimpi kamu aku kelakuannya aman kan? Yang penting nggak bikin rusuh deh."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang di mimpi kamu bahkan traktir aku makan",
+        "text": {
+          "id": "Versi aku di mimpi lumayan pengertian juga ya, yang di dunia nyata nggak boleh kalah nih."
+        }
+      }
+    },
+    {
+      "id": "chat-2737",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia cerita abis mimpi indah, kasih arti yang santai dan bikin senang",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "imagination",
+        "reversal"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Berarti semalam tidur kamu nyenyak banget, sampai mimpi aja ikut ngasih bonus mood bagus."
+      }
+    },
+    {
+      "id": "chat-2738",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia bilang semalam mimpi seru, tanggapi dengan rasa penasaran",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 48,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Buruan ceritain mumpung masih ingat, biasanya mimpi bagus lewat sepuluh menit udah mulai lupa detailnya."
+      },
+      "followUp": {
+        "expectedReply": "Dia ceritain cuplikan mimpinya",
+        "text": {
+          "id": "Visualnya kebayang banget sih, kayaknya lebih seru daripada beberapa film yang baru aku tonton."
+        }
+      }
+    },
+    {
+      "id": "chat-2739",
+      "categoryId": "voice_call",
+      "category": "Voice Note & Telepon",
+      "situation": "Baru kenal dan dia pengen teleponan, pakai humor ringan buat hilangkan canggung telepon pertama",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 80,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Gas aja, sekalian biar jempolku istirahat dulu, gantian kuping yang kerja dengerin kamu."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang takut tiba-tiba hening gimana dong",
+        "text": {
+          "id": "Santai aja, kalau tiba-tiba hening biar aku yang lempar topik random buat nyelamatin suasana."
+        }
+      }
+    },
+    {
+      "id": "chat-2740",
+      "categoryId": "voice_call",
+      "category": "Voice Note & Telepon",
+      "situation": "Baru kenal dan dia pengen voice note atau telepon, kasih patokan waktu yang santai tanpa beban",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Yuk, ngobrol sepuluh menit dulu aja biar santai, kalau asyik tinggal lanjut."
+      }
+    },
+    {
+      "id": "chat-2741",
+      "categoryId": "voice_call",
+      "category": "Voice Note & Telepon",
+      "situation": "Baru kenal dan dia pengen denger suaramu lewat telepon, ungkapkan rasa antusias dengan hangat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "specialness"
+      ],
+      "technique": [
+        "curiosity",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Boleh banget sih, udah lumayan sering chat, jadi penasaran juga nada suara kamu aslinya gimana."
+      }
+    },
+    {
+      "id": "chat-2742",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia goda tipis atau muji kamu manis, tanggapi candaan dengan santai tanpa lebay",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "exaggeration",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu kalau ngomong manisnya dadakan gitu aku hampir nggak siap lho, kasih napas bentar dong."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang gak nyangka kamu gampang malu ya",
+        "text": {
+          "id": "Soalnya nggak pasang tameng kalau sama kamu, jadi kena pujian dikit langsung berasa."
+        }
+      }
+    },
+    {
+      "id": "chat-2743",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia bilang malu atau salting, kasih jalan keluar lembut tanpa goda berlebihan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 48,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "teasing",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Haha oke aku rem dulu deh pujiannya, nanti kamu malah salting sampai susah ngetik."
+      },
+      "followUp": {
+        "expectedReply": "Dia balas ah enggak malu kok",
+        "text": {
+          "id": "Iya deh, sok tenang juga tetap lucu kok, aku catat ya."
+        }
+      }
+    },
+    {
+      "id": "chat-2744",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia kasih kode PDKT manis, balas sinyal suka dengan elegan dan santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "appreciation",
+        "specialness"
+      ],
+      "technique": [
+        "recognition",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sesekali kamu ngomong langsung gitu lumayan bikin kaget, tapi jujur seneng banget dengernya."
+      }
+    },
+    {
+      "id": "chat-2745",
+      "categoryId": "comfort_care",
+      "category": "Menghibur & Menemani",
+      "situation": "Baru kenal dan dia kebangun karena mimpi buruk, tenangkan lembut dan bawa fokusnya ke rasa aman sekarang",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "understanding",
+      "surprise": 18,
+      "warmth": 92,
+      "clarity": 97,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Paling nggak enak emang pas baru kebangun dari mimpi buruk, sekarang udah sadar kok, pelan-pelan atur napas dulu ya."
+      }
+    },
+    {
+      "id": "chat-2746",
+      "categoryId": "comfort_care",
+      "category": "Menghibur & Menemani",
+      "situation": "Baru kenal dan dia gak bisa tidur karena mimpi buruk, temani dengan lembut tanpa maksa cerita isi mimpinya",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "accompany",
+      "surprise": 22,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau masih belum tenang buat tidur lagi, yuk ngobrol hal lain bentar biar bayangan mimpinya pelan-pelan hilang."
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang makasih, sekarang udah mendingan tapi masih agak linglung",
+        "text": {
+          "id": "Nggak usah dipaksa langsung tidur, dengerin lagu santai dulu aja sampai ngantuknya balik sendiri."
+        }
+      }
+    },
+    {
+      "id": "chat-2747",
+      "categoryId": "comfort_care",
+      "category": "Menghibur & Menemani",
+      "situation": "Baru kenal dan dia kepikiran karena mimpi gak enak, kasih rasa tenang yang hangat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 26,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Serealistis apa pun mimpinya, itu cuma otak yang lagi capek aja kok, di dunia nyata semuanya baik-baik aja."
+      }
+    },
+    {
+      "id": "chat-2748",
+      "categoryId": "work_money",
+      "category": "Kerja & Hemat",
+      "situation": "Baru kenal dan dia kecewa gak jadi naik gaji, berpihak padanya dan validasi rasa kecewanya dulu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "understanding",
+      "surprise": 18,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Udah nunggu dengan harapan tinggi tapi hasilnya nggak sesuai, wajar banget kalau nyesek, hari ini nggak usah maksain diri sok kuat."
+      }
+    },
+    {
+      "id": "chat-2749",
+      "categoryId": "comfort_care",
+      "category": "Menghibur & Menemani",
+      "situation": "Baru kenal dan dia bilang kenaikan gaji batal, jangan menggurui, kasih ruang tenang buat curhat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "accompany",
+      "surprise": 20,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Hal kayak gini emang paling bikin capek hati, udah kerja keras tapi belum dihargai, kalau mau curhat aku dengerin kok."
+      },
+      "followUp": {
+        "expectedReply": "Dia curhat soal perusahaan yang cuma kasih janji manis bikin kecewa",
+        "text": {
+          "id": "Emang bikin kecewa banget sih, malam ini lupain dulu soal kerjaan, jangan sampai mood kamu habis buat mikirin kantor."
+        }
+      }
+    },
+    {
+      "id": "chat-2750",
+      "categoryId": "good_news",
+      "category": "Kabar Baik",
+      "situation": "Baru kenal dan dia dipuji di kantor, ikut rayakan pencapaiannya dan sambut rasa senangnya",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ketahuan juga kan jagonya, kayaknya hari ini jalan aja udah berasa ada musik latarnya nih."
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang dengan senang haha gak sehebat itu juga kok",
+        "text": {
+          "id": "Mumpung lagi dapet pujian beneran, malam ini wajib jajan enak buat ngerayain dong."
+        }
+      }
+    },
+    {
+      "id": "chat-2751",
+      "categoryId": "work_money",
+      "category": "Kerja & Hemat",
+      "situation": "Baru kenal dan dia bilang dipuji bos atau klien, tanya detail dengan antusias biar dia cerita lebih banyak",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 46,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "recognition",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Keren banget! Bagian mana nih yang bikin mereka terkesan, ceritain dong biar aku ikut ketularan seneng."
+      }
+    },
+    {
+      "id": "chat-2752",
+      "categoryId": "good_news",
+      "category": "Kabar Baik",
+      "situation": "Baru kenal dan dia dapat pujian, ikut semangati pakai sudut pandang orang ketiga yang santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 58,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 85,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "reversal",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Berarti hasil kerja keras kamu selama ini akhirnya kebaca juga, mereka lumayan jeli sih kali ini."
+      }
+    },
+    {
+      "id": "chat-2753",
+      "categoryId": "flirt_warm",
+      "category": "Sedikit Manis",
+      "situation": "Baru kenal dan dia nanya kenapa gak chat duluan, akui dengan santai tanpa cari kambing hitam",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 81,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ketahuan deh, aku sering kebanyakan mikir mau mulai dari topik apa biar nggak kaku, eh malah kelamaan."
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang kan bisa asal chat lagi ngapain aja",
+        "text": {
+          "id": "Siap, udah dapet izin nih ya, nanti kalau ada hal lucu langsung aku kirim tanpa mikir lama."
+        }
+      }
+    },
+    {
+      "id": "chat-2754",
+      "categoryId": "daily_reply",
+      "category": "Balasan Harian",
+      "situation": "Baru kenal dan dia protes gak inisiatif chat, jelaskan tulus soal menghargai ritme dan siap menyesuaikan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kan baru kenal jadi aku masih nebak-nebak waktu luang kamu, tapi kalau kamu nggak keberatan, besok-besok aku yang duluan chat deh."
+      }
+    },
+    {
+      "id": "chat-2755",
+      "categoryId": "after_date",
+      "category": "Setelah Ketemuan",
+      "situation": "Abis pertemuan pertama dia bilang hari ini senang banget, perpanjang rasa bahagianya dengan santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 50,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "callback",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku juga baru kepikiran tadi, pertemuan pertama tapi nggak ada canggungnya sama sekali, klop banget sih."
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang iya rasanya kayak udah kenal lama banget",
+        "text": {
+          "id": "Bener banget, tipe obrolan yang ngalir sendiri tanpa perlu dipaksa cari topik."
+        }
+      }
+    },
+    {
+      "id": "chat-2756",
+      "categoryId": "after_date",
+      "category": "Setelah Ketemuan",
+      "situation": "Nostalgia abis ketemu pertama kali, puji pakai kontras ceria kalau aslinya lebih seru daripada di chat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Hari ini resmi naik level dari teman chat nih, ngobrol langsung ternyata jauh lebih seru daripada lewat teks."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa nanya berarti masa percobaannya udah lulus nih?",
+        "text": {
+          "id": "Lulus dengan nilai tinggi dong, bahkan aku udah mulai kepikiran pengen ketemu lagi."
+        }
+      }
+    },
+    {
+      "id": "chat-2757",
+      "categoryId": "after_date",
+      "category": "Setelah Ketemuan",
+      "situation": "Abis pertemuan pertama lanjutin obrolan secara alami, lempar pertanyaan ringan soal kesannya",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 46,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "curiosity",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "callback"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Saking asyiknya ngobrol tadi sampai lupa nanya banyak hal, menurut kamu momen paling seru hari ini yang mana?"
+      }
+    },
+    {
+      "id": "chat-2758",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia nyinggung soal ketemuan, bayangin ketemuan singkat yang santai tanpa tekanan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "imagination",
+        "choice"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Cari sore pas weekend di daerah yang deket sama kamu aja, ngopi santai sebentar nggak usah terlalu formal."
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang kedengarannya santai banget, Sabtu sore kayaknya bisa",
+        "text": {
+          "id": "Oke deh, nanti aku pilihin dua tempat yang enak terus aku kirim ke kamu biar kamu yang pilih."
+        }
+      }
+    },
+    {
+      "id": "chat-2759",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal lagi bahas ketemuan langsung, pakai humor santai biar gak terasa terlalu formal",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Udah sering chat gini, kayaknya udah waktunya ngopi bareng biar naik level jadi teman di dunia nyata."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang istilah naik levelnya unik juga",
+        "text": {
+          "id": "Nah menurut kamu enakan minggu ini atau minggu depan nih yang paling santai?"
+        }
+      }
+    },
+    {
+      "id": "chat-2760",
+      "categoryId": "date_invite",
+      "category": "Ajak Ketemuan",
+      "situation": "Baru kenal dan dia bilang pengen ketemu, sambut tulus dan tunjukin kamu juga sama-sama pengen",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 87,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "recognition",
+        "imagination"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku juga pengen ketemu kok, di chat aja udah senyambung ini, pasti lebih asyik kalau ngobrol langsung."
+      }
+    },
+    {
+      "id": "chat-2761",
+      "categoryId": "short_reply",
+      "category": "Balasan Singkat",
+      "situation": "Baru kenal dan dia cuma balas stiker atau haha, goda santai tanpa bikin tertekan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kayaknya hari ini lagi mode balas pakai stiker ya, aku terjemahin aja artinya mood kamu lagi bagus."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang haha ketebak ya, barusan emang agak mager ngetik",
+        "text": {
+          "id": "Paham banget kok, lanjut kirim stiker aja nggak apa-apa, biar aku yang jadi naratornya."
+        }
+      }
+    },
+    {
+      "id": "chat-2762",
+      "categoryId": "short_reply",
+      "category": "Balasan Singkat",
+      "situation": "Baru kenal dan dia cuma kirim satu stiker, balas santai pakai candaan perang stiker",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "teasing"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Stiker kamu auranya kuat banget nih, aku harus nyari balasan yang sepadan dulu di koleksi."
+      }
+    },
+    {
+      "id": "chat-2763",
+      "categoryId": "awkward_silence",
+      "category": "Cairkan Suasana",
+      "situation": "Baru kenal dan obrolan mentok abis satu topik, lempar pilihan dua opsi santai biar hidup lagi",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 79,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "curiosity"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Mumpung topiknya baru kelar, kuis singkat yuk, kamu tim camilan manis atau tim gurih?"
+      },
+      "followUp": {
+        "expectedReply": "Dia milih tim gurih sambil bilang keripik kentang selalu menang",
+        "text": {
+          "id": "Keripik kentang emang susah kalah sih, rasa andalan kamu yang paling wajib dicoba apa tuh?"
+        }
+      }
+    },
+    {
+      "id": "chat-2764",
+      "categoryId": "awkward_silence",
+      "category": "Cairkan Suasana",
+      "situation": "Baru kenal dan satu topik selesai, alihkan alami ke hobi atau minat kecil dia belakangan ini",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 81,
+      "clarity": 96,
+      "engagement": 87,
+      "reward": [
+        "curiosity",
+        "expression"
+      ],
+      "technique": [
+        "curiosity"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ganti topik yang santai yuk, belakangan ini ada tontonan atau video seru yang bikin kamu betah nonton nggak?"
+      }
+    },
+    {
+      "id": "chat-2765",
+      "categoryId": "awkward_silence",
+      "category": "Cairkan Suasana",
+      "situation": "Baru kenal dan tiba-tiba sepi bingung bahas apa, becandain aja suasana hening biar gak canggung",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Topik barusan kelarnya rapi banget, berasa habis selesai rapat singkat yang efektif."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang haha terus agenda berikutnya apa nih?",
+        "text": {
+          "id": "Agenda berikutnya gampang aja, bahas makanan yang paling kamu tunggu hari ini."
+        }
+      }
+    },
+    {
+      "id": "chat-2766",
+      "categoryId": "slow_ghost",
+      "category": "Balas Lama & Mulai Lagi",
+      "situation": "Baru kenal dan dia bilang lupa balas chat, personifikasikan pesan biar dia gak merasa bersalah",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Santai aja kok, kayaknya chat aku tadi lagi ikut antre ngobrol sama notifikasi lain."
+      },
+      "followUp": {
+        "expectedReply": "Dia gak enak bilang beneran ketimbun chat kerjaan",
+        "text": {
+          "id": "Paham banget rasanya notif kerjaan numpuk gitu, sekarang kerjaannya udah agak longgar?"
+        }
+      }
+    },
+    {
+      "id": "chat-2767",
+      "categoryId": "slow_ghost",
+      "category": "Balas Lama & Mulai Lagi",
+      "situation": "Baru kenal dan dia bilang baru lihat pesan, cairkan rasa gak enaknya pakai humor santai tanpa jaim",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 83,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tenang aja, chat dari aku masa simpannya lama kok, baru dibuka sekarang juga masih tetap seru."
+      }
+    },
+    {
+      "id": "chat-2768",
+      "categoryId": "slow_ghost",
+      "category": "Balas Lama & Mulai Lagi",
+      "situation": "Baru kenal dan dia minta maaf lupa balas, maklumi dengan santai biar suasana tetap enak",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 86,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak masalah sama sekali, semua orang juga punya kesibukan kok, diingat buat dibalas aja udah seneng."
+      }
+    },
+    {
+      "id": "chat-2769",
+      "categoryId": "reconnect",
+      "category": "Lama Tidak Chat",
+      "situation": "Baru kenal dan dia tiba-tiba chat lagi setelah beberapa hari, sambut ceria tanpa ungkit masa lalu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Haha kirain kamu lagi liburan ke tempat tanpa sinyal, beberapa hari ini gimana kabarnya?"
+      },
+      "followUp": {
+        "expectedReply": "Dia bilang beberapa hari kemarin sibuk banget sampai gak sempat pegang HP",
+        "text": {
+          "id": "Kedengarannya padet banget ya, untung sekarang udah agak lega, jangan lupa istirahat cukup deh."
+        }
+      }
+    },
+    {
+      "id": "chat-2770",
+      "categoryId": "reconnect",
+      "category": "Lama Tidak Chat",
+      "situation": "Baru kenal dan dia tiba-tiba nyapa lagi setelah beberapa hari, buka obrolan lagi pakai humor santai",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "imagination",
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Munculnya kamu tuh kayak kejutan tak terduga ya, udah beberapa hari nggak ada kabar eh tiba-tiba nongol."
+      },
+      "followUp": {
+        "expectedReply": "Dia ketawa bilang kalau gitu lain kali sering-sering kasih kejutan deh",
+        "text": {
+          "id": "Boleh banget, kebetulan aku juga punya beberapa cerita receh buat dibagi ke kamu."
+        }
+      }
+    },
+    {
+      "id": "chat-2771",
+      "categoryId": "reconnect",
+      "category": "Lama Tidak Chat",
+      "situation": "Baru kenal dan dia ngechat lagi setelah jeda beberapa hari, sambut hangat tanpa bikin tertekan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Lumayan lama nggak kelihatan nih, agak kaget tapi seneng kamu chat lagi, gimana kabarnya belakangan ini?"
+      }
     }
   ]
 }
