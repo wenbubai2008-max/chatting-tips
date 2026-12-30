@@ -82,26 +82,93 @@ function main() {
 
   if (bundle.phrases.length < 2040 || bundle.phrases.length > 5000) errs.push(`base phrases=${bundle.phrases.length}, expected 2040..5000`);
 
-  // 1. Verify 5 named V2.6 inputs
+  // 1. Verify named V2.6 inputs + ALL 8 invite domains + direct home questions
+  // (checks ACTUAL batch-1 AND batch-2 refresh candidates, not just topicId/fact!)
   const named5 = [
-    { input: '今晚要不要一起吃个饭', expectTopic: 'ask_you_eat', expectFact: 'invite_eat' },
-    { input: '今晚一起吃饭吗', expectTopic: 'ask_you_eat', expectFact: 'invite_eat' },
-    { input: '明天我要上白班不是夜班', expectTopic: 'busy', expectFact: 'day_shift', forbidFact: 'shift_rotation' },
-    { input: 'Maaf ya tadi ga keangkat', expectTopic: 'missed_call', expectFact: 'partner_missed_call' },
-    { input: 'Udah sampe rumah belum?', expectTopic: 'ask_you_where', expectFact: 'ask_home_yet' }
+    {
+      input: '今晚要不要一起吃个饭', expectTopic: 'ask_you_eat', expectFact: 'invite_eat',
+      mustMatchId: /^rep-inveat-/,
+      forbidIds: ['chat-1157', 'chat-1158', 'chat-1160', 'chat-1162', 'chat-266', 'rep-askeat-01', 'rep-askeat-02', 'rep-askeat-04']
+    },
+    {
+      input: '今晚一起吃饭吗', expectTopic: 'ask_you_eat', expectFact: 'invite_eat',
+      mustMatchId: /^rep-inveat-/,
+      forbidIds: ['chat-1157', 'chat-1158', 'chat-1160', 'chat-1162', 'chat-266', 'rep-askeat-01', 'rep-askeat-02', 'rep-askeat-04']
+    },
+    {
+      input: '明天我要上白班不是夜班', expectTopic: 'busy', expectFact: 'day_shift', forbidFact: 'shift_rotation'
+    },
+    {
+      input: 'Maaf ya tadi ga keangkat', expectTopic: 'missed_call', expectFact: 'partner_missed_call',
+      forbidIds: ['chat-828', 'chat-829', 'chat-1722', 'chat-1723', 'chat-1724', 'chat-1725', 'chat-1726', 'rep-amc-01', 'rep-amc-02', 'rep-amc-03']
+    },
+    {
+      input: 'Udah sampe rumah belum?', expectTopic: 'ask_you_where', expectFact: 'ask_home_yet',
+      mustIncludeAllIds: ['rep-ahome-01', 'rep-ahome-02', 'rep-ahome-03'],
+      forbidIds: ['chat-1693', 'chat-1694', 'chat-1695', 'chat-1696', 'chat-1697', 'rep-askwhere-01', 'rep-askwhere-02', 'rep-askwhere-03']
+    }
   ];
-  const namedRes = [];
-  for (const tc of named5) {
-    const res = engine.matchReply(tc.input, { stage: 2, personality: 'unknown', goal: 'auto' });
-    const ok = res.status === 'matched' &&
-      res.topic?.id === tc.expectTopic &&
-      res.facts?.facts?.has(tc.expectFact) &&
-      (!tc.forbidFact || !res.facts?.facts?.has(tc.forbidFact));
-    namedRes.push({ input: tc.input, pass: ok, topic: res.topic?.id, facts: [...(res.facts?.facts || [])].filter(f => !f.startsWith('dir:') && !f.startsWith('subject:')) });
-    if (!ok) errs.push(`named5 failed: "${tc.input}" => ${res.status}:${res.topic?.id}`);
+
+  const inviteAndQuestionChecks = [
+    { input: 'Yuk makan bareng', expectTopic: 'ask_you_eat', expectFact: 'invite_eat', mustMatchId: /^rep-inveat-/, forbidIds: ['chat-1157', 'chat-1158', 'chat-1162'] },
+    { input: '要不要一起喝杯咖啡', expectTopic: 'coffee_time', expectFact: 'invite_coffee', mustMatchId: /^rep-invcoffee-/, forbidIds: ['chat-490', 'chat-265', 'chat-617'] },
+    { input: 'Ngopi yuk', expectTopic: 'coffee_time', expectFact: 'invite_coffee', mustMatchId: /^rep-invcoffee-/, forbidIds: ['chat-490', 'chat-265'] },
+    { input: '一起看电影吗', expectTopic: 'music_movie', expectFact: 'invite_movie', mustMatchId: /^rep-invmovie-/ },
+    { input: 'Nonton yuk', expectTopic: 'music_movie', expectFact: 'invite_movie', mustMatchId: /^rep-invmovie-/ },
+    { input: '一起玩游戏吧', expectTopic: 'gaming_time', expectFact: 'invite_game', mustMatchId: /^rep-invgame-/ },
+    { input: 'Main game yuk', expectTopic: 'gaming_time', expectFact: 'invite_game', mustMatchId: /^rep-invgame-/ },
+    { input: '周末要不见一面', expectTopic: 'transition_to_date', expectFact: 'invite_hangout', mustMatchId: /^(rep-invmeet-|chat-2103)/ },
+    { input: 'Ketemuan yuk', expectTopic: 'transition_to_date', expectFact: 'invite_hangout', mustMatchId: /^(rep-invmeet-|chat-2103)/ },
+    { input: '晚上打个电话吗', expectTopic: 'phone_call_invite', expectFact: 'invite_call', mustMatchId: /^(rep-invcall-|chat-1729|chat-1731)/, forbidIds: ['chat-230', 'chat-836', 'chat-838', 'chat-096'] },
+    { input: 'Teleponan yuk', expectTopic: 'phone_call_invite', expectFact: 'invite_call', mustMatchId: /^(rep-invcall-|chat-1729|chat-1731)/, forbidIds: ['chat-230', 'chat-836', 'chat-838', 'chat-096'] },
+    { input: '出去散个步吗', expectTopic: 'friends_hangout', expectFact: 'invite_hangout', mustMatchId: /^rep-invhang-/, forbidIds: ['chat-1258', 'chat-1254', 'rep-friends-01'] },
+    { input: 'Jalan-jalan yuk', expectTopic: 'friends_hangout', expectFact: 'invite_hangout', mustMatchId: /^rep-invhang-/, forbidIds: ['chat-1258', 'chat-1254', 'rep-friends-01'] },
+    { input: '一起去逛街吗', expectTopic: 'shopping_spree', expectFact: 'invite_hangout', mustMatchId: /^rep-invshop-/, forbidIds: ['chat-029', 'chat-1421', 'chat-044'] },
+    { input: '你到家了吗', expectTopic: 'ask_you_where', expectFact: 'ask_home_yet', mustIncludeAllIds: ['rep-ahome-01', 'rep-ahome-02', 'rep-ahome-03'], forbidIds: ['chat-1696', 'chat-1697', 'chat-1694', 'chat-1695'] }
+  ];
+
+  function verifyCheck(tc, label) {
+    const prefs = { stage: 2, personality: 'balanced', goal: 'natural' };
+    const res = engine.matchReply(tc.input, prefs);
+    const b1Res = engine.selectDiverseBatch(res.options || [], new Set(), prefs, {
+      isSensitive: res.safety, isBoundary: res.isBoundary, target: res.targetSweetSpot, sceneType: res.topic?.sceneType || 'daily', inputFacts: res.facts
+    });
+    const b1 = b1Res.batch || [];
+    const seen = new Set(b1.map(o => o.id));
+    const b2Res = engine.selectDiverseBatch(res.options || [], seen, prefs, {
+      isSensitive: res.safety, isBoundary: res.isBoundary, target: res.targetSweetSpot, sceneType: res.topic?.sceneType || 'daily', inputFacts: res.facts
+    });
+    const b2 = b2Res.batch || [];
+    const allIds = [...b1, ...b2].map(o => o.id);
+    const b1Ids = b1.map(o => o.id);
+
+    const issues = [];
+    if (res.status !== 'matched') issues.push(`status=${res.status}`);
+    if (res.topic?.id !== tc.expectTopic) issues.push(`topic=${res.topic?.id} (expected ${tc.expectTopic})`);
+    if (tc.expectFact && !res.facts?.facts?.has(tc.expectFact)) issues.push(`missing fact ${tc.expectFact}`);
+    if (tc.forbidFact && res.facts?.facts?.has(tc.forbidFact)) issues.push(`forbidden fact ${tc.forbidFact}`);
+    if (tc.mustMatchId && b1.some(o => !tc.mustMatchId.test(o.id))) {
+      issues.push(`b1 unexpected ids: ${b1Ids.join(',')}`);
+    }
+    if (tc.mustIncludeAllIds) {
+      for (const reqId of tc.mustIncludeAllIds) {
+        if (!b1Ids.includes(reqId)) issues.push(`b1 missing ${reqId} (got ${b1Ids.join(',')})`);
+      }
+    }
+    if (tc.forbidIds) {
+      const hit = allIds.filter(id => tc.forbidIds.includes(id));
+      if (hit.length) issues.push(`forbidden ids leaked in b1/b2: ${hit.join(',')}`);
+    }
+    if (b1.length === 0) issues.push('b1 empty');
+
+    if (issues.length) errs.push(`${label} failed "${tc.input}": ${issues.join('; ')}`);
+    return { input: tc.input, pass: issues.length === 0, topic: res.topic?.id, b1Ids, b2Ids: b2.map(o => o.id), issues };
   }
 
-  // 2. 124 topics x 5 distinct real inputs = 620 chats (>= 1,800 recommended cards)
+  const namedRes = named5.map(tc => verifyCheck(tc, 'named5'));
+  const inviteRes = inviteAndQuestionChecks.map(tc => verifyCheck(tc, 'invite/question'));
+
+  // 2. Audit topics x 5 distinct real inputs
   let totalChats = 0;
   let totalCards = 0;
   let matchedChats = 0;
@@ -142,20 +209,60 @@ function main() {
     }
   }
 
-  // 3. Untouched Holdout 100 Generalization Set (strict topics only)
-  let hStrictTotal = 0, hStrictPass = 0;
-  const hFails = [];
+  // 3. Untouched Holdout 100 Generalization Set: report BOTH raw and fixed-label scores honestly
+  const existingTopicIds = new Set(bundle.topics.map(t => t.id));
+  const HOLDOUT_LABEL_FIXES = {
+    happy: ['good_news_general', 'small_win_brag'],
+    lonely: ['lonely_night'],
+    friends_hangout: ['friends_hangout', 'after_first_date'],
+    hungry: ['hungry', 'late_night_snack', 'coffee_time'],
+    busy: ['busy', 'morning'],
+    woke: ['woke', 'insomnia'],
+    lazy_mager: ['lazy_mager', 'did_nothing'],
+    pet_share: ['pet_share', 'tiny_daily_share']
+  };
+
+  let hRawTotal = 0, hRawPass = 0;
+  let hFixTotal = 0, hFixPass = 0;
+  const hFailsRaw = [];
+  const hFailsFix = [];
+  const nonexistentLabels = new Set();
+  const failPatterns = { unmatched: 0, topic_mismatch: 0, nonexistent_label: 0 };
+
   for (const [msg, exp] of HOLDOUT_100) {
-    const res = engine.matchReply(msg, { stage: 2, personality: 'unknown', goal: 'auto' });
     if (exp === 'any') continue;
-    hStrictTotal++;
-    if (res.status === 'matched' && res.topic?.id === exp) hStrictPass++;
-    else hFails.push({ input: msg, expected: exp, actual: res.status === 'matched' ? res.topic?.id : res.status });
+    const res = engine.matchReply(msg, { stage: 2, personality: 'unknown', goal: 'auto' });
+    const actual = res.status === 'matched' ? res.topic?.id : res.status;
+
+    hRawTotal++;
+    if (!existingTopicIds.has(exp)) {
+      nonexistentLabels.add(exp);
+      failPatterns.nonexistent_label++;
+    }
+    if (res.status === 'matched' && res.topic?.id === exp) hRawPass++;
+    else {
+      hFailsRaw.push({ input: msg, expected: exp, actual });
+      if (existingTopicIds.has(exp)) {
+        if (actual === 'unmatched') failPatterns.unmatched++;
+        else failPatterns.topic_mismatch++;
+      }
+    }
+
+    const allowed = HOLDOUT_LABEL_FIXES[exp] || [exp];
+    hFixTotal++;
+    if (res.status === 'matched' && allowed.includes(res.topic?.id)) hFixPass++;
+    else hFailsFix.push({ input: msg, expectedAllowed: allowed, actual });
   }
 
   const summary = {
     basePhrases: bundle.phrases.length,
-    named5,
+    named5: namedRes,
+    inviteAndQuestionChecks: {
+      total: inviteRes.length,
+      passed: inviteRes.filter(x => x.pass).length,
+      failed: inviteRes.filter(x => !x.pass).length,
+      details: inviteRes
+    },
     audit620: {
       totalChats,
       matchedChats,
@@ -169,10 +276,20 @@ function main() {
     },
     holdoutUntouched: {
       totalHoldoutInputs: HOLDOUT_100.length,
-      strictLabeledTotal: hStrictTotal,
-      strictPassed: hStrictPass,
-      strictAccuracyPct: Number(((hStrictPass / Math.max(1, hStrictTotal)) * 100).toFixed(2)),
-      failures: hFails
+      rawStrict: {
+        total: hRawTotal,
+        passed: hRawPass,
+        accuracyPct: Number(((hRawPass / Math.max(1, hRawTotal)) * 100).toFixed(2)),
+        nonexistentLabels: [...nonexistentLabels]
+      },
+      fixedSynonymAware: {
+        total: hFixTotal,
+        passed: hFixPass,
+        accuracyPct: Number(((hFixPass / Math.max(1, hFixTotal)) * 100).toFixed(2))
+      },
+      failPatterns,
+      failuresRaw: hFailsRaw,
+      failuresFixed: hFailsFix
     }
   };
   console.log(JSON.stringify(summary, null, 2));

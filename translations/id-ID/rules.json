@@ -1442,15 +1442,15 @@
     },
     {
       "id": "invite_coffee_pat",
-      "pattern": "\\b(?:ngopi|kopi)\\s+yuk\\b|\\byuk\\s+ngopi\\b",
+      "pattern": "\\b(?:ngopi|kopi)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+ngopi\\b|\\bayo\\s+ngopi\\b",
       "flags": "i",
       "targetTopicId": "coffee_time",
       "score": 62,
-      "priority": 104
+      "priority": 105
     },
     {
       "id": "invite_movie_pat",
-      "pattern": "\\bnonton\\s+(?:film\\s+)?yuk\\b|\\byuk\\s+nonton\\b",
+      "pattern": "\\bnonton\\s+(?:film\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
       "flags": "i",
       "targetTopicId": "music_movie",
       "score": 62,
@@ -1458,11 +1458,11 @@
     },
     {
       "id": "invite_eat_pat",
-      "pattern": "\\b(?:makan|sarapan)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+makan\\b",
+      "pattern": "\\b(?:makan|sarapan)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+makan\\b|\\bayo\\s+makan\\b|\\bmakan\\s+bareng\\s+(?:yuk|ga|nggak)\\b",
       "flags": "i",
       "targetTopicId": "ask_you_eat",
       "score": 62,
-      "priority": 104
+      "priority": 105
     },
     {
       "id": "invite_hangout_pat",
@@ -1650,7 +1650,7 @@
     },
     {
       "id": "invite_movie_gen",
-      "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b",
+      "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
       "flags": "i",
       "targetTopicId": "music_movie",
       "score": 56,
@@ -1799,6 +1799,38 @@
       "targetTopicId": "otw",
       "score": 56,
       "priority": 94
+    },
+    {
+      "id": "invite_call_pat",
+      "priority": 104,
+      "pattern": "\\b(?:teleponan|telponan|telp|call)\\s+(?:yuk|bareng|nanti|malam\\s+ini)\\b|\\byuk\\s+(?:teleponan|telponan|call)\\b|\\bayo\\s+(?:teleponan|telponan)\\b",
+      "flags": "i",
+      "targetTopicId": "phone_call_invite",
+      "score": 62
+    },
+    {
+      "id": "invite_meet_pat",
+      "priority": 104,
+      "pattern": "\\b(?:ketemuan|ktm)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+ketemuan\\b|\\bayo\\s+ketemuan\\b",
+      "flags": "i",
+      "targetTopicId": "transition_to_date",
+      "score": 62
+    },
+    {
+      "id": "invite_walk_pat",
+      "priority": 103,
+      "pattern": "\\b(?:jalan(?:-jalan)?|nongkrong)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong)\\b",
+      "flags": "i",
+      "targetTopicId": "friends_hangout",
+      "score": 62
+    },
+    {
+      "id": "invite_shop_pat",
+      "pattern": "\\b(?:belanja)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+belanja\\b|\\bayo\\s+belanja\\b",
+      "flags": "i",
+      "targetTopicId": "shopping_spree",
+      "score": 62,
+      "priority": 105
     }
   ],
   "ambiguousShortInputs": {
@@ -2415,22 +2447,22 @@
       },
       {
         "id": "invite_coffee",
-        "pattern": "\\b(?:ngopi|kopi)\\s+yuk\\b|\\byuk\\s+ngopi\\b",
+        "pattern": "\\b(?:ngopi|kopi)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+ngopi\\b|\\bayo\\s+ngopi\\b",
         "flags": "i"
       },
       {
         "id": "invite_movie",
-        "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b",
+        "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
         "flags": "i"
       },
       {
         "id": "invite_eat",
-        "pattern": "\\b(?:makan|sarapan)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+makan\\b",
+        "pattern": "\\b(?:makan|sarapan)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+makan\\b|\\bayo\\s+makan\\b|\\bmakan\\s+bareng\\s+(?:yuk|ga|nggak)\\b",
         "flags": "i"
       },
       {
         "id": "invite_hangout",
-        "pattern": "\\b(?:jalan|nongkrong|keluar)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan|nongkrong)\\b",
+        "pattern": "\\b(?:jalan(?:-jalan)?|nongkrong|keluar|ketemuan|belanja)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong|keluar|ketemuan|belanja)\\b|\\bayo\\s+(?:jalan(?:-jalan)?|nongkrong|ketemuan)\\b",
         "flags": "i"
       },
       {
@@ -2461,6 +2493,11 @@
       {
         "id": "ask_busy_done",
         "pattern": "\\budah\\s+(?:kelar|selesai)(?:\\s+kerja)?\\s+belum\\b",
+        "flags": "i"
+      },
+      {
+        "id": "invite_call",
+        "pattern": "\\b(?:teleponan|telponan|telp|call)\\s+(?:yuk|bareng|nanti|malam\\s+ini)\\b|\\byuk\\s+(?:teleponan|telponan|call)\\b|\\bayo\\s+(?:teleponan|telponan)\\b",
         "flags": "i"
       }
     ],

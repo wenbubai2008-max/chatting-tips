@@ -6371,7 +6371,10 @@
     ],
     "options": [
       {
-        "ref": "chat-266"
+        "ref": "chat-266",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
         "optionId": "rep-askeat-01",
@@ -6392,6 +6395,9 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
@@ -6413,6 +6419,9 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
@@ -6434,6 +6443,9 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
@@ -6455,6 +6467,9 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
@@ -6476,6 +6491,9 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
@@ -6497,6 +6515,9 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
@@ -6518,6 +6539,9 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
@@ -6538,40 +6562,142 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "excludes": [
+          "invite_eat"
         ]
       },
       {
-        "ref": "chat-1157"
+        "ref": "chat-1157",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1158"
+        "ref": "chat-1158",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1159"
+        "ref": "chat-1159",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1160"
+        "ref": "chat-1160",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1161"
+        "ref": "chat-1161",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1162"
+        "ref": "chat-1162",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1163"
+        "ref": "chat-1163",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1164"
+        "ref": "chat-1164",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1165"
+        "ref": "chat-1165",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1166"
+        "ref": "chat-1166",
+        "excludes": [
+          "invite_eat"
+        ]
       },
       {
-        "ref": "chat-1167"
+        "ref": "chat-1167",
+        "excludes": [
+          "invite_eat"
+        ]
+      },
+      {
+        "optionId": "rep-inveat-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_eat"
+        ],
+        "surprise": 32,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 82,
+        "reward": [
+          "participation"
+        ],
+        "technique": [
+          "choice"
+        ],
+        "text": {
+          "zh": "好呀，一起吃！你想吃什么，时间定几点？",
+          "id": "Boleh yuk makan bareng! Kamu lagi pengen makan apa dan jam berapa?"
+        }
+      },
+      {
+        "optionId": "rep-inveat-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_eat"
+        ],
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 84,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "约饭必须响应，不过选餐厅这个世纪难题就交给你拍板啦。",
+          "id": "Kalau diajak makan sih gas aja, tapi urusan milih tempat aku serahin ke kamu ya."
+        }
+      },
+      {
+        "optionId": "rep-inveat-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_eat"
+        ],
+        "surprise": 30,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 74,
+        "reward": [
+          "appreciation"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "开心你约我呀！要是今天时间凑不上，咱们改天挑个都轻松的时候慢慢吃。",
+          "id": "Seneng deh diajakin! Kalau hari ini waktunya kurang pas, lain kali kita atur waktu santai bareng ya."
+        }
       }
     ]
   },
@@ -9936,6 +10062,10 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
         ]
       },
       {
@@ -9957,6 +10087,10 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
         ]
       },
       {
@@ -9978,6 +10112,10 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
         ]
       },
       {
@@ -9999,6 +10137,10 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
         ]
       },
       {
@@ -10020,6 +10162,10 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
         ]
       },
       {
@@ -10041,22 +10187,46 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
         ]
       },
       {
-        "ref": "chat-1693"
+        "ref": "chat-1693",
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
+        ]
       },
       {
-        "ref": "chat-1694"
+        "ref": "chat-1694",
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
+        ]
       },
       {
-        "ref": "chat-1695"
+        "ref": "chat-1695",
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
+        ]
       },
       {
-        "ref": "chat-1696"
+        "ref": "chat-1696",
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
+        ]
       },
       {
-        "ref": "chat-1697"
+        "ref": "chat-1697",
+        "excludes": [
+          "ask_home_yet",
+          "ask_busy_done"
+        ]
       },
       {
         "optionId": "rep-ahome-01",
@@ -14356,28 +14526,52 @@
     ],
     "options": [
       {
-        "ref": "chat-029"
+        "ref": "chat-029",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-044"
+        "ref": "chat-044",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-155"
+        "ref": "chat-155",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-504"
+        "ref": "chat-504",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-536"
+        "ref": "chat-536",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-565"
+        "ref": "chat-565",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-577"
+        "ref": "chat-577",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-857"
+        "ref": "chat-857",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
         "optionId": "rep-shop-01",
@@ -14398,25 +14592,112 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "invite_hangout"
         ]
       },
       {
-        "ref": "chat-1420"
+        "ref": "chat-1420",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1421"
+        "ref": "chat-1421",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1422"
+        "ref": "chat-1422",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1423"
+        "ref": "chat-1423",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1424"
+        "ref": "chat-1424",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1425"
+        "ref": "chat-1425",
+        "excludes": [
+          "invite_hangout"
+        ]
+      },
+      {
+        "optionId": "rep-invshop-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 32,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 82,
+        "reward": [
+          "participation"
+        ],
+        "technique": [
+          "choice"
+        ],
+        "text": {
+          "zh": "好呀一起逛！你这次有想买的东西，还是打算随便逛逛？",
+          "id": "Boleh yuk belanja bareng! Lagi ada barang yang dicari atau mau lihat-lihat aja?"
+        }
+      },
+      {
+        "optionId": "rep-invshop-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 84,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "可以呀，我负责帮你看眼光、拎东西，顺便拦住你冲动消费。",
+          "id": "Gas aja, aku siap jadi tim penasihat gaya sekaligus pengingat biar nggak kalap."
+        }
+      },
+      {
+        "optionId": "rep-invshop-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 30,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 74,
+        "reward": [
+          "appreciation"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "听起来挺轻松的呀！要是今天时间赶，咱们另约个宽裕点的日子慢慢逛。",
+          "id": "Kedengerannya seru! Kalau hari ini waktunya mepet, kita cari hari lain yang lebih santai aja ya."
+        }
       }
     ]
   },
@@ -17160,52 +17441,160 @@
     ],
     "options": [
       {
-        "ref": "chat-096"
+        "ref": "chat-096",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-227"
+        "ref": "chat-227",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-230"
+        "ref": "chat-230",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-831"
+        "ref": "chat-831",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-832"
+        "ref": "chat-832",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-833"
+        "ref": "chat-833",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-834"
+        "ref": "chat-834",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-835"
+        "ref": "chat-835",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-836"
+        "ref": "chat-836",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-838"
+        "ref": "chat-838",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-901"
+        "ref": "chat-901",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-1727"
+        "ref": "chat-1727",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
-        "ref": "chat-1728"
+        "ref": "chat-1728",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
         "ref": "chat-1729"
       },
       {
-        "ref": "chat-1730"
+        "ref": "chat-1730",
+        "excludes": [
+          "invite_call"
+        ]
       },
       {
         "ref": "chat-1731"
+      },
+      {
+        "optionId": "rep-invcall-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_call"
+        ],
+        "surprise": 30,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "participation"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "可以呀，我这边方便。你想现在打，还是晚点再打？",
+          "id": "Boleh kok, aku lagi santai nih. Mau telepon sekarang atau agak nantian?"
+        }
+      },
+      {
+        "optionId": "rep-invcall-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_call"
+        ],
+        "surprise": 46,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 82,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "好呀，免费陪聊热线已就位，随时可以接通。",
+          "id": "Siap, layanan teman ngobrol gratisnya udah standby nih."
+        }
+      },
+      {
+        "optionId": "rep-invcall-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_call"
+        ],
+        "surprise": 28,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "谢谢你约我呀。如果这会儿不太方便说话，晚点安静一点我再回拨给你。",
+          "id": "Makasih ya udah ngajak. Kalau sekarang lagi kurang kondusif, nanti pas lebih tenang aku telepon balik."
+        }
       }
     ]
   },
@@ -17965,19 +18354,34 @@
     ],
     "options": [
       {
-        "ref": "chat-257"
+        "ref": "chat-257",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-469"
+        "ref": "chat-469",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-613"
+        "ref": "chat-613",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-655"
+        "ref": "chat-655",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-775"
+        "ref": "chat-775",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
         "optionId": "rep-friends-01",
@@ -17998,6 +18402,9 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "invite_hangout"
         ]
       },
       {
@@ -18019,6 +18426,9 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "invite_hangout"
         ]
       },
       {
@@ -18040,6 +18450,9 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "invite_hangout"
         ]
       },
       {
@@ -18060,6 +18473,9 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "excludes": [
+          "invite_hangout"
         ]
       },
       {
@@ -18080,6 +18496,9 @@
         ],
         "technique": [
           "teasing"
+        ],
+        "excludes": [
+          "invite_hangout"
         ]
       },
       {
@@ -18100,37 +18519,136 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "excludes": [
+          "invite_hangout"
         ]
       },
       {
-        "ref": "chat-1251"
+        "ref": "chat-1251",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1252"
+        "ref": "chat-1252",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1253"
+        "ref": "chat-1253",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1254"
+        "ref": "chat-1254",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1255"
+        "ref": "chat-1255",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1256"
+        "ref": "chat-1256",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1257"
+        "ref": "chat-1257",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1258"
+        "ref": "chat-1258",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1259"
+        "ref": "chat-1259",
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
-        "ref": "chat-1260"
+        "ref": "chat-1260",
+        "excludes": [
+          "invite_hangout"
+        ]
+      },
+      {
+        "optionId": "rep-invhang-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 32,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 82,
+        "reward": [
+          "participation"
+        ],
+        "technique": [
+          "choice"
+        ],
+        "text": {
+          "zh": "好呀，出去走走挺舒服的！你想去哪儿逛逛？",
+          "id": "Boleh yuk jalan-jalan! Kamu kepikiran mau ke mana?"
+        }
+      },
+      {
+        "optionId": "rep-invhang-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 48,
+        "warmth": 76,
+        "clarity": 94,
+        "engagement": 84,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "走呀，刚好让我手机和眼睛也放个假，顺便活动下腿。",
+          "id": "Gas yuk, sekalian istirahatin mata dari layar hp sambil cari angin."
+        }
+      },
+      {
+        "optionId": "rep-invhang-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 30,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 74,
+        "reward": [
+          "appreciation"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "开心你想到叫我呀！如果今天走不开，咱们周末挑个舒服的时段一起去。",
+          "id": "Seneng deh diajakin keluar! Kalau hari ini belum sempat, kita atur pas weekend nanti aja ya."
+        }
       }
     ]
   },
@@ -20608,37 +21126,118 @@
         "ref": "chat-2098",
         "direction": "natural",
         "stageMin": 1,
-        "surprise": 38
+        "surprise": 38,
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
         "ref": "chat-2099",
         "direction": "fun",
         "stageMin": 2,
-        "surprise": 56
+        "surprise": 56,
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
         "ref": "chat-2100",
         "direction": "heartfelt",
         "stageMin": 1,
-        "surprise": 42
+        "surprise": 42,
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
         "ref": "chat-2101",
         "direction": "natural",
         "stageMin": 2,
-        "surprise": 40
+        "surprise": 40,
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
         "ref": "chat-2102",
         "direction": "fun",
         "stageMin": 2,
-        "surprise": 54
+        "surprise": 54,
+        "excludes": [
+          "invite_hangout"
+        ]
       },
       {
         "ref": "chat-2103",
         "direction": "heartfelt",
         "stageMin": 1,
         "surprise": 40
+      },
+      {
+        "optionId": "rep-invmeet-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 32,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 82,
+        "reward": [
+          "participation"
+        ],
+        "technique": [
+          "choice"
+        ],
+        "text": {
+          "zh": "好呀，我也挺想见你的！你看哪天方便、想去哪儿？",
+          "id": "Boleh yuk ketemuan! Kamu bisanya hari apa dan mau di mana?"
+        }
+      },
+      {
+        "optionId": "rep-invmeet-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 48,
+        "warmth": 78,
+        "clarity": 94,
+        "engagement": 84,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "那我就正式接下这个邀约啦，终于可以把线上聊天升级成现场版。",
+          "id": "Oke, ajakannya aku terima resmi nih! Akhirnya bisa ngobrol langsung nggak cuma lewat layar."
+        }
+      },
+      {
+        "optionId": "rep-invmeet-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_hangout"
+        ],
+        "surprise": 30,
+        "warmth": 84,
+        "clarity": 95,
+        "engagement": 74,
+        "reward": [
+          "appreciation"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "听到你主动约我挺开心的。如果这周时间凑不上，咱们提前定个都舒服的时间见面。",
+          "id": "Seneng banget kamu ngajak duluan. Kalau minggu ini belum pas, kita tentuin jadwal lain yang sama-sama nyaman ya."
+        }
       }
     ]
   },

@@ -34,6 +34,7 @@ jobs:
           node scripts/test-v25.js
           node scripts/test-v251.js
           node scripts/test-v26.js
+          node scripts/test-v261.js
           node scripts/test-localization.js
 
       - name: Build standalone single-language web packages
