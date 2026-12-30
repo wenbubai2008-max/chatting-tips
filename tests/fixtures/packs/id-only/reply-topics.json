@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "tired",
+    "name": "疲惫",
+    "sceneType": "tired",
+    "priority": 74,
+    "specificity": 2,
+    "targetRewards": [
+      "understanding",
+      "attention",
+      "security"
+    ],
+    "keys": [
+      "capek",
+      "lelah",
+      "letih",
+      "capek banget",
+      "cape banget",
+      "tumbang",
+      "tepar",
+      "remuk",
+      "capek kerja"
+    ],
+    "options": [
+      {
+        "ref": "chat-061"
+      },
+      {
+        "ref": "chat-062"
+      },
+      {
+        "ref": "chat-087"
+      },
+      {
+        "ref": "chat-276"
+      },
+      {
+        "ref": "chat-661"
+      },
+      {
+        "ref": "chat-662"
+      },
+      {
+        "ref": "chat-663"
+      },
+      {
+        "ref": "chat-664"
+      },
+      {
+        "ref": "chat-665"
+      },
+      {
+        "ref": "chat-666"
+      },
+      {
+        "ref": "chat-667"
+      },
+      {
+        "ref": "chat-668"
+      },
+      {
+        "optionId": "rep-tired-01",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "id": "Baterai kamu hari ini tinggal berapa persen nih? 😄"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-tired-02",
+        "stageMin": 2,
+        "direction": "fun",
+        "text": {
+          "id": "Kalau hari ini ada tombol skip, bagian mana yang mau kamu lewatin? 😄"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-tired-03",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "id": "Hari ini lebih capek badan, atau capek pikiran?"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "space",
+    "name": "想静一静",
+    "sceneType": "space",
+    "safety": true,
+    "priority": 95,
+    "specificity": 3,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "pengen sendiri",
+      "pengen sendiri dulu",
+      "butuh waktu sendiri",
+      "lagi pengen sendiri",
+      "jangan ganggu dulu",
+      "mau nenangin diri",
+      "nggak mau ngobrol",
+      "mau sendiri dulu",
+      "mau sendiri"
+    ],
+    "options": [
+      {
+        "ref": "chat-067"
+      },
+      {
+        "ref": "chat-145"
+      },
+      {
+        "ref": "chat-387"
+      },
+      {
+        "ref": "chat-396"
+      },
+      {
+        "ref": "chat-415"
+      },
+      {
+        "ref": "chat-462"
+      },
+      {
+        "ref": "chat-471"
+      },
+      {
+        "ref": "chat-751"
+      },
+      {
+        "ref": "chat-752"
+      },
+      {
+        "ref": "chat-753"
+      },
+      {
+        "ref": "chat-754"
+      },
+      {
+        "ref": "chat-755"
+      },
+      {
+        "ref": "chat-756"
+      }
+    ]
+  },
+  {
+    "id": "insomnia",
+    "name": "睡不着",
+    "sceneType": "tired",
+    "priority": 75,
+    "specificity": 3,
+    "targetRewards": [
+      "understanding",
+      "attention",
+      "security"
+    ],
+    "keys": [
+      "nggak bisa tidur",
+      "susah tidur",
+      "insomnia",
+      "belum bisa tidur",
+      "melek terus",
+      "belum tidur",
+      "kebangun"
+    ],
+    "options": [
+      {
+        "ref": "chat-026"
+      },
+      {
+        "ref": "chat-669"
+      },
+      {
+        "ref": "chat-670"
+      },
+      {
+        "ref": "chat-671"
+      },
+      {
+        "ref": "chat-672"
+      },
+      {
+        "ref": "chat-673"
+      },
+      {
+        "ref": "chat-674"
+      },
+      {
+        "ref": "chat-678"
+      },
+      {
+        "ref": "chat-710"
+      },
+      {
+        "optionId": "rep-insomnia-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "id": "Udah lama coba merem, atau memang baru aja rebahan?"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-insomnia-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "id": "Jangan-jangan kopi sore tadi baru mulai kerja lembur ya? 😄"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-insomnia-03",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Kalau belum ngantuk nggak apa-apa, aku masih bangun kok kalau kamu mau ngobrol pelan-pelan."
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tired_insomnia",
+    "name": "疲惫且失眠",
+    "sceneType": "tired",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "attention"
+    ],
+    "keys": [
+      "capek tapi nggak bisa tidur",
+      "lelah tapi susah tidur",
+      "capek banget tapi belum bisa tidur",
+      "badan capek tapi mata melek"
+    ],
+    "options": [
+      {
+        "ref": "chat-675"
+      },
+      {
+        "ref": "chat-676"
+      },
+      {
+        "ref": "chat-677"
+      },
+      {
+        "ref": "chat-678"
+      },
+      {
+        "ref": "chat-679"
+      },
+      {
+        "ref": "chat-680"
+      },
+      {
+        "optionId": "rep-tiredins-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "id": "Capek tapi nggak bisa tidur itu emang paling nyebelin. Coba taruh HP sebentar, tarik napas pelan dulu ya."
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-tiredins-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "id": "Badan udah minta shutdown, eh otak malah masih buka banyak tab ya. 😄 Pelan-pelan tutup satu-satu yuk."
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-tiredins-03",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Hari ini pasti berat banget sampai pikiran belum mau berhenti. Nggak perlu maksa tidur, aku temenin sebentar sampai kamu tenang ya."
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bored",
+    "name": "无聊",
+    "sceneType": "bored",
+    "priority": 70,
+    "specificity": 2,
+    "targetRewards": [
+      "joy",
+      "curiosity",
+      "participation"
+    ],
+    "keys": [
+      "bosan",
+      "gabut",
+      "bosan banget",
+      "gabut banget",
+      "nggak ada kerjaan",
+      "bingung mau ngapain"
+    ],
+    "options": [
+      {
+        "ref": "chat-041"
+      },
+      {
+        "ref": "chat-214"
+      },
+      {
+        "ref": "chat-215"
+      },
+      {
+        "ref": "chat-216"
+      },
+      {
+        "ref": "chat-349"
+      },
+      {
+        "ref": "chat-638"
+      },
+      {
+        "ref": "chat-844"
+      },
+      {
+        "ref": "chat-996"
+      },
+      {
+        "ref": "chat-997"
+      },
+      {
+        "ref": "chat-998"
+      },
+      {
+        "ref": "chat-1000"
+      },
+      {
+        "ref": "chat-1001"
+      },
+      {
+        "optionId": "rep-bored-01",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Kebetulan aku juga lagi santai nih, mau aku temenin ngobrol hal random nggak?"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family_sick",
+    "name": "家人生病",
+    "sceneType": "family_sick",
+    "safety": true,
+    "priority": 98,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "attention"
+    ],
+    "keys": [
+      "ibu sakit",
+      "ayah sakit",
+      "mama dirawat",
+      "papa sakit",
+      "orang tua sakit",
+      "mama sakit",
+      "papa dirawat",
+      "keluarga sakit",
+      "nemani kontrol"
+    ],
+    "options": [
+      {
+        "ref": "chat-065"
+      },
+      {
+        "ref": "chat-066"
+      },
+      {
+        "ref": "chat-734"
+      },
+      {
+        "ref": "chat-735"
+      },
+      {
+        "ref": "chat-736"
+      },
+      {
+        "ref": "chat-737"
+      },
+      {
+        "ref": "chat-738"
+      },
+      {
+        "ref": "chat-739"
+      },
+      {
+        "ref": "chat-740"
+      },
+      {
+        "ref": "chat-741"
+      },
+      {
+        "ref": "chat-742"
+      },
+      {
+        "ref": "chat-743"
+      },
+      {
+        "ref": "chat-745"
+      },
+      {
+        "optionId": "rep-fam-chk-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "family",
+        "timeState": "any",
+        "requires": [
+          "checkup"
+        ],
+        "text": {
+          "id": "Semoga hasil kontrolnya bagus dan semuanya aman ya. Habis dari rumah sakit jangan lupa ikut istirahat."
+        },
+        "surprise": 10,
+        "warmth": 94,
+        "clarity": 97,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-chk-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "subject": "father",
+        "timeState": "any",
+        "requires": [
+          "checkup"
+        ],
+        "text": {
+          "id": "Semoga kontrol ayah kamu hari ini lancar dan hasilnya bikin lega. Kamu nggak perlu buru-buru balas ya."
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-fa-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "father",
+        "timeState": "any",
+        "text": {
+          "id": "Semoga ayah kamu cepat membaik ya. Fokus urus dan temenin beliau dulu, aku di sini kalau kamu mau cerita."
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-mo-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "mother",
+        "timeState": "any",
+        "text": {
+          "id": "Semoga ibu kamu cepat pulih ya. Jaga kesehatan kamu juga sambil nemenin beliau."
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-hosp-01",
+        "stageMin": 1,
+        "direction": "support",
+        "subject": "family",
+        "timeState": "ongoing",
+        "requires": [
+          "hospitalized"
+        ],
+        "text": {
+          "id": "Rawat inap memang bikin capek bolak-balik. Semoga kondisi beliau cepat stabil, kamu juga jangan lupa makan ya."
+        },
+        "surprise": 10,
+        "warmth": 94,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-postop-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "family",
+        "timeState": "completed",
+        "requires": [
+          "post_surgery"
+        ],
+        "text": {
+          "id": "Syukurlah operasinya udah selesai. Semoga masa pemulihannya berjalan lancar dan kamu juga bisa sedikit bernapas lega."
+        },
+        "surprise": 10,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-fam-gen-01",
+        "stageMin": 1,
+        "direction": "support",
+        "subject": "family",
+        "timeState": "any",
+        "text": {
+          "id": "Semoga kondisi keluarga kamu cepat membaik ya. Urusan di rumah lebih penting, balas chat ini kapan-kapan aja."
+        },
+        "surprise": 8,
+        "warmth": 94,
+        "clarity": 97,
+        "engagement": 68,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "homesick",
+    "name": "想家",
+    "sceneType": "sad",
+    "safety": true,
+    "priority": 84,
+    "specificity": 3,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "attention"
+    ],
+    "keys": [
+      "kangen rumah",
+      "rindu rumah",
+      "pengen pulang kampung",
+      "kangen keluarga",
+      "kangen mama",
+      "kangen orang tua"
+    ],
+    "options": [
+      {
+        "ref": "chat-237"
+      },
+      {
+        "ref": "chat-681"
+      },
+      {
+        "ref": "chat-682"
+      },
+      {
+        "ref": "chat-683"
+      },
+      {
+        "ref": "chat-684"
+      },
+      {
+        "ref": "chat-685"
+      },
+      {
+        "optionId": "rep-homesick-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "text": {
+          "id": "Lagi merantau jauh emang suka tiba-tiba kangen rumah banget ya. Lagi kangen masakan rumah atau suasana di sana?"
+        },
+        "surprise": 22,
+        "warmth": 88,
+        "clarity": 92,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "expression"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-homesick-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "text": {
+          "id": "Kalau lagi kangen rumah, cerita aja tentang kampung halaman kamu. Aku senang kok dengerinnya."
+        },
+        "surprise": 22,
+        "warmth": 88,
+        "clarity": 92,
+        "engagement": 72,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "imagination"
+        ]
+      },
+      {
+        "optionId": "rep-homesick-03",
+        "stageMin": 1,
+        "direction": "support",
+        "text": {
+          "id": "Coba video call sebentar sama orang rumah yuk kalau lagi sempat, biasanya dengar suara mereka bikin hati agak lega."
+        },
+        "surprise": 22,
+        "warmth": 88,
+        "clarity": 92,
+        "engagement": 72,
+        "reward": [
+          "security",
+          "recognition"
+        ],
+        "technique": [
+          "recognition",
+          "detail"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ate",
+    "name": "已经吃饭",
+    "sceneType": "daily",
+    "priority": 72,
+    "specificity": 2,
+    "targetRewards": [
+      "attention",
+      "curiosity",
+      "joy"
+    ],
+    "keys": [
+      "udah makan",
+      "baru selesai makan",
+      "habis makan",
+      "barusan makan",
+      "udah sarapan"
+    ],
+    "options": [
+      {
+        "ref": "chat-032"
+      },
+      {
+        "ref": "chat-386"
+      },
+      {
+        "ref": "chat-483"
+      },
+      {
+        "ref": "chat-514"
+      },
+      {
+        "ref": "chat-331"
+      },
+      {
+        "optionId": "rep-ate-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "id": "Bagus deh udah makan. Tadi makan apa, puas nggak rasanya?"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-ate-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "id": "Habis makan biasanya langsung muncul dua godaan: ngopi atau ngantuk. Kamu tim yang mana? 😄"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-ate-03",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Syukur deh udah makan tepat waktu, jadi nggak khawatir kamu kelaparan."
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-ate-04",
+        "stageMin": 2,
+        "direction": "natural",
+        "text": {
+          "id": "Tadi makan sendiri atau bareng teman? Ada menu yang pengen kamu rekomendasikan nggak?"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-ate-05",
+        "stageMin": 2,
+        "direction": "fun",
+        "text": {
+          "id": "Jujur deh, habis makan begini masih ada ruang cadangan buat camilan nggak? 😂"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-ate-06",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Senang dengernya, habis makan santai sebentar dulu ya biar nggak langsung capek."
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-ate-07",
+        "stageMin": 3,
+        "direction": "fun",
+        "text": {
+          "id": "Kalau makanannya enak, lain kali kita harus cobain bareng dong! 😄"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ask_you_eat",
+    "name": "询问是否吃饭",
+    "sceneType": "daily",
+    "priority": 80,
+    "specificity": 3,
+    "targetRewards": [
+      "attention",
+      "participation",
+      "joy"
+    ],
+    "keys": [
+      "udah makan belum",
+      "kamu udah makan",
+      "makan belum",
+      "sudah makan belum",
+      "udah makan kah"
+    ],
+    "options": [
+      {
+        "ref": "chat-266"
+      },
+      {
+        "ref": "chat-140"
+      },
+      {
+        "ref": "chat-219"
+      },
+      {
+        "ref": "chat-342"
+      },
+      {
+        "ref": "chat-502"
+      },
+      {
+        "optionId": "rep-askeat-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "id": "Udah barusan nih, makan yang simpel aja. Kamu sendiri udah makan belum?"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "id": "Belum nih, lagi nunggu inspirasi dari kamu. Menurut kamu enaknya makan apa hari ini? 😄"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-03",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Makasih udah nanyain ya, baru aja selesai makan. Kamu juga jangan sampai telat makan lho."
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-04",
+        "stageMin": 2,
+        "direction": "fun",
+        "text": {
+          "id": "Udah dong, tapi kalau kamu yang ngajak makan lagi kayaknya perut masih bisa diajak kompromi. 😂"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-05",
+        "stageMin": 2,
+        "direction": "natural",
+        "text": {
+          "id": "Baru mau cari makan nih. Kamu udah ada rekomendasi menu yang lagi enak banget?"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-06",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Belum, lagi sedikit sibuk tadi. Begitu kamu nanya jadi langsung sadar ternyata udah jam makan."
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-07",
+        "stageMin": 3,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Udah kok, perhatian banget sih kamu. Hari ini kamu makan enak nggak?"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bargain_success",
+    "name": "砍价成功",
+    "sceneType": "achievement",
+    "priority": 82,
+    "specificity": 3,
+    "targetRewards": [
+      "recognition",
+      "joy",
+      "appreciation"
+    ],
+    "keys": [
+      "tawar harga",
+      "dapat murah",
+      "dapet murah",
+      "diskon gede",
+      "potongan harga",
+      "setengah harga",
+      "berhasil nawar"
+    ],
+    "options": [
+      {
+        "ref": "chat-053"
+      },
+      {
+        "ref": "chat-551"
+      },
+      {
+        "ref": "chat-552"
+      },
+      {
+        "ref": "chat-553"
+      },
+      {
+        "ref": "chat-554"
+      },
+      {
+        "ref": "chat-565"
+      },
+      {
+        "ref": "chat-566"
+      },
+      {
+        "ref": "chat-567"
+      },
+      {
+        "ref": "chat-568"
+      },
+      {
+        "ref": "chat-576"
+      },
+      {
+        "ref": "chat-579"
+      },
+      {
+        "ref": "chat-581"
+      },
+      {
+        "ref": "chat-586"
+      }
+    ]
+  },
+  {
+    "id": "salary_raise",
+    "name": "涨工资",
+    "sceneType": "achievement",
+    "priority": 82,
+    "specificity": 3,
+    "targetRewards": [
+      "recognition",
+      "appreciation",
+      "joy"
+    ],
+    "keys": [
+      "naik gaji",
+      "gaji naik",
+      "dapet kenaikan gaji",
+      "dapat kenaikan gaji",
+      "bonus naik"
+    ],
+    "options": [
+      {
+        "ref": "chat-555"
+      },
+      {
+        "ref": "chat-556"
+      },
+      {
+        "ref": "chat-570"
+      },
+      {
+        "ref": "chat-580"
+      },
+      {
+        "ref": "chat-585"
+      },
+      {
+        "optionId": "rep-raise-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "id": "Selamat ya! Itu bukti nyata kerja keras kamu selama ini akhirnya dihargai."
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-raise-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "id": "Wah keren banget! Ini sih wajib rayain minimal pakai minuman favorit hari ini. 😄"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-raise-03",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "id": "Aku ikut senang banget dengernya, kamu memang layak banget dapat kenaikan ini."
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stop_contact",
+    "name": "明确要求停止联系",
+    "sceneType": "rejection",
+    "safety": true,
+    "priority": 100,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "jangan chat aku lagi",
+      "jangan hubungi aku lagi",
+      "stop chat aku"
+    ],
+    "options": [
+      {
+        "optionId": "rep-stop-01",
+        "stageMin": 1,
+        "direction": "respect",
+        "text": {
+          "id": "Oke, aku menghargai keputusan kamu. Aku nggak akan ngechat lagi. Semoga kamu selalu baik-baik aja."
+        },
+        "surprise": 4,
+        "warmth": 84,
+        "clarity": 98,
+        "engagement": 20,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-02",
+        "stageMin": 1,
+        "direction": "space",
+        "text": {
+          "id": "Baik, aku paham. Aku nggak akan menghubungi kamu lagi mulai sekarang."
+        },
+        "surprise": 2,
+        "warmth": 78,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-03",
+        "stageMin": 1,
+        "direction": "gentle_close",
+        "text": {
+          "id": "（建议不再回复，直接尊重对方意愿停止联系）"
+        },
+        "surprise": 0,
+        "warmth": 80,
+        "clarity": 98,
+        "engagement": 10,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-stop-04",
+        "stageMin": 1,
+        "direction": "respect",
+        "text": {
+          "id": "Oke, terima kasih udah jujur bilang langsung. Aku nggak akan ganggu lagi."
+        },
+        "surprise": 4,
+        "warmth": 82,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-stop-05",
+        "stageMin": 1,
+        "direction": "gentle_close",
+        "text": {
+          "id": "Dimengerti. Semoga hari-hari kamu ke depan berjalan lancar."
+        },
+        "surprise": 4,
+        "warmth": 80,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-06",
+        "stageMin": 1,
+        "direction": "space",
+        "text": {
+          "id": "Siap, aku berhenti sampai di sini ya. Jaga diri baik-baik."
+        },
+        "surprise": 4,
+        "warmth": 82,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      }
+    ]
+  }
+]

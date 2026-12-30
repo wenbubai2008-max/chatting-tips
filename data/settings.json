@@ -32,8 +32,8 @@
     "modeReply": "帮我回复",
     "modeOpener": "帮我开场",
     "modePolish": "帮我润色",
-    "replyHeroTitle": "对方发消息了，看看怎么回",
-    "replyHeroSub": "粘贴或输入对方说的话，马上给出 3 种不同思路的回复。",
+    "replyHeroTitle": "这句话，怎么回？",
+    "replyHeroSub": "",
     "replyInputLabel": "对方发来的消息",
     "replyInputHint": "支持印尼语或中文",
     "replyPlaceholder": "粘贴对方发来的话，例如：Aku capek banget",
@@ -41,7 +41,7 @@
     "replyClear": "清空",
     "replySubmit": "看看怎么回",
     "replySampleTitle": "点一下试试效果",
-    "privacyNote": "本地匹配，不上传、不写入网址，刷新后自动清空消息。",
+    "privacyNote": "本地匹配，聊天内容不会上传。",
     "openerHeroTitle": "不用打字，选个场景直接开聊",
     "openerHeroSub": "按你们现在的关系阶段，挑几句自然不尴尬的开场白。",
     "polishHeroTitle": "知道想说什么，换个更好听的说法",
@@ -123,85 +123,347 @@
     "pasteDenied": "未获得剪贴板权限，请手动粘贴到输入框",
     "loadErrorTitle": "数据暂时没能加载",
     "loadErrorDesc": "请通过网页服务器访问本页面，或检查网络后刷新重试。",
-    "reloadButton": "重新加载"
+    "reloadButton": "重新加载",
+    "moreMenu": "更多",
+    "libraryFavorites": "我的收藏",
+    "libraryStatsTpl": "{cats}个分类 · {phrases}条话术 · {custom}条个人新增",
+    "loadMore": "加载更多",
+    "ownBadge": "自建"
   },
   "stages": [
-    { "id": 1, "key": "new", "label": "刚认识", "legacyLabel": "初识" },
-    { "id": 2, "key": "pursuing", "label": "正在追求", "legacyLabel": "熟悉" },
-    { "id": 3, "key": "flirting", "label": "相互暧昧", "legacyLabel": "暧昧" },
-    { "id": 4, "key": "dating", "label": "已经恋爱", "legacyLabel": "恋爱" }
+    {
+      "id": 1,
+      "key": "new",
+      "label": "刚认识",
+      "legacyLabel": "初识"
+    },
+    {
+      "id": 2,
+      "key": "pursuing",
+      "label": "正在追求",
+      "legacyLabel": "熟悉"
+    },
+    {
+      "id": 3,
+      "key": "flirting",
+      "label": "相互暧昧",
+      "legacyLabel": "暧昧"
+    },
+    {
+      "id": 4,
+      "key": "dating",
+      "label": "已经恋爱",
+      "legacyLabel": "恋爱"
+    }
   ],
   "personalities": [
-    { "id": "unknown", "label": "不了解" },
-    { "id": "slow", "label": "慢热" },
-    { "id": "lively", "label": "活泼" },
-    { "id": "rational", "label": "理性" },
-    { "id": "emotional", "label": "感性" }
+    {
+      "id": "unknown",
+      "label": "不了解"
+    },
+    {
+      "id": "slow",
+      "label": "慢热"
+    },
+    {
+      "id": "lively",
+      "label": "活泼"
+    },
+    {
+      "id": "rational",
+      "label": "理性"
+    },
+    {
+      "id": "emotional",
+      "label": "感性"
+    }
   ],
   "goals": [
-    { "id": "auto", "label": "自动推荐" },
-    { "id": "fun", "label": "逗对方开心" },
-    { "id": "care", "label": "表达关心" },
-    { "id": "closer", "label": "拉近关系" }
+    {
+      "id": "auto",
+      "label": "自动推荐"
+    },
+    {
+      "id": "fun",
+      "label": "逗对方开心"
+    },
+    {
+      "id": "care",
+      "label": "表达关心"
+    },
+    {
+      "id": "closer",
+      "label": "拉近关系"
+    }
   ],
   "directions": {
-    "natural": { "label": "自然一点", "badge": "green" },
-    "fun": { "label": "有趣一点", "badge": "coral" },
-    "heartfelt": { "label": "走心一点", "badge": "purple" },
-    "understanding": { "label": "理解倾听", "badge": "purple" },
-    "accompany": { "label": "温柔陪伴", "badge": "green" },
-    "support": { "label": "实际支持", "badge": "green" },
-    "respect": { "label": "尊重边界", "badge": "green" },
-    "space": { "label": "给予空间", "badge": "green" },
-    "gentle_close": { "label": "自然收尾", "badge": "purple" }
+    "natural": {
+      "label": "自然一点",
+      "badge": "purple"
+    },
+    "fun": {
+      "label": "有趣一点",
+      "badge": "orange"
+    },
+    "heartfelt": {
+      "label": "走心一点",
+      "badge": "rose"
+    },
+    "understanding": {
+      "label": "理解倾听",
+      "badge": "purple"
+    },
+    "accompany": {
+      "label": "温柔陪伴",
+      "badge": "rose"
+    },
+    "support": {
+      "label": "实际支持",
+      "badge": "green"
+    },
+    "respect": {
+      "label": "尊重边界",
+      "badge": "green"
+    },
+    "space": {
+      "label": "给予空间",
+      "badge": "green"
+    },
+    "gentle_close": {
+      "label": "自然收尾",
+      "badge": "purple"
+    }
   },
   "categories": [
-    { "id": "active_opener", "label": "主动开场", "icon": "wave" },
-    { "id": "first_meet", "label": "初次认识", "icon": "chat" },
-    { "id": "reconnect", "label": "久未联系", "icon": "clock" },
-    { "id": "daily_reply", "label": "日常接话", "icon": "sun" },
-    { "id": "short_reply", "label": "回得很短", "legacy": "她回得很短", "icon": "chat" },
-    { "id": "slow_ghost", "label": "慢回与重启", "icon": "clock" },
-    { "id": "playful_tease", "label": "轻松调侃", "icon": "spark" },
-    { "id": "praise_detail", "label": "夸人和欣赏", "icon": "star" },
-    { "id": "comfort_care", "label": "安慰和陪伴", "icon": "cup" },
-    { "id": "family_health", "label": "生病与家人", "icon": "cup" },
-    { "id": "flirt_warm", "label": "一点暧昧", "icon": "star" },
-    { "id": "emotional_test", "label": "试探与吃醋", "icon": "spark" },
-    { "id": "deep_talk", "label": "聊得更深", "icon": "book" },
-    { "id": "future_dreams", "label": "梦想与计划", "icon": "sun" },
-    { "id": "date_invite", "label": "邀约见面", "icon": "cup" },
-    { "id": "after_date", "label": "见面之后", "icon": "spark" },
-    { "id": "natural_close", "label": "自然收尾", "icon": "wave" },
-    { "id": "awkward_silence", "label": "冷场与升温", "icon": "chat" },
-    { "id": "holiday_wish", "label": "节日和祝福", "icon": "star" },
-    { "id": "apology_makeup", "label": "道歉和和好", "icon": "cup" },
-    { "id": "lang_culture", "label": "学语言和文化", "icon": "book" },
-    { "id": "boundary_respect", "label": "尊重和边界", "icon": "wave" },
-    { "id": "good_news", "label": "分享好消息", "icon": "spark" },
-    { "id": "work_money", "label": "职场与省钱", "icon": "sun" },
-    { "id": "story_reply", "label": "回复动态", "icon": "spark" },
-    { "id": "night_shift", "label": "夜班前后", "icon": "clock" },
-    { "id": "fun_games", "label": "一起玩个游戏", "icon": "dice" },
-    { "id": "voice_call", "label": "语音和电话", "icon": "chat" }
+    {
+      "id": "active_opener",
+      "label": "主动开场",
+      "icon": "wave"
+    },
+    {
+      "id": "first_meet",
+      "label": "初次认识",
+      "icon": "chat"
+    },
+    {
+      "id": "reconnect",
+      "label": "久未联系",
+      "icon": "clock"
+    },
+    {
+      "id": "daily_reply",
+      "label": "日常接话",
+      "icon": "sun"
+    },
+    {
+      "id": "short_reply",
+      "label": "回得很短",
+      "legacy": "她回得很短",
+      "icon": "chat"
+    },
+    {
+      "id": "slow_ghost",
+      "label": "慢回与重启",
+      "icon": "clock"
+    },
+    {
+      "id": "playful_tease",
+      "label": "轻松调侃",
+      "icon": "spark"
+    },
+    {
+      "id": "praise_detail",
+      "label": "夸人和欣赏",
+      "icon": "star"
+    },
+    {
+      "id": "comfort_care",
+      "label": "安慰和陪伴",
+      "icon": "cup"
+    },
+    {
+      "id": "family_health",
+      "label": "生病与家人",
+      "icon": "cup"
+    },
+    {
+      "id": "flirt_warm",
+      "label": "一点暧昧",
+      "icon": "star"
+    },
+    {
+      "id": "emotional_test",
+      "label": "试探与吃醋",
+      "icon": "spark"
+    },
+    {
+      "id": "deep_talk",
+      "label": "聊得更深",
+      "icon": "book"
+    },
+    {
+      "id": "future_dreams",
+      "label": "梦想与计划",
+      "icon": "sun"
+    },
+    {
+      "id": "date_invite",
+      "label": "邀约见面",
+      "icon": "cup"
+    },
+    {
+      "id": "after_date",
+      "label": "见面之后",
+      "icon": "spark"
+    },
+    {
+      "id": "natural_close",
+      "label": "自然收尾",
+      "icon": "wave"
+    },
+    {
+      "id": "awkward_silence",
+      "label": "冷场与升温",
+      "icon": "chat"
+    },
+    {
+      "id": "holiday_wish",
+      "label": "节日和祝福",
+      "icon": "star"
+    },
+    {
+      "id": "apology_makeup",
+      "label": "道歉和和好",
+      "icon": "cup"
+    },
+    {
+      "id": "lang_culture",
+      "label": "学语言和文化",
+      "icon": "book"
+    },
+    {
+      "id": "boundary_respect",
+      "label": "尊重和边界",
+      "icon": "wave"
+    },
+    {
+      "id": "good_news",
+      "label": "分享好消息",
+      "icon": "spark"
+    },
+    {
+      "id": "work_money",
+      "label": "职场与省钱",
+      "icon": "sun"
+    },
+    {
+      "id": "story_reply",
+      "label": "回复动态",
+      "icon": "spark"
+    },
+    {
+      "id": "night_shift",
+      "label": "夜班前后",
+      "icon": "clock"
+    },
+    {
+      "id": "fun_games",
+      "label": "一起玩个游戏",
+      "icon": "dice"
+    },
+    {
+      "id": "voice_call",
+      "label": "语音和电话",
+      "icon": "chat"
+    }
   ],
   "samples": {
     "reply": [
       "Aku capek banget",
-      "Aku capek tapi nggak bisa tidur",
-      "Aku kangen rumah",
-      "Kamu udah makan belum?",
+      "爸爸今天去医院复查了",
       "今天买衣服五十万砍到二十五万",
-      "Aku pengen sendiri dulu"
+      "Aku capek tapi nggak bisa tidur"
     ],
     "polish": [
       "你在干嘛？",
       "周末有空吗？",
       "多喝热水，照顾好自己",
-      "你真好看",
-      "不好意思刚看到",
       "晚安"
     ]
   },
-  "hotTags": ["开场", "久未联系", "capek", "kangen", "下雨", "砍价", "夜班"]
+  "hotTags": [
+    "开场",
+    "久未联系",
+    "capek",
+    "kangen",
+    "下雨",
+    "砍价",
+    "夜班"
+  ],
+  "categoryGroups": [
+    {
+      "id": "start_chat",
+      "label": "开始聊天",
+      "categoryIds": [
+        "active_opener",
+        "first_meet",
+        "reconnect",
+        "lang_culture"
+      ]
+    },
+    {
+      "id": "daily_interact",
+      "label": "日常互动",
+      "categoryIds": [
+        "daily_reply",
+        "short_reply",
+        "story_reply",
+        "voice_call",
+        "night_shift"
+      ]
+    },
+    {
+      "id": "build_attraction",
+      "label": "制造吸引",
+      "categoryIds": [
+        "playful_tease",
+        "praise_detail",
+        "fun_games",
+        "good_news",
+        "work_money"
+      ]
+    },
+    {
+      "id": "emotional_value",
+      "label": "情绪价值",
+      "categoryIds": [
+        "comfort_care",
+        "family_health",
+        "deep_talk",
+        "future_dreams",
+        "holiday_wish"
+      ]
+    },
+    {
+      "id": "advance_relation",
+      "label": "推进关系",
+      "categoryIds": [
+        "flirt_warm",
+        "emotional_test",
+        "date_invite",
+        "after_date"
+      ]
+    },
+    {
+      "id": "special_cases",
+      "label": "特殊情况",
+      "categoryIds": [
+        "slow_ghost",
+        "awkward_silence",
+        "apology_makeup",
+        "boundary_respect",
+        "natural_close"
+      ]
+    }
+  ]
 }

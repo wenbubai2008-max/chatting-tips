@@ -11,6 +11,7 @@
     .replaceAll('"', '&quot;');
 
   const CUSTOM_FIELDS = ['title', 'zh', 'indo', 'when', 'nextid', 'nextzh'];
+  const PAGE_SIZE = 24;
 
   const PATHS = {
     grid: 'M3 3H10V10H3Z M14 3H21V10H14Z M3 14H10V21H3Z M14 14H21V21H14Z',
@@ -37,10 +38,11 @@
   const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${PATHS[n] || PATHS.chat}"/></svg>`;
 
   const BADGE_CLASS = {
-    green: 'tone-green',
     purple: 'tone-purple',
-    coral: 'tone-coral',
-    rose: 'tone-rose'
+    orange: 'tone-orange',
+    coral: 'tone-orange',
+    rose: 'tone-rose',
+    green: 'tone-green'
   };
 
   // Runtime state
@@ -48,7 +50,8 @@
   let settings = {};
   let storageKey = 'liaoliangju-id-v1';
   let prefsKey = 'liaoliangju-prefs-v1';
-  let cats = [];          // [{ id, label, legacy, icon }]
+  let lastCatKey = 'liaoliangju-last-cat-v1';
+  let cats = [];
   let catById = new Map();
   let catByLabel = new Map();
   let basePhrases = [];
@@ -62,6 +65,8 @@
   let persist = true;
   let editingId = null;
   let toastTimer = null;
+  let isComposingReply = false;
+  let isComposingPolish = false;
 
   const prefs = {
     stage: 1,
@@ -75,7 +80,7 @@
     reply: { manualTopicId: '', result: null, seenIds: new Set(), batch: [] },
     opener: { scenarioId: '', result: null, seenIds: new Set(), batch: [] },
     polish: { manualIntentId: '', result: null, seenIds: new Set(), batch: [] },
-    library: { categoryId: '', favOnly: false, nextOnly: false, randomID: null },
+    library: { categoryId: '', favOnly: false, nextOnly: false, randomID: null, visibleLimit: PAGE_SIZE },
     favorites: { tab: 'all' }
   };
 
@@ -108,7 +113,6 @@
       else brandSub.hidden = true;
     }
 
-    // Apply data-i18n text and placeholders if present
     $$('[data-i18n]').forEach(el => {
       const val = t(el.dataset.i18n);
       if (val) el.textContent = val;
@@ -118,17 +122,21 @@
       if (val) el.placeholder = val;
     });
 
-    // Populate samples from settings
+    // Inline preference dropdowns (<= 2 clicks, immediate effect)
+    $('#inline-stage').innerHTML = (settings.stages || []).map(s => `<option value="${s.id}">${esc(s.label)}</option>`).join('');
+    $('#inline-personality').innerHTML = (settings.personalities || []).map(p => `<option value="${esc(p.id)}">${esc(p.label)}</option>`).join('');
+    $('#inline-goal').innerHTML = (settings.goals || []).map(g => `<option value="${esc(g.id)}">${esc(g.label)}</option>`).join('');
+
+    // Max 4 samples per spec
     if (Array.isArray(settings.samples?.reply)) {
-      $('#reply-samples').innerHTML = settings.samples.reply
+      $('#reply-samples').innerHTML = settings.samples.reply.slice(0, 4)
         .map(s => `<button type="button" class="chip">${esc(s)}</button>`).join('');
     }
     if (Array.isArray(settings.samples?.polish)) {
-      $('#polish-samples').innerHTML = settings.samples.polish
+      $('#polish-samples').innerHTML = settings.samples.polish.slice(0, 4)
         .map(s => `<button type="button" class="chip">${esc(s)}</button>`).join('');
     }
 
-    // Populate stage filter in library & editor
     const stages = settings.stages || [];
     $('#lib-level').innerHTML = `<option value="">${esc(t('libraryAllLevels', '全部关系'))}</option>` +
       stages.map(s => `<option value="${s.id}">${esc(s.label)}</option>`).join('');
@@ -136,7 +144,6 @@
       `<option value="${esc(s.legacyLabel || s.label)}">${esc(s.label)}</option>`
     ).join('');
 
-    // Hide secondary input in editor when monolingual
     const isMono = settings.displayMode === 'monolingual';
     const zhWrap = $('#edit-zh-wrap');
     const nextZhWrap = $('#edit-nextzh-wrap');
@@ -147,7 +154,6 @@
     }
     if (nextZhWrap) nextZhWrap.hidden = isMono;
 
-    // Hot tags in library
     const hotBar = $('#lib-hot');
     hotBar.innerHTML = `<span>${esc(t('libraryHotLabel', '常用'))}</span>`;
     for (const word of (settings.hotTags || [])) {
@@ -161,6 +167,12 @@
       });
       hotBar.append(b);
     }
+  }
+
+  function syncPrefControls() {
+    if ($('#inline-stage')) $('#inline-stage').value = String(prefs.stage);
+    if ($('#inline-personality')) $('#inline-personality').value = prefs.personality;
+    if ($('#inline-goal')) $('#inline-goal').value = prefs.goal;
   }
 
   function toast(msg) {
@@ -194,7 +206,6 @@
     $('#manual textarea').select();
   }
 
-  // Backward-compatible persistence & legacy category migration
   function resolveCategoryId(catOrId) {
     if (!catOrId) return cats[0]?.id || '';
     if (catById.has(catOrId)) return catOrId;
@@ -274,10 +285,15 @@
   function loadPrefs() {
     try {
       const raw = localStorage.getItem(prefsKey);
-      if (!raw) return;
-      const saved = JSON.parse(raw);
-      if ((settings.stages || []).some(s => s.id === saved.stage)) prefs.stage = saved.stage;
-      if ((settings.personalities || []).some(p => p.id === saved.personality)) prefs.personality = saved.personality;
+      if (raw) {
+        const saved = JSON.parse(raw);
+        if ((settings.stages || []).some(s => s.id === saved.stage)) prefs.stage = saved.stage;
+        if ((settings.personalities || []).some(p => p.id === saved.personality)) prefs.personality = saved.personality;
+      }
+      const savedCat = localStorage.getItem(lastCatKey);
+      if (savedCat && (savedCat === '__custom__' || savedCat === '__fav__' || catById.has(savedCat))) {
+        ui.library.categoryId = savedCat;
+      }
     } catch {}
   }
 
@@ -288,19 +304,6 @@
         personality: prefs.personality
       }));
     } catch {}
-  }
-
-  function renderPrefSummary() {
-    const stages = settings.stages || [];
-    const personalities = settings.personalities || [];
-    const goals = settings.goals || [];
-    const stageObj = stages.find(s => s.id === prefs.stage) || stages[0] || { label: '1' };
-    const persObj = personalities.find(p => p.id === prefs.personality) || personalities[0] || { label: '' };
-    const goalObj = goals.find(g => g.id === prefs.goal) || goals[0] || { label: '' };
-    $('#pref-summary-pills').innerHTML =
-      `<span class="pref-pill">${esc(stageObj.label)}</span>` +
-      `<span class="pref-pill subtle">${esc(t('prefsPersonalityPrefix', '性格：'))}${esc(persObj.label)}</span>` +
-      `<span class="pref-pill subtle">${esc(goalObj.label)}</span>`;
   }
 
   function renderPrefDialog() {
@@ -317,7 +320,7 @@
 
   function onPrefsChanged() {
     savePrefs();
-    renderPrefSummary();
+    syncPrefControls();
     renderPrefDialog();
     if (ui.mode === 'reply' && ui.reply.result && ui.reply.result.status === 'matched') {
       runReply(true);
@@ -331,11 +334,7 @@
   function buildCatalog() {
     catalogMap = new Map();
     for (const p of basePhrases) {
-      catalogMap.set(p.id, {
-        ...p,
-        sourceType: 'library',
-        sourceLabel: p.cat
-      });
+      catalogMap.set(p.id, { ...p, sourceType: 'library', sourceLabel: p.cat });
     }
     const addInline = (list, prefixLabel) => {
       for (const item of list) {
@@ -365,7 +364,7 @@
   }
 
   function getDirectionBadge(dirKey) {
-    const info = settings.directions?.[dirKey] || settings.directions?.natural || { label: dirKey || '自然一点', badge: 'green' };
+    const info = settings.directions?.[dirKey] || settings.directions?.natural || { label: dirKey || '自然一点', badge: 'purple' };
     return {
       label: info.label,
       cls: BADGE_CLASS[info.badge] || 'tone-purple'
@@ -406,15 +405,22 @@
       </article>`;
   }
 
+  function formatMoreText(remaining) {
+    const pre = t('moreRemainingPrefix', '');
+    const suf = t('moreRemainingSuffix', ' more');
+    return `${t('moreBatch', '换一组')} (${pre}${remaining}${suf})`;
+  }
+
   // --- MODE 1: REPLY ---
-  function setReplyCompact(compact) {
-    $('#reply-hero').hidden = compact;
-    $('#reply-samples-box').hidden = compact;
+  function updateReplySampleVisibility() {
+    const hasInput = $('#reply-input').value.trim().length > 0;
+    $('#reply-samples-box').hidden = hasInput;
   }
 
   function runReply(resetSeen = true) {
     if (!engine) return;
     const raw = $('#reply-input').value;
+    updateReplySampleVisibility();
     const res = engine.matchReply(raw, prefs, ui.reply.manualTopicId);
     ui.reply.result = res;
     const box = $('#reply-results');
@@ -422,11 +428,11 @@
     if (res.status === 'empty') {
       box.hidden = true;
       box.innerHTML = '';
-      setReplyCompact(false);
+      $('#reply-hero').hidden = false;
       return;
     }
 
-    setReplyCompact(true);
+    $('#reply-hero').hidden = true;
     box.hidden = false;
 
     if (res.status === 'ambiguous') {
@@ -438,7 +444,7 @@
             ${res.suggestions.map(tp => `<button type="button" class="chip" data-pick-topic="${esc(tp.id)}">${esc(tp.name)}</button>`).join('')}
           </div>
           <div class="fallback-actions">
-            <select class="inline-select" id="reply-topic-fallback" aria-label="${esc(t('selectOtherTopic', '选择情境'))}">
+            <select class="inline-select" id="reply-topic-fallback" aria-label="Select topic">
               <option value="">${esc(t('selectOtherTopic', '或选择其他情境…'))}</option>
               ${replyTopics.map(tp => `<option value="${esc(tp.id)}">${esc(tp.name)}</option>`).join('')}
             </select>
@@ -449,7 +455,7 @@
     }
 
     if (res.status === 'unmatched') {
-      const quickTopics = replyTopics.slice(0, 10);
+      const quickTopics = replyTopics.slice(0, 8);
       box.innerHTML = `
         <div class="fallback-box">
           <h3>${esc(res.negated ? t('negatedTitle', '检测到否定表达，暂不按相反情绪推荐') : t('unmatchedTitle', '暂时没找到直接匹配的情境'))}</h3>
@@ -458,7 +464,7 @@
             ${quickTopics.map(tp => `<button type="button" class="chip" data-pick-topic="${esc(tp.id)}">${esc(tp.name)}</button>`).join('')}
           </div>
           <div class="fallback-actions">
-            <select class="inline-select" id="reply-topic-fallback" aria-label="${esc(t('selectOtherTopic', '选择全部情境'))}">
+            <select class="inline-select" id="reply-topic-fallback" aria-label="Select all topics">
               <option value="">${esc(t('viewAllTopicsPrefix', '查看全部 '))}${replyTopics.length}${esc(t('viewAllTopicsSuffix', ' 个情境…'))}</option>
               ${replyTopics.map(tp => `<option value="${esc(tp.id)}">${esc(tp.name)}</option>`).join('')}
             </select>
@@ -471,7 +477,9 @@
     if (resetSeen) ui.reply.seenIds.clear();
     const { batch, remaining } = engine.selectDiverseBatch(res.options, ui.reply.seenIds, prefs, {
       isSensitive: res.safety,
-      isBoundary: res.isBoundary
+      isBoundary: res.isBoundary,
+      target: res.targetSweetSpot,
+      sceneType: res.topic.sceneType
     });
     ui.reply.batch = batch;
     renderReplyBatch(res, batch, remaining);
@@ -488,7 +496,7 @@
       <div class="result-status ${res.safety ? 'safety' : ''}">
         <div>${esc(res.manual ? t('matchedManualPrefix', '已选情境：') : t('matchedAutoPrefix', '识别情境：'))}<strong>${esc(res.topic.name)}</strong>${esc(safetyTip)}</div>
         <div class="status-controls">
-          <select class="inline-select" id="reply-topic-switch" aria-label="切换情境">${topicOptionsHtml}</select>
+          <select class="inline-select" id="reply-topic-switch" aria-label="Switch topic">${topicOptionsHtml}</select>
         </div>
       </div>
       ${batch.length ? `<div class="rec-list">${batch.map(renderRecommendationCard).join('')}</div>` : `
@@ -497,7 +505,7 @@
         </div>`}
       <div class="batch-bar">
         ${remaining > 0
-          ? `<button type="button" class="batch-btn" id="reply-more">${icon('refresh')}${esc(t('moreBatch', '换一组'))}（${esc(t('moreRemainingPrefix', '还有 '))}${remaining}${esc(t('moreRemainingSuffix', ' 条'))}）</button>`
+          ? `<button type="button" class="batch-btn" id="reply-more">${icon('refresh')}${esc(formatMoreText(remaining))}</button>`
           : (res.options.length > 0 ? `<span class="batch-hint">${esc(t('batchExhausted', '已看完，换个方向试试'))}</span>` : '')}
       </div>`;
   }
@@ -525,7 +533,9 @@
     if (resetSeen) ui.opener.seenIds.clear();
     const { batch, remaining } = engine.selectDiverseBatch(res.options, ui.opener.seenIds, prefs, {
       isSensitive: res.safety,
-      isBoundary: res.isBoundary
+      isBoundary: res.isBoundary,
+      target: res.targetSweetSpot,
+      sceneType: res.scenario?.sceneType || 'daily'
     });
     ui.opener.batch = batch;
     renderOpenerBatch(res, batch, remaining);
@@ -541,20 +551,21 @@
       <div class="rec-list">${batch.map(renderRecommendationCard).join('')}</div>
       <div class="batch-bar">
         ${remaining > 0
-          ? `<button type="button" class="batch-btn" id="opener-more">${icon('refresh')}${esc(t('moreBatch', '换一组'))}（${esc(t('moreRemainingPrefix', '还有 '))}${remaining}${esc(t('moreRemainingSuffix', ' 条'))}）</button>`
+          ? `<button type="button" class="batch-btn" id="opener-more">${icon('refresh')}${esc(formatMoreText(remaining))}</button>`
           : `<span class="batch-hint">${esc(t('batchExhausted', '已看完，换个方向试试'))}</span>`}
       </div>`;
   }
 
   // --- MODE 3: POLISH ---
-  function setPolishCompact(compact) {
-    $('#polish-hero').hidden = compact;
-    $('#polish-samples-box').hidden = compact;
+  function updatePolishSampleVisibility() {
+    const hasInput = $('#polish-input').value.trim().length > 0;
+    $('#polish-samples-box').hidden = hasInput;
   }
 
   function runPolish(resetSeen = true) {
     if (!engine) return;
     const raw = $('#polish-input').value;
+    updatePolishSampleVisibility();
     const res = engine.matchPolish(raw, prefs, ui.polish.manualIntentId);
     ui.polish.result = res;
     const box = $('#polish-results');
@@ -562,11 +573,11 @@
     if (res.status === 'empty') {
       box.hidden = true;
       box.innerHTML = '';
-      setPolishCompact(false);
+      $('#polish-hero').hidden = false;
       return;
     }
 
-    setPolishCompact(true);
+    $('#polish-hero').hidden = true;
     box.hidden = false;
 
     if (res.status === 'unmatched') {
@@ -575,7 +586,7 @@
           <h3>${esc(t('polishUnmatchedTitle', '暂时没找到贴切说法'))}</h3>
           <p>${esc(res.reason)}</p>
           <div class="chip-list">
-            ${(res.suggestedIntents || []).slice(0, 14).map(it => `<button type="button" class="chip" data-pick-intent="${esc(it.id)}">${esc(it.label)}</button>`).join('')}
+            ${(res.suggestedIntents || []).slice(0, 12).map(it => `<button type="button" class="chip" data-pick-intent="${esc(it.id)}">${esc(it.label)}</button>`).join('')}
           </div>
           <div class="fallback-actions">
             <button type="button" data-go-library="${esc(raw.trim())}">${esc(t('goLibrarySearch', '去话术库搜索'))}</button>
@@ -587,7 +598,9 @@
     if (resetSeen) ui.polish.seenIds.clear();
     const { batch, remaining } = engine.selectDiverseBatch(res.options, ui.polish.seenIds, prefs, {
       isSensitive: res.safety,
-      isBoundary: res.isBoundary
+      isBoundary: res.isBoundary,
+      target: res.targetSweetSpot,
+      sceneType: res.intent?.sceneType || 'daily'
     });
     ui.polish.batch = batch;
     renderPolishBatch(res, batch, remaining);
@@ -603,18 +616,18 @@
       <div class="result-status">
         <div>${esc(t('polishMatchedPrefix', '原意匹配：'))}<strong>${esc(res.intent.label)}</strong>${esc(t('polishMatchedSuffix', ''))}</div>
         <div class="status-controls">
-          <select class="inline-select" id="polish-intent-switch" aria-label="切换润色意图">${intentOptionsHtml}</select>
+          <select class="inline-select" id="polish-intent-switch" aria-label="Switch intent">${intentOptionsHtml}</select>
         </div>
       </div>
       <div class="rec-list">${batch.map(renderRecommendationCard).join('')}</div>
       <div class="batch-bar">
         ${remaining > 0
-          ? `<button type="button" class="batch-btn" id="polish-more">${icon('refresh')}${esc(t('moreBatch', '换一组'))}（${esc(t('moreRemainingPrefix', '还有 '))}${remaining}${esc(t('moreRemainingSuffix', ' 条'))}）</button>`
+          ? `<button type="button" class="batch-btn" id="polish-more">${icon('refresh')}${esc(formatMoreText(remaining))}</button>`
           : `<span class="batch-hint">${esc(t('batchExhausted', '已看完，换个方向试试'))}</span>`}
       </div>`;
   }
 
-  // --- VIEW 2: LIBRARY ---
+  // --- VIEW 2: LIBRARY (Collapsible 6-Group Sidebar + Progressive Pagination) ---
   function allLibraryPhrases() {
     return [...custom, ...basePhrases];
   }
@@ -626,14 +639,15 @@
     const { categoryId, favOnly, nextOnly } = ui.library;
 
     return allLibraryPhrases().filter(x => {
-      if ((favOnly && !stars.has(x.id)) ||
+      const wantFav = favOnly || categoryId === '__fav__';
+      if ((wantFav && !stars.has(x.id)) ||
           (nextOnly && !x.when) ||
-          (categoryId && (categoryId === '__custom__' ? !String(x.id).startsWith('u') : categoryId !== x.categoryId)) ||
+          (categoryId && categoryId !== '__fav__' && (categoryId === '__custom__' ? !String(x.id).startsWith('u') : categoryId !== x.categoryId)) ||
           (stageVal && (x.stageMin || 1) !== stageVal)) {
         return false;
       }
       if (!terms.length) return true;
-      const hay = normFn([x.cat, x.title, x.primary, x.secondary, x.when, x.nextPrimary, x.nextSecondary].join(' '));
+      const hay = x._searchBlob || normFn([x.cat, x.title, x.primary, x.secondary, x.when, x.nextPrimary, x.nextSecondary].join(' '));
       return terms.every(tm => hay.includes(tm));
     });
   }
@@ -642,7 +656,7 @@
     const own = String(x.id).startsWith('u');
     const liked = stars.has(x.id);
     const catIdx = cats.findIndex(c => c.id === x.categoryId);
-    const tagTone = ['tone-purple', 'tone-green', 'tone-coral', 'tone-rose'][catIdx >= 0 ? catIdx % 4 : 0];
+    const tagTone = ['tone-purple', 'tone-green', 'tone-orange', 'tone-rose'][catIdx >= 0 ? catIdx % 4 : 0];
     const stageObj = (settings.stages || []).find(s => s.id === (x.stageMin || 1));
     const stageLabel = stageObj ? stageObj.label : (x.levelLabel || '');
     const langAttr = settings.primaryLangTag ? ` lang="${esc(settings.primaryLangTag)}"` : '';
@@ -653,7 +667,7 @@
         <div class="card-top">
           <div class="card-meta">
             <span class="tone-tag ${tagTone}">${esc(x.cat || x.sourceLabel || '')}</span>
-            <span>${esc(stageLabel)}${own ? ' · 自建' : ''}</span>
+            <span>${esc(stageLabel)}${own ? ' · ' + esc(t('ownBadge', '自建')) : ''}</span>
           </div>
           <div class="card-foot-right">
             ${own && showOwnActions ? `<button type="button" class="icon-btn" data-do="edit">${esc(t('editLabel', '编辑'))}</button><button type="button" class="icon-btn danger-btn" data-do="del">${esc(t('deleteLabel', '删除'))}</button>` : ''}
@@ -684,23 +698,53 @@
   function renderLibrary() {
     const list = allLibraryPhrases();
     const activeCatId = ui.library.categoryId;
+    const countByCat = new Map();
+    for (const x of list) countByCat.set(x.categoryId, (countByCat.get(x.categoryId) || 0) + 1);
+    const favCount = list.filter(x => stars.has(x.id)).length;
 
-    const navItems = [
+    const topNav = [
       { id: '', label: t('libraryAll', '全部话术'), icon: 'grid', count: list.length },
       { id: '__custom__', label: t('libraryCustom', '我的新增'), icon: 'book', count: custom.length },
-      ...cats.map(c => ({ id: c.id, label: c.label, icon: c.icon || 'chat', count: list.filter(x => x.categoryId === c.id).length }))
+      { id: '__fav__', label: t('libraryFavorites', '我的收藏'), icon: 'star', count: favCount }
     ];
 
-    $('#lib-nav').innerHTML = navItems.map((item, i) =>
-      (i === 2 ? `<div class="aside-caption">${esc(t('libraryScenesCaption', '聊天场景'))}</div>` : '') +
+    const groups = (settings.categoryGroups || []).length
+      ? settings.categoryGroups
+      : [{ id: 'all_cats', label: t('libraryScenesCaption', '聊天场景'), categoryIds: cats.map(c => c.id) }];
+
+    let asideHtml = topNav.map(item =>
       `<button type="button" data-cat-id="${esc(item.id)}" class="${activeCatId === item.id ? 'selected' : ''}">${icon(item.icon)}${esc(item.label)}<small>${item.count}</small></button>`
     ).join('');
 
+    const groupedCatIds = new Set();
+    for (const g of groups) {
+      const groupCats = (g.categoryIds || []).map(id => catById.get(id)).filter(Boolean);
+      if (!groupCats.length) continue;
+      for (const c of groupCats) groupedCatIds.add(c.id);
+      const hasActive = groupCats.some(c => c.id === activeCatId);
+      const isOpen = hasActive || g.id === groups[0].id;
+      asideHtml += `
+        <details class="aside-group" ${isOpen ? 'open' : ''}>
+          <summary>${esc(g.label)}</summary>
+          <div class="aside-group-items">
+            ${groupCats.map(c => `<button type="button" data-cat-id="${esc(c.id)}" class="${activeCatId === c.id ? 'selected' : ''}">${icon(c.icon || 'chat')}${esc(c.label)}<small>${countByCat.get(c.id) || 0}</small></button>`).join('')}
+          </div>
+        </details>`;
+    }
+    // Any ungrouped categories
+    const leftover = cats.filter(c => !groupedCatIds.has(c.id));
+    if (leftover.length) {
+      asideHtml += `<div class="aside-group-items">${leftover.map(c => `<button type="button" data-cat-id="${esc(c.id)}" class="${activeCatId === c.id ? 'selected' : ''}">${icon(c.icon || 'chat')}${esc(c.label)}<small>${countByCat.get(c.id) || 0}</small></button>`).join('')}</div>`;
+    }
+    $('#lib-nav').innerHTML = asideHtml;
+
     $('#lib-mobile-cat').value = activeCatId;
-    const activeNav = navItems.find(n => n.id === activeCatId) || navItems[0];
-    $('#lib-heading').textContent = activeNav.label;
+    const activeLabel = topNav.find(n => n.id === activeCatId)?.label || catById.get(activeCatId)?.label || t('libraryAll', '全部话术');
+    $('#lib-heading').textContent = activeLabel;
+
+    const statsTpl = t('libraryStatsTpl', '{cats}个分类 · {phrases}条话术 · {custom}条个人新增');
     $('#lib-desc').textContent = persist
-      ? `${cats.length} · ${list.length} · ${stars.size}`
+      ? statsTpl.replace('{cats}', String(cats.length)).replace('{phrases}', String(basePhrases.length)).replace('{custom}', String(custom.length))
       : t('tempModeToast', '临时模式');
 
     $('#lib-nextonly').classList.toggle('selected', ui.library.nextOnly);
@@ -727,15 +771,19 @@
       return;
     }
 
-    const displayList = ui.library.randomID ? found.filter(x => x.id === ui.library.randomID) : found.slice(0, 120);
+    const displayList = ui.library.randomID ? found.filter(x => x.id === ui.library.randomID) : found.slice(0, ui.library.visibleLimit);
+    const hasMore = !ui.library.randomID && found.length > ui.library.visibleLimit;
+
     $('#lib-cards').innerHTML =
       (ui.library.randomID ? `<div style="grid-column:1/-1"><button type="button" data-do="back">${esc(t('libraryBackToFilter', '← 返回筛选结果'))}</button></div>` : '') +
       displayList.map(x => renderLibraryCard(x, true)).join('') +
-      (!ui.library.randomID && found.length > 120 ? `<div style="grid-column:1/-1;text-align:center;padding:12px;color:var(--muted);font-size:13px;">已显示前 120 条（共 ${found.length} 条），可用上方搜索或左侧分类精准筛选。</div>` : '');
+      (hasMore ? `<div class="load-more-wrap"><button type="button" id="lib-load-more" class="batch-btn">${esc(t('loadMore', '加载更多'))} (${displayList.length} / ${found.length})</button></div>` : '');
   }
 
   function goLibraryCategory(catId) {
     ui.library.categoryId = catId || '';
+    ui.library.visibleLimit = PAGE_SIZE;
+    try { localStorage.setItem(lastCatKey, ui.library.categoryId); } catch {}
     $('#lib-q').value = '';
     $('#lib-level').value = '';
     ui.library.favOnly = false;
@@ -770,7 +818,7 @@
       seen.add(id);
     }
 
-    $('#fav-desc').textContent = `${stars.size} · ${custom.length}`;
+    $('#fav-desc').textContent = `${stars.size} ${t('libraryFavOnly', '收藏')} · ${custom.length} ${t('libraryCustom', '自建')}`;
 
     if (!items.length) {
       $('#fav-cards').innerHTML = `
@@ -788,7 +836,6 @@
     $('#fav-cards').innerHTML = items.map(x => renderLibraryCard(x, true)).join('');
   }
 
-  // --- NAVIGATION & MODE SWITCHING ---
   function switchView(viewName) {
     ui.view = viewName;
     $$('.view-panel').forEach(p => { p.hidden = p.id !== `view-${viewName}`; });
@@ -806,7 +853,7 @@
   function switchMode(modeName) {
     if (ui.mode !== modeName) {
       prefs.goal = 'auto';
-      renderPrefSummary();
+      syncPrefControls();
       renderPrefDialog();
     }
     ui.mode = modeName;
@@ -826,6 +873,11 @@
     const btn = e.target.closest('button');
     if (!btn) return;
 
+    if (btn.id === 'lib-load-more') {
+      ui.library.visibleLimit += PAGE_SIZE;
+      renderLibrary();
+      return;
+    }
     if (btn.dataset.jumpView) { switchView(btn.dataset.jumpView); return; }
     if (btn.dataset.goLibrary !== undefined) {
       switchView('library');
@@ -840,7 +892,9 @@
     if (btn.id === 'reply-more' && ui.reply.result?.status === 'matched') {
       const { batch, remaining } = engine.selectDiverseBatch(ui.reply.result.options, ui.reply.seenIds, prefs, {
         isSensitive: ui.reply.result.safety,
-        isBoundary: ui.reply.result.isBoundary
+        isBoundary: ui.reply.result.isBoundary,
+        target: ui.reply.result.targetSweetSpot,
+        sceneType: ui.reply.result.topic.sceneType
       });
       ui.reply.batch = batch;
       renderReplyBatch(ui.reply.result, batch, remaining);
@@ -849,7 +903,9 @@
     if (btn.id === 'opener-more' && ui.opener.result?.status === 'matched') {
       const { batch, remaining } = engine.selectDiverseBatch(ui.opener.result.options, ui.opener.seenIds, prefs, {
         isSensitive: ui.opener.result.safety,
-        isBoundary: ui.opener.result.isBoundary
+        isBoundary: ui.opener.result.isBoundary,
+        target: ui.opener.result.targetSweetSpot,
+        sceneType: ui.opener.result.scenario?.sceneType || 'daily'
       });
       ui.opener.batch = batch;
       renderOpenerBatch(ui.opener.result, batch, remaining);
@@ -858,7 +914,9 @@
     if (btn.id === 'polish-more' && ui.polish.result?.status === 'matched') {
       const { batch, remaining } = engine.selectDiverseBatch(ui.polish.result.options, ui.polish.seenIds, prefs, {
         isSensitive: ui.polish.result.safety,
-        isBoundary: ui.polish.result.isBoundary
+        isBoundary: ui.polish.result.isBoundary,
+        target: ui.polish.result.targetSweetSpot,
+        sceneType: ui.polish.result.intent?.sceneType || 'daily'
       });
       ui.polish.batch = batch;
       renderPolishBatch(ui.polish.result, batch, remaining);
@@ -899,7 +957,7 @@
         b.setAttribute('aria-label', on ? t('starRemove', '取消收藏') : t('starAdd', '收藏这条'));
       });
       if (ui.view === 'favorites') renderFavorites();
-      if (ui.view === 'library' && ui.library.favOnly && !on) renderLibrary();
+      if (ui.view === 'library' && (ui.library.favOnly || ui.library.categoryId === '__fav__') && !on) renderLibrary();
       toast(!persist ? t('tempModeToast', '临时模式') : on ? t('starAddedToast', '已收藏') : t('starRemovedToast', '已取消收藏'));
     } else if (doAct === 'edit') {
       openEditor(item);
@@ -930,7 +988,7 @@
   }
 
   function openBackup() {
-    $('#stats').textContent = `${custom.length} · ${stars.size}${persist ? '' : ' · ' + t('tempModeToast', '')}`;
+    $('#stats').textContent = `${custom.length} ${t('libraryCustom', '自建')} · ${stars.size} ${t('libraryFavOnly', '收藏')}${persist ? '' : ' · ' + t('tempModeToast', '')}`;
     $('#status').textContent = '';
     $('#manager').showModal();
   }
@@ -949,10 +1007,13 @@
     $$('[data-view]').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
     $$('.mode-btn').forEach(btn => btn.addEventListener('click', () => switchMode(btn.dataset.mode)));
 
-    const openPrefs = () => { renderPrefDialog(); $('#pref-dialog').showModal(); };
-    $('#open-prefs').addEventListener('click', openPrefs);
-    $('#pref-summary-bar').addEventListener('click', openPrefs);
+    // Inline preference selects: immediate apply (<= 2 clicks)
+    $('#inline-stage').addEventListener('change', e => { prefs.stage = Number(e.target.value); onPrefsChanged(); });
+    $('#inline-personality').addEventListener('change', e => { prefs.personality = e.target.value; onPrefsChanged(); });
+    $('#inline-goal').addEventListener('change', e => { prefs.goal = e.target.value; onPrefsChanged(); });
 
+    // Backup top gear dialog
+    $('#open-prefs').addEventListener('click', () => { renderPrefDialog(); $('#pref-dialog').showModal(); });
     $('#pref-dialog').addEventListener('click', e => {
       const btn = e.target.closest('button');
       if (!btn) return;
@@ -961,33 +1022,34 @@
       else if (btn.dataset.prefGoal) { prefs.goal = btn.dataset.prefGoal; onPrefsChanged(); }
     });
 
-    $('#reply-submit').addEventListener('click', () => { ui.reply.manualTopicId = ''; runReply(true); });
+    // IME-safe Reply textarea (Chinese IME Enter never misfires; Shift+Enter newline)
+    $('#reply-input').addEventListener('compositionstart', () => { isComposingReply = true; });
+    $('#reply-input').addEventListener('compositionend', () => { isComposingReply = false; });
+    $('#reply-input').addEventListener('input', updateReplySampleVisibility);
     $('#reply-input').addEventListener('keydown', e => {
-      if (e.key === 'Enter' && (e.ctrlKey || e.metaKey || !e.shiftKey)) {
+      if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && !isComposingReply && e.keyCode !== 229) {
         e.preventDefault();
         ui.reply.manualTopicId = '';
         runReply(true);
       }
     });
+    $('#reply-submit').addEventListener('click', () => { ui.reply.manualTopicId = ''; runReply(true); });
     $('#reply-clear').addEventListener('click', () => {
       $('#reply-input').value = '';
       ui.reply.manualTopicId = '';
       ui.reply.result = null;
       ui.reply.seenIds.clear();
       prefs.goal = 'auto';
-      renderPrefSummary();
+      syncPrefControls();
       renderPrefDialog();
       $('#reply-results').hidden = true;
       $('#reply-results').innerHTML = '';
-      setReplyCompact(false);
+      $('#reply-hero').hidden = false;
+      updateReplySampleVisibility();
       $('#reply-input').focus();
     });
     $('#reply-paste').addEventListener('click', async () => {
-      if (!navigator.clipboard?.readText) {
-        toast(t('pasteUnsupported', '请手动粘贴'));
-        $('#reply-input').focus();
-        return;
-      }
+      if (!navigator.clipboard?.readText) { toast(t('pasteUnsupported', '请手动粘贴')); $('#reply-input').focus(); return; }
       try {
         const text = await navigator.clipboard.readText();
         if (!text.trim()) { toast(t('pasteEmpty', '剪贴板为空')); return; }
@@ -1019,25 +1081,30 @@
       if (card) runOpener(card.dataset.openerId, true);
     });
 
-    $('#polish-submit').addEventListener('click', () => { ui.polish.manualIntentId = ''; runPolish(true); });
+    // IME-safe Polish textarea
+    $('#polish-input').addEventListener('compositionstart', () => { isComposingPolish = true; });
+    $('#polish-input').addEventListener('compositionend', () => { isComposingPolish = false; });
+    $('#polish-input').addEventListener('input', updatePolishSampleVisibility);
     $('#polish-input').addEventListener('keydown', e => {
-      if (e.key === 'Enter' && (e.ctrlKey || e.metaKey || !e.shiftKey)) {
+      if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && !isComposingPolish && e.keyCode !== 229) {
         e.preventDefault();
         ui.polish.manualIntentId = '';
         runPolish(true);
       }
     });
+    $('#polish-submit').addEventListener('click', () => { ui.polish.manualIntentId = ''; runPolish(true); });
     $('#polish-clear').addEventListener('click', () => {
       $('#polish-input').value = '';
       ui.polish.manualIntentId = '';
       ui.polish.result = null;
       ui.polish.seenIds.clear();
       prefs.goal = 'auto';
-      renderPrefSummary();
+      syncPrefControls();
       renderPrefDialog();
       $('#polish-results').hidden = true;
       $('#polish-results').innerHTML = '';
-      setPolishCompact(false);
+      $('#polish-hero').hidden = false;
+      updatePolishSampleVisibility();
       $('#polish-input').focus();
     });
     $('#polish-samples').addEventListener('click', e => {
@@ -1054,15 +1121,30 @@
       }
     });
 
+    // Library More Menu
+    $('#lib-more-btn').addEventListener('click', e => {
+      e.stopPropagation();
+      const menu = $('#lib-more-menu');
+      menu.hidden = !menu.hidden;
+      $('#lib-more-btn').setAttribute('aria-expanded', String(!menu.hidden));
+    });
+    document.addEventListener('click', () => {
+      const menu = $('#lib-more-menu');
+      if (menu && !menu.hidden) {
+        menu.hidden = true;
+        $('#lib-more-btn').setAttribute('aria-expanded', 'false');
+      }
+    });
+
     $('#lib-nav').addEventListener('click', e => {
       const btn = e.target.closest('button[data-cat-id]');
       if (btn) goLibraryCategory(btn.dataset.catId);
     });
     $('#lib-mobile-cat').addEventListener('change', e => goLibraryCategory(e.target.value));
-    $('#lib-q').addEventListener('input', () => { ui.library.randomID = null; renderLibrary(); });
-    $('#lib-level').addEventListener('change', () => { ui.library.randomID = null; renderLibrary(); });
-    $('#lib-nextonly').addEventListener('click', () => { ui.library.nextOnly = !ui.library.nextOnly; ui.library.randomID = null; renderLibrary(); });
-    $('#lib-favonly').addEventListener('click', () => { ui.library.favOnly = !ui.library.favOnly; ui.library.randomID = null; renderLibrary(); });
+    $('#lib-q').addEventListener('input', () => { ui.library.randomID = null; ui.library.visibleLimit = PAGE_SIZE; renderLibrary(); });
+    $('#lib-level').addEventListener('change', () => { ui.library.randomID = null; ui.library.visibleLimit = PAGE_SIZE; renderLibrary(); });
+    $('#lib-nextonly').addEventListener('click', () => { ui.library.nextOnly = !ui.library.nextOnly; ui.library.randomID = null; ui.library.visibleLimit = PAGE_SIZE; renderLibrary(); });
+    $('#lib-favonly').addEventListener('click', () => { ui.library.favOnly = !ui.library.favOnly; ui.library.randomID = null; ui.library.visibleLimit = PAGE_SIZE; renderLibrary(); });
     $('#lib-shuffle').addEventListener('click', () => {
       let a = getLibraryMatches();
       if (a.length > 1) a = a.filter(x => x.id !== ui.library.randomID);
@@ -1144,6 +1226,7 @@
 
       storageKey = settings.storageKey || 'liaoliangju-id-v1';
       prefsKey = settings.prefsKey || 'liaoliangju-prefs-v1';
+      lastCatKey = `${storageKey}-last-cat`;
 
       cats = (settings.categories || []).length
         ? settings.categories
@@ -1159,6 +1242,7 @@
       $('#lib-mobile-cat').innerHTML =
         `<option value="">${esc(t('libraryAll', '全部话术'))}</option>` +
         `<option value="__custom__">${esc(t('libraryCustom', '我的新增'))}</option>` +
+        `<option value="__fav__">${esc(t('libraryFavorites', '我的收藏'))}</option>` +
         cats.map(c => `<option value="${esc(c.id)}">${esc(c.label)}</option>`).join('');
 
       $('#edit [name=cat]').innerHTML = cats.map(c =>
@@ -1183,7 +1267,7 @@
 
       applySettingsToDom();
       loadPrefs();
-      renderPrefSummary();
+      syncPrefControls();
       buildCatalog();
       renderOpenerGrid();
 

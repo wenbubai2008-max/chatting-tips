@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 2,
+  "intents": [
+    {
+      "id": "doing",
+      "label": "在干嘛",
+      "example": "你在干嘛？",
+      "sceneType": "daily",
+      "keys": [
+        "你在干嘛",
+        "在干嘛",
+        "干嘛呢",
+        "你在做什么",
+        "在做什么",
+        "在忙什么",
+        "干啥呢"
+      ],
+      "options": [
+        {
+          "optionId": "pol-doing-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "你现在是在忙，还是终于有点自己的时间了？"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-doing-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "让我猜猜，你现在是不是正在假装很忙？"
+          },
+          "surprise": 64,
+          "warmth": 78,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "teasing",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-doing-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "正在忙什么好玩的事，还是想先从日常里摸鱼一会儿？"
+          },
+          "surprise": 52,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "participation",
+            "expression"
+          ],
+          "technique": [
+            "choice",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-doing-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "突然想起你了——今天安排很满，还是还能抽空歇歇？"
+          },
+          "surprise": 44,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "understanding"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-doing-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "zh": "刚才想找个理由跟你聊天，后来决定省略找理由这一步。你在干嘛呢？"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-doing-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "宝贝现在忙不忙？我就过来晃一下，听听你在干嘛。"
+          },
+          "surprise": 46,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "label": "吃了吗",
+      "example": "吃了吗？",
+      "sceneType": "daily",
+      "keys": [
+        "吃了吗",
+        "吃饭了吗",
+        "吃了没",
+        "吃过饭了吗",
+        "吃晚饭了吗",
+        "吃午饭了吗"
+      ],
+      "options": [
+        {
+          "optionId": "pol-eat-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "今天吃上什么好吃的了吗？"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-eat-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "你今天这顿是吃得超满足，还是随便垫垫肚子？"
+          },
+          "surprise": 62,
+          "warmth": 78,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "contrast",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-eat-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "记得按时吃饭呀，别忙起来又耽误了。要是吃过了，刚才挑了什么菜？"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-eat-04",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "我正缺吃饭灵感呢，你刚才吃的啥，说不定我照着抄作业？"
+          },
+          "surprise": 58,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "teasing",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-eat-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "吃饭了没？没吃的话说说想吃什么，我也跟着馋一下。"
+          },
+          "surprise": 52,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "specialness"
+          ],
+          "technique": [
+            "imagination",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-eat-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "宝贝吃饭了没？没吃的话我帮你一起想菜单。"
+          },
+          "surprise": 44,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goodnight",
+      "label": "晚安",
+      "example": "晚安",
+      "sceneType": "daily",
+      "keys": [
+        "晚安",
+        "早点睡",
+        "好好休息",
+        "睡个好觉",
+        "做个好梦"
+      ],
+      "options": [
+        {
+          "optionId": "pol-gn-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "晚安，好好休息，希望明天醒来精神满满。"
+          },
+          "surprise": 34,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-gn-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "今天就先聊到这儿啦。晚安，明天接着聊！"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-gn-03",
+          "stageMin": 1,
+          "direction": "gentle_close",
+          "text": {
+            "zh": "今晚睡个饱觉，希望今天的疲惫明早醒来全消掉。"
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-gn-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "谢谢你今天陪我聊天。晚安，祝你做个好梦。"
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "appreciation",
+            "attention"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-gn-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "zh": "晚安呀！别忘了在梦里给我留一个镜头。"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "imagination",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-gn-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "晚安宝贝，别再熬夜啦，明天醒了再找你。"
+          },
+          "surprise": 44,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weekend",
+      "label": "周末有空吗",
+      "example": "周末有空吗？",
+      "sceneType": "daily",
+      "keys": [
+        "周末有空吗",
+        "周末干嘛",
+        "周末有什么安排",
+        "这周末有空吗",
+        "周末一起",
+        "周末约吗"
+      ],
+      "options": [
+        {
+          "optionId": "pol-wknd-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这周末你已经有安排了，还是还空着呢？"
+          },
+          "surprise": 36,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "participation",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-02",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "这周末你是更想在家休息，还是刚好有空出来坐一会儿？"
+          },
+          "surprise": 40,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这周末你已经有好玩的安排了，还是打算轻松歇着？"
+          },
+          "surprise": 42,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "curiosity",
+            "participation"
+          ],
+          "technique": [
+            "curiosity",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "zh": "要是这周末你还没安排，要不要一起喝杯咖啡或者找点好吃的？"
+          },
+          "surprise": 48,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "participation",
+            "joy"
+          ],
+          "technique": [
+            "choice",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "zh": "你这周末的日程表里，还能给我留一个空位吗？"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "宝贝，这周末有空吗？好想跟你一起出去逛逛。"
+          },
+          "surprise": 48,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "label": "早安",
+      "example": "早安",
+      "sceneType": "daily",
+      "keys": [
+        "早安",
+        "早上好",
+        "早呀",
+        "早"
+      ],
+      "options": [
+        {
+          "optionId": "pol-mrn-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "早安！希望你今天事事顺手，一整天都有好心情。"
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "早呀！今天醒来是元气满满，还是还想抱着枕头赖五分钟？"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "早上好！开始忙之前记得先吃口早饭或者喝杯咖啡。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "zh": "早安！今天天气挺适合开启新一天。你今天日程满不满？"
+          },
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "早安！刚睁眼就想先跟你打个招呼，给今天开个好头。"
+          },
+          "surprise": 54,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "早安我家宝贝！昨晚睡得香吗？今天加油，中午空了再聊。"
+          },
+          "surprise": 44,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "take_care",
+      "label": "多喝热水 / 注意身体",
+      "example": "多喝热水，照顾好自己",
+      "sceneType": "sick",
+      "keys": [
+        "多喝热水",
+        "多喝水",
+        "照顾好自己",
+        "注意身体",
+        "别太累了",
+        "早点休息",
+        "吃药了吗"
+      ],
+      "options": [
+        {
+          "optionId": "pol-care-01",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "zh": "今天别硬撑太久啦，喝点温热的，今晚早点歇着。"
+          },
+          "surprise": 24,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-care-02",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "zh": "身体不舒服肯定很难受，能留到明天再做的事就先放一放吧。"
+          },
+          "surprise": 22,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-care-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "记得先垫点东西，需要吃药别忘了，希望快点好起来！"
+          },
+          "surprise": 24,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-care-04",
+          "stageMin": 2,
+          "direction": "accompany",
+          "text": {
+            "zh": "要是浑身没劲就别硬撑着回消息了，先专心休息，等你舒服点再聊。"
+          },
+          "surprise": 20,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-care-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "好好照顾自己呀，听你累倒不舒服还挺揪心的，今晚彻底歇一歇。"
+          },
+          "surprise": 28,
+          "warmth": 94,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-care-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "zh": "宝贝听话，现在放下手机喝口温水马上睡觉，明早起来告诉我好点没。"
+          },
+          "surprise": 26,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    }
+  ]
+}

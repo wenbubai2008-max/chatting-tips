@@ -165,7 +165,11 @@
       "静一静",
       "不想聊天",
       "先别找我",
-      "独处"
+      "独处",
+      "mau sendiri dulu",
+      "mau sendiri",
+      "jangan ganggu",
+      "别打扰我"
     ],
     "options": [
       {
@@ -232,7 +236,8 @@
       "犯困",
       "睁不开眼",
       "打哈欠",
-      "眼皮打架"
+      "眼皮打架",
+      "很困"
     ],
     "options": [
       {
@@ -307,7 +312,8 @@
       "睡觉去了",
       "要睡了",
       "早点睡",
-      "先睡啦"
+      "先睡啦",
+      "tidur duluan"
     ],
     "options": [
       {
@@ -931,7 +937,9 @@
       "忙着呢",
       "开会呢",
       "走不开",
-      "手头有事"
+      "手头有事",
+      "正忙",
+      "忙着"
     ],
     "options": [
       {
@@ -1018,7 +1026,7 @@
     "id": "offwork",
     "name": "刚下班",
     "sceneType": "tired",
-    "priority": 70,
+    "priority": 78,
     "specificity": 2,
     "targetRewards": [
       "recognition",
@@ -1034,7 +1042,8 @@
       "下班了",
       "刚收工",
       "终于下班",
-      "下班路上"
+      "下班路上",
+      "baru selesai kerja"
     ],
     "options": [
       {
@@ -1402,6 +1411,176 @@
       },
       {
         "ref": "chat-745"
+      },
+      {
+        "optionId": "rep-fam-chk-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "family",
+        "timeState": "any",
+        "requires": [
+          "checkup"
+        ],
+        "text": {
+          "id": "Semoga hasil kontrolnya bagus dan semuanya aman ya. Habis dari rumah sakit jangan lupa ikut istirahat.",
+          "zh": "希望复查结果一切顺利、平平安安。从医院回来你也记得歇一歇。"
+        },
+        "surprise": 10,
+        "warmth": 94,
+        "clarity": 97,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-chk-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "subject": "father",
+        "timeState": "any",
+        "requires": [
+          "checkup"
+        ],
+        "text": {
+          "id": "Semoga kontrol ayah kamu hari ini lancar dan hasilnya bikin lega. Kamu nggak perlu buru-buru balas ya.",
+          "zh": "希望爸爸今天复查顺顺利利，结果让人安心。你先忙，不用急着回我。"
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-fa-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "father",
+        "timeState": "any",
+        "text": {
+          "id": "Semoga ayah kamu cepat membaik ya. Fokus urus dan temenin beliau dulu, aku di sini kalau kamu mau cerita.",
+          "zh": "希望爸爸早点好起来。你先专心照顾和陪着他，想说话的时候我都在。"
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-mo-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "mother",
+        "timeState": "any",
+        "text": {
+          "id": "Semoga ibu kamu cepat pulih ya. Jaga kesehatan kamu juga sambil nemenin beliau.",
+          "zh": "希望妈妈快点好起来。照顾她的同时，你自己也记得顾好身体。"
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-hosp-01",
+        "stageMin": 1,
+        "direction": "support",
+        "subject": "family",
+        "timeState": "ongoing",
+        "requires": [
+          "hospitalized"
+        ],
+        "text": {
+          "id": "Rawat inap memang bikin capek bolak-balik. Semoga kondisi beliau cepat stabil, kamu juga jangan lupa makan ya.",
+          "zh": "住院期间来回跑肯定很耗精力。希望情况快点稳定下来，你自己也别忘了按时吃饭。"
+        },
+        "surprise": 10,
+        "warmth": 94,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-postop-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "family",
+        "timeState": "completed",
+        "requires": [
+          "post_surgery"
+        ],
+        "text": {
+          "id": "Syukurlah operasinya udah selesai. Semoga masa pemulihannya berjalan lancar dan kamu juga bisa sedikit bernapas lega.",
+          "zh": "手术顺利结束太好了。希望接下来的恢复一切平稳，你也可以稍微松口气了。"
+        },
+        "surprise": 10,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-fam-gen-01",
+        "stageMin": 1,
+        "direction": "support",
+        "subject": "family",
+        "timeState": "any",
+        "text": {
+          "id": "Semoga kondisi keluarga kamu cepat membaik ya. Urusan di rumah lebih penting, balas chat ini kapan-kapan aja.",
+          "zh": "希望家里人快点好起来。家里的事最重要，这条什么时候有空再回都行。"
+        },
+        "surprise": 8,
+        "warmth": 94,
+        "clarity": 97,
+        "engagement": 68,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy"
+        ]
       }
     ]
   },
@@ -1432,7 +1611,10 @@
       "真生气",
       "别惹我",
       "气炸了",
-      "好气"
+      "好气",
+      "很生气",
+      "生气",
+      "气死"
     ],
     "options": [
       {
@@ -1614,7 +1796,8 @@
       "淋雨了",
       "雨好大",
       "好大的雨",
-      "下好大的雨"
+      "下好大的雨",
+      "下雨"
     ],
     "options": [
       {
@@ -1806,7 +1989,8 @@
       "好想你",
       "想你啦",
       "有点想你",
-      "超级想你"
+      "超级想你",
+      "好想见你"
     ],
     "options": [
       {
@@ -3626,7 +3810,10 @@
       "太热了",
       "天气好热",
       "热死了",
-      "闷热"
+      "闷热",
+      "热得受不了",
+      "好闷",
+      "太毒"
     ],
     "options": [
       {
@@ -3859,7 +4046,10 @@
       "信号不好",
       "没信号",
       "网很卡",
-      "断断续续"
+      "断断续续",
+      "网太卡",
+      "老断线",
+      "断线"
     ],
     "options": [
       {
@@ -4162,7 +4352,9 @@
       "手头紧",
       "穷死了",
       "省钱",
-      "钱包空了"
+      "钱包空了",
+      "手头好紧",
+      "快月底"
     ],
     "options": [
       {
@@ -4846,7 +5038,7 @@
     "name": "对方道歉回晚了",
     "sceneType": "apology",
     "safety": true,
-    "priority": 86,
+    "priority": 88,
     "specificity": 3,
     "targetRewards": [
       "security",
@@ -4865,7 +5057,10 @@
       "抱歉这么晚才回",
       "刚看到消息",
       "baru balas",
-      "telat balas"
+      "telat balas",
+      "回晚了",
+      "现在才回",
+      "刚才没看手机"
     ],
     "options": [
       {
@@ -5049,7 +5244,9 @@
       "你真细心",
       "夸你",
       "bahasa indonesia kamu bagus",
-      "你真幽默"
+      "你真幽默",
+      "跟你聊很舒服",
+      "讲话真有意思"
     ],
     "options": [
       {
@@ -6728,9 +6925,7 @@
       "ya udah",
       "oke deh",
       "hmm iya",
-      "嗯",
       "嗯嗯",
-      "哦",
       "哦哦",
       "好吧",
       "就这样"
@@ -7120,7 +7315,7 @@
     "id": "night_shift_work",
     "name": "上夜班 / 刚下夜班",
     "sceneType": "tired",
-    "priority": 80,
+    "priority": 84,
     "specificity": 3,
     "targetRewards": [
       "understanding",
@@ -7373,7 +7568,8 @@
       "喜欢我哪一点",
       "为什么选我",
       "我有什么好的",
-      "为什么爱找我聊"
+      "为什么爱找我聊",
+      "喜欢跟我聊天"
     ],
     "options": [
       {
@@ -7760,7 +7956,7 @@
     "name": "对方拒绝邀约 / 没空见面",
     "sceneType": "rejection",
     "safety": true,
-    "priority": 90,
+    "priority": 96,
     "specificity": 3,
     "targetRewards": [
       "security",
@@ -7778,7 +7974,11 @@
       "下次再约",
       "去不了",
       "先不见面",
-      "临时取消"
+      "临时取消",
+      "nggak mau ketemu",
+      "nggak mau ketemu kamu",
+      "不想见你",
+      "不想见面"
     ],
     "options": [
       {
@@ -8361,7 +8561,8 @@
       "狗狗",
       "宠物",
       "撸猫",
-      "毛孩子"
+      "毛孩子",
+      "我家猫"
     ],
     "options": [
       {
@@ -9411,7 +9612,8 @@
       "过生日",
       "我生日",
       "生日快乐",
-      "长一岁"
+      "长一岁",
+      "我的生日"
     ],
     "options": [
       {
@@ -11400,6 +11602,632 @@
       },
       {
         "ref": "chat-847"
+      }
+    ]
+  },
+  {
+    "id": "stop_contact",
+    "name": "明确要求停止联系",
+    "sceneType": "rejection",
+    "safety": true,
+    "priority": 100,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "jangan chat aku lagi",
+      "jangan hubungi aku lagi",
+      "stop chat aku",
+      "别再联系我了",
+      "不要再给我发消息了",
+      "别再给我发消息"
+    ],
+    "options": [
+      {
+        "optionId": "rep-stop-01",
+        "stageMin": 1,
+        "direction": "respect",
+        "text": {
+          "id": "Oke, aku menghargai keputusan kamu. Aku nggak akan ngechat lagi. Semoga kamu selalu baik-baik aja.",
+          "zh": "好，我尊重你的决定，不再打扰你了。祝你以后一切顺利。"
+        },
+        "surprise": 4,
+        "warmth": 84,
+        "clarity": 98,
+        "engagement": 20,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-02",
+        "stageMin": 1,
+        "direction": "space",
+        "text": {
+          "id": "Baik, aku paham. Aku nggak akan menghubungi kamu lagi mulai sekarang.",
+          "zh": "明白了，从现在起我不会再联系你。"
+        },
+        "surprise": 2,
+        "warmth": 78,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-03",
+        "stageMin": 1,
+        "direction": "gentle_close",
+        "text": {
+          "id": "（建议不再回复，直接尊重对方意愿停止联系）",
+          "zh": "对方已明确要求停止联系，最体面的做法是不再回复、不追问、不纠缠。"
+        },
+        "surprise": 0,
+        "warmth": 80,
+        "clarity": 98,
+        "engagement": 10,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-stop-04",
+        "stageMin": 1,
+        "direction": "respect",
+        "text": {
+          "id": "Oke, terima kasih udah jujur bilang langsung. Aku nggak akan ganggu lagi.",
+          "zh": "好，谢谢你直接告诉我，我不会再打扰了。"
+        },
+        "surprise": 4,
+        "warmth": 82,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-stop-05",
+        "stageMin": 1,
+        "direction": "gentle_close",
+        "text": {
+          "id": "Dimengerti. Semoga hari-hari kamu ke depan berjalan lancar.",
+          "zh": "收到了，祝你接下来一切安好。"
+        },
+        "surprise": 4,
+        "warmth": 80,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-06",
+        "stageMin": 1,
+        "direction": "space",
+        "text": {
+          "id": "Siap, aku berhenti sampai di sini ya. Jaga diri baik-baik.",
+          "zh": "好，我就停在这里，照顾好自己。"
+        },
+        "surprise": 4,
+        "warmth": 82,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "night_shift_done",
+    "name": "刚下夜班",
+    "sceneType": "tired",
+    "priority": 90,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "recognition"
+    ],
+    "keys": [
+      "baru selesai shift malam",
+      "habis shift malam",
+      "kelar shift malam",
+      "刚下夜班",
+      "刚结束夜班",
+      "夜班结束了"
+    ],
+    "options": [
+      {
+        "ref": "chat-632",
+        "direction": "natural"
+      },
+      {
+        "ref": "chat-633",
+        "direction": "fun"
+      },
+      {
+        "ref": "chat-634",
+        "direction": "heartfelt"
+      },
+      {
+        "ref": "chat-198",
+        "direction": "natural"
+      },
+      {
+        "optionId": "rep-nsd-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "timeState": "completed",
+        "requires": [
+          "night_shift_done"
+        ],
+        "text": {
+          "id": "Akhirnya selesai juga shift malamnya. Pulang hati-hati, makan dikit terus langsung tidur nyenyak ya.",
+          "zh": "夜班终于熬完啦！回去路上小心，垫点东西就赶紧好好睡一觉。"
+        },
+        "surprise": 22,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-nsd-02",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "timeState": "completed",
+        "requires": [
+          "night_shift_done"
+        ],
+        "text": {
+          "id": "Hebat banget bisa ngelewatin shift malam sampai pagi. Sekarang waktunya matiin notifikasi dan istirahat total.",
+          "zh": "熬完一整晚夜班真不容易。现在把消息静音，安心睡个天昏地暗吧。"
+        },
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "recognition",
+          "security"
+        ],
+        "technique": [
+          "recognition",
+          "empathy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "no_raise",
+    "name": "没有涨工资",
+    "sceneType": "sad",
+    "safety": true,
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "recognition",
+      "security"
+    ],
+    "keys": [
+      "nggak jadi naik gaji",
+      "batal naik gaji",
+      "nggak naik gaji",
+      "没涨工资",
+      "没有涨工资",
+      "涨薪没戏"
+    ],
+    "options": [
+      {
+        "optionId": "rep-nor-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "text": {
+          "id": "Wajar banget kalau kecewa, padahal kamu udah kerja keras banget. Hari ini nggak usah mikirin angka dulu ya.",
+          "zh": "努力了这么久却没涨薪，失落太正常了。今晚先别想工作的事了。"
+        },
+        "surprise": 14,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "recognition"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-nor-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "text": {
+          "id": "Duh, rasanya pasti nyesek banget ya pas ekspektasi nggak sesuai. Kalau mau curhat panjang, aku dengerin.",
+          "zh": "期待落空那一下确实挺憋屈的。想吐槽的话我听着。"
+        },
+        "surprise": 12,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "understanding",
+          "expression"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-nor-03",
+        "stageMin": 1,
+        "direction": "support",
+        "text": {
+          "id": "Nilai kerja kamu nggak ditentukan cuma dari keputusan satu kali ini kok. Malam ini kasih jeda buat diri kamu dulu.",
+          "zh": "你的能力和付出不会被这一次决定否定。今晚先给自己放个假、吃顿舒服的。"
+        },
+        "surprise": 16,
+        "warmth": 90,
+        "clarity": 95,
+        "engagement": 72,
+        "reward": [
+          "recognition",
+          "security"
+        ],
+        "technique": [
+          "recognition",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-nor-04",
+        "stageMin": 2,
+        "direction": "understanding",
+        "text": {
+          "id": "Kalau udah berharap terus batal, siapa pun pasti kesal. Pelan-pelan aja, nanti kita lihat langkah berikutnya bareng.",
+          "zh": "满怀期待结果落空，换谁都会郁闷。先缓一缓，后面想怎么打算慢慢来。"
+        },
+        "surprise": 14,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "ref": "chat-708",
+        "direction": "understanding"
+      },
+      {
+        "ref": "chat-711",
+        "direction": "support"
+      }
+    ]
+  },
+  {
+    "id": "exam_fail",
+    "name": "考试失败",
+    "sceneType": "sad",
+    "safety": true,
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "recognition"
+    ],
+    "keys": [
+      "gagal ujian",
+      "nggak lulus",
+      "gagal tes",
+      "考试失败",
+      "没考过",
+      "挂科了"
+    ],
+    "options": [
+      {
+        "optionId": "rep-exf-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "text": {
+          "id": "Pasti berat banget rasanya padahal udah belajar serius. Nggak apa-apa kalau malam ini mau kesel atau sedih dulu.",
+          "zh": "认真准备了却没过，心里肯定特别不好受。今晚想难过一会儿完全没关系。"
+        },
+        "surprise": 12,
+        "warmth": 94,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-exf-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "text": {
+          "id": "Satu hasil ujian nggak menghapus semua usaha yang udah kamu lakuin. Istirahat dulu malam ini, aku temenin kalau mau ngobrol.",
+          "zh": "一次考试结果抹不掉你之前的努力。今晚先彻底歇一歇，想聊天我随时在。"
+        },
+        "surprise": 14,
+        "warmth": 93,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "recognition",
+          "security"
+        ],
+        "technique": [
+          "recognition",
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-exf-03",
+        "stageMin": 1,
+        "direction": "support",
+        "text": {
+          "id": "Tarik napas dulu ya, jangan langsung menyalahkan diri sendiri. Nanti kalau udah agak tenang, baru pelan-pelan pikirin rencana berikutnya.",
+          "zh": "先别急着责怪自己。等心情缓过来一点，再慢慢看下次怎么调整。"
+        },
+        "surprise": 12,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 70,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "ref": "chat-705",
+        "direction": "understanding"
+      },
+      {
+        "ref": "chat-706",
+        "direction": "accompany"
+      },
+      {
+        "ref": "chat-709",
+        "direction": "support"
+      }
+    ]
+  },
+  {
+    "id": "no_promotion",
+    "name": "升职失败",
+    "sceneType": "sad",
+    "safety": true,
+    "priority": 94,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "recognition",
+      "security"
+    ],
+    "keys": [
+      "gagal promosi",
+      "nggak jadi naik jabatan",
+      "升职失败",
+      "没升职",
+      "没评上升职"
+    ],
+    "options": [
+      {
+        "optionId": "rep-nop-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "text": {
+          "id": "Capek-capek buktiin diri terus hasilnya belum sesuai harapan, pasti kecewa banget ya.",
+          "zh": "拼了这么久结果没评上，换谁都会委屈失落的。"
+        },
+        "surprise": 14,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-nop-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "text": {
+          "id": "Kalau sekarang pengen ngomel soal kantor, keluarin aja semuanya ke aku.",
+          "zh": "现在想吐槽公司的话尽管说出来，我听着。"
+        },
+        "surprise": 12,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "expression",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-nop-03",
+        "stageMin": 1,
+        "direction": "support",
+        "text": {
+          "id": "Pengalaman dan skill yang udah kamu kumpulin tetap jadi milik kamu. Malam ini istirahat dulu dari urusan kerjaan ya.",
+          "zh": "你攒下来的能力和经验谁也拿不走。今晚先彻底离开工作，好好放松下。"
+        },
+        "surprise": 16,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "recognition",
+          "security"
+        ],
+        "technique": [
+          "recognition"
+        ]
+      },
+      {
+        "ref": "chat-708",
+        "direction": "understanding"
+      },
+      {
+        "ref": "chat-711",
+        "direction": "support"
+      },
+      {
+        "ref": "chat-712",
+        "direction": "accompany"
+      }
+    ]
+  },
+  {
+    "id": "unemployed",
+    "name": "失业 / 裁员",
+    "sceneType": "sad",
+    "safety": true,
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "recognition"
+    ],
+    "keys": [
+      "di phk",
+      "kena phk",
+      "kehilangan kerja",
+      "被裁员",
+      "失业了",
+      "被辞退"
+    ],
+    "options": [
+      {
+        "optionId": "rep-unemp-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "text": {
+          "id": "Berita mendadak kayak gitu pasti bikin kaget dan berat banget. Kamu nggak perlu langsung kuat sekarang.",
+          "zh": "突然遇到这种事肯定既震惊又难受，现在不用勉强自己马上振作。"
+        },
+        "surprise": 10,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-unemp-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "text": {
+          "id": "Aku di sini ya. Kalau mau cerita atau cuma pengen ditemenin ngobrol hal lain biar agak tenang, bilang aja.",
+          "zh": "我都在。不管想倾诉，还是想聊点别的缓一缓，随时告诉我。"
+        },
+        "surprise": 10,
+        "warmth": 94,
+        "clarity": 97,
+        "engagement": 74,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-unemp-03",
+        "stageMin": 1,
+        "direction": "support",
+        "text": {
+          "id": "Istirahat dulu beberapa hari buat nenangin pikiran ya. Satu pintu ketutup bukan berarti kemampuan kamu hilang.",
+          "zh": "先给自己几天喘口气、平复一下心情。你的实力一直都在。"
+        },
+        "surprise": 12,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 70,
+        "reward": [
+          "recognition",
+          "security"
+        ],
+        "technique": [
+          "recognition",
+          "empathy"
+        ]
+      },
+      {
+        "ref": "chat-705",
+        "direction": "understanding"
+      },
+      {
+        "ref": "chat-706",
+        "direction": "accompany"
+      },
+      {
+        "ref": "chat-709",
+        "direction": "support"
       }
     ]
   }

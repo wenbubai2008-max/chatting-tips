@@ -4,14 +4,106 @@
     {
       "id": "new",
       "label": "Just Met",
-      "subtitle": "Natural, low-pressure conversation starters",
+      "subtitle": "Natural starters",
       "icon": "wave",
       "sceneType": "daily",
-      "targetRewards": ["curiosity", "participation"],
       "options": [
-        { "ref": "en-011", "direction": "natural" },
-        { "ref": "en-012", "direction": "fun" },
-        { "ref": "en-013", "direction": "heartfelt" }
+        {
+          "ref": "en-011",
+          "direction": "natural"
+        },
+        {
+          "ref": "en-012",
+          "direction": "fun"
+        },
+        {
+          "ref": "en-013",
+          "direction": "heartfelt"
+        }
+      ]
+    },
+    {
+      "id": "reconnect",
+      "label": "Reconnect",
+      "subtitle": "After a while",
+      "icon": "clock",
+      "sceneType": "cooling",
+      "options": [
+        {
+          "ref": "en-029",
+          "direction": "natural"
+        },
+        {
+          "ref": "en-012",
+          "direction": "fun"
+        },
+        {
+          "ref": "en-013",
+          "direction": "heartfelt"
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "label": "Reply to Story",
+      "subtitle": "Respond to photos",
+      "icon": "spark",
+      "sceneType": "happy",
+      "options": [
+        {
+          "ref": "en-030",
+          "direction": "natural"
+        },
+        {
+          "ref": "en-012",
+          "direction": "fun"
+        },
+        {
+          "ref": "en-013",
+          "direction": "heartfelt"
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "label": "Ask Out",
+      "subtitle": "Low-pressure invite",
+      "icon": "cup",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "en-031",
+          "direction": "natural"
+        },
+        {
+          "ref": "en-015",
+          "direction": "fun"
+        },
+        {
+          "ref": "en-013",
+          "direction": "heartfelt"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "label": "Daily Chat",
+      "subtitle": "Light everyday topics",
+      "icon": "sun",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "en-034",
+          "direction": "natural"
+        },
+        {
+          "ref": "en-024",
+          "direction": "fun"
+        },
+        {
+          "ref": "en-025",
+          "direction": "heartfelt"
+        }
       ]
     }
   ]

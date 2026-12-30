@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 2,
+  "packId": "id-only-standalone",
+  "displayMode": "monolingual",
+  "primaryField": "id",
+  "secondaryField": null,
+  "primaryLangTag": "id",
+  "uiLang": "id",
+  "storageKey": "liaoliangju-id-only-test-v1",
+  "prefsKey": "liaoliangju-id-only-prefs-v1",
+  "brand": {
+    "name": "NgobrolYuk",
+    "sub": "",
+    "title": "NgobrolYuk · Asisten Chat"
+  },
+  "ui": {
+    "navChat": "Chat",
+    "navLibrary": "Koleksi",
+    "navFavorites": "Tersimpan",
+    "prefsButton": "Preferensi",
+    "prefsAdjust": "调整 ›",
+    "prefsTitle": "Preferensi Chat",
+    "prefsDesc": "Tahap hubungan menjaga batas, karakter & tujuan hanya menyelaraskan gaya.",
+    "prefsStageTitle": "Tahap",
+    "prefsStageHint": "Tersimpan lokal",
+    "prefsPersonalityTitle": "Karakter",
+    "prefsPersonalityHint": "Opsional · lokal",
+    "prefsPersonalityPrefix": "性格：",
+    "prefsGoalTitle": "Tujuan",
+    "prefsGoalHint": "Sementara",
+    "prefsDone": "Selesai",
+    "modeReply": "Bantu Balas",
+    "modeOpener": "Mulai Chat",
+    "modePolish": "Perhalus",
+    "replyHeroTitle": "Enaknya balas apa ya?",
+    "replyHeroSub": "",
+    "replyInputLabel": "对方发来的消息",
+    "replyInputHint": "支持印尼语或中文",
+    "replyPlaceholder": "Tempel pesan dia, misal: Aku capek banget",
+    "replyPaste": "Tempel",
+    "replyClear": "Hapus",
+    "replySubmit": "Cari Balasan",
+    "replySampleTitle": "点一下试试效果",
+    "privacyNote": "Dicocokkan lokal, pesan tidak diunggah.",
+    "openerHeroTitle": "不用打字，选个场景直接开聊",
+    "openerHeroSub": "按你们现在的关系阶段，挑几句自然不尴尬的开场白。",
+    "polishHeroTitle": "知道想说什么，换个更好听的说法",
+    "polishHeroSub": "输入你原本想发的短句，保留原意，给出自然、有趣或走心的表达。",
+    "polishInputLabel": "你本来想说的话",
+    "polishInputHint": "保留原意与时间",
+    "polishPlaceholder": "Tulis kalimat yang mau diperhalus, mis: Lagi ngapain?",
+    "polishSubmit": "Perhalus",
+    "polishSampleTitle": "常见短句一键试",
+    "copyButton": "Salin",
+    "copyNextButton": "Salin Lanjutan",
+    "copiedToast": "Tersalin!",
+    "followToggleOpen": "怎么接",
+    "followToggleClose": "收起",
+    "followPrefix": "对方可能回应：",
+    "moreBatch": "Ganti Pilihan",
+    "moreRemainingPrefix": "sisa ",
+    "moreRemainingSuffix": "",
+    "batchExhausted": "已看完，换个方向试试",
+    "matchedManualPrefix": "已选情境：",
+    "matchedAutoPrefix": "识别情境：",
+    "lowConfidenceTip": " · 匹配把握不高，可切换下方情境",
+    "safetyTip": " · 已优先给出尊重与安抚方向，避免生硬调侃",
+    "ambiguousTitle": "信息还不够明确，请先选一个贴近的上文",
+    "unmatchedTitle": "Tidak ada kalimat yang cocok",
+    "negatedTitle": "检测到否定表达，暂不按相反情绪推荐",
+    "polishUnmatchedTitle": "暂时没找到贴切说法",
+    "polishMatchedPrefix": "原意匹配：",
+    "polishMatchedSuffix": "（保留原意与时间）",
+    "openerStatusPrefix": "开场场景：",
+    "openerStatusHint": "按当前关系阶段与聊天甜区筛选",
+    "selectOtherTopic": "或选择其他情境…",
+    "viewAllTopicsPrefix": "查看全部 ",
+    "viewAllTopicsSuffix": " 个情境…",
+    "goLibrarySearch": "去话术库搜索",
+    "libraryAll": "Semua",
+    "libraryCustom": "Buatanku",
+    "libraryScenesCaption": "Situasi chat",
+    "libraryShuffle": "Acak satu",
+    "libraryShuffleNext": "Acak lagi",
+    "libraryBackup": "Cadangkan",
+    "libraryAdd": "Tambah",
+    "librarySearchPlaceholder": "Cari situasi atau kalimat...",
+    "libraryHotLabel": "Populer",
+    "libraryAllLevels": "Semua tahap",
+    "libraryNextOnly": "有后续",
+    "libraryFavOnly": "Favorit",
+    "libraryCountSuffix": " item",
+    "libraryBackToFilter": "← 返回筛选结果",
+    "libraryNote": "Sesuaikan waktu dan detail dengan kondisi aslimu sebelum mengirim.",
+    "favoritesTitle": "Favoritku",
+    "favTabAll": "Semua",
+    "favTabRecommend": "Dari Rekomendasi",
+    "favTabLibrary": "Dari Pustaka",
+    "favTabCustom": "Buatanku",
+    "favEmptyTitle": "Belum ada favorit",
+    "favEmptyCustomTitle": "Belum ada kalimat buatanmu",
+    "favEmptyDesc": "在「聊天」推荐卡片或「话术库」里点一下爱心，就能收进这里随时复用。",
+    "favGoChat": "Coba di Chat",
+    "favAddCustom": "Tambah Kalimat",
+    "starAdd": "收藏这条",
+    "starRemove": "取消收藏",
+    "starAddedToast": "已收藏",
+    "starRemovedToast": "已取消收藏",
+    "tempModeToast": "临时模式，请及时备份",
+    "editLabel": "编辑",
+    "deleteLabel": "删除",
+    "deleteConfirm": "删除这条自建话术？",
+    "deletedToast": "已删除",
+    "editorTitleAdd": "新增话术",
+    "editorTitleEdit": "编辑话术",
+    "editorError": "请填写场景标题和正文。下一句的三项请一起填完，或全部留空。",
+    "editorSavedToast": "已保存到自建话术",
+    "backupTitle": "Cadangan Data Lokal",
+    "backupImportOk": "合并成功",
+    "backupImportErr": "无法识别，请选择本聊天工具导出的 JSON。",
+    "pasteUnsupported": "当前浏览器不支持自动粘贴，请长按输入框或按 Ctrl/⌘ + V 粘贴",
+    "pasteEmpty": "剪贴板里还没有文字",
+    "pasteDenied": "未获得剪贴板权限，请手动粘贴到输入框",
+    "loadErrorTitle": "数据暂时没能加载",
+    "loadErrorDesc": "请通过网页服务器访问本页面，或检查网络后刷新重试。",
+    "reloadButton": "重新加载",
+    "moreMenu": "Lainnya",
+    "libraryFavorites": "Favoritku",
+    "libraryStatsTpl": "{cats} kategori · {phrases} kalimat · {custom} buatanku",
+    "loadMore": "Muat lagi",
+    "samplesCaption": "Coba klik contoh ini",
+    "polishHeading": "Mau bilang apa, tapi bingung biar lebih enak?",
+    "polishBtn": "Perhalus",
+    "ownBadge": "Sendiri",
+    "backupDesc": "Semua favorit dan kalimat buatanmu hanya tersimpan di browser ini.",
+    "backupExport": "Ekspor JSON",
+    "backupImport": "Impor & Gabung",
+    "polishTitle": "Tahu mau bilang apa, biar lebih enak dibaca?",
+    "libraryHasNext": "Ada lanjutan",
+    "backupAllDesc": "Ekspor seluruh pustaka jika ingin mengatur ulang datamu.",
+    "backupExportAll": "Ekspor Semua JSON",
+    "manualCopyTitle": "Salin Manual",
+    "manualCopyDesc": "Browser membatasi salin otomatis, silakan tekan Ctrl / ⌘ + C:"
+  },
+  "stages": [
+    {
+      "id": 1,
+      "key": "new",
+      "label": "Baru Kenal",
+      "legacyLabel": "Baru Kenal"
+    },
+    {
+      "id": 2,
+      "key": "pursuing",
+      "label": "PDKT",
+      "legacyLabel": "PDKT"
+    },
+    {
+      "id": 3,
+      "key": "flirting",
+      "label": "Makin Dekat",
+      "legacyLabel": "Makin Dekat"
+    },
+    {
+      "id": 4,
+      "key": "dating",
+      "label": "Pacaran",
+      "legacyLabel": "Pacaran"
+    }
+  ],
+  "personalities": [
+    {
+      "id": "unknown",
+      "label": "Belum tahu"
+    },
+    {
+      "id": "slow",
+      "label": "Kalem"
+    },
+    {
+      "id": "lively",
+      "label": "Ceria"
+    },
+    {
+      "id": "rational",
+      "label": "Logis"
+    },
+    {
+      "id": "emotional",
+      "label": "Peka"
+    }
+  ],
+  "goals": [
+    {
+      "id": "auto",
+      "label": "Otomatis"
+    },
+    {
+      "id": "fun",
+      "label": "Bikin ketawa"
+    },
+    {
+      "id": "care",
+      "label": "Kasih perhatian"
+    },
+    {
+      "id": "closer",
+      "label": "Lebih dekat"
+    }
+  ],
+  "directions": {
+    "natural": {
+      "label": "Natural",
+      "badge": "purple"
+    },
+    "fun": {
+      "label": "Seru",
+      "badge": "orange"
+    },
+    "heartfelt": {
+      "label": "Tulus",
+      "badge": "rose"
+    },
+    "understanding": {
+      "label": "Empati",
+      "badge": "purple"
+    },
+    "accompany": {
+      "label": "Temani",
+      "badge": "rose"
+    },
+    "support": {
+      "label": "Dukung",
+      "badge": "green"
+    },
+    "respect": {
+      "label": "Hargai",
+      "badge": "green"
+    },
+    "space": {
+      "label": "Beri Ruang",
+      "badge": "green"
+    },
+    "gentle_close": {
+      "label": "Tutup Halus",
+      "badge": "purple"
+    }
+  },
+  "categories": [
+    {
+      "id": "active_opener",
+      "label": "主动开场",
+      "icon": "wave"
+    },
+    {
+      "id": "first_meet",
+      "label": "初次认识",
+      "icon": "chat"
+    },
+    {
+      "id": "reconnect",
+      "label": "久未联系",
+      "icon": "clock"
+    },
+    {
+      "id": "daily_reply",
+      "label": "日常接话",
+      "icon": "sun"
+    },
+    {
+      "id": "short_reply",
+      "label": "回得很短",
+      "legacy": "她回得很短",
+      "icon": "chat"
+    },
+    {
+      "id": "slow_ghost",
+      "label": "慢回与重启",
+      "icon": "clock"
+    },
+    {
+      "id": "playful_tease",
+      "label": "轻松调侃",
+      "icon": "spark"
+    },
+    {
+      "id": "praise_detail",
+      "label": "夸人和欣赏",
+      "icon": "star"
+    },
+    {
+      "id": "comfort_care",
+      "label": "安慰和陪伴",
+      "icon": "cup"
+    },
+    {
+      "id": "family_health",
+      "label": "生病与家人",
+      "icon": "cup"
+    },
+    {
+      "id": "flirt_warm",
+      "label": "一点暧昧",
+      "icon": "star"
+    },
+    {
+      "id": "emotional_test",
+      "label": "试探与吃醋",
+      "icon": "spark"
+    },
+    {
+      "id": "deep_talk",
+      "label": "聊得更深",
+      "icon": "book"
+    },
+    {
+      "id": "future_dreams",
+      "label": "梦想与计划",
+      "icon": "sun"
+    },
+    {
+      "id": "date_invite",
+      "label": "邀约见面",
+      "icon": "cup"
+    },
+    {
+      "id": "after_date",
+      "label": "见面之后",
+      "icon": "spark"
+    },
+    {
+      "id": "natural_close",
+      "label": "自然收尾",
+      "icon": "wave"
+    },
+    {
+      "id": "awkward_silence",
+      "label": "冷场与升温",
+      "icon": "chat"
+    },
+    {
+      "id": "holiday_wish",
+      "label": "节日和祝福",
+      "icon": "star"
+    },
+    {
+      "id": "apology_makeup",
+      "label": "道歉和和好",
+      "icon": "cup"
+    },
+    {
+      "id": "lang_culture",
+      "label": "学语言和文化",
+      "icon": "book"
+    },
+    {
+      "id": "boundary_respect",
+      "label": "尊重和边界",
+      "icon": "wave"
+    },
+    {
+      "id": "good_news",
+      "label": "分享好消息",
+      "icon": "spark"
+    },
+    {
+      "id": "work_money",
+      "label": "职场与省钱",
+      "icon": "sun"
+    },
+    {
+      "id": "story_reply",
+      "label": "回复动态",
+      "icon": "spark"
+    },
+    {
+      "id": "night_shift",
+      "label": "夜班前后",
+      "icon": "clock"
+    },
+    {
+      "id": "fun_games",
+      "label": "一起玩个游戏",
+      "icon": "dice"
+    },
+    {
+      "id": "voice_call",
+      "label": "语音和电话",
+      "icon": "chat"
+    }
+  ],
+  "samples": {
+    "reply": [
+      "Aku capek banget",
+      "Ayahku lagi sakit",
+      "Aku kangen rumah",
+      "Aku capek tapi nggak bisa tidur"
+    ],
+    "polish": [
+      "Lagi apa?",
+      "Weekend kosong?"
+    ]
+  },
+  "hotTags": [
+    "capek",
+    "kangen",
+    "hujan",
+    "kopi"
+  ],
+  "categoryGroups": [
+    {
+      "id": "start_chat",
+      "label": "开始聊天",
+      "categoryIds": [
+        "active_opener",
+        "first_meet",
+        "reconnect",
+        "lang_culture"
+      ]
+    },
+    {
+      "id": "daily_interact",
+      "label": "日常互动",
+      "categoryIds": [
+        "daily_reply",
+        "short_reply",
+        "story_reply",
+        "voice_call",
+        "night_shift"
+      ]
+    },
+    {
+      "id": "build_attraction",
+      "label": "制造吸引",
+      "categoryIds": [
+        "playful_tease",
+        "praise_detail",
+        "fun_games",
+        "good_news",
+        "work_money"
+      ]
+    },
+    {
+      "id": "emotional_value",
+      "label": "情绪价值",
+      "categoryIds": [
+        "comfort_care",
+        "family_health",
+        "deep_talk",
+        "future_dreams",
+        "holiday_wish"
+      ]
+    },
+    {
+      "id": "advance_relation",
+      "label": "推进关系",
+      "categoryIds": [
+        "flirt_warm",
+        "emotional_test",
+        "date_invite",
+        "after_date"
+      ]
+    },
+    {
+      "id": "special_cases",
+      "label": "特殊情况",
+      "categoryIds": [
+        "slow_ghost",
+        "awkward_silence",
+        "apology_makeup",
+        "boundary_respect",
+        "natural_close"
+      ]
+    }
+  ]
+}

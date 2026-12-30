@@ -3,29 +3,66 @@
     "id": "tired",
     "name": "Feeling Tired",
     "sceneType": "tired",
-    "priority": 60,
+    "priority": 65,
     "specificity": 2,
-    "targetRewards": ["understanding", "security"],
-    "keys": ["tired", "so tired", "long day", "sleepy"],
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "tired",
+      "so tired",
+      "long day",
+      "exhausted"
+    ],
     "options": [
-      { "ref": "en-001", "direction": "understanding" },
-      { "ref": "en-002", "direction": "accompany" },
-      { "ref": "en-003", "direction": "support" },
-      { "ref": "en-004", "direction": "understanding" }
+      {
+        "ref": "en-001",
+        "direction": "understanding"
+      },
+      {
+        "ref": "en-002",
+        "direction": "accompany"
+      },
+      {
+        "ref": "en-003",
+        "direction": "support"
+      },
+      {
+        "ref": "en-004",
+        "direction": "understanding"
+      }
     ]
   },
   {
     "id": "bargain_success",
     "name": "Great Bargain",
     "sceneType": "achievement",
-    "priority": 70,
+    "priority": 75,
     "specificity": 3,
-    "targetRewards": ["recognition", "joy", "appreciation"],
-    "keys": ["discount", "bargain", "half price", "got a deal"],
+    "targetRewards": [
+      "recognition",
+      "joy"
+    ],
+    "keys": [
+      "discount",
+      "bargain",
+      "half price",
+      "got a deal"
+    ],
     "options": [
-      { "ref": "en-005", "direction": "natural" },
-      { "ref": "en-006", "direction": "fun" },
-      { "ref": "en-007", "direction": "heartfelt" }
+      {
+        "ref": "en-005",
+        "direction": "natural"
+      },
+      {
+        "ref": "en-006",
+        "direction": "fun"
+      },
+      {
+        "ref": "en-007",
+        "direction": "heartfelt"
+      }
     ]
   },
   {
@@ -33,14 +70,241 @@
     "name": "Need Space",
     "sceneType": "space",
     "safety": true,
-    "priority": 100,
+    "priority": 98,
     "specificity": 3,
-    "targetRewards": ["security", "understanding"],
-    "keys": ["need some space", "want to be alone", "need time alone", "dont want to talk"],
+    "targetRewards": [
+      "security"
+    ],
+    "keys": [
+      "need some space",
+      "want to be alone",
+      "need time alone"
+    ],
     "options": [
-      { "ref": "en-008", "direction": "respect" },
-      { "ref": "en-009", "direction": "space" },
-      { "ref": "en-010", "direction": "gentle_close" }
+      {
+        "ref": "en-008",
+        "direction": "respect"
+      },
+      {
+        "ref": "en-009",
+        "direction": "space"
+      },
+      {
+        "ref": "en-010",
+        "direction": "gentle_close"
+      }
+    ]
+  },
+  {
+    "id": "stop_contact",
+    "name": "Stop Contacting",
+    "sceneType": "rejection",
+    "safety": true,
+    "priority": 100,
+    "specificity": 4,
+    "targetRewards": [
+      "security"
+    ],
+    "keys": [
+      "stop texting me",
+      "dont text me again",
+      "leave me alone"
+    ],
+    "options": [
+      {
+        "ref": "en-032",
+        "direction": "respect"
+      },
+      {
+        "ref": "en-009",
+        "direction": "space"
+      },
+      {
+        "ref": "en-010",
+        "direction": "gentle_close"
+      }
+    ]
+  },
+  {
+    "id": "ask_you_eat",
+    "name": "Asking If Eaten",
+    "sceneType": "daily",
+    "priority": 78,
+    "specificity": 3,
+    "targetRewards": [
+      "attention",
+      "participation"
+    ],
+    "keys": [
+      "have you eaten",
+      "did you eat",
+      "eaten yet"
+    ],
+    "options": [
+      {
+        "ref": "en-014",
+        "direction": "natural"
+      },
+      {
+        "ref": "en-015",
+        "direction": "fun"
+      },
+      {
+        "ref": "en-016",
+        "direction": "heartfelt"
+      }
+    ]
+  },
+  {
+    "id": "homesick",
+    "name": "Homesick",
+    "sceneType": "sad",
+    "safety": true,
+    "priority": 84,
+    "specificity": 3,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "miss home",
+      "homesick",
+      "miss my family"
+    ],
+    "options": [
+      {
+        "ref": "en-017",
+        "direction": "understanding"
+      },
+      {
+        "ref": "en-018",
+        "direction": "accompany"
+      },
+      {
+        "ref": "en-019",
+        "direction": "support"
+      }
+    ]
+  },
+  {
+    "id": "insomnia",
+    "name": "Cannot Sleep",
+    "sceneType": "tired",
+    "priority": 76,
+    "specificity": 3,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "cannot sleep",
+      "insomnia",
+      "cant sleep"
+    ],
+    "options": [
+      {
+        "ref": "en-020",
+        "direction": "understanding"
+      },
+      {
+        "ref": "en-021",
+        "direction": "accompany"
+      },
+      {
+        "ref": "en-022",
+        "direction": "support"
+      }
+    ]
+  },
+  {
+    "id": "bored",
+    "name": "Feeling Bored",
+    "sceneType": "bored",
+    "priority": 66,
+    "specificity": 2,
+    "targetRewards": [
+      "joy",
+      "participation"
+    ],
+    "keys": [
+      "so bored",
+      "bored",
+      "nothing to do"
+    ],
+    "options": [
+      {
+        "ref": "en-023",
+        "direction": "natural"
+      },
+      {
+        "ref": "en-024",
+        "direction": "fun"
+      },
+      {
+        "ref": "en-025",
+        "direction": "heartfelt"
+      }
+    ]
+  },
+  {
+    "id": "salary_raise",
+    "name": "Got a Raise",
+    "sceneType": "achievement",
+    "priority": 82,
+    "specificity": 3,
+    "targetRewards": [
+      "recognition",
+      "joy"
+    ],
+    "keys": [
+      "got a raise",
+      "salary increase",
+      "pay raise"
+    ],
+    "options": [
+      {
+        "ref": "en-026",
+        "direction": "natural"
+      },
+      {
+        "ref": "en-027",
+        "direction": "fun"
+      },
+      {
+        "ref": "en-028",
+        "direction": "heartfelt"
+      }
+    ]
+  },
+  {
+    "id": "family_sick",
+    "name": "Family Member Sick",
+    "sceneType": "family_sick",
+    "safety": true,
+    "priority": 98,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "dad is sick",
+      "mom is sick",
+      "in the hospital"
+    ],
+    "options": [
+      {
+        "ref": "en-033",
+        "direction": "understanding"
+      },
+      {
+        "ref": "en-001",
+        "direction": "accompany"
+      },
+      {
+        "ref": "en-003",
+        "direction": "support"
+      }
     ]
   }
 ]

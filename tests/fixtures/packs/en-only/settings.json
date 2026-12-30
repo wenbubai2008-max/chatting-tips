@@ -66,7 +66,7 @@
     "lowConfidenceTip": " · Not sure? Pick another topic",
     "safetyTip": " · Keeping it warm and respectful",
     "ambiguousTitle": "Could mean a few things — pick the context",
-    "unmatchedTitle": "No direct match found",
+    "unmatchedTitle": "No matching phrases found",
     "negatedTitle": "Negation detected — pick a topic manually",
     "polishUnmatchedTitle": "No matching polish template yet",
     "polishMatchedPrefix": "Intent: ",
@@ -79,25 +79,25 @@
     "goLibrarySearch": "Search Library",
     "libraryAll": "All Phrases",
     "libraryCustom": "My Custom",
-    "libraryScenesCaption": "Categories",
+    "libraryScenesCaption": "Situations",
     "libraryShuffle": "Random",
     "libraryShuffleNext": "Another",
     "libraryBackup": "Backup",
     "libraryAdd": "Add Phrase",
-    "librarySearchPlaceholder": "Search phrases or situations",
-    "libraryHotLabel": "Popular",
-    "libraryAllLevels": "All Stages",
+    "librarySearchPlaceholder": "Search situations or replies...",
+    "libraryHotLabel": "Quick",
+    "libraryAllLevels": "All stages",
     "libraryNextOnly": "Has Follow-up",
     "libraryFavOnly": "Saved",
     "libraryCountSuffix": " items",
     "libraryBackToFilter": "← Back to list",
-    "libraryNote": "Adjust details to fit your real conversation before sending.",
-    "favoritesTitle": "Saved",
+    "libraryNote": "Adjust names, timing, and details to fit your real conversation before sending.",
+    "favoritesTitle": "Favorites",
     "favTabAll": "All",
     "favTabRecommend": "Recommended",
     "favTabLibrary": "Library",
     "favTabCustom": "Custom",
-    "favEmptyTitle": "Nothing saved yet",
+    "favEmptyTitle": "No favorites yet",
     "favEmptyCustomTitle": "No custom phrases yet",
     "favEmptyDesc": "Tap the heart on any card to save it here.",
     "favGoChat": "Go to Chat",
@@ -123,47 +123,161 @@
     "pasteDenied": "Clipboard denied — paste manually.",
     "loadErrorTitle": "Could not load data",
     "loadErrorDesc": "Please open via a web server.",
-    "reloadButton": "Reload"
+    "reloadButton": "Reload",
+    "libraryFavorites": "Favorites",
+    "libraryStatsTpl": "{cats} categories · {phrases} phrases · {custom} custom",
+    "moreMenu": "More",
+    "loadMore": "Load more",
+    "ownBadge": "Custom",
+    "backupDesc": "Your favorites and custom phrases stay strictly in this browser.",
+    "backupExport": "Export JSON",
+    "backupImport": "Import & Merge",
+    "samplesCaption": "Try an example",
+    "backupAllDesc": "Export the full phrase dataset if you want to back up or edit everything.",
+    "backupExportAll": "Export Full JSON",
+    "manualCopyTitle": "Manual Copy",
+    "manualCopyDesc": "Automatic copy is blocked by the browser. Press Ctrl / ⌘ + C to copy:"
   },
   "stages": [
-    { "id": 1, "key": "new", "label": "Just Met", "legacyLabel": "Just Met" },
-    { "id": 2, "key": "pursuing", "label": "Getting Closer", "legacyLabel": "Getting Closer" },
-    { "id": 3, "key": "flirting", "label": "Flirting", "legacyLabel": "Flirting" },
-    { "id": 4, "key": "dating", "label": "Dating", "legacyLabel": "Dating" }
+    {
+      "id": 1,
+      "key": "new",
+      "label": "Just Met",
+      "legacyLabel": "Just Met"
+    },
+    {
+      "id": 2,
+      "key": "pursuing",
+      "label": "Getting Closer",
+      "legacyLabel": "Getting Closer"
+    },
+    {
+      "id": 3,
+      "key": "flirting",
+      "label": "Flirting",
+      "legacyLabel": "Flirting"
+    },
+    {
+      "id": 4,
+      "key": "dating",
+      "label": "Dating",
+      "legacyLabel": "Dating"
+    }
   ],
   "personalities": [
-    { "id": "unknown", "label": "Unsure" },
-    { "id": "slow", "label": "Reserved" },
-    { "id": "lively", "label": "Playful" },
-    { "id": "rational", "label": "Logical" },
-    { "id": "emotional", "label": "Sensitive" }
+    {
+      "id": "unknown",
+      "label": "Unsure"
+    },
+    {
+      "id": "slow",
+      "label": "Reserved"
+    },
+    {
+      "id": "lively",
+      "label": "Playful"
+    },
+    {
+      "id": "rational",
+      "label": "Logical"
+    },
+    {
+      "id": "emotional",
+      "label": "Sensitive"
+    }
   ],
   "goals": [
-    { "id": "auto", "label": "Auto" },
-    { "id": "fun", "label": "Make Them Smile" },
-    { "id": "care", "label": "Show Care" },
-    { "id": "closer", "label": "Get Closer" }
+    {
+      "id": "auto",
+      "label": "Auto"
+    },
+    {
+      "id": "fun",
+      "label": "Make Them Smile"
+    },
+    {
+      "id": "care",
+      "label": "Show Care"
+    },
+    {
+      "id": "closer",
+      "label": "Get Closer"
+    }
   ],
   "directions": {
-    "natural": { "label": "Natural", "badge": "green" },
-    "fun": { "label": "Playful", "badge": "coral" },
-    "heartfelt": { "label": "Warm", "badge": "purple" },
-    "understanding": { "label": "Empathetic", "badge": "purple" },
-    "accompany": { "label": "Supportive", "badge": "green" },
-    "support": { "label": "Practical", "badge": "green" },
-    "respect": { "label": "Respectful", "badge": "green" },
-    "space": { "label": "Give Space", "badge": "green" },
-    "gentle_close": { "label": "Gentle Close", "badge": "purple" }
+    "natural": {
+      "label": "Natural",
+      "badge": "green"
+    },
+    "fun": {
+      "label": "Playful",
+      "badge": "coral"
+    },
+    "heartfelt": {
+      "label": "Warm",
+      "badge": "purple"
+    },
+    "understanding": {
+      "label": "Empathetic",
+      "badge": "purple"
+    },
+    "accompany": {
+      "label": "Supportive",
+      "badge": "green"
+    },
+    "support": {
+      "label": "Practical",
+      "badge": "green"
+    },
+    "respect": {
+      "label": "Respectful",
+      "badge": "green"
+    },
+    "space": {
+      "label": "Give Space",
+      "badge": "green"
+    },
+    "gentle_close": {
+      "label": "Gentle Close",
+      "badge": "purple"
+    }
   },
   "categories": [
-    { "id": "daily_reply", "label": "Daily Chat", "icon": "sun" },
-    { "id": "comfort_care", "label": "Comfort & Care", "icon": "cup" },
-    { "id": "active_opener", "label": "Openers", "icon": "wave" },
-    { "id": "boundary_respect", "label": "Boundaries", "icon": "wave" }
+    {
+      "id": "daily_reply",
+      "label": "Daily Chat",
+      "icon": "sun"
+    },
+    {
+      "id": "comfort_care",
+      "label": "Comfort & Care",
+      "icon": "cup"
+    },
+    {
+      "id": "active_opener",
+      "label": "Openers",
+      "icon": "wave"
+    },
+    {
+      "id": "boundary_respect",
+      "label": "Boundaries",
+      "icon": "wave"
+    }
   ],
   "samples": {
-    "reply": ["I'm so tired today", "I need some space right now", "Got a huge discount on my jacket"],
-    "polish": ["What are you doing?", "Are you free this weekend?"]
+    "reply": [
+      "I'm so tired today",
+      "I need some space right now",
+      "Got a huge discount on my jacket"
+    ],
+    "polish": [
+      "What are you doing?",
+      "Are you free this weekend?"
+    ]
   },
-  "hotTags": ["tired", "weekend", "coffee"]
+  "hotTags": [
+    "tired",
+    "weekend",
+    "coffee"
+  ]
 }

@@ -3,6 +3,96 @@
   "tokenizer": "auto",
   "normalizations": [
     {
+      "pattern": "\\bbadanku\\b",
+      "flags": "g",
+      "replace": "badan aku"
+    },
+    {
+      "pattern": "\\bkepalaku\\b",
+      "flags": "g",
+      "replace": "kepala aku"
+    },
+    {
+      "pattern": "\\btemanku\\b",
+      "flags": "g",
+      "replace": "teman aku"
+    },
+    {
+      "pattern": "\\bbarangku\\b",
+      "flags": "g",
+      "replace": "barang aku"
+    },
+    {
+      "pattern": "\\bmataku\\b",
+      "flags": "g",
+      "replace": "mata aku"
+    },
+    {
+      "pattern": "\\bkucingku\\b",
+      "flags": "g",
+      "replace": "kucing aku"
+    },
+    {
+      "pattern": "\\bdompetku\\b",
+      "flags": "g",
+      "replace": "dompet aku"
+    },
+    {
+      "pattern": "\\bgajiku\\b",
+      "flags": "g",
+      "replace": "gaji aku"
+    },
+    {
+      "pattern": "\\bmotorku\\b",
+      "flags": "g",
+      "replace": "motor aku"
+    },
+    {
+      "pattern": "\\bmobilku\\b",
+      "flags": "g",
+      "replace": "mobil aku"
+    },
+    {
+      "pattern": "\\bkakakku\\b",
+      "flags": "g",
+      "replace": "kakak aku"
+    },
+    {
+      "pattern": "\\badikku\\b",
+      "flags": "g",
+      "replace": "adik aku"
+    },
+    {
+      "pattern": "\\bkeluargaku\\b",
+      "flags": "g",
+      "replace": "keluarga aku"
+    },
+    {
+      "pattern": "\\bmamaku\\b",
+      "flags": "g",
+      "replace": "mama aku"
+    },
+    {
+      "pattern": "\\bibuku\\b",
+      "flags": "g",
+      "replace": "ibu aku"
+    },
+    {
+      "pattern": "\\bbapakku\\b",
+      "flags": "g",
+      "replace": "bapak aku"
+    },
+    {
+      "pattern": "\\bpapaku\\b",
+      "flags": "g",
+      "replace": "papa aku"
+    },
+    {
+      "pattern": "\\bayahku\\b",
+      "flags": "g",
+      "replace": "ayah aku"
+    },
+    {
       "pattern": "\\b(?:gabisa|ga\\s+bisa|gak\\s+bisa|gk\\s+bisa|g\\s+bisa|tdk\\s+bisa|tidak\\s+bisa)\\b",
       "flags": "g",
       "replace": "nggak bisa"
@@ -384,19 +474,19 @@
     },
     {
       "id": "family_sick_zh",
-      "pattern": "(?:爸爸|妈妈|爸妈|家人|外婆|奶奶|爷爷|弟弟|妹妹|哥哥|姐姐).{0,6}(?:生病|住院|发烧|不舒服|复查|医院|手术)",
+      "pattern": "(?:我爸|我妈|爸爸|妈妈|爸妈|父母|家人|长辈|外婆|奶奶|爷爷|弟弟|妹妹|哥哥|姐姐).{0,10}(?:生病|住院|发烧|不舒服|复查|医院|手术|检查|治疗|陪护|康复|出院|休养)",
       "flags": "",
       "targetTopicId": "family_sick",
       "score": 42,
-      "priority": 96
+      "priority": 98
     },
     {
       "id": "family_sick_id",
-      "pattern": "\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b.{0,20}\\b(?:sakit|dirawat|rumah\\s+sakit|rs|demam|kontrol|operasi)\\b",
+      "pattern": "\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b.{0,26}\\b(?:sakit|dirawat|rumah\\s+sakit|rs|demam|kontrol|operasi|periksa|terapi|sembuh|berobat|klinik|kurang\\s+sehat|hasil\\s+lab)\\b",
       "flags": "i",
       "targetTopicId": "family_sick",
       "score": 42,
-      "priority": 96
+      "priority": 98
     },
     {
       "id": "read_no_reply_zh",
@@ -424,7 +514,7 @@
     },
     {
       "id": "task_done_id",
-      "pattern": "\\b(?:proyek|tugas|kerja)\\b.{0,22}\\b(?:kelar|selesai|beres)\\b",
+      "pattern": "\\b(?:proyek|tugas|kerja)\\b.{0,28}\\b(?:kelar|selesai|beres)\\b",
       "flags": "i",
       "targetTopicId": "task_done",
       "score": 40,
@@ -512,7 +602,7 @@
     },
     {
       "id": "reading_book_pat",
-      "pattern": "\\bbaca\\s+buku\\b|看.{0,6}书",
+      "pattern": "\\bbaca\\s+buku\\b|看.{0,12}书",
       "flags": "i",
       "targetTopicId": "reading_book",
       "score": 36,
@@ -576,11 +666,11 @@
     },
     {
       "id": "car_trouble_pat",
-      "pattern": "\\b(?:motor|mobil)\\b.{0,12}\\bmogok\\b|车.{0,6}(?:抛锚|坏了)",
+      "pattern": "\\b(?:motor|mobil)\\b.{0,18}\\bmogok\\b|\\bban\\s+(?:motor|mobil)\\s+bocor\\b|车.{0,8}(?:抛锚|坏了|坏在)",
       "flags": "i",
       "targetTopicId": "car_trouble",
       "score": 42,
-      "priority": 84
+      "priority": 92
     },
     {
       "id": "family_dinner_pat",
@@ -632,7 +722,7 @@
     },
     {
       "id": "lost_pat",
-      "pattern": "\\bbarang\\b.{0,10}\\bhilang\\b|弄丢了",
+      "pattern": "\\b(?:barang|dompet|hp|kunci)\\b.{0,12}\\bhilang\\b|弄丢了|找不着",
       "flags": "i",
       "targetTopicId": "lost_something",
       "score": 40,
@@ -685,6 +775,198 @@
       "targetTopicId": "cant_focus",
       "score": 38,
       "priority": 78
+    },
+    {
+      "id": "stop_contact_pat",
+      "pattern": "别再联系我|不要再给我发消息|别再给我发消息|不要再联系我|别再找我|\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b",
+      "flags": "i",
+      "targetTopicId": "stop_contact",
+      "score": 50,
+      "priority": 100
+    },
+    {
+      "id": "reject_meet_pat",
+      "pattern": "\\bnggak\\s+mau\\s+ketemu\\b|不想见你|不想跟你见面",
+      "flags": "i",
+      "targetTopicId": "reject_date",
+      "score": 48,
+      "priority": 98
+    },
+    {
+      "id": "no_raise_pat",
+      "pattern": "\\bnggak\\s+jadi\\s+naik\\s+gaji\\b|\\bbatal\\s+naik\\s+gaji\\b|\\bnggak\\s+naik\\s+gaji\\b|没涨工资|没有涨工资|涨薪没戏",
+      "flags": "i",
+      "targetTopicId": "no_raise",
+      "score": 48,
+      "priority": 96
+    },
+    {
+      "id": "exam_fail_pat",
+      "pattern": "\\bgagal\\s+ujian\\b|\\bnggak\\s+lulus\\b|\\bgagal\\s+tes\\b|考试失败|没考过|挂科了",
+      "flags": "i",
+      "targetTopicId": "exam_fail",
+      "score": 48,
+      "priority": 96
+    },
+    {
+      "id": "no_promotion_pat",
+      "pattern": "\\bgagal\\s+promosi\\b|\\bnggak\\s+jadi\\s+naik\\s+jabatan\\b|升职失败|没升职|没评上升职",
+      "flags": "i",
+      "targetTopicId": "no_promotion",
+      "score": 46,
+      "priority": 95
+    },
+    {
+      "id": "unemployed_pat",
+      "pattern": "\\b(?:di\\s*phk|kena\\s+phk|kehilangan\\s+kerja)\\b|被裁员|失业了|被辞退",
+      "flags": "i",
+      "targetTopicId": "unemployed",
+      "score": 46,
+      "priority": 95
+    },
+    {
+      "id": "night_shift_done_pat",
+      "pattern": "\\b(?:baru\\s+selesai|habis|kelar|pulang)\\s+shift\\s+malam\\b|刚下夜班|刚结束夜班|夜班结束了",
+      "flags": "i",
+      "targetTopicId": "night_shift_done",
+      "score": 48,
+      "priority": 92
+    },
+    {
+      "id": "ask_you_tired_pat",
+      "pattern": "你累不累|你今天累吗|今天累不累|\\bkamu\\s+capek\\s+nggak\\b",
+      "flags": "i",
+      "targetTopicId": "ask_you_tired",
+      "score": 44,
+      "priority": 88
+    },
+    {
+      "id": "got_praised_zh",
+      "pattern": "被(?:老板|领导|客户).{0,6}(?:夸|表扬)",
+      "flags": "",
+      "targetTopicId": "got_praised",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "space_extra",
+      "pattern": "安静待|\\bruang\\s+sendiri\\b",
+      "flags": "i",
+      "targetTopicId": "space",
+      "score": 42,
+      "priority": 98
+    },
+    {
+      "id": "sleepy_extra",
+      "pattern": "眼皮.{0,4}打架",
+      "flags": "",
+      "targetTopicId": "sleepy",
+      "score": 38,
+      "priority": 76
+    },
+    {
+      "id": "bedtime_extra",
+      "pattern": "先去睡|先睡了|先睡啦",
+      "flags": "",
+      "targetTopicId": "bedtime",
+      "score": 38,
+      "priority": 76
+    },
+    {
+      "id": "ate_extra",
+      "pattern": "吃过(?:早|午|晚)饭|吃饱饭了",
+      "flags": "",
+      "targetTopicId": "ate",
+      "score": 38,
+      "priority": 78
+    },
+    {
+      "id": "ask_tired_extra",
+      "pattern": "累不累",
+      "flags": "",
+      "targetTopicId": "ask_you_tired",
+      "score": 42,
+      "priority": 88
+    },
+    {
+      "id": "overtime_numpuk_guard",
+      "pattern": "\\blelah\\s+pol\\b",
+      "flags": "i",
+      "targetTopicId": "tired",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "family_sick_id_rev",
+      "pattern": "\\b(?:operasi|kontrol|dirawat|sakit)\\b.{0,14}\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b",
+      "flags": "i",
+      "targetTopicId": "family_sick",
+      "score": 44,
+      "priority": 98
+    },
+    {
+      "id": "no_promotion_zh2",
+      "pattern": "升职.{0,4}(?:没戏|失败|黄了|落空)",
+      "flags": "",
+      "targetTopicId": "no_promotion",
+      "score": 48,
+      "priority": 96
+    },
+    {
+      "id": "work_rant_zh2",
+      "pattern": "被(?:老板|领导).{0,8}骂",
+      "flags": "",
+      "targetTopicId": "work_rant",
+      "score": 42,
+      "priority": 96
+    },
+    {
+      "id": "delivery_pat",
+      "pattern": "\\b(?:grabfood|gofood|shopeefood)\\b|点了个外卖|外卖小哥",
+      "flags": "i",
+      "targetTopicId": "delivery_ojol",
+      "score": 42,
+      "priority": 90
+    },
+    {
+      "id": "low_bat_zh2",
+      "pattern": "手机.{0,8}的电",
+      "flags": "",
+      "targetTopicId": "phone_low_battery",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "good_dream_zh2",
+      "pattern": "梦里.{0,6}有你",
+      "flags": "",
+      "targetTopicId": "good_dream",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "jealous_zh2",
+      "pattern": "对别人也.{0,6}这样",
+      "flags": "",
+      "targetTopicId": "jealous",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "compliment_id2",
+      "pattern": "bahasa\\s+indonesia\\s+kamu.{0,12}(?:bagus|lancar)",
+      "flags": "i",
+      "targetTopicId": "compliment_you",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "apology_zh2",
+      "pattern": "是我不对|跟你道歉",
+      "flags": "",
+      "targetTopicId": "apology_received",
+      "score": 38,
+      "priority": 80
     }
   ],
   "ambiguousShortInputs": {
@@ -803,5 +1085,183 @@
     "short_hmm",
     "fine"
   ],
-  "lowConfidenceThreshold": 6
+  "lowConfidenceThreshold": 6,
+  "factExtractors": {
+    "subjects": [
+      {
+        "id": "father",
+        "pattern": "我爸|爸爸|父亲|\\bayah\\b|\\bpapa\\b|\\bbapak\\b",
+        "flags": "i"
+      },
+      {
+        "id": "mother",
+        "pattern": "我妈|妈妈|母亲|\\bibu\\b|\\bmama\\b",
+        "flags": "i"
+      },
+      {
+        "id": "family",
+        "pattern": "家人|父母|爸妈|长辈|外婆|奶奶|爷爷|弟弟|妹妹|哥哥|姐姐|\\bkeluarga\\b|\\borang\\s+tua\\b|\\bortu\\b|\\badik\\b|\\bkakak\\b",
+        "flags": "i"
+      },
+      {
+        "id": "friend",
+        "pattern": "朋友|闺蜜|哥们|同事|\\bteman\\w*\\b|\\bsahabat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "partner",
+        "pattern": "你|\\bkamu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "self",
+        "pattern": "我|\\baku\\b",
+        "flags": "i"
+      }
+    ],
+    "timeStates": [
+      {
+        "id": "cancelled",
+        "pattern": "没涨|没有涨|没通过|失败|挂科|落选|取消|没评上|没拿到|没过|\\bnggak\\s+jadi\\b|\\bgagal\\b|\\bbatal\\b|\\bnggak\\s+lulus\\b|\\bnggak\\s+lolos\\b",
+        "flags": "i"
+      },
+      {
+        "id": "completed",
+        "pattern": "刚下|刚结束|已经|完成了|结束|做完了|顺利|出院|\\bbaru\\s+selesai\\b|\\budah\\s+selesai\\b|\\bbarusan\\s+kelar\\b|\\bhabis\\s+shift\\b|\\bpulang\\s+shift\\b|\\bselesai\\s+operasi\\b|\\bhabis\\s+operasi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "preparing",
+        "pattern": "准备|明天|快要|待会儿|马上要|即将|\\bmau\\s+operasi\\b|\\bakan\\s+operasi\\b|\\bbesok\\s+kontrol\\b|\\bmau\\s+shift\\b|\\bsebentar\\s+lagi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "ongoing",
+        "pattern": "正在|还在|正在上|住院中|\\blagi\\s+shift\\b|\\blagi\\s+sakit\\b|\\blagi\\s+dirawat\\b|\\bsedang\\b",
+        "flags": "i"
+      }
+    ],
+    "facts": [
+      {
+        "id": "post_surgery",
+        "pattern": "手术结束|手术顺利|做完手术|刚做完手术|\\bselesai\\s+operasi\\b|\\bhabis\\s+operasi\\b|\\boperasi\\s+lancar\\b",
+        "flags": "i"
+      },
+      {
+        "id": "pre_surgery",
+        "pattern": "准备.{0,4}手术|明天.{0,4}手术|要做手术|快手术|\\bmau\\s+operasi\\b|\\bakan\\s+operasi\\b|\\bjadwal\\s+operasi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "hospitalized",
+        "pattern": "住院|病房|\\bdirawat\\b|\\brawat\\s+inap\\b|\\bopname\\b",
+        "flags": "i"
+      },
+      {
+        "id": "night_watch",
+        "pattern": "守夜|陪床一晚|守了一夜|\\bjaga\\s+malam\\b|\\bbegadang\\s+di\\s+rs\\b",
+        "flags": "i"
+      },
+      {
+        "id": "waiting_result",
+        "pattern": "等结果|等检查结果|等报告|\\btunggu\\s+hasil\\b|\\bmenunggu\\s+hasil\\b",
+        "flags": "i"
+      },
+      {
+        "id": "checkup",
+        "pattern": "复查|体检|检查|\\bkontrol\\b|\\bcheck\\s*up\\b|\\bperiksa\\b",
+        "flags": "i"
+      },
+      {
+        "id": "treatment",
+        "pattern": "治疗|打针|输液|化疗|吃药|\\bterapi\\b|\\binfus\\b|\\bberobat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "caregiving",
+        "pattern": "陪护|照顾|陪着去|\\bnemenin\\s+di\\s+rs\\b|\\bjaga\\s+di\\s+rs\\b",
+        "flags": "i"
+      },
+      {
+        "id": "recovery",
+        "pattern": "出院|康复|好转|恢复|\\bpulang\\s+dari\\s+rs\\b|\\bsembuh\\b|\\bmembaik\\b",
+        "flags": "i"
+      },
+      {
+        "id": "hospital",
+        "pattern": "医院|去医院|\\brumah\\s+sakit\\b|\\brs\\b",
+        "flags": "i"
+      },
+      {
+        "id": "long_distance",
+        "pattern": "不在身边|异地|回不去|\\bjauh\\s+dari\\s+rumah\\b|\\bnggak\\s+bisa\\s+pulang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "sick",
+        "pattern": "生病|发烧|不舒服|感冒|\\bsakit\\b|\\bdemam\\b",
+        "flags": "i"
+      },
+      {
+        "id": "night_shift_done",
+        "pattern": "刚下夜班|刚结束夜班|夜班结束|下夜班|\\bbaru\\s+selesai\\s+shift\\s+malam\\b|\\bhabis\\s+shift\\s+malam\\b|\\bkelar\\s+shift\\s+malam\\b|\\bpulang\\s+shift\\s+malam\\b",
+        "flags": "i"
+      },
+      {
+        "id": "night_shift_ongoing",
+        "pattern": "正在上夜班|上夜班|还在夜班|\\blagi\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b",
+        "flags": "i"
+      },
+      {
+        "id": "no_raise",
+        "pattern": "没涨工资|没有涨工资|涨薪没戏|涨工资吹了|\\bnggak\\s+jadi\\s+naik\\s+gaji\\b|\\bbatal\\s+naik\\s+gaji\\b|\\bnggak\\s+naik\\s+gaji\\b",
+        "flags": "i"
+      },
+      {
+        "id": "exam_fail",
+        "pattern": "考试失败|没考过|挂科|没通过|\\bgagal\\s+ujian\\b|\\bnggak\\s+lulus\\b|\\bgagal\\s+tes\\b",
+        "flags": "i"
+      },
+      {
+        "id": "no_promotion",
+        "pattern": "升职失败|没升职|没评上|\\bgagal\\s+promosi\\b|\\bnggak\\s+jadi\\s+naik\\s+jabatan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "unemployed",
+        "pattern": "失业|被裁员|被辞退|\\bdi\\s*phk\\b|\\bkena\\s+phk\\b|\\bkehilangan\\s+kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "old_photo",
+        "pattern": "旧照片|老照片|翻相册|\\bfoto\\s+lama\\b",
+        "flags": "i"
+      },
+      {
+        "id": "holiday",
+        "pattern": "过节|节日|春节|开斋节|\\blebaran\\b|\\bhari\\s+raya\\b",
+        "flags": "i"
+      },
+      {
+        "id": "after_family_call",
+        "pattern": "刚挂电话|刚跟家里打完电话|\\bhabis\\s+telepon\\s+orang\\s+tua\\b",
+        "flags": "i"
+      },
+      {
+        "id": "hometown_accent",
+        "pattern": "口音|乡音|\\blogat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "stop_contact",
+        "pattern": "别再联系我|不要再给我发消息|别再给我发消息|别找我了|不要联系我|\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b",
+        "flags": "i"
+      },
+      {
+        "id": "reject_meet",
+        "pattern": "不想见你|不想见面|\\bnggak\\s+mau\\s+ketemu\\b|\\bbelum\\s+mau\\s+ketemu\\b",
+        "flags": "i"
+      }
+    ]
+  }
 }

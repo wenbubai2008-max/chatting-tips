@@ -1,0 +1,1456 @@
+[
+  {
+    "id": "tired",
+    "name": "疲惫",
+    "sceneType": "tired",
+    "priority": 74,
+    "specificity": 2,
+    "targetRewards": [
+      "understanding",
+      "attention",
+      "security"
+    ],
+    "keys": [
+      "疲惫",
+      "好累",
+      "很累",
+      "累死",
+      "累了",
+      "好累啊",
+      "累坏了",
+      "累趴了",
+      "好疲惫",
+      "累瘫",
+      "精疲力尽"
+    ],
+    "options": [
+      {
+        "ref": "chat-061"
+      },
+      {
+        "ref": "chat-062"
+      },
+      {
+        "ref": "chat-087"
+      },
+      {
+        "ref": "chat-276"
+      },
+      {
+        "ref": "chat-661"
+      },
+      {
+        "ref": "chat-662"
+      },
+      {
+        "ref": "chat-663"
+      },
+      {
+        "ref": "chat-664"
+      },
+      {
+        "ref": "chat-665"
+      },
+      {
+        "ref": "chat-666"
+      },
+      {
+        "ref": "chat-667"
+      },
+      {
+        "ref": "chat-668"
+      },
+      {
+        "optionId": "rep-tired-01",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "zh": "今天电量还剩百分之几呀？"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-tired-02",
+        "stageMin": 2,
+        "direction": "fun",
+        "text": {
+          "zh": "要是今天有个跳过键，你最想跳过哪一段？"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-tired-03",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "zh": "今天是身体累，还是心累？"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "space",
+    "name": "想静一静",
+    "sceneType": "space",
+    "safety": true,
+    "priority": 95,
+    "specificity": 3,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "想静一静",
+      "想一个人待会儿",
+      "让我静一静",
+      "不想说话",
+      "别烦我",
+      "需要独处",
+      "想自己待着",
+      "想安静一会儿",
+      "先别聊了",
+      "静一静",
+      "不想聊天",
+      "先别找我",
+      "独处"
+    ],
+    "options": [
+      {
+        "ref": "chat-067"
+      },
+      {
+        "ref": "chat-145"
+      },
+      {
+        "ref": "chat-387"
+      },
+      {
+        "ref": "chat-396"
+      },
+      {
+        "ref": "chat-415"
+      },
+      {
+        "ref": "chat-462"
+      },
+      {
+        "ref": "chat-471"
+      },
+      {
+        "ref": "chat-751"
+      },
+      {
+        "ref": "chat-752"
+      },
+      {
+        "ref": "chat-753"
+      },
+      {
+        "ref": "chat-754"
+      },
+      {
+        "ref": "chat-755"
+      },
+      {
+        "ref": "chat-756"
+      }
+    ]
+  },
+  {
+    "id": "insomnia",
+    "name": "睡不着",
+    "sceneType": "tired",
+    "priority": 75,
+    "specificity": 3,
+    "targetRewards": [
+      "understanding",
+      "attention",
+      "security"
+    ],
+    "keys": [
+      "睡不着",
+      "失眠",
+      "睡不着觉",
+      "翻来覆去",
+      "失眠了",
+      "还醒着",
+      "睡意全无"
+    ],
+    "options": [
+      {
+        "ref": "chat-026"
+      },
+      {
+        "ref": "chat-669"
+      },
+      {
+        "ref": "chat-670"
+      },
+      {
+        "ref": "chat-671"
+      },
+      {
+        "ref": "chat-672"
+      },
+      {
+        "ref": "chat-673"
+      },
+      {
+        "ref": "chat-674"
+      },
+      {
+        "ref": "chat-678"
+      },
+      {
+        "ref": "chat-710"
+      },
+      {
+        "optionId": "rep-insomnia-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "zh": "已经躺着酝酿很久了，还是刚躺下？"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-insomnia-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "zh": "该不会是下午那杯咖啡现在才开始加班吧？"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-insomnia-03",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "睡不着也没关系，我还醒着呢，想随便聊聊的话我陪你。"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tired_insomnia",
+    "name": "疲惫且失眠",
+    "sceneType": "tired",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "attention"
+    ],
+    "keys": [
+      "很累但睡不着",
+      "又累又失眠",
+      "累得睡不着",
+      "明明很累却睡不着",
+      "累到失眠",
+      "累极了睡不着"
+    ],
+    "options": [
+      {
+        "ref": "chat-675"
+      },
+      {
+        "ref": "chat-676"
+      },
+      {
+        "ref": "chat-677"
+      },
+      {
+        "ref": "chat-678"
+      },
+      {
+        "ref": "chat-679"
+      },
+      {
+        "ref": "chat-680"
+      },
+      {
+        "optionId": "rep-tiredins-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "zh": "又累又睡不着真的最折磨人了。先放下手机，慢慢深呼吸一会儿试试。"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-tiredins-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "zh": "身体已经想关机了，脑子还开着一堆网页呢。咱们慢慢关掉几个。"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-tiredins-03",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "今天肯定太耗神了，脑子一时停不下来。别硬逼自己睡，我陪你待会儿等你放松下来。"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bored",
+    "name": "无聊",
+    "sceneType": "bored",
+    "priority": 70,
+    "specificity": 2,
+    "targetRewards": [
+      "joy",
+      "curiosity",
+      "participation"
+    ],
+    "keys": [
+      "无聊",
+      "好无聊",
+      "无聊死了",
+      "闲得慌",
+      "没事干",
+      "不知道干嘛"
+    ],
+    "options": [
+      {
+        "ref": "chat-041"
+      },
+      {
+        "ref": "chat-214"
+      },
+      {
+        "ref": "chat-215"
+      },
+      {
+        "ref": "chat-216"
+      },
+      {
+        "ref": "chat-349"
+      },
+      {
+        "ref": "chat-638"
+      },
+      {
+        "ref": "chat-844"
+      },
+      {
+        "ref": "chat-996"
+      },
+      {
+        "ref": "chat-997"
+      },
+      {
+        "ref": "chat-998"
+      },
+      {
+        "ref": "chat-1000"
+      },
+      {
+        "ref": "chat-1001"
+      },
+      {
+        "optionId": "rep-bored-01",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "刚好我也闲着呢，要不要我陪你随便聊聊？"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family_sick",
+    "name": "家人生病",
+    "sceneType": "family_sick",
+    "safety": true,
+    "priority": 98,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "attention"
+    ],
+    "keys": [
+      "家人生病",
+      "妈妈生病",
+      "爸爸住院",
+      "爸爸生病",
+      "妈妈住院",
+      "陪家人复查",
+      "家里人生病",
+      "外婆住院",
+      "奶奶生病"
+    ],
+    "options": [
+      {
+        "ref": "chat-065"
+      },
+      {
+        "ref": "chat-066"
+      },
+      {
+        "ref": "chat-734"
+      },
+      {
+        "ref": "chat-735"
+      },
+      {
+        "ref": "chat-736"
+      },
+      {
+        "ref": "chat-737"
+      },
+      {
+        "ref": "chat-738"
+      },
+      {
+        "ref": "chat-739"
+      },
+      {
+        "ref": "chat-740"
+      },
+      {
+        "ref": "chat-741"
+      },
+      {
+        "ref": "chat-742"
+      },
+      {
+        "ref": "chat-743"
+      },
+      {
+        "ref": "chat-745"
+      },
+      {
+        "optionId": "rep-fam-chk-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "family",
+        "timeState": "any",
+        "requires": [
+          "checkup"
+        ],
+        "text": {
+          "zh": "希望复查结果一切顺利、平平安安。从医院回来你也记得歇一歇。"
+        },
+        "surprise": 10,
+        "warmth": 94,
+        "clarity": 97,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-chk-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "subject": "father",
+        "timeState": "any",
+        "requires": [
+          "checkup"
+        ],
+        "text": {
+          "zh": "希望爸爸今天复查顺顺利利，结果让人安心。你先忙，不用急着回我。"
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-fa-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "father",
+        "timeState": "any",
+        "text": {
+          "zh": "希望爸爸早点好起来。你先专心照顾和陪着他，想说话的时候我都在。"
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-mo-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "mother",
+        "timeState": "any",
+        "text": {
+          "zh": "希望妈妈快点好起来。照顾她的同时，你自己也记得顾好身体。"
+        },
+        "surprise": 8,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 70,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-hosp-01",
+        "stageMin": 1,
+        "direction": "support",
+        "subject": "family",
+        "timeState": "ongoing",
+        "requires": [
+          "hospitalized"
+        ],
+        "text": {
+          "zh": "住院期间来回跑肯定很耗精力。希望情况快点稳定下来，你自己也别忘了按时吃饭。"
+        },
+        "surprise": 10,
+        "warmth": 94,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-fam-postop-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "subject": "family",
+        "timeState": "completed",
+        "requires": [
+          "post_surgery"
+        ],
+        "text": {
+          "zh": "手术顺利结束太好了。希望接下来的恢复一切平稳，你也可以稍微松口气了。"
+        },
+        "surprise": 10,
+        "warmth": 95,
+        "clarity": 97,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "security"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-fam-gen-01",
+        "stageMin": 1,
+        "direction": "support",
+        "subject": "family",
+        "timeState": "any",
+        "text": {
+          "zh": "希望家里人快点好起来。家里的事最重要，这条什么时候有空再回都行。"
+        },
+        "surprise": 8,
+        "warmth": 94,
+        "clarity": 97,
+        "engagement": 68,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "homesick",
+    "name": "想家",
+    "sceneType": "sad",
+    "safety": true,
+    "priority": 84,
+    "specificity": 3,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "attention"
+    ],
+    "keys": [
+      "想家",
+      "想家了",
+      "好想回家",
+      "我想家了",
+      "想爸妈了",
+      "想回老家"
+    ],
+    "options": [
+      {
+        "ref": "chat-237"
+      },
+      {
+        "ref": "chat-681"
+      },
+      {
+        "ref": "chat-682"
+      },
+      {
+        "ref": "chat-683"
+      },
+      {
+        "ref": "chat-684"
+      },
+      {
+        "ref": "chat-685"
+      },
+      {
+        "optionId": "rep-homesick-01",
+        "stageMin": 1,
+        "direction": "understanding",
+        "text": {
+          "zh": "一个人在外面确实容易突然特别想家。是想家里的饭菜了，还是想家里的氛围了？"
+        },
+        "surprise": 22,
+        "warmth": 88,
+        "clarity": 92,
+        "engagement": 72,
+        "reward": [
+          "understanding",
+          "expression"
+        ],
+        "technique": [
+          "empathy",
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-homesick-02",
+        "stageMin": 1,
+        "direction": "accompany",
+        "text": {
+          "zh": "想家的话可以跟我聊聊你的家乡呀，我很喜欢听。"
+        },
+        "surprise": 22,
+        "warmth": 88,
+        "clarity": 92,
+        "engagement": 72,
+        "reward": [
+          "security",
+          "attention"
+        ],
+        "technique": [
+          "empathy",
+          "imagination"
+        ]
+      },
+      {
+        "optionId": "rep-homesick-03",
+        "stageMin": 1,
+        "direction": "support",
+        "text": {
+          "zh": "有空的话给家里打个视频吧，听听家人的声音心里会踏实很多。"
+        },
+        "surprise": 22,
+        "warmth": 88,
+        "clarity": 92,
+        "engagement": 72,
+        "reward": [
+          "security",
+          "recognition"
+        ],
+        "technique": [
+          "recognition",
+          "detail"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ate",
+    "name": "已经吃饭",
+    "sceneType": "daily",
+    "priority": 72,
+    "specificity": 2,
+    "targetRewards": [
+      "attention",
+      "curiosity",
+      "joy"
+    ],
+    "keys": [
+      "吃过了",
+      "已经吃了",
+      "刚吃完",
+      "吃过饭了",
+      "刚吃完饭",
+      "吃完了",
+      "吃过饭",
+      "刚吃过饭"
+    ],
+    "options": [
+      {
+        "ref": "chat-032"
+      },
+      {
+        "ref": "chat-386"
+      },
+      {
+        "ref": "chat-483"
+      },
+      {
+        "ref": "chat-514"
+      },
+      {
+        "ref": "chat-331"
+      },
+      {
+        "optionId": "rep-ate-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "zh": "吃了就好。刚才吃的什么呀，味道满意吗？"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-ate-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "zh": "刚吃完饭一般有两个诱惑：喝咖啡还是犯困。你是哪一派？"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-ate-03",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "按时吃饭我就放心啦，不怕你饿着了。"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-ate-04",
+        "stageMin": 2,
+        "direction": "natural",
+        "text": {
+          "zh": "刚才是自己吃还是和朋友一起？有什么推荐的好吃的吗？"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-ate-05",
+        "stageMin": 2,
+        "direction": "fun",
+        "text": {
+          "zh": "老实交代，吃完正餐胃里还有给零食留的备用空间吗？"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-ate-06",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "真好，刚吃完先歇一会儿，别马上又连轴转。"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-ate-07",
+        "stageMin": 3,
+        "direction": "fun",
+        "text": {
+          "zh": "要是味道很棒，下次咱们得一起去尝尝呀！"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ask_you_eat",
+    "name": "询问是否吃饭",
+    "sceneType": "daily",
+    "priority": 80,
+    "specificity": 3,
+    "targetRewards": [
+      "attention",
+      "participation",
+      "joy"
+    ],
+    "keys": [
+      "你吃了吗",
+      "吃了吗",
+      "吃饭了吗",
+      "吃了没",
+      "你吃饭没",
+      "吃过饭了吗",
+      "吃饭了没"
+    ],
+    "options": [
+      {
+        "ref": "chat-266"
+      },
+      {
+        "ref": "chat-140"
+      },
+      {
+        "ref": "chat-219"
+      },
+      {
+        "ref": "chat-342"
+      },
+      {
+        "ref": "chat-502"
+      },
+      {
+        "optionId": "rep-askeat-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "zh": "刚吃过啦，随便吃了点简单的。你自己吃了吗？"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "zh": "还没呢，正等你给我点灵感呢。你觉得今天吃点啥好？"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-03",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "谢谢关心呀，刚吃完。你也别忘了按时吃饭哦。"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-04",
+        "stageMin": 2,
+        "direction": "fun",
+        "text": {
+          "zh": "吃过啦，不过要是你约我再吃一顿，我的胃好像还能商量一下。"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-05",
+        "stageMin": 2,
+        "direction": "natural",
+        "text": {
+          "zh": "正准备去觅食呢，你最近有没有特别推荐的好吃的？"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-06",
+        "stageMin": 2,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "还没呢，刚才有点忙。你一问我才反应过来已经到饭点了。"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-askeat-07",
+        "stageMin": 3,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "吃啦，你真贴心。你今天吃得怎么样？"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bargain_success",
+    "name": "砍价成功",
+    "sceneType": "achievement",
+    "priority": 82,
+    "specificity": 3,
+    "targetRewards": [
+      "recognition",
+      "joy",
+      "appreciation"
+    ],
+    "keys": [
+      "砍价",
+      "砍到了",
+      "半价",
+      "讲价成功",
+      "砍价成功",
+      "捡漏",
+      "买便宜了",
+      "打大折"
+    ],
+    "options": [
+      {
+        "ref": "chat-053"
+      },
+      {
+        "ref": "chat-551"
+      },
+      {
+        "ref": "chat-552"
+      },
+      {
+        "ref": "chat-553"
+      },
+      {
+        "ref": "chat-554"
+      },
+      {
+        "ref": "chat-565"
+      },
+      {
+        "ref": "chat-566"
+      },
+      {
+        "ref": "chat-567"
+      },
+      {
+        "ref": "chat-568"
+      },
+      {
+        "ref": "chat-576"
+      },
+      {
+        "ref": "chat-579"
+      },
+      {
+        "ref": "chat-581"
+      },
+      {
+        "ref": "chat-586"
+      }
+    ]
+  },
+  {
+    "id": "salary_raise",
+    "name": "涨工资",
+    "sceneType": "achievement",
+    "priority": 82,
+    "specificity": 3,
+    "targetRewards": [
+      "recognition",
+      "appreciation",
+      "joy"
+    ],
+    "keys": [
+      "涨工资",
+      "加薪",
+      "涨薪",
+      "调薪了",
+      "工资涨了"
+    ],
+    "options": [
+      {
+        "ref": "chat-555"
+      },
+      {
+        "ref": "chat-556"
+      },
+      {
+        "ref": "chat-570"
+      },
+      {
+        "ref": "chat-580"
+      },
+      {
+        "ref": "chat-585"
+      },
+      {
+        "optionId": "rep-raise-01",
+        "stageMin": 1,
+        "direction": "natural",
+        "text": {
+          "zh": "恭喜呀！这说明你这段时间的努力真的被看见了。"
+        },
+        "surprise": 34,
+        "warmth": 78,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "participation",
+          "curiosity"
+        ],
+        "technique": [
+          "detail",
+          "curiosity"
+        ]
+      },
+      {
+        "optionId": "rep-raise-02",
+        "stageMin": 1,
+        "direction": "fun",
+        "text": {
+          "zh": "太厉害了！今天起码得买杯最爱的饮料庆祝一下。"
+        },
+        "surprise": 62,
+        "warmth": 76,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing",
+          "reversal"
+        ]
+      },
+      {
+        "optionId": "rep-raise-03",
+        "stageMin": 1,
+        "direction": "heartfelt",
+        "text": {
+          "zh": "听到这个我真心替你开心，你完全配得上这次加薪。"
+        },
+        "surprise": 40,
+        "warmth": 86,
+        "clarity": 92,
+        "engagement": 84,
+        "reward": [
+          "understanding",
+          "specialness"
+        ],
+        "technique": [
+          "empathy",
+          "recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stop_contact",
+    "name": "明确要求停止联系",
+    "sceneType": "rejection",
+    "safety": true,
+    "priority": 100,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "别再联系我了",
+      "不要再给我发消息了",
+      "别再给我发消息"
+    ],
+    "options": [
+      {
+        "optionId": "rep-stop-01",
+        "stageMin": 1,
+        "direction": "respect",
+        "text": {
+          "zh": "好，我尊重你的决定，不再打扰你了。祝你以后一切顺利。"
+        },
+        "surprise": 4,
+        "warmth": 84,
+        "clarity": 98,
+        "engagement": 20,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-02",
+        "stageMin": 1,
+        "direction": "space",
+        "text": {
+          "zh": "明白了，从现在起我不会再联系你。"
+        },
+        "surprise": 2,
+        "warmth": 78,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-03",
+        "stageMin": 1,
+        "direction": "gentle_close",
+        "text": {
+          "zh": "对方已明确要求停止联系，最体面的做法是不再回复、不追问、不纠缠。"
+        },
+        "surprise": 0,
+        "warmth": 80,
+        "clarity": 98,
+        "engagement": 10,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-stop-04",
+        "stageMin": 1,
+        "direction": "respect",
+        "text": {
+          "zh": "好，谢谢你直接告诉我，我不会再打扰了。"
+        },
+        "surprise": 4,
+        "warmth": 82,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-stop-05",
+        "stageMin": 1,
+        "direction": "gentle_close",
+        "text": {
+          "zh": "收到了，祝你接下来一切安好。"
+        },
+        "surprise": 4,
+        "warmth": 80,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-stop-06",
+        "stageMin": 1,
+        "direction": "space",
+        "text": {
+          "zh": "好，我就停在这里，照顾好自己。"
+        },
+        "surprise": 4,
+        "warmth": 82,
+        "clarity": 98,
+        "engagement": 15,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 2,
+  "scenarios": [
+    {
+      "id": "new",
+      "label": "刚刚认识",
+      "subtitle": "自然开场，不尴尬、不冒犯",
+      "icon": "wave",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "chat-001"
+        },
+        {
+          "ref": "chat-006"
+        },
+        {
+          "ref": "chat-007"
+        },
+        {
+          "ref": "chat-136"
+        },
+        {
+          "ref": "chat-316"
+        },
+        {
+          "ref": "chat-318"
+        },
+        {
+          "ref": "chat-319"
+        },
+        {
+          "ref": "chat-321"
+        },
+        {
+          "ref": "chat-324"
+        },
+        {
+          "ref": "chat-325"
+        },
+        {
+          "ref": "chat-326"
+        },
+        {
+          "ref": "chat-327"
+        },
+        {
+          "ref": "chat-329"
+        },
+        {
+          "optionId": "open-new-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Halo! Senang bisa kenalan sama kamu. Minggu ini lagi sibuk apa nih?"
+          },
+          "surprise": 38,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "open-new-02",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kalau hari ini kamu dikasih waktu kosong 2 jam tanpa gangguan, paling pengen ngapain?"
+          },
+          "surprise": 64,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "curiosity",
+            "expression",
+            "joy"
+          ],
+          "technique": [
+            "imagination",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "open-new-03",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Dari sekian banyak orang yang baru kenal, entah kenapa ngobrol sama kamu rasanya paling nggak perlu jaim. 😄"
+          },
+          "surprise": 58,
+          "warmth": 86,
+          "clarity": 92,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "recognition",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reconnect",
+      "label": "久未联系",
+      "subtitle": "轻松重新搭话，不责备、不尴尬",
+      "icon": "clock",
+      "sceneType": "cooling",
+      "options": [
+        {
+          "ref": "chat-011"
+        },
+        {
+          "ref": "chat-014"
+        },
+        {
+          "ref": "chat-015"
+        },
+        {
+          "ref": "chat-016"
+        },
+        {
+          "ref": "chat-361"
+        },
+        {
+          "ref": "chat-362"
+        },
+        {
+          "ref": "chat-363"
+        },
+        {
+          "ref": "chat-365"
+        },
+        {
+          "ref": "chat-367"
+        },
+        {
+          "ref": "chat-368"
+        },
+        {
+          "ref": "chat-369"
+        },
+        {
+          "ref": "chat-370"
+        },
+        {
+          "ref": "chat-374"
+        },
+        {
+          "ref": "chat-376"
+        },
+        {
+          "ref": "chat-377"
+        },
+        {
+          "ref": "chat-379"
+        },
+        {
+          "optionId": "open-rec-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Halo, udah lama nggak ngobrol! Semoga belakangan ini hari-hari kamu lancar ya."
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "open-rec-02",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, baru beberapa jam nggak chat aja rasanya udah kayak lama banget. Kerjaan kamu udah agak longgar belum?"
+          },
+          "surprise": 48,
+          "warmth": 92,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "label": "日常聊天",
+      "subtitle": "找个轻松好玩的话题延续感情",
+      "icon": "sun",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "chat-003"
+        },
+        {
+          "ref": "chat-005"
+        },
+        {
+          "ref": "chat-084"
+        },
+        {
+          "ref": "chat-088"
+        },
+        {
+          "ref": "chat-331"
+        },
+        {
+          "ref": "chat-332"
+        },
+        {
+          "ref": "chat-335"
+        },
+        {
+          "ref": "chat-336"
+        },
+        {
+          "ref": "chat-338"
+        },
+        {
+          "ref": "chat-341"
+        },
+        {
+          "ref": "chat-343"
+        },
+        {
+          "ref": "chat-345"
+        },
+        {
+          "ref": "chat-350"
+        },
+        {
+          "ref": "chat-354"
+        },
+        {
+          "ref": "chat-355"
+        },
+        {
+          "optionId": "open-daily-01",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Hari ini kalau dikasih nilai 1 sampai 10, sejauh ini dapat angka berapa?"
+          },
+          "surprise": 54,
+          "warmth": 78,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "participation",
+            "expression",
+            "joy"
+          ],
+          "technique": [
+            "curiosity",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "open-daily-02",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, hari ini ada cerita seru atau hal kecil yang bikin kamu senyum nggak?"
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "attention",
+            "expression",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "label": "回复动态",
+      "subtitle": "顺着照片、朋友圈自然接话",
+      "icon": "spark",
+      "sceneType": "happy",
+      "options": [
+        {
+          "ref": "chat-009"
+        },
+        {
+          "ref": "chat-030"
+        },
+        {
+          "ref": "chat-171"
+        },
+        {
+          "ref": "chat-172"
+        },
+        {
+          "ref": "chat-174"
+        },
+        {
+          "ref": "chat-176"
+        },
+        {
+          "ref": "chat-294"
+        },
+        {
+          "ref": "chat-606"
+        },
+        {
+          "ref": "chat-609"
+        },
+        {
+          "ref": "chat-610"
+        },
+        {
+          "ref": "chat-612"
+        },
+        {
+          "ref": "chat-613"
+        },
+        {
+          "ref": "chat-617"
+        },
+        {
+          "ref": "chat-618"
+        },
+        {
+          "ref": "chat-619"
+        },
+        {
+          "ref": "chat-620"
+        },
+        {
+          "ref": "chat-623"
+        },
+        {
+          "optionId": "open-story-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Foto barusan kelihatan tenang banget suasananya. Itu diambil di mana?"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "appreciation",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "label": "想约见面",
+      "subtitle": "自然提出邀约，给对方留余地",
+      "icon": "cup",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "chat-091"
+        },
+        {
+          "ref": "chat-092"
+        },
+        {
+          "ref": "chat-095"
+        },
+        {
+          "ref": "chat-140"
+        },
+        {
+          "ref": "chat-963"
+        },
+        {
+          "ref": "chat-964"
+        },
+        {
+          "ref": "chat-965"
+        },
+        {
+          "ref": "chat-966"
+        },
+        {
+          "ref": "chat-968"
+        },
+        {
+          "ref": "chat-969"
+        },
+        {
+          "ref": "chat-971"
+        },
+        {
+          "ref": "chat-972"
+        },
+        {
+          "ref": "chat-973"
+        },
+        {
+          "ref": "chat-975"
+        },
+        {
+          "ref": "chat-977"
+        },
+        {
+          "ref": "chat-979"
+        },
+        {
+          "ref": "chat-980"
+        },
+        {
+          "optionId": "open-date-01",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Kayaknya kita udah cukup lama ngobrol lewat chat. Minggu ini pindah ke meja kopi beneran, gimana? 😄"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation",
+            "specialness"
+          ],
+          "technique": [
+            "contrast",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "random",
+      "label": "随便来一句",
+      "subtitle": "随机挑几句有趣又好接的开场",
+      "icon": "dice",
+      "randomPool": true,
+      "options": []
+    }
+  ]
+}
