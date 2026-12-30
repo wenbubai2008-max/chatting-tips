@@ -111,11 +111,12 @@ function run() {
     // Work (10)
     { input: 'Aku lagi kerja', expectTopic: 'busy', forbidIds: ['chat-457', 'chat-466', 'chat-473', 'chat-478'] },
     { input: 'Aku baru mau berangkat kerja', expectTopic: 'busy', forbidIds: ['chat-457', 'chat-466', 'chat-473', 'chat-478'] },
-    { input: 'Aku belum pulang kerja', expectTopic: 'overtime' },
-    { input: 'Aku belum selesai kerja', expectTopic: 'overtime' },
+    // V2.3.2 correction: not off work yet != overtime (only explicit 加班/lembur means overtime)
+    { input: 'Aku belum pulang kerja', expectTopic: 'busy', forbidRe: /加班|\blembur\b|改稿|\brevisi\b/i },
+    { input: 'Aku belum selesai kerja', expectTopic: 'busy', forbidRe: /加班|\blembur\b|改稿|\brevisi\b/i },
     { input: '在上班呢有点忙', expectTopic: 'busy', forbidIds: ['chat-457', 'chat-466', 'chat-473', 'chat-478'] },
     { input: '我准备去上班了', expectTopic: 'busy', forbidIds: ['chat-457', 'chat-466', 'chat-473', 'chat-478'] },
-    { input: '我还没有下班', expectTopic: 'overtime' },
+    { input: '我还没有下班', expectTopic: 'busy', forbidRe: /加班|\blembur\b|改稿|\brevisi\b/i },
     { input: '我刚下班准备回家', expectTopic: 'offwork', forbidIds: ['chat-200', 'chat-632'] },
     { input: 'Aku baru pulang kerja', expectTopic: 'offwork', forbidIds: ['chat-200', 'chat-632'] },
     { input: 'Aku lagi shift malam', expectTopic: 'night_shift_work' },
@@ -200,14 +201,15 @@ function run() {
   const negCases = [
     // Mandatory 12 V2.3.1 negation cases
     { input: '我今天休息，不上夜班。', expectTopic: 'did_nothing', forbidRe: /翻身|深度节能|硬撑到天亮|正在上夜班/i },
-    { input: '我明天不上夜班。', expectTopic: 'did_nothing', forbidRe: /翻身|深度节能|硬撑到天亮|正在上夜班/i },
-    { input: '我今晚不用上夜班。', expectTopic: 'did_nothing', forbidRe: /翻身|深度节能|硬撑到天亮|正在上夜班/i },
-    { input: '今晚取消夜班了。', expectTopic: 'did_nothing', forbidRe: /翻身|深度节能|硬撑到天亮|正在上夜班/i },
+    // V2.3.2 correction: no night shift alone != day off / did_nothing (expects neutral fine without claiming rest/day off)
+    { input: '我明天不上夜班。', expectTopic: 'fine', forbidRe: /翻身|深度节能|硬撑到天亮|正在上夜班|今天休息/i },
+    { input: '我今晚不用上夜班。', expectTopic: 'fine', forbidRe: /翻身|深度节能|硬撑到天亮|正在上夜班|今天休息/i },
+    { input: '今晚取消夜班了。', expectTopic: 'fine', forbidRe: /翻身|深度节能|硬撑到天亮|正在上夜班|今天休息/i },
     { input: '今天不用去公司。', expectTopic: 'did_nothing', forbidRe: /翻身|深度节能|正在上班|专心工作/i },
     { input: '我还没有到家。', expectTopic: 'otw', forbidRe: /已经到家|听到你.{0,2}到家|平安到家就好|到家我就放心/i },
     { input: '我今天没上班。', expectTopic: 'did_nothing', forbidRe: /翻身|深度节能|正在上班/i },
     { input: '我今天不用加班。', expectTopic: 'offwork', forbidRe: /还有多少没弄完|这个点还在盯工作/i },
-    { input: 'Aku nggak masuk shift malam hari ini.', expectTopic: 'did_nothing', forbidRe: /rebahan seharian|shift malamnya|tahan sampai pagi/i },
+    { input: 'Aku nggak masuk shift malam hari ini.', expectTopic: 'fine', forbidRe: /rebahan seharian|shift malamnya|tahan sampai pagi/i },
     { input: 'Malam ini aku nggak kerja.', expectTopic: 'did_nothing', forbidRe: /rebahan seharian|fokus kerja dulu/i },
     { input: 'Aku belum sampai rumah.', expectTopic: 'otw', forbidRe: /sampai rumah dengan aman|udah sampai rumah/i },
     { input: 'Aku nggak jadi lembur.', expectTopic: 'offwork', forbidRe: /masih lembur|semangat lemburnya/i },

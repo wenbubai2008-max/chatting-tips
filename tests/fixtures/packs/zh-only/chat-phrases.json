@@ -1200,6 +1200,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "挺平常的一天也不错。我今天倒有件小事想跟你讲。"
       }
@@ -2183,6 +2187,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "好，我不追问。以后你想说了，我愿意听。"
       }
@@ -5779,6 +5787,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "嗯，知道了。要不要聊点轻松的？"
       }
@@ -5933,6 +5945,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "shift_rotation"
+      ],
       "excludes": [
         "night_shift_done"
       ],
@@ -7388,6 +7403,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "missing_mom",
+        "missing_dad"
+      ],
       "text": {
         "zh": "今天是突然想家了，还是碰到了什么特别像家里的东西？"
       }
@@ -11972,6 +11991,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "‘还好’一般藏着半句没说完的话，是平平淡淡的那种还好，还是有点小烦？"
       }
@@ -12274,6 +12297,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "在你的词典里，‘还行’通常代表其实挺不错，我没猜错吧？"
       }
@@ -12454,6 +12481,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "要是今天状态一般，不用勉强自己找话题，想吐槽或者安静待会儿我都可以陪你。"
       },
@@ -15940,6 +15971,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "平平淡淡也挺好的呀，能每天听你碎碎念这些日常，我就觉得很踏实。"
       }
@@ -17992,6 +18027,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "revisions"
+      ],
       "excludes": [
         "cancelled",
         "failed",
@@ -19493,10 +19531,13 @@
       "qualityScore": 90,
       "subject": "any",
       "timeState": "ongoing",
+      "relativeTime": "today",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "zh": "夜班模式正式开启！今晚争取平安无事，稳稳熬到天亮交班。"
@@ -19524,11 +19565,14 @@
       ],
       "qualityScore": 92,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "zh": "大家都在准备洗漱躺平的时候你还得开工，这种反差确实最磨人，给你远程充点电！"
@@ -19556,11 +19600,14 @@
       ],
       "qualityScore": 91,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "zh": "凌晨两点绝对是夜班最难熬的关卡，站起来走两步喝口水，扛过这阵就好多了。"
@@ -19594,11 +19641,14 @@
       ],
       "qualityScore": 92,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "ongoing",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "zh": "清闲就是夜班最好的消息！趁现在抓紧歇口气，千万别立flag说今晚没事干。"
@@ -19632,11 +19682,14 @@
       ],
       "qualityScore": 93,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "zh": "太辛苦了，手头稍微松一点赶紧先垫两口东西，别饿着肚子硬撑到天亮。"
@@ -19941,6 +19994,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "shift_rotation"
+      ],
       "excludes": [
         "night_shift_done"
       ],
@@ -20389,6 +20445,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "breakfast",
+        "lunch"
+      ],
       "text": {
         "zh": "我严重怀疑 Indomie 里加了什么神秘快乐配方，尤其是深夜煮一包再加个蛋，谁顶得住啊。"
       },
@@ -21208,6 +21268,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "long_distance"
+      ],
       "text": {
         "zh": "一个人在外面待久了，突然想家那一下确实特别戳人。现在最想念家里的哪道菜，还是家里的哪个人？"
       },
@@ -24331,6 +24394,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "motorcycle"
+      ],
       "text": {
         "zh": "骑车路上注意安全，戴好头盔，别在等红灯的时候回我消息，到了再说。"
       },
@@ -26579,6 +26645,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "zh": "嘴上说没事的人，一般最需要有人陪着说点废话。我先来，今天哪件事惹你了？"
       },

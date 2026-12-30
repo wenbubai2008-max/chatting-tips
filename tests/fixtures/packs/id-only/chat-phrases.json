@@ -1200,6 +1200,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Hari yang biasa-biasa aja juga enak kok. Aku ada cerita kecil nih."
       }
@@ -2183,6 +2187,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Oke, aku nggak tanya-tanya lagi. Kalau nanti kamu mau cerita, aku siap dengerin."
       }
@@ -5779,6 +5787,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Oke, aku ngerti. Mau ngobrol yang ringan-ringan aja?"
       }
@@ -5933,6 +5945,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "shift_rotation"
+      ],
       "excludes": [
         "night_shift_done"
       ],
@@ -7388,6 +7403,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "missing_mom",
+        "missing_dad"
+      ],
       "text": {
         "id": "Hari ini tiba-tiba kangen rumah atau ada sesuatu yang ngingetin kamu sama rumah?"
       }
@@ -11972,6 +11991,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Biasanya jawaban 'biasa aja' itu ada lanjutannya lho—ini tenang-tenang aja atau lagi ada yang bikin agak suntuk?"
       }
@@ -12274,6 +12297,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Di kamus kamu, kata 'lumayan' biasanya artinya udah bagus banget kan? Bener nggak tebakanku?"
       }
@@ -12454,6 +12481,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Kalau hari ini mood kamu lagi biasa aja, nggak usah maksain cari topik ya. Mau cerita atau cuma pengen santai juga nggak apa-apa, aku nemenin."
       },
@@ -15940,6 +15971,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Hari yang biasa-biasa aja juga enak kok, bisa dengerin cerita harianmu tiap hari tuh bikin aku ngerasa tenang."
       }
@@ -17992,6 +18027,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "revisions"
+      ],
       "excludes": [
         "cancelled",
         "failed",
@@ -19493,10 +19531,13 @@
       "qualityScore": 90,
       "subject": "any",
       "timeState": "ongoing",
+      "relativeTime": "today",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "id": "Mode shift malam resmi dimulai! Semoga malam ini aman terkendali sampai waktunya ganti shift besok pagi."
@@ -19524,11 +19565,14 @@
       ],
       "qualityScore": 92,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "id": "Pas orang lain udah siap tidur kamu malah baru mulai kerja, rasanya pasti berat banget. Aku kirim tambahan energi dari jauh ya!"
@@ -19556,11 +19600,14 @@
       ],
       "qualityScore": 91,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "id": "Jam dua pagi tuh emang ujian terberat pas shift malam. Coba berdiri jalan sebentar terus minum air, lewat jam ini biasanya agak enakan."
@@ -19594,11 +19641,14 @@
       ],
       "qualityScore": 92,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "ongoing",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "id": "Sepi tuh kabar paling indah buat anak shift malam! Istirahat dulu selagi sempet, tapi jangan sebut kata ‘sepi’ keras-keras ya nanti malah rame."
@@ -19632,11 +19682,14 @@
       ],
       "qualityScore": 93,
       "subject": "any",
+      "eventState": "ongoing",
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
+        "planned",
+        "tomorrow",
+        "no_night_shift"
       ],
       "text": {
         "id": "Capek banget pasti, kalau agak longgar dikit langsung ganjel perut ya, jangan sampai nahan lapar sampai pagi."
@@ -19941,6 +19994,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "shift_rotation"
+      ],
       "excludes": [
         "night_shift_done"
       ],
@@ -20389,6 +20445,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "breakfast",
+        "lunch"
+      ],
       "text": {
         "id": "Aku curiga Indomie ada resep rahasia penambah bahagia deh, apalagi dimasak tengah malam pakai telur, mana ada yang tahan."
       },
@@ -21208,6 +21268,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "long_distance"
+      ],
       "text": {
         "id": "Merantau sendirian kelamaan, pas tiba-tiba kangen rumah itu emang kerasa banget ya. Lagi paling kangen masakan rumah yang mana, atau kangen siapa?"
       },
@@ -24331,6 +24394,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "motorcycle"
+      ],
       "text": {
         "id": "Hati-hati naik motornya, helmnya dipakai rapi, nggak usah balas chat pas lampu merah ya, kabarin nanti aja kalau udah sampai."
       },
@@ -26579,6 +26645,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ],
       "text": {
         "id": "Biasanya yang bilang nggak apa-apa justru paling butuh ditemenin ngobrol santai. Aku mulai duluan deh, hari ini hal apa yang bikin kamu kesel?"
       },

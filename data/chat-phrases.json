@@ -1260,7 +1260,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-038",
@@ -2289,7 +2293,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-070",
@@ -6070,7 +6078,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-188",
@@ -6241,6 +6253,9 @@
       "intent": "share",
       "excludes": [
         "night_shift_done"
+      ],
+      "requires": [
+        "shift_rotation"
       ]
     },
     {
@@ -7770,7 +7785,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "missing_mom",
+        "missing_dad"
+      ]
     },
     {
       "id": "chat-238",
@@ -12580,7 +12599,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-386",
@@ -12894,7 +12917,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-396",
@@ -13088,7 +13115,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-402",
@@ -16758,7 +16789,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-516",
@@ -18899,6 +18934,9 @@
         "no_promotion",
         "result_negative",
         "waiting_result"
+      ],
+      "requires": [
+        "revisions"
       ]
     },
     {
@@ -20457,8 +20495,11 @@
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
-      ]
+        "planned",
+        "tomorrow",
+        "no_night_shift"
+      ],
+      "relativeTime": "today"
     },
     {
       "id": "chat-628",
@@ -20490,8 +20531,11 @@
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
-      ]
+        "planned",
+        "tomorrow",
+        "no_night_shift"
+      ],
+      "eventState": "ongoing"
     },
     {
       "id": "chat-629",
@@ -20530,8 +20574,11 @@
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
-      ]
+        "planned",
+        "tomorrow",
+        "no_night_shift"
+      ],
+      "eventState": "ongoing"
     },
     {
       "id": "chat-630",
@@ -20570,8 +20617,11 @@
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
-      ]
+        "planned",
+        "tomorrow",
+        "no_night_shift"
+      ],
+      "eventState": "ongoing"
     },
     {
       "id": "chat-631",
@@ -20603,8 +20653,11 @@
       "polarity": "affirmative",
       "intent": "share",
       "excludes": [
-        "night_shift_done"
-      ]
+        "planned",
+        "tomorrow",
+        "no_night_shift"
+      ],
+      "eventState": "ongoing"
     },
     {
       "id": "chat-632",
@@ -20931,6 +20984,9 @@
       "intent": "share",
       "excludes": [
         "night_shift_done"
+      ],
+      "requires": [
+        "shift_rotation"
       ]
     },
     {
@@ -21399,7 +21455,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "breakfast",
+        "lunch"
+      ]
     },
     {
       "id": "chat-655",
@@ -22255,7 +22315,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "long_distance"
+      ]
     },
     {
       "id": "chat-682",
@@ -25512,7 +25575,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "motorcycle"
+      ]
     },
     {
       "id": "chat-781",
@@ -27864,7 +27930,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "no_night_shift",
+        "not_sleep_yet"
+      ]
     },
     {
       "id": "chat-855",

@@ -950,23 +950,29 @@
       return;
     }
     if (btn.id === 'opener-more' && ui.opener.result?.status === 'matched') {
+      if (feedbackStore) feedbackStore.recordRefresh(ui.opener.scenarioId);
       const { batch, remaining } = engine.selectDiverseBatch(ui.opener.result.options, ui.opener.seenIds, prefs, {
         isSensitive: ui.opener.result.safety,
         isBoundary: ui.opener.result.isBoundary,
         target: ui.opener.result.targetSweetSpot,
-        sceneType: ui.opener.result.scenario?.sceneType || 'daily'
+        sceneType: ui.opener.result.scenario?.sceneType || 'daily',
+        rotation: feedbackStore ? feedbackStore.getRotationState() : null
       });
+      if (feedbackStore) feedbackStore.recordShown(batch, ui.opener.scenarioId, 'opener');
       ui.opener.batch = batch;
       renderOpenerBatch(ui.opener.result, batch, remaining);
       return;
     }
     if (btn.id === 'polish-more' && ui.polish.result?.status === 'matched') {
+      if (feedbackStore) feedbackStore.recordRefresh(ui.polish.result.intent?.id);
       const { batch, remaining } = engine.selectDiverseBatch(ui.polish.result.options, ui.polish.seenIds, prefs, {
         isSensitive: ui.polish.result.safety,
         isBoundary: ui.polish.result.isBoundary,
         target: ui.polish.result.targetSweetSpot,
-        sceneType: ui.polish.result.intent?.sceneType || 'daily'
+        sceneType: ui.polish.result.intent?.sceneType || 'daily',
+        rotation: feedbackStore ? feedbackStore.getRotationState() : null
       });
+      if (feedbackStore) feedbackStore.recordShown(batch, ui.polish.result.intent?.id, 'polish');
       ui.polish.batch = batch;
       renderPolishBatch(ui.polish.result, batch, remaining);
       return;
