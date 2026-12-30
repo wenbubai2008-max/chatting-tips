@@ -1247,8 +1247,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Pagi-pagi gini jangan dibiarin kosong perutnya. Lebih pengen roti, bubur, atau sarapan yang anget nih?",
-          "zh": "早上可别空着肚子呀，想吃点热乎的粥面，还是随便来点面包垫垫？"
+          "id": "Perut pagi jangan dibiarkan kosong kelamaan, cari yang hangat atau roti simpel aja udah aman.",
+          "zh": "早上先随便垫点热乎的，哪怕一片面包也比空着胃舒服。"
         },
         "requires": [
           "breakfast"
@@ -1321,8 +1321,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Malam gini perutnya pasti udah kasih kode nih. Lagi pengen makan berat atau yang simpel aja?",
-          "zh": "晚饭可不能省呀，今天想吃点丰盛的，还是随便来碗热汤面？"
+          "id": "Malam belum makan pasti mulai berasa lemas. Pilih yang paling gampang dijangkau aja dulu.",
+          "zh": "晚饭拖这么晚挺饿了吧，先找最顺手的那口热乎的垫上。"
         },
         "mealType": "dinner"
       },
@@ -1941,8 +1941,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Hitungan mundur jam pulang udah mulai nih! Hati-hati jangan sampai kebawa kerjaan pas udah beres.",
-          "zh": "下班倒计时启动！收拾东西的节奏可以慢慢开始了。"
+          "id": "Hitungan mundur udah bunyi nih! Tinggal beresin sisanya pelan-pelan.",
+          "zh": "下班倒计时已经响起来啦，剩下的慢慢收个尾。"
         }
       },
       {
@@ -2043,8 +2043,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Matanya udah mode malam tapi kerjaannya masih ngotot lembur. Coba cuci muka dulu sebentar.",
-          "zh": "眼睛已经申请下班了，手头的活还在加班，起来活动两分钟提提神吧。"
+          "id": "Matamu udah tanda tangan surat pulang, tapi kerjaan masih belum mau melepasmu.",
+          "zh": "眼皮都已经递交辞职信了，手头的活还在挽留你。"
         }
       },
       {
@@ -3953,8 +3953,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Izin resminya keluar nih: kamu bebas ganggu aku kapan aja kalau lagi kangen.",
-          "zh": "正式批准你随时“打扰”我，这种消息多来一点才好。"
+          "id": "Izin resminya udah keluar: kapan pun kangen, aku selalu masuk daftar aman buat diganggu.",
+          "zh": "以后想我就直接发消息，你这边永远有免打扰白名单。"
         }
       },
       {
@@ -5140,8 +5140,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Kayaknya baterai semangat kerjanya lagi mode hemat daya nih. Mulai dari yang paling gampang dulu aja.",
-          "zh": "今天的工作电量明显处于省电模式了，挑件最轻松的先混过去吧。"
+          "id": "Kayaknya semangat kerjanya lagi masuk mode hemat daya. Mulai dari yang paling enteng dulu aja.",
+          "zh": "今天的工作电量明显进省电模式了，先挑最轻松的那件应付过去吧。"
         }
       },
       {
@@ -5211,8 +5211,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Sip, selera makannya lagi cuti sebentar ya. Minum air putih dulu aja biar tetap segar.",
-          "zh": "好呀，胃口今天临时休假了，先喝口水润润嗓子也挺好。"
+          "id": "Sip, nafsu makannya lagi minta jeda sebentar. Nggak usah dipaksa dulu.",
+          "zh": "好呀，胃口今天临时放个假，等它回来再吃就行。"
         }
       },
       {
@@ -5479,8 +5479,8 @@
           "validate"
         ],
         "text": {
-          "id": "Syukur deh kalau nggak capek! Berarti masih punya tenaga buat aktivitas hari ini.",
-          "zh": "不累就好呀，看来今天精力还挺足的。"
+          "id": "Syukur deh kalau nggak capek. Berarti energimu masih aman hari ini.",
+          "zh": "不累就好呀，看来你今天状态挺稳的。"
         }
       },
       {
@@ -5548,8 +5548,8 @@
           "validate"
         ],
         "text": {
-          "id": "Oh syukur deh kalau nggak marah. Tadi aku cuma pengen mastiin aja.",
-          "zh": "没生气就好呀，我就是顺口确认一下。"
+          "id": "Oke, lega deh kalau nggak marah. Tadi aku cuma pengen mastiin biar nggak salah paham.",
+          "zh": "没生气我就放心啦，刚才只是顺口确认一下。"
         }
       },
       {
@@ -6378,8 +6378,8 @@
         "stageMin": 1,
         "direction": "natural",
         "text": {
-          "id": "Lagi ngurusin urusan makan nih. Kamu sendiri gimana, hari ini makan enak apa?",
-          "zh": "正顾着吃饭这件大事呢，你那边呢，今天吃什么好东西了？"
+          "id": "Aman kok, aku udah mikirin urusan makan. Kamu sendiri hari ini makan apa?",
+          "zh": "放心我有好好管住肚子，你那边今天吃得怎么样？"
         },
         "surprise": 34,
         "warmth": 78,
@@ -6825,8 +6825,8 @@
         "stageMin": 1,
         "direction": "fun",
         "text": {
-          "id": "Misi pulang ke rumah sukses! Sekarang waktunya masuk mode rebahan ya? 😄",
-          "zh": "回家任务顺利完成！现在是不是该切换成躺平模式了？"
+          "id": "Sampai rumah juga akhirnya! Sekarang resmi boleh ganti ke mode santai.",
+          "zh": "顺利进门啦，现在可以正式把开关切到放松模式了。"
         },
         "surprise": 62,
         "warmth": 76,
@@ -7013,8 +7013,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Hujannya kayak cuma nungguin kamu masuk rumah dulu baru resmi selesai tugas.",
-          "zh": "感觉老天爷就是卡着你关门那一秒才按下暂停键的。"
+          "id": "Begitu kamu masuk rumah, hujannya juga ikut pulang kerja.",
+          "zh": "你一进门，它也下班了。"
         }
       },
       {
@@ -7216,8 +7216,8 @@
         "stageMin": 1,
         "direction": "fun",
         "text": {
-          "id": "Waduh, kantor kamu nggak mau kasih kasur sekalian nih? 😄 Semangat ya, semoga cepat kelar!",
-          "zh": "哎呀，你们公司干脆配张床算了。加油呀，祝你早点搞定！"
+          "id": "Kayaknya kantormu lebih nggak rela kamu pulang dibanding aku.",
+          "zh": "我发现你们公司比我还舍不得你走。"
         },
         "surprise": 62,
         "warmth": 76,
@@ -7328,8 +7328,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Revisi tujuh kali cuma buat ngasih perjalanan nostalgia ke versi pertama. Insting pertamamu emang juara.",
-          "zh": "绕了七版只为了隆重请回第一版，说明你最初的直觉简直无敌。"
+          "id": "Revisi tujuh kali cuma buat pulang kampung ke versi pertama. Insting awalmu juara sih.",
+          "zh": "改了七版只为了隆重请回第一版，你最初的直觉简直开挂。"
         }
       },
       {
@@ -9428,8 +9428,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Rasio seleksi 1 dari 100 itu udah sekelas fotografer majalah nih! Penasaran sama yang terpilih.",
-          "zh": "这淘汰率堪比杂志选片呀，那张唯一幸存的肯定很好看。"
+          "id": "Seleksi 1 dari 100 tuh udah sekelas kurator pameran. Yang lolos pasti spesial banget.",
+          "zh": "这百里挑一的淘汰率，那张唯一幸存的肯定能当封面了。"
         }
       },
       {
@@ -11188,8 +11188,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Tiba-tiba semua drama kerjaan kelihatan kecil pas saldo baru masuk ya! Jangan lupa sisihin sedikit buat self-reward.",
-          "zh": "到账那一刻看啥都顺眼了，记得拿一小部分好好犒劳自己一下。"
+          "id": "Begitu saldo masuk, semua drama kantor mendadak berubah jadi efek samping kecil.",
+          "zh": "工资一到账，之前那些烦恼瞬间像按了静音键。"
         }
       },
       {
@@ -11801,6 +11801,24 @@
       },
       {
         "ref": "chat-1999"
+      },
+      {
+        "ref": "chat-2041",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2042",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2043",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
       }
     ]
   },
@@ -13084,6 +13102,42 @@
       },
       {
         "ref": "chat-1506"
+      },
+      {
+        "ref": "chat-2086",
+        "direction": "natural",
+        "stageMin": 3,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2087",
+        "direction": "fun",
+        "stageMin": 3,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2088",
+        "direction": "heartfelt",
+        "stageMin": 3,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2089",
+        "direction": "natural",
+        "stageMin": 3,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2090",
+        "direction": "fun",
+        "stageMin": 3,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2091",
+        "direction": "heartfelt",
+        "stageMin": 3,
+        "surprise": 44
       }
     ]
   },
@@ -14175,8 +14229,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Mode recharge penuh emang sering kelihatan kayak nggak ngapa-ngapain, padahal itu investasi biar besok nggak crash.",
-          "zh": "其实你今天干了件大事——给大脑做了系统维护，不算虚度。"
+          "id": "Nggak ngapa-ngapain itu sebenarnya lagi ngasih cuti buat otakmu biar besok nggak mogok.",
+          "zh": "你今天其实干了件大事——给大脑批了一天年假。"
         }
       },
       {
@@ -19233,8 +19287,8 @@
           "light_tease"
         ],
         "text": {
-          "id": "Boleh banget, tapi janji jangan marah kalau aku masih butuh digendong ya.",
-          "zh": "可以呀，不过先说好，待会儿如果我有点坑你可别嫌弃。"
+          "id": "Boleh banget, tapi kalau mainku agak aneh nanti pura-pura nggak kenal aja ya.",
+          "zh": "可以呀，不过待会儿如果我操作有点下饭，你假装不认识我。"
         }
       },
       {
@@ -19532,8 +19586,8 @@
           "validate"
         ],
         "text": {
-          "id": "Wajar banget habis shift malam pengen diam dulu. Nggak usah dipaksa ngobrol, istirahat aja.",
-          "zh": "刚下夜班脑子肯定放空了，不想说话就安静歇着吧。"
+          "id": "Oke, berarti tugas ngobrol hari ini juga aku kasih libur.",
+          "zh": "好，那今天聊天的工作也给你放假。"
         }
       },
       {
@@ -19555,8 +19609,8 @@
           "validate"
         ],
         "text": {
-          "id": "Habis begadang satu malam pasti berat banget. Rebahin aja badanmu, aku nggak ganggu dulu.",
-          "zh": "熬完一整晚真的累坏了，什么都别管，先好好睡一觉。"
+          "id": "Habis begadang semalaman pasti berat. Rebahin dulu aja, nanti pas udah seger baru kita ngobrol lagi.",
+          "zh": "熬了一整晚肯定掏空了，先安静歇着，等你睡醒了再慢慢聊。"
         }
       },
       {
@@ -20056,6 +20110,594 @@
       },
       {
         "ref": "chat-1815"
+      }
+    ]
+  },
+  {
+    "id": "just_added_contact",
+    "name": "刚加联系方式",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "刚加上",
+      "刚加好友",
+      "刚加微信",
+      "baru add",
+      "baru save nomor",
+      "baru simpan kontak",
+      "baru berteman"
+    ],
+    "options": [
+      {
+        "ref": "chat-2044",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2045",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2046",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2047",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 44
+      },
+      {
+        "ref": "chat-2048",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2049",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 38
+      }
+    ]
+  },
+  {
+    "id": "dry_reply_short",
+    "name": "简短回复救场",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "嗯",
+      "哦",
+      "好吧",
+      "haha",
+      "wkwk",
+      "iya nih",
+      "sip",
+      "oke deh",
+      "hmm"
+    ],
+    "options": [
+      {
+        "ref": "chat-2050",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2051",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2052",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2053",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2054",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2055",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 38
+      }
+    ]
+  },
+  {
+    "id": "long_time_no_chat",
+    "name": "久未联系重连",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "好久没聊",
+      "很久没联系",
+      "lama nggak chat",
+      "udah lama nggak ngobrol",
+      "kangen ngobrol lagi"
+    ],
+    "options": [
+      {
+        "ref": "chat-2056",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2057",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2058",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2059",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2060",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2061",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "tiny_daily_share",
+    "name": "微小日常分享",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "跟你说件小事",
+      "刚才路过",
+      "今天看到",
+      "tadi lihat",
+      "hal kecil hari ini",
+      "iseng cerita"
+    ],
+    "options": [
+      {
+        "ref": "chat-2062",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2063",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2064",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2065",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2066",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2067",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "small_win_brag",
+    "name": "小成就小得意",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "我厉害吧",
+      "夸我",
+      "搞定了终于",
+      "hebat kan aku",
+      "puji dong",
+      "akhirnya berhasil juga"
+    ],
+    "options": [
+      {
+        "ref": "chat-2068",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2069",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2070",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 44
+      },
+      {
+        "ref": "chat-2071",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2072",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2073",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      }
+    ]
+  },
+  {
+    "id": "minor_bad_luck",
+    "name": "倒霉小事吐槽",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "今天好倒霉",
+      "怎么这么背",
+      "真倒霉",
+      "sial banget hari ini",
+      "apes banget",
+      "kenapa sih hari ini"
+    ],
+    "options": [
+      {
+        "ref": "chat-2074",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2075",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2076",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2077",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2078",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2079",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "why_no_text_first",
+    "name": "质疑不主动联系",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "你怎么不主动找我",
+      "为什么不主动联系",
+      "kok nggak pernah chat duluan",
+      "kenapa nggak nyapa duluan"
+    ],
+    "options": [
+      {
+        "ref": "chat-2080",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2081",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2082",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2083",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2084",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2085",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "first_date_after",
+    "name": "初次见面回味",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "今天见面好开心",
+      "回家路上一直想到你",
+      "seneng banget ketemu hari ini",
+      "habis ketemu kamu"
+    ],
+    "options": [
+      {
+        "ref": "chat-2092",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2093",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2094",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2095",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2096",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2097",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "transition_to_date",
+    "name": "自然邀约线下见面",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "什么时候见面",
+      "想见你了",
+      "kapan ketemu",
+      "ketemuan yuk",
+      "pengen ketemu langsung"
+    ],
+    "options": [
+      {
+        "ref": "chat-2098",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2099",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2100",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2101",
+        "direction": "natural",
+        "stageMin": 2,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2102",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2103",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "outfit_selfie_share",
+    "name": "自拍穿搭与动态",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "看我新衣服",
+      "刚拍的自拍",
+      "看我朋友圈",
+      "lihat outfitku",
+      "foto selfie baru",
+      "cek storyku"
+    ],
+    "options": [
+      {
+        "ref": "chat-2104",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2105",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2106",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2107",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2108",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2109",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
       }
     ]
   }

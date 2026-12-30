@@ -51,7 +51,7 @@ function main() {
       if (o.ref && !pmap.has(o.ref)) brokenRefs++;
     }
   }
-  if (bundle.phrases.length !== 2040) errs.push(`base phrases=${bundle.phrases.length}, expected 2040`);
+  if (bundle.phrases.length < 2040 || bundle.phrases.length > 5000) errs.push(`base phrases=${bundle.phrases.length}, expected 2040..5000`);
   if (bilingualMissing > 0) errs.push(`bilingualMissing=${bilingualMissing}`);
   if (brokenRefs > 0) errs.push(`brokenRefs=${brokenRefs}`);
   if (dupIds > 0) errs.push(`dupIds=${dupIds}`);

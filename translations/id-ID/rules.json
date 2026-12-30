@@ -381,6 +381,21 @@
       "pattern": "\\b(?:syng|syg)\\b",
       "flags": "g",
       "replace": "sayang"
+    },
+    {
+      "pattern": "\\btelpon(?:mu|ku|nya)?\\b",
+      "flags": "g",
+      "replace": "telepon"
+    },
+    {
+      "pattern": "\\bilang\\b",
+      "flags": "g",
+      "replace": "hilang"
+    },
+    {
+      "pattern": "\\bayok\\b",
+      "flags": "g",
+      "replace": "ayo"
     }
   ],
   "negations": {
@@ -1219,18 +1234,18 @@
     },
     {
       "id": "asked_missed_call_id_zh",
-      "pattern": "\\bkenapa\\s+(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b",
+      "pattern": "\\bkenapa\\s+(?:sih\\s+)?(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b|\\bkok\\s+telepon\\w*\\s+nggak\\s+diangkat\\b",
       "flags": "i",
       "targetTopicId": "missed_call",
-      "score": 60,
+      "score": 56,
       "priority": 103
     },
     {
       "id": "partner_missed_call_id_extra",
-      "pattern": "(?:maaf|sorry|sry)\\s+(?:tadi\\s+)?nggak\\s+(?:angkat\\s+telepon|keangkat)",
+      "pattern": "(?:maaf|sorry|sry)(?:\\s+(?:ya|banget|bgt|nih))?\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp|tadi).{0,24}(?:missed\\s+call|nggak\\s+angkat\\s+telepon|nggak\\s+keangkat|telepon\\w*\\s+nggak\\s+keangkat)|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call",
       "flags": "i",
       "targetTopicId": "missed_call",
-      "score": 58,
+      "score": 56,
       "priority": 102
     },
     {
@@ -1520,6 +1535,270 @@
       "targetTopicId": "gaming_time",
       "score": 60,
       "priority": 103
+    },
+    {
+      "id": "bedtime_goodnight_prio",
+      "pattern": "\\bselamat\\s+tidur\\b",
+      "flags": "i",
+      "targetTopicId": "bedtime",
+      "score": 56,
+      "priority": 99
+    },
+    {
+      "id": "not_hungry_gen",
+      "pattern": "\\b(?:nggak|belum)\\s+lapar\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 56,
+      "priority": 100
+    },
+    {
+      "id": "not_sleepy_gen",
+      "pattern": "\\b(?:nggak|belum)\\s+ngantuk\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 56,
+      "priority": 100
+    },
+    {
+      "id": "not_sad_gen",
+      "pattern": "\\bnggak\\s+(?:sedih|ada\\s+yang\\s+perlu\\s+disedihin)\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 56,
+      "priority": 100
+    },
+    {
+      "id": "dont_want_eat_gen",
+      "pattern": "\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 56,
+      "priority": 98
+    },
+    {
+      "id": "fine_ordinary_gen",
+      "pattern": "\\bbiasa\\s+aja\\s+hari\\s+ini\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 56,
+      "priority": 92
+    },
+    {
+      "id": "ask_home_yet_gen",
+      "pattern": "\\budah\\s+(?:sampai|nyampe|di)\\s+rumah\\s+belum\\b",
+      "flags": "i",
+      "targetTopicId": "ask_you_where",
+      "score": 56,
+      "priority": 103
+    },
+    {
+      "id": "ask_where_gen",
+      "pattern": "\\bposisi(?:nya)?\\s+(?:kamu\\s+)?(?:sekarang\\s+)?di\\s+mana\\b",
+      "flags": "i",
+      "targetTopicId": "ask_you_where",
+      "score": 56,
+      "priority": 102
+    },
+    {
+      "id": "compound_home_rain_gen",
+      "pattern": "\\b(?:baru|pas|udah)?\\s*(?:sampai|nyampe|masuk)\\s+rumah.{0,24}(?:hujan\\w*\\s+)?(?:berhenti|reda|terang)\\b",
+      "flags": "i",
+      "targetTopicId": "home",
+      "score": 56,
+      "priority": 105
+    },
+    {
+      "id": "compound_sleepy_work_gen",
+      "pattern": "\\b(?:pengen|mau)\\s+(?:banget\\s+)?tidur.{0,14}(?:masih\\s+)?(?:harus\\s+)?kerja\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 56,
+      "priority": 104
+    },
+    {
+      "id": "compound_miss_disturb_gen",
+      "pattern": "\\bkangen.{0,16}takut\\s+ganggu\\b",
+      "flags": "i",
+      "targetTopicId": "missyou",
+      "score": 56,
+      "priority": 104
+    },
+    {
+      "id": "compound_payday_job_gen",
+      "pattern": "\\b(?:baru\\s+)?gajian.{0,18}kerjaan\\s+terasa\\b",
+      "flags": "i",
+      "targetTopicId": "payday",
+      "score": 56,
+      "priority": 104
+    },
+    {
+      "id": "compound_busy_hungry_gen",
+      "pattern": "\\bsibuk.{0,18}(?:belum|nggak\\s+sempat)\\s+makan\\b",
+      "flags": "i",
+      "targetTopicId": "hungry",
+      "score": 56,
+      "priority": 104
+    },
+    {
+      "id": "invite_game_gen",
+      "pattern": "\\b(?:ayo|yuk)\\s+main\\s+(?:game|bareng)\\b|\\bmain\\s+(?:game|bareng)\\s+yuk\\b|\\bmain\\s+bareng\\b",
+      "flags": "i",
+      "targetTopicId": "gaming_time",
+      "score": 56,
+      "priority": 105
+    },
+    {
+      "id": "invite_movie_gen",
+      "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b",
+      "flags": "i",
+      "targetTopicId": "music_movie",
+      "score": 56,
+      "priority": 104
+    },
+    {
+      "id": "stop_contact_gen",
+      "pattern": "\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+(?:chat|cari)\\s+aku\\b|\\bjangan\\s+cari\\s+aku\\s+lagi\\b|\\bjangan\\s+gangguin\\s+aku\\s+lagi\\b",
+      "flags": "i",
+      "targetTopicId": "stop_contact",
+      "score": 56,
+      "priority": 102
+    },
+    {
+      "id": "space_need_gen",
+      "pattern": "\\b(?:beri|kasih)\\s+aku\\s+waktu\\s+sendiri\\b",
+      "flags": "i",
+      "targetTopicId": "space",
+      "score": 56,
+      "priority": 98
+    },
+    {
+      "id": "night_shift_done_gen",
+      "pattern": "\\b(?:baru|udah|sudah|habis)\\s+(?:selesai|kelar)\\s+(?:kerja\\s+|jaga\\s+)?shift\\s+malam\\b|\\bhabis\\s+shift\\s+malam\\b|\\bpulang\\s+shift\\s+malam\\b|\\bselesai\\s+shift\\s+malam\\b",
+      "flags": "i",
+      "targetTopicId": "night_shift_done",
+      "score": 56,
+      "priority": 101
+    },
+    {
+      "id": "about_offwork_gen",
+      "pattern": "\\b(?:bentar|sebentar)\\s+lagi\\s+(?:jam\\s+)?(?:pulang|selesai)\\s*(?:kerja|kantor)?\\b|\\bmau\\s+berangkat\\s+ke\\s+kantor\\b|\\bmau\\s+pulang\\s+kerja\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 56,
+      "priority": 98
+    },
+    {
+      "id": "coffee_gen",
+      "pattern": "\\bseduh\\s+kopi\\b|\\bbutuh\\s+kopi\\b",
+      "flags": "i",
+      "targetTopicId": "coffee_time",
+      "score": 56,
+      "priority": 90
+    },
+    {
+      "id": "movie_gen",
+      "pattern": "\\bnonton\\s+series\\b|\\bnonton\\s+film\\b",
+      "flags": "i",
+      "targetTopicId": "music_movie",
+      "score": 56,
+      "priority": 88
+    },
+    {
+      "id": "happy_gen",
+      "pattern": "\\bsuasana\\s+hati\\s+happy\\b",
+      "flags": "i",
+      "targetTopicId": "happy",
+      "score": 56,
+      "priority": 90
+    },
+    {
+      "id": "slow_reply_gen",
+      "pattern": "\\bkok\\s+balas\\s+chatku\\s+lama\\b",
+      "flags": "i",
+      "targetTopicId": "slow_reply",
+      "score": 56,
+      "priority": 94
+    },
+    {
+      "id": "lost_gen",
+      "pattern": "\\bhampir\\s+hilang\\b",
+      "flags": "i",
+      "targetTopicId": "lost_something",
+      "score": 56,
+      "priority": 90
+    },
+    {
+      "id": "indecisive_gen",
+      "pattern": "\\bmilih\\s+menu\\s+makan\\b",
+      "flags": "i",
+      "targetTopicId": "indecisive",
+      "score": 56,
+      "priority": 90
+    },
+    {
+      "id": "full_eating_gen",
+      "pattern": "\\bmakan\\s+(?:malam\\s+)?kebanyakan\\b|\\bbegah\\b",
+      "flags": "i",
+      "targetTopicId": "full_eating",
+      "score": 56,
+      "priority": 94
+    },
+    {
+      "id": "compliment_gen",
+      "pattern": "\\bbaik\\s+dan\\s+sabar\\b",
+      "flags": "i",
+      "targetTopicId": "compliment_you",
+      "score": 56,
+      "priority": 90
+    },
+    {
+      "id": "shy_gen",
+      "pattern": "\\bjadi\\s+malu\\s+sendiri\\b",
+      "flags": "i",
+      "targetTopicId": "shy",
+      "score": 56,
+      "priority": 90
+    },
+    {
+      "id": "exam_wait_gen",
+      "pattern": "\\b(?:udah|habis)\\s+ujian.{0,18}nunggu\\s+hasil\\b",
+      "flags": "i",
+      "targetTopicId": "exam_prep",
+      "score": 56,
+      "priority": 104
+    },
+    {
+      "id": "food_photo_gen",
+      "pattern": "\\bfoto\\s+makan\\b",
+      "flags": "i",
+      "targetTopicId": "food_photo",
+      "score": 56,
+      "priority": 92
+    },
+    {
+      "id": "homesick_parent_gen",
+      "pattern": "\\bkeinget\\s+(?:ayah|ibu|mama|papa)\\b",
+      "flags": "i",
+      "targetTopicId": "homesick",
+      "score": 56,
+      "priority": 98
+    },
+    {
+      "id": "apology_stress_gen",
+      "pattern": "\\bmaaf\\b.{0,16}\\bstres\\b",
+      "flags": "i",
+      "targetTopicId": "apology_received",
+      "score": 56,
+      "priority": 96
+    },
+    {
+      "id": "otw_gen",
+      "pattern": "\\bnaik\\s+motor\\s+pulang\\b",
+      "flags": "i",
+      "targetTopicId": "otw",
+      "score": 56,
+      "priority": 94
     }
   ],
   "ambiguousShortInputs": {
@@ -1736,7 +2015,7 @@
       },
       {
         "id": "stop_contact",
-        "pattern": "\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b|\\bjangan\\s+cari\\s+aku\\s+lagi\\b|\\bjangan\\s+gangguin\\s+aku\\s+lagi\\b",
+        "pattern": "\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+(?:chat|cari)\\s+aku\\b|\\bjangan\\s+cari\\s+aku\\s+lagi\\b|\\bjangan\\s+gangguin\\s+aku\\s+lagi\\b",
         "flags": "i"
       },
       {
@@ -1906,7 +2185,7 @@
       },
       {
         "id": "partner_missed_call",
-        "pattern": "(?:maaf|sorry|sry)\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp|tadi).{0,24}(?:missed\\s+call|nggak\\s+angkat\\s+telepon|nggak\\s+keangkat)|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call",
+        "pattern": "(?:maaf|sorry|sry)(?:\\s+(?:ya|banget|bgt|nih))?\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp|tadi).{0,24}(?:missed\\s+call|nggak\\s+angkat\\s+telepon|nggak\\s+keangkat|telepon\\w*\\s+nggak\\s+keangkat)|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call",
         "flags": "i"
       },
       {
@@ -1976,7 +2255,7 @@
       },
       {
         "id": "about_to_offwork",
-        "pattern": "\\b(?:bentar|sebentar)\\s+lagi\\s+(?:jam\\s+)?pulang\\s*(?:kerja|kantor)?\\b|\\bmau\\s+pulang\\s+kerja\\b",
+        "pattern": "\\b(?:bentar|sebentar)\\s+lagi\\s+(?:jam\\s+)?(?:pulang|selesai)\\s*(?:kerja|kantor)?\\b|\\bmau\\s+berangkat\\s+ke\\s+kantor\\b|\\bmau\\s+pulang\\s+kerja\\b",
         "flags": "i"
       },
       {
@@ -1986,7 +2265,7 @@
       },
       {
         "id": "dont_want_eat",
-        "pattern": "\\bnggak\\s+mau\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+        "pattern": "\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
         "flags": "i"
       },
       {
@@ -2011,7 +2290,7 @@
       },
       {
         "id": "stress",
-        "pattern": "\\bstres\\b|\\bstress\\b|\\btekanan\\b",
+        "pattern": "\\bmaaf\\b.{0,16}\\bstres\\b",
         "flags": "i"
       },
       {
@@ -2021,12 +2300,12 @@
       },
       {
         "id": "asked_missed_call",
-        "pattern": "\\bkenapa\\s+(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b",
+        "pattern": "\\bkenapa\\s+(?:sih\\s+)?(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b|\\bkok\\s+telepon\\w*\\s+nggak\\s+diangkat\\b",
         "flags": "i"
       },
       {
         "id": "compound_home_rain_stop",
-        "pattern": "\\b(?:baru|pas|udah)?\\s*(?:sampai|nyampe|masuk)\\s+rumah.{0,22}(?:hujan\\w*\\s+)?(?:berhenti|reda|udah\\s+terang)\\b",
+        "pattern": "\\b(?:baru|pas|udah)?\\s*(?:sampai|nyampe|masuk)\\s+rumah.{0,24}(?:hujan\\w*\\s+)?(?:berhenti|reda|terang)\\b",
         "flags": "i"
       },
       {
@@ -2036,7 +2315,7 @@
       },
       {
         "id": "compound_sleepy_must_work",
-        "pattern": "\\b(?:pengen|mau)\\s+tidur.{0,12}(?:masih\\s+)?(?:harus\\s+)?kerja\\b",
+        "pattern": "\\b(?:pengen|mau)\\s+(?:banget\\s+)?tidur.{0,14}(?:masih\\s+)?(?:harus\\s+)?kerja\\b",
         "flags": "i"
       },
       {
@@ -2056,7 +2335,7 @@
       },
       {
         "id": "compound_miss_afraid_disturb",
-        "pattern": "\\bkangen.{0,14}takut\\s+ganggu\\b",
+        "pattern": "\\bkangen.{0,16}takut\\s+ganggu\\b",
         "flags": "i"
       },
       {
@@ -2071,7 +2350,7 @@
       },
       {
         "id": "compound_payday_loves_job",
-        "pattern": "\\b(?:baru\\s+)?gajian.{0,16}kerjaan\\s+terasa\\b",
+        "pattern": "\\b(?:baru\\s+)?gajian.{0,18}kerjaan\\s+terasa\\b",
         "flags": "i"
       },
       {
@@ -2086,7 +2365,7 @@
       },
       {
         "id": "compound_busy_hungry",
-        "pattern": "\\bsibuk.{0,16}(?:belum|nggak\\s+sempat)\\s+makan\\b",
+        "pattern": "\\bsibuk.{0,18}(?:belum|nggak\\s+sempat)\\s+makan\\b",
         "flags": "i"
       },
       {
@@ -2111,7 +2390,7 @@
       },
       {
         "id": "compound_exam_waiting_result",
-        "pattern": "\\b(?:udah|habis)\\s+ujian.{0,16}(?:tunggu|nunggu)\\s+hasil\\b",
+        "pattern": "\\b(?:udah|habis)\\s+ujian.{0,18}nunggu\\s+hasil\\b",
         "flags": "i"
       },
       {
@@ -2131,7 +2410,7 @@
       },
       {
         "id": "invite_game",
-        "pattern": "\\bmain\\s+(?:game|bareng)\\s+yuk\\b|\\byuk\\s+main\\s+(?:game|bareng)\\b|\\bayo\\s+main\\s+(?:game|bareng)\\b",
+        "pattern": "\\b(?:ayo|yuk)\\s+main\\s+(?:game|bareng)\\b|\\bmain\\s+(?:game|bareng)\\s+yuk\\b|\\bmain\\s+bareng\\b",
         "flags": "i"
       },
       {
@@ -2141,7 +2420,7 @@
       },
       {
         "id": "invite_movie",
-        "pattern": "\\bnonton\\s+(?:film\\s+)?yuk\\b|\\byuk\\s+nonton\\b",
+        "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b",
         "flags": "i"
       },
       {
@@ -2161,17 +2440,17 @@
       },
       {
         "id": "not_hungry",
-        "pattern": "\\bnggak\\s+lapar\\b|\\bbelum\\s+lapar\\b",
+        "pattern": "\\b(?:nggak|belum)\\s+lapar\\b",
         "flags": "i"
       },
       {
         "id": "not_sleepy",
-        "pattern": "\\bnggak\\s+ngantuk\\b|\\bbelum\\s+ngantuk\\b",
+        "pattern": "\\b(?:nggak|belum)\\s+ngantuk\\b",
         "flags": "i"
       },
       {
         "id": "not_sad",
-        "pattern": "\\bnggak\\s+sedih\\b",
+        "pattern": "\\bnggak\\s+(?:sedih|ada\\s+yang\\s+perlu\\s+disedihin)\\b",
         "flags": "i"
       },
       {
