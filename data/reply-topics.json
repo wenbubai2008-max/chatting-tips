@@ -2000,6 +2000,75 @@
       },
       {
         "ref": "chat-1063"
+      },
+      {
+        "optionId": "rep-cmp-sleepwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_sleepy_must_work"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Berat banget sih kondisi ngantuk tapi masih ada kerjaan. Pelan-pelan beresin yang wajib dulu.",
+          "zh": "又困又得干活确实最难熬，先挑必须完成的弄吧。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-sleepwork-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_sleepy_must_work"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Matanya udah mode malam tapi kerjaannya masih ngotot lembur. Coba cuci muka dulu sebentar.",
+          "zh": "眼睛已经申请下班了，手头的活还在加班，起来活动两分钟提提神吧。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-sleepwork-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_sleepy_must_work"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Pasti nggak nyaman banget nahan kantuk demi kerja. Nanti begitu kelar langsung istirahat penuh ya.",
+          "zh": "硬撑着困意工作挺耗神的，忙完赶紧让自己好好补个觉。"
+        }
       }
     ]
   },
@@ -2450,6 +2519,75 @@
       },
       {
         "ref": "chat-1760"
+      },
+      {
+        "optionId": "rep-cmp-sickwork-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_sick_must_work"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Badan lagi nggak enak tapi masih harus kerja pasti berat banget. Fokus yang paling penting aja ya.",
+          "zh": "生病还得上班真的太难受了，今天尽量省点力气，别太拼。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-sickwork-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_sick_must_work"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Jangan dipaksain sampai ambruk ya. Sempatin minum air hangat dan makan dikit di sela kerja.",
+          "zh": "听着都心疼，带病上班记得多喝温水，能早点请假回去歇着就早点回去。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-sickwork-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_sick_must_work"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Kalau rasanya makin parah, nggak usah sungkan izin pulang dulu. Kesehatan tetap nomor satu.",
+          "zh": "要是实在撑不住就别硬扛啦，身体永远排第一。"
+        }
       }
     ]
   },
@@ -3772,6 +3910,75 @@
       },
       {
         "ref": "chat-1985"
+      },
+      {
+        "optionId": "rep-cmp-missdisturb-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_miss_afraid_disturb"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak usah takut ganggu kok. Kalau lagi kangen, langsung chat aja—aku senang bacanya.",
+          "zh": "想我就直接发消息呀，根本不会觉得被打扰。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-missdisturb-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_miss_afraid_disturb"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Izin resminya keluar nih: kamu bebas ganggu aku kapan aja kalau lagi kangen.",
+          "zh": "正式批准你随时“打扰”我，这种消息多来一点才好。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-missdisturb-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_miss_afraid_disturb"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Makasih udah selalu mikirin waktuku. Tapi dengar kamu kangen itu justru bikin hariku terasa lebih hangat.",
+          "zh": "其实你肯告诉我这句话，我心里特别暖。就算忙，看到也会很开心。"
+        }
       }
     ]
   },
@@ -5135,6 +5342,75 @@
       },
       {
         "ref": "chat-1682"
+      },
+      {
+        "optionId": "rep-not-tired-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_tired"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukur deh kalau nggak capek! Berarti masih punya tenaga buat aktivitas hari ini.",
+          "zh": "不累就好呀，看来今天精力还挺足的。"
+        }
+      },
+      {
+        "optionId": "rep-not-tired-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_tired"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Wah bateraimu kayaknya masih 100% nih, bagi sedikit dong semangatnya.",
+          "zh": "哇那你今天电量很满嘛，挺好的继续保持！"
+        }
+      },
+      {
+        "optionId": "rep-not-tired-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_tired"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Seneng denger kamu masih seger. Tetap jaga ritme ya biar nggak mendadak drop.",
+          "zh": "听你这么说我就放心了，状态轻松一点挺好的。"
+        }
       }
     ]
   },
@@ -5705,16 +5981,6 @@
         "ref": "chat-266"
       },
       {
-        "ref": "chat-140"
-      },
-      {
-        "ref": "chat-219",
-        "excludes": [
-          "dinner",
-          "late_snack"
-        ]
-      },
-      {
         "optionId": "rep-askeat-01",
         "stageMin": 1,
         "direction": "natural",
@@ -5943,9 +6209,6 @@
         "ref": "chat-087"
       },
       {
-        "ref": "chat-277"
-      },
-      {
         "ref": "chat-864"
       },
       {
@@ -6049,6 +6312,69 @@
       },
       {
         "ref": "chat-1692"
+      },
+      {
+        "optionId": "rep-ayt-sel-1",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Lumayan capek dikit sih hari ini, tapi masih aman kok. Kalau kamu sendiri gimana?",
+          "zh": "还好呀，有点小累不过还能撑住。你今天呢？"
+        }
+      },
+      {
+        "optionId": "rep-ayt-sel-2",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Baterai energinya sisa setengah, tapi masih semangat ngobrol sama kamu nih.",
+          "zh": "电量大概剩一半吧，不过聊起天来还是挺精神的。"
+        }
+      },
+      {
+        "optionId": "rep-ayt-sel-3",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Makasih udah nanya ya. Kalau capek mah tinggal istirahat bareng, kamu juga jangan diforsir.",
+          "zh": "谢谢你问我呀，其实状态还可以，倒是你别把自己绷太紧了。"
+        }
       }
     ]
   },
@@ -6127,8 +6453,8 @@
         "stageMin": 2,
         "direction": "heartfelt",
         "text": {
-          "id": "Lega dengernya kamu udah sampai rumah. Malam ini nggak usah mikirin kerjaan lagi ya.",
-          "zh": "听到你到家我就放心啦。今晚别再想工作上的事了。"
+          "id": "Syukur deh dengar kamu udah sampai rumah dengan aman. Akhirnya bisa santai dengan tenang.",
+          "zh": "听到你安全到家我就放心啦，终于可以舒舒服服歇一会儿了。"
         },
         "surprise": 40,
         "warmth": 86,
@@ -6211,7 +6537,8 @@
         "ref": "chat-1076"
       },
       {
-        "ref": "chat-1077"
+        "ref": "chat-1077",
+        "timeOfDay": "evening"
       },
       {
         "ref": "chat-1078"
@@ -6226,7 +6553,8 @@
         "ref": "chat-1081"
       },
       {
-        "ref": "chat-1082"
+        "ref": "chat-1082",
+        "timeOfDay": "evening"
       },
       {
         "ref": "chat-1083"
@@ -6241,13 +6569,83 @@
         "ref": "chat-2030"
       },
       {
-        "ref": "chat-2032"
+        "ref": "chat-2032",
+        "timeOfDay": "evening"
       },
       {
         "ref": "chat-2035"
       },
       {
         "ref": "chat-2038"
+      },
+      {
+        "optionId": "rep-cmp-homerain-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_home_rain_stop"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wah pas banget timing-nya! Yang penting udah aman sampai rumah nggak kena hujan deras.",
+          "zh": "这时间卡得也太准了，幸好你刚进门它才停。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-homerain-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_home_rain_stop"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Hujannya kayak cuma nungguin kamu masuk rumah dulu baru resmi selesai tugas.",
+          "zh": "感觉老天爷就是卡着你关门那一秒才按下暂停键的。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-homerain-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_home_rain_stop"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Syukur deh nggak kehujanan lama di jalan. Ganti baju kering dulu biar badan tetap hangat.",
+          "zh": "没淋着太多就行，快换身干爽衣服歇一会儿吧。"
+        }
       }
     ]
   },
@@ -6494,6 +6892,75 @@
       },
       {
         "ref": "chat-1125"
+      },
+      {
+        "optionId": "rep-cmp-rev1-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_revise_back_v1"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Astaga itu rasanya nyesek banget ya. Tapi setidaknya sekarang semua orang akhirnya yakin versi awal memang terbaik.",
+          "zh": "兜了一大圈又回到原点确实很折腾，不过也证明你第一版眼光最准。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-rev1-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_revise_back_v1"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Revisi tujuh kali cuma buat ngasih perjalanan nostalgia ke versi pertama. Insting pertamamu emang juara.",
+          "zh": "绕了七版只为了隆重请回第一版，说明你最初的直觉简直无敌。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-rev1-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_revise_back_v1"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Pasti capek banget tenaganya kebuang di revisi. Habis ini jangan lupa kasih diri sendiri waktu buat napas.",
+          "zh": "反反复复改这么多次太耗耐心了，忙完赶紧歇口气别再想它啦。"
+        }
       }
     ]
   },
@@ -7437,10 +7904,16 @@
         "ref": "chat-1835"
       },
       {
-        "ref": "chat-1836"
+        "ref": "chat-1836",
+        "requires": [
+          "ramadan_iftar"
+        ]
       },
       {
-        "ref": "chat-1837"
+        "ref": "chat-1837",
+        "requires": [
+          "ramadan_iftar"
+        ]
       },
       {
         "ref": "chat-1838"
@@ -8519,6 +8992,75 @@
       },
       {
         "ref": "chat-1990"
+      },
+      {
+        "optionId": "rep-cmp-photo100-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_photo_100_1"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Klasik banget! Tapi nggak apa-apa, yang penting dari seratus itu ada satu yang benar-benar juara.",
+          "zh": "太真实了，百里挑一出来的那张肯定特别满意吧。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-photo100-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_photo_100_1"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Rasio seleksi 1 dari 100 itu udah sekelas fotografer majalah nih! Penasaran sama yang terpilih.",
+          "zh": "这淘汰率堪比杂志选片呀，那张唯一幸存的肯定很好看。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-photo100-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_photo_100_1"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak rugi dong jepret banyak kalau hasilnya bikin senyum. Simpan baik-baik foto favoritmu itu.",
+          "zh": "只要最后能选到一张自己喜欢的，这一百下快门就没白按。"
+        }
       }
     ]
   },
@@ -10075,6 +10617,75 @@
       },
       {
         "ref": "chat-1380"
+      },
+      {
+        "optionId": "rep-cmp-paydayjob-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_payday_loves_job"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Efek tanggal muda memang ajaib ya. Semoga semangatnya bertahan lama bulan ini!",
+          "zh": "工资到账的治愈力确实一流，希望这份好心情能多续费几天。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-paydayjob-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_payday_loves_job"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Tiba-tiba semua drama kerjaan kelihatan kecil pas saldo baru masuk ya! Jangan lupa sisihin sedikit buat self-reward.",
+          "zh": "到账那一刻看啥都顺眼了，记得拿一小部分好好犒劳自己一下。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-paydayjob-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_payday_loves_job"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Seneng banget lihat kamu ikut lega pas gajian. Itu hasil kerja kerasmu sendiri, nikmati ya.",
+          "zh": "这是你辛苦一个月换来的，确实该开心一下，好好奖励自己吧。"
+        }
       }
     ]
   },
@@ -12993,6 +13604,75 @@
       },
       {
         "ref": "chat-1646"
+      },
+      {
+        "optionId": "rep-cmp-restguilt-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_rest_guilt"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Istirahat itu bukan buang waktu kok. Badan sama otak juga butuh hari tenang buat pulih lagi.",
+          "zh": "休息怎么能算浪费时间呢，身体和脑子本来就需要放空充充电。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-restguilt-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_rest_guilt"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Mode recharge penuh emang sering kelihatan kayak nggak ngapa-ngapain, padahal itu investasi biar besok nggak crash.",
+          "zh": "其实你今天干了件大事——给大脑做了系统维护，不算虚度。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-restguilt-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_rest_guilt"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak usah merasa bersalah karena istirahat sehari. Kamu udah sering capek, wajar banget butuh jeda.",
+          "zh": "不用因为歇了一天就自责呀，平时已经够拼了，允许自己偷懒一天很正常。"
+        }
       }
     ]
   },
@@ -15007,7 +15687,10 @@
         "ref": "chat-805"
       },
       {
-        "ref": "chat-806"
+        "ref": "chat-806",
+        "requires": [
+          "stress"
+        ]
       },
       {
         "ref": "chat-807"
@@ -15254,19 +15937,22 @@
       {
         "ref": "chat-223",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
         "ref": "chat-826",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
         "ref": "chat-827",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
@@ -15278,7 +15964,8 @@
       {
         "ref": "chat-830",
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
@@ -15302,7 +15989,8 @@
           "reversal"
         ],
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
@@ -15326,7 +16014,8 @@
           "recognition"
         ],
         "excludes": [
-          "partner_missed_call"
+          "partner_missed_call",
+          "asked_missed_call"
         ]
       },
       {
@@ -15412,6 +16101,144 @@
       },
       {
         "ref": "chat-1726"
+      },
+      {
+        "optionId": "rep-amc-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "asked_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Maaf ya, tadi HP-nya lagi di-silent atau jauh dari tangan. Sekarang aku udah senggang nih, ada apa?",
+          "zh": "不好意思呀，刚才手机静音了没注意到（或者在忙没顾上看）。现在方便了，怎么啦？"
+        }
+      },
+      {
+        "optionId": "rep-amc-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "asked_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Sorry banget tadi nggak keangkat, bukan sengaja kok. Ada hal penting yang mau dibahas sekarang?",
+          "zh": "抱歉没接到你的电话，真不是故意的。你有急事还是想聊聊？我现在在呢。"
+        }
+      },
+      {
+        "optionId": "rep-amc-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "asked_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Oh baru lihat ada panggilan tadi. Kalau masih sempat, sekarang aku bisa telepon balik.",
+          "zh": "刚看到未接呀，要是你这会儿还方便，我现在给你回过去也行。"
+        }
+      },
+      {
+        "optionId": "rep-pmc-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok, santai aja! Tadi aku juga cuma mau nyapa bentar.",
+          "zh": "没关系呀，别放在心上，本来也没什么急事，方便的时候再聊就行。"
+        }
+      },
+      {
+        "optionId": "rep-pmc-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Aman kok, bukan telepon darurat. Yang penting sekarang kamu udah sempet balas.",
+          "zh": "没事没事，又不是催命电话，你忙完了记得回我就挺好了。"
+        }
+      },
+      {
+        "optionId": "rep-pmc-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Santai ya, nggak usah merasa bersalah. Aku ngerti kok kalau lagi sibuk.",
+          "zh": "真不用道歉呀，谁都有不方便接电话的时候，别有心理负担。"
+        }
       }
     ]
   },
@@ -15827,6 +16654,75 @@
       },
       {
         "ref": "chat-1790"
+      },
+      {
+        "optionId": "rep-cmp-interview-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_pre_interview_nervous"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wajar banget deg-degan sebelum interview. Tarik napas pelan dulu, anggap aja lagi ngobrol santai soal pengalamanmu.",
+          "zh": "面试前紧张太正常了，深呼吸几下，把它当成一次平静的经验聊天就好。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-interview-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "compound_pre_interview_nervous"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "id": "Sedikit grogi itu tanda kamu peduli sama hasilnya. Tinggal tunjukin versi tenangnya kamu aja.",
+          "zh": "有点紧张说明你认真准备啦，稳稳发挥出平时的样子就够了。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-interview-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_pre_interview_nervous"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Kamu udah siapin semuanya dengan baik. Semoga lancar ya, aku doain hasilnya sesuai harapanmu.",
+          "zh": "加油呀，相信你自己的准备，祝你面试顺利！"
+        }
       }
     ]
   },
@@ -17382,24 +18278,6 @@
         ]
       },
       {
-        "ref": "chat-211"
-      },
-      {
-        "ref": "chat-844"
-      },
-      {
-        "ref": "chat-047"
-      },
-      {
-        "ref": "chat-214"
-      },
-      {
-        "ref": "chat-219"
-      },
-      {
-        "ref": "chat-847"
-      },
-      {
         "ref": "chat-1241"
       },
       {
@@ -17684,6 +18562,75 @@
       },
       {
         "ref": "chat-641"
+      },
+      {
+        "optionId": "rep-cmp-nsquiet-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_ns_done_quiet"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Wajar banget habis shift malam pengen diam dulu. Nggak usah dipaksa ngobrol, istirahat aja.",
+          "zh": "刚下夜班脑子肯定放空了，不想说话就安静歇着吧。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-nsquiet-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "compound_ns_done_quiet"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Habis begadang satu malam pasti berat banget. Rebahin aja badanmu, aku nggak ganggu dulu.",
+          "zh": "熬完一整晚真的累坏了，什么都别管，先好好睡一觉。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-nsquiet-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "compound_ns_done_quiet"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "id": "Sip, nggak perlu balas pesan ini. Nanti kalau udah bangun dan seger baru cerita lagi.",
+          "zh": "收到，这条不用回。等你睡醒精力回来了再说。"
+        }
       }
     ]
   },

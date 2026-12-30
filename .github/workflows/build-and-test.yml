@@ -22,7 +22,7 @@ jobs:
       - name: Validate canonical database
         run: node scripts/validate-data.js
 
-      - name: Run V2.0, V2.1, V2.2, V2.3, V2.3.1, V2.3.2, V2.4 and localization automated tests
+      - name: Run V2.0, V2.1, V2.2, V2.3, V2.3.1, V2.3.2, V2.4, V2.5 and localization automated tests
         run: |
           node scripts/test-matcher.js
           node scripts/test-v21.js
@@ -31,6 +31,7 @@ jobs:
           node scripts/test-v231.js
           node scripts/test-v232.js
           node scripts/test-v24.js
+          node scripts/test-v25.js
           node scripts/test-localization.js
 
       - name: Build standalone single-language web packages

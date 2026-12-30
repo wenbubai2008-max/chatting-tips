@@ -67,6 +67,37 @@
     return clean.split(/\s+/).slice(0, 2).join(' ');
   }
 
+  function getSemanticIntentKey(primary, secondary) {
+    const txt = `${primary || ''} ${secondary || ''}`;
+    if (!txt.trim()) return '';
+    if (/不用.{0,3}回|不需要回|别回我|不急着回|nggak\s+usah\s+(?:buru-buru\s+)?balas|tidak\s+perlu\s+balas/i.test(txt)) return 'no_reply_needed';
+    if (/快去睡|赶紧睡|早点睡|安心睡|睡个好觉|tidur\s+(?:duluan|nyenyak|lebih\s+awal)|cepet\s+tidur|segera\s+tidur/i.test(txt)) return 'push_sleep';
+    if (/你吃了吗|吃什么了|吃了啥|udah\s+makan\s+belum|makan\s+apa\s+tadi/i.test(txt)) return 'ask_eat';
+    if (/喝水|多喝热水|minum\s+air/i.test(txt)) return 'drink_water';
+    if (/洗澡|洗个热水澡|mandi\s+air\s+hangat|mandi\s+dulu/i.test(txt)) return 'take_shower';
+    return '';
+  }
+
+  function tokenSet(str) {
+    const clean = String(str || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    if (!clean) return new Set();
+    const s = new Set();
+    if (hasNonSpaceScript(clean)) {
+      const compact = clean.replace(/\s+/g, '');
+      for (let i = 0; i < compact.length - 1; i++) s.add(compact.slice(i, i + 2));
+    } else {
+      for (const w of clean.split(' ')) if (w.length >= 2) s.add(w);
+    }
+    return s;
+  }
+
+  function overlapRatio(setA, setB) {
+    if (!setA.size || !setB.size) return 0;
+    let inter = 0;
+    for (const x of setA) if (setB.has(x)) inter++;
+    return inter / Math.min(setA.size, setB.size);
+  }
+
   function resolveTextFields(obj, settings) {
     const pField = settings?.primaryField || 'id';
     const sField = settings?.displayMode === 'monolingual' ? null : (settings?.secondaryField ?? null);
@@ -657,10 +688,11 @@
         fit += 4;
       }
 
-      // Specific required facts matched (+28 for 1, +38 for 2+); low-assumption bonus (+10) when input has sparse facts
+      // Specific required facts matched (+28 for 1, +38 for 2+; +18 extra for compound_* match); low-assumption bonus (+10) when input has sparse facts
       if (opt.requires && opt.requires.length) {
-        const matchedReq = opt.requires.filter(r => inFacts.has(r)).length;
-        fit += Math.min(38, matchedReq === 1 ? 28 : matchedReq * 22);
+        const matchedList = opt.requires.filter(r => inFacts.has(r));
+        const hasCompound = matchedList.some(r => String(r).startsWith('compound_'));
+        fit += Math.min(48, (matchedList.length === 1 ? 28 : matchedList.length * 22) + (hasCompound ? 18 : 0));
       } else if (inFacts.size <= 2) {
         fit += 10;
       }
@@ -672,6 +704,7 @@
       if (opt.relativeTime && opt.relativeTime !== 'any' && opt.relativeTime === inputFacts.relativeTime) fit += 12;
       if (opt.mealType && opt.mealType !== 'any' && opt.mealType === inputFacts.mealType) fit += 16;
       if (opt.timeOfDay && opt.timeOfDay !== 'any' && opt.timeOfDay === inputFacts.timeOfDay) fit += 10;
+      else if (inputFacts.timeOfDay === 'unknown' && (!opt.timeOfDay || opt.timeOfDay === 'any')) fit += 6;
 
       // Lexical / situation overlap with actual input tokens (up to +10)
       if (rawNorm && opt._searchBlob) {
@@ -881,6 +914,8 @@
       const usedOpenings = new Set();
       const usedTechniques = new Set();
       const usedRewards = new Set();
+      const usedIntentKeys = new Set();
+      const chosenTokenSets = [];
       let questionCount = 0;
 
       function pickForDirection(dirName) {
@@ -937,6 +972,19 @@
           const openKey = getOpeningKey(cand.primary);
           if (openKey && usedOpenings.has(openKey)) adj -= 24;
 
+          // Semantic intent & synonym-level deduplication (V2.5)
+          const intentKey = getSemanticIntentKey(cand.primary, cand.secondary);
+          if (intentKey && usedIntentKeys.has(intentKey)) adj -= 28;
+          if (chosenTokenSets.length > 0) {
+            const cTokens = tokenSet(cand.primary || cand.secondary);
+            for (const prev of chosenTokenSets) {
+              if (overlapRatio(cTokens, prev) >= 0.65) {
+                adj -= 30;
+                break;
+              }
+            }
+          }
+
           // Freshness / rotation penalties (never overrides hard filters or sensitive rules)
           if (rot) {
             if (shownSet.has(cand.id)) adj -= 4;
@@ -976,6 +1024,9 @@
         if (isQuestionText(picked.primary) || isQuestionText(picked.secondary)) questionCount++;
         const ok = getOpeningKey(picked.primary);
         if (ok) usedOpenings.add(ok);
+        const ik = getSemanticIntentKey(picked.primary, picked.secondary);
+        if (ik) usedIntentKeys.add(ik);
+        chosenTokenSets.push(tokenSet(picked.primary || picked.secondary));
         for (const t of (picked.technique || [])) usedTechniques.add(t);
         for (const r of (picked.reward || [])) usedRewards.add(r);
       }

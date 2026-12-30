@@ -808,11 +808,11 @@
     },
     {
       "id": "not_tired_fine_zh_id",
-      "pattern": "已经不累|不累了|一点都不累|\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b",
+      "pattern": "已经不累|不累了|一点都不累|我不累|没那么累|\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b|\\baku\\s+nggak\\s+capek\\b",
       "flags": "i",
       "targetTopicId": "fine",
-      "score": 46,
-      "priority": 96
+      "score": 48,
+      "priority": 97
     },
     {
       "id": "not_miss_tease_zh_id",
@@ -1133,6 +1133,118 @@
       "targetTopicId": "reject_date",
       "score": 54,
       "priority": 99
+    },
+    {
+      "id": "asked_missed_call_id_zh",
+      "pattern": "你怎么没接.{0,4}电话|为什么没接.{0,4}电话|刚才怎么没接|\\bkenapa\\s+(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b",
+      "flags": "i",
+      "targetTopicId": "missed_call",
+      "score": 60,
+      "priority": 103
+    },
+    {
+      "id": "partner_missed_call_id_extra",
+      "pattern": "(?:maaf|sorry|sry)\\s+(?:tadi\\s+)?nggak\\s+(?:angkat\\s+telepon|keangkat)|不好意思.*没接到.{0,4}电话",
+      "flags": "i",
+      "targetTopicId": "missed_call",
+      "score": 58,
+      "priority": 102
+    },
+    {
+      "id": "bargain_id_nawar_extra",
+      "pattern": "\\bnawar\\b.{0,18}\\bjadi\\b|\\bdari\\s+\\d+\\s*(?:rb|ribu|k)?\\s*(?:nawar|jadi)\\s*\\d+",
+      "flags": "i",
+      "targetTopicId": "bargain_success",
+      "score": 58,
+      "priority": 101
+    },
+    {
+      "id": "compound_home_rain_stop_pat",
+      "pattern": "刚到家.{0,6}雨.{0,4}停|到家.{0,6}雨停|\\b(?:baru\\s+)?sampai\\s+rumah.{0,12}hujan.{0,10}(?:berhenti|reda)\\b",
+      "flags": "i",
+      "targetTopicId": "home",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_ns_done_quiet_pat",
+      "pattern": "(?:刚下|上完)夜班.{0,8}(?:不想说话|累得)|\\bhabis\\s+shift\\s+malam.{0,14}(?:nggak\\s+(?:pengen|mau)\\s+ngomong|capek)\\b",
+      "flags": "i",
+      "targetTopicId": "night_shift_done",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_sleepy_must_work_pat",
+      "pattern": "(?:想睡|好困|困死了).{0,8}(?:还要|还得|必须)(?:工作|上班|干活)|\\b(?:pengen|mau)\\s+tidur.{0,12}(?:masih\\s+)?(?:harus\\s+)?kerja\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_sick_must_work_pat",
+      "pattern": "(?:生病|发烧|感冒|不舒服).{0,8}(?:还要|还得|必须)(?:上班|工作)|\\bsakit.{0,14}(?:tetap\\s+|masih\\s+)?harus\\s+(?:masuk\\s+)?kerja\\b",
+      "flags": "i",
+      "targetTopicId": "sick",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_photo_100_1_pat",
+      "pattern": "拍了.{0,8}(?:照片|百张).{0,8}(?:只满意|只有|就满意)|\\bfoto\\s+\\d+\\s*(?:kali|foto).{0,16}(?:cuma|hanya)\\s+(?:satu|1)\\b",
+      "flags": "i",
+      "targetTopicId": "compliment_you",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_revise_back_v1_pat",
+      "pattern": "改了.{0,8}(?:版|遍).{0,10}(?:第一版|最初|原版)|\\brevisi\\s+\\d+\\s*kali.{0,20}(?:versi\\s+pertama|awal)\\b",
+      "flags": "i",
+      "targetTopicId": "overtime",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_miss_afraid_disturb_pat",
+      "pattern": "想你.{0,8}(?:不敢|怕)打扰|\\bkangen.{0,14}takut\\s+ganggu\\b",
+      "flags": "i",
+      "targetTopicId": "missyou",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_rest_guilt_pat",
+      "pattern": "休息.{0,6}一天.{0,8}(?:浪费时间|虚度)|\\bseharian\\s+(?:istirahat|rebahan).{0,28}buang\\s+waktu\\b",
+      "flags": "i",
+      "targetTopicId": "did_nothing",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_pre_interview_nervous_pat",
+      "pattern": "面试.{0,6}(?:紧张|慌|焦虑)|\\b(?:deg-?degan|grogi|gugup).{0,24}interview\\b",
+      "flags": "i",
+      "targetTopicId": "scared_nervous",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "compound_payday_loves_job_pat",
+      "pattern": "发工资.{0,10}(?:工作还不错|突然觉得工作)|\\b(?:baru\\s+)?gajian.{0,16}kerjaan\\s+terasa\\b",
+      "flags": "i",
+      "targetTopicId": "payday",
+      "score": 62,
+      "priority": 104
+    },
+    {
+      "id": "tired_insomnia_id_zh",
+      "pattern": "很累.{0,6}(?:睡不着|失眠)|\\bcapek\\s+(?:banget\\s+)?tapi\\s+nggak\\s+bisa\\s+tidur\\b",
+      "flags": "i",
+      "targetTopicId": "tired_insomnia",
+      "score": 60,
+      "priority": 102
     }
   ],
   "ambiguousShortInputs": {
@@ -1524,7 +1636,7 @@
       },
       {
         "id": "not_tired",
-        "pattern": "已经不累|不累了|一点都不累|\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b",
+        "pattern": "已经不累|不累了|一点都不累|我不累|没那么累|\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b|\\baku\\s+nggak\\s+capek\\b",
         "flags": "i"
       },
       {
@@ -1539,7 +1651,7 @@
       },
       {
         "id": "partner_missed_call",
-        "pattern": "(?:maaf|sorry|sry)\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp).{0,22}missed\\s+call|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call|抱歉刚看到.*未接",
+        "pattern": "(?:maaf|sorry|sry)\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp|tadi).{0,24}(?:missed\\s+call|nggak\\s+angkat\\s+telepon|nggak\\s+keangkat)|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call|抱歉刚看到.*未接|不好意思.*没接到.*电话",
         "flags": "i"
       },
       {
@@ -1640,6 +1752,71 @@
       {
         "id": "cancelled_meet",
         "pattern": "取消见面|没法见面|见不了了|不去了|\\bnggak\\s+jadi\\s+ketemu\\b|\\bbatal\\s+ketemu\\b|\\bnggak\\s+jadi\\s+datang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "stress",
+        "pattern": "压力大|压力很大|压力|崩溃|\\bstres\\b|\\bstress\\b|\\btekanan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "ramadan_iftar",
+        "pattern": "斋月|开斋|封斋|\\bramadhan\\b|\\bramadan\\b|\\bbuka\\s+puasa\\b|\\bpuasa\\b|\\bsahur\\b",
+        "flags": "i"
+      },
+      {
+        "id": "asked_missed_call",
+        "pattern": "你怎么没接.{0,4}电话|为什么没接.{0,4}电话|刚才怎么没接|\\bkenapa\\s+(?:kamu\\s+)?nggak\\s+angkat\\s+telepon\\b|\\bkenapa\\s+tadi\\s+nggak\\s+keangkat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_home_rain_stop",
+        "pattern": "刚到家.{0,6}雨.{0,4}停|到家.{0,6}雨停|\\b(?:baru\\s+)?sampai\\s+rumah.{0,12}hujan.{0,10}(?:berhenti|reda)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_ns_done_quiet",
+        "pattern": "(?:刚下|上完)夜班.{0,8}(?:不想说话|累得)|\\bhabis\\s+shift\\s+malam.{0,14}(?:nggak\\s+(?:pengen|mau)\\s+ngomong|capek)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_sleepy_must_work",
+        "pattern": "(?:想睡|好困|困死了).{0,8}(?:还要|还得|必须)(?:工作|上班|干活)|\\b(?:pengen|mau)\\s+tidur.{0,12}(?:masih\\s+)?(?:harus\\s+)?kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_sick_must_work",
+        "pattern": "(?:生病|发烧|感冒|不舒服).{0,8}(?:还要|还得|必须)(?:上班|工作)|\\bsakit.{0,14}(?:tetap\\s+|masih\\s+)?harus\\s+(?:masuk\\s+)?kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_photo_100_1",
+        "pattern": "拍了.{0,8}(?:照片|百张).{0,8}(?:只满意|只有|就满意)|\\bfoto\\s+\\d+\\s*(?:kali|foto).{0,16}(?:cuma|hanya)\\s+(?:satu|1)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_revise_back_v1",
+        "pattern": "改了.{0,8}(?:版|遍).{0,10}(?:第一版|最初|原版)|\\brevisi\\s+\\d+\\s*kali.{0,20}(?:versi\\s+pertama|awal)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_miss_afraid_disturb",
+        "pattern": "想你.{0,8}(?:不敢|怕)打扰|\\bkangen.{0,14}takut\\s+ganggu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_rest_guilt",
+        "pattern": "休息.{0,6}一天.{0,8}(?:浪费时间|虚度)|\\bseharian\\s+(?:istirahat|rebahan).{0,28}buang\\s+waktu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_pre_interview_nervous",
+        "pattern": "面试.{0,6}(?:紧张|慌|焦虑)|\\b(?:deg-?degan|grogi|gugup).{0,24}interview\\b",
+        "flags": "i"
+      },
+      {
+        "id": "compound_payday_loves_job",
+        "pattern": "发工资.{0,10}(?:工作还不错|突然觉得工作)|\\b(?:baru\\s+)?gajian.{0,16}kerjaan\\s+terasa\\b",
         "flags": "i"
       }
     ],

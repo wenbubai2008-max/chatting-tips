@@ -21503,7 +21503,8 @@
       "excludes": [
         "breakfast",
         "lunch"
-      ]
+      ],
+      "timeOfDay": "night"
     },
     {
       "id": "chat-655",
@@ -26451,7 +26452,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "stress"
+      ]
     },
     {
       "id": "chat-807",
