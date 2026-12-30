@@ -38,6 +38,9 @@ jobs:
           node scripts/language.js validate --lang id-ID
           node scripts/language.js validate --lang en-US
 
+      - name: Run 48 real Chrome browser tests across 4 editions
+        run: node scripts/test-browser.js
+
       - name: Upload standalone zh-CN build artifact
         uses: actions/upload-artifact@v4
         with:

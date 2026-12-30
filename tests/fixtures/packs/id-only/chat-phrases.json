@@ -2013,6 +2013,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "covering_others"
+      ],
       "text": {
         "id": "Kerjaan sendiri udah beres, masih harus beresin kerjaan orang lain. Pantes kamu kesel."
       },
@@ -8778,6 +8781,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "revisions"
+      ],
       "text": {
         "id": "Padahal yang plin-plan bukan kamu, tapi kamu yang harus beresin ujungnya. Siapa pun di posisi kamu pasti bakal kesel banget."
       },
@@ -21531,6 +21537,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "after_hours_msg"
+      ],
       "text": {
         "id": "Udah jam pulang tapi grup kerja masih rame terus itu emang bikin rusak mood. Kalau bukan hal darurat banget, biarin dulu sebentar, makan malam yang tenang dulu ya."
       }
@@ -21560,6 +21569,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "want_resign"
+      ],
       "text": {
         "id": "Sampai kepikiran mau resign, berarti selama ini kamu udah terlalu nahan capek ya. Malam ini nggak usah ambil keputusan dulu, luapin aja dulu, aku di pihakmu."
       }
@@ -21618,6 +21630,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "revisions"
+      ],
       "text": {
         "id": "Udah capek ngerjain dua hari terus tiba-tiba disuruh ubah, siapa pun pasti emosi! Itu jelas bukan salahmu, atasannya aja yang nggak konsisten."
       },
@@ -21653,6 +21668,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "blamed"
+      ],
       "text": {
         "id": "Dilempar kesalahan orang lain itu nyesek banget, kenapa orang yang santai malah kamu yang kena getahnya. Pasti lagi kesel banget ya, mau cerita kronologinya?"
       }
@@ -21682,6 +21700,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "empty_promise"
+      ],
       "text": {
         "id": "Janjinya manis terus tapi nyatanya nggak kelihatan ya. Yang penting kamu udah paham polanya, jangan sampai kepikiran terus sama omongan kosongnya."
       }
@@ -21711,6 +21732,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "public_scold"
+      ],
       "text": {
         "id": "Nunjukin muka jutek di depan orang banyak itu nggak sopan banget. Kamu bisa nahan diri tadi aja udah keren banget, jangan sampai sikap kasarnya bikin moodmu rusak terus."
       }
@@ -21740,6 +21764,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "meeting"
+      ],
       "text": {
         "id": "Rapat dua jam yang nggak ada isinya itu beneran nguras kesabaran banget. Kasihan telinga sama waktumu, buruan beli minuman favorit biar agak adem."
       }
@@ -28272,6 +28299,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "dinner_explain"
+      ],
       "text": {
         "id": "Cuma makan bareng teman lama kok, isinya bahas kerjaan sama rebutan lauk terakhir. Tapi denger kamu nanya gitu, aku malah agak seneng."
       },

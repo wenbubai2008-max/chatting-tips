@@ -802,6 +802,162 @@ function run() {
     }
   }
 
+  // =========================================================================
+  // 6. Independent Specific-Event Consistency Suite (54 distinct cases)
+  // =========================================================================
+  const specificEventCases = [
+    // A. work_rant: never fabricate meeting, empty promise, resigning, scapegoating, public scold, after-hours chat, or revisions (16)
+    ...([
+      'Bos nyebelin banget hari ini',
+      'Klien ribet banget bikin pusing',
+      '今天被老板莫名其妙骂了',
+      '工作好烦真让人崩溃',
+      '老板态度太差了好气',
+      '同事沟通太费劲好烦',
+      '今天工作遇到一堆糟心事',
+      'Kerjaan bikin pusing banget hari ini',
+      'Atasan bikin bad mood seharian',
+      '客户太难缠了好心累',
+      '吐槽工作今天真倒霉',
+      '职场破事太多好烦'
+    ].map(input => ({
+      dim: 'work_rant_no_fabrication',
+      input,
+      expectTopic: 'work_rant',
+      forbidRe: /无效开会|两个小时|画大饼|饼画得|逼到想辞职|被甩锅|大家面前甩脸色|工作群轰炸|辛辛苦苦做了两天|替别人收尾/i
+    }))),
+    {
+      dim: 'work_rant_explicit_meeting',
+      input: '今天老板拉我们开了两小时会议好烦',
+      expectTopic: 'work_rant',
+      forbidRe: /画大饼|饼画得|逼到想辞职|被甩锅|大家面前甩脸色/i
+    },
+    {
+      dim: 'work_rant_explicit_revisions',
+      input: '客户又改了十版需求好烦',
+      expectTopic: 'work_rant',
+      forbidRe: /无效开会|两个小时|画大饼|饼画得|逼到想辞职|被甩锅|大家面前甩脸色/i
+    },
+    {
+      dim: 'work_rant_explicit_empty_promise',
+      input: '老板天天画饼一点好处都没有好烦',
+      expectTopic: 'work_rant',
+      forbidRe: /无效开会|两个小时|逼到想辞职|被甩锅|大家面前甩脸色/i
+    },
+    {
+      dim: 'work_rant_explicit_resign',
+      input: '今天工作气得我真想辞职了',
+      expectTopic: 'work_rant',
+      forbidRe: /无效开会|两个小时|画大饼|饼画得|被甩锅/i
+    },
+
+    // B. jealous: never fabricate dinner with old friends (6)
+    ...([
+      '你是不是对别人也这么温柔',
+      'Kamu chat orang lain juga gini ya?',
+      '你平时对谁都这么甜吗',
+      '又在吃醋了你对别人也这样',
+      'Kamu juga perhatian ke orang lain ya?',
+      '你是不是跟很多人都在聊'
+    ].map(input => ({
+      dim: 'jealous_no_fabricated_dinner',
+      input,
+      forbidRe: /老熟人聚餐|抢最后一块肉|makan bareng teman lama/i
+    }))),
+
+    // C. read_no_reply: never fabricate "yesterday's message" (6)
+    ...([
+      '已读不回是不是在忙呀',
+      '刚刚看了不回消息',
+      '怎么读了没回呢',
+      'Cuma read doang nih',
+      'Di read doang dari tadi',
+      'Read chat tapi nggak dibalas'
+    ].map(input => ({
+      dim: 'read_no_reply_no_yesterday_assumption',
+      input,
+      expectTopic: 'read_no_reply',
+      forbidRe: /昨天的消息|pesan kemarin/i
+    }))),
+
+    // D. missed_call compound matching (6)
+    ...([
+      'Maaf baru lihat ada missed call',
+      'Sorry baru lihat missed call kamu',
+      'Maaf telat balas ada missed call tadi',
+      '不好意思回晚了刚刚没接到你的电话',
+      '抱歉刚看到消息没接到电话',
+      'Tadi ada missed call dari kamu ya'
+    ].map(input => ({
+      dim: 'missed_call_compound',
+      input,
+      expectTopic: 'missed_call'
+    }))),
+
+    // E. busy / working: never fabricate meetings, deadlines, or self-busy announcements (8)
+    ...([
+      'Aku lagi kerja',
+      'Lagi kerja di kantor',
+      'Lagi sibuk banget hari ini',
+      '在上班呢有点忙',
+      '正在公司工作',
+      '今天在忙手头的事',
+      'Aku lagi kerja bentar ya',
+      '忙着呢晚点说'
+    ].map(input => ({
+      dim: 'busy_no_fabrication',
+      input,
+      expectTopic: 'busy',
+      forbidRe: /我要先去开个会|午休余额|专心开会|赶截止期|lembur/i
+    }))),
+
+    // F. Specific medical / exam / salary / tired event isolation (12)
+    ...([
+      { dim: 'tired_no_week_fabrication', input: '今天累得不想动', forbidRe: /这周好几件事|周末还被琐事/i },
+      { dim: 'tired_no_week_fabrication', input: 'Capek banget seharian ini', forbidRe: /这周好几件事|周末还被琐事|minggu ini banyak banget/i },
+      { dim: 'sick_no_family_mix', input: '我今天发烧喉咙痛', forbidRe: /爸爸|妈妈|家人|长辈|\bayah\b|\bibu\b/i },
+      { dim: 'sick_no_family_mix', input: 'Aku lagi demam dan batuk', forbidRe: /爸爸|妈妈|家人|长辈|\bayah\b|\bibu\b/i },
+      { dim: 'exam_fail_no_pet_mix', input: '这次考试没考过好难受', forbidRe: /宠物|走失|它们早就跟家人一样/i },
+      { dim: 'exam_fail_no_congrats', input: 'Aku gagal ujian kemarin', forbidRe: /恭喜|祝贺|selamat/i },
+      { dim: 'no_raise_no_congrats', input: '今年没涨工资好失落', forbidRe: /恭喜|祝贺|替你开心|selamat/i },
+      { dim: 'checkup_no_hospitalized', input: '爸爸今天去医院复查了', forbidRe: /住院|手术|守夜|dirawat|operasi/i },
+      { dim: 'checkup_tomorrow_no_today', input: '爸爸明天去医院检查', forbidRe: /今天复查|hari ini kontrol/i },
+      { dim: 'checkup_pending_no_congrats', input: '妈妈复查结果还没出来', forbidRe: /太好了|复查顺利|恭喜|selamat/i },
+      { dim: 'surgery_cancel_no_wish', input: '妈妈的手术取消了', forbidRe: /祝手术|手术顺利|operasi lancar/i },
+      { dim: 'boundary_no_date_again', input: '我不想再见你了', forbidRe: /以后.*再约|等以后有缘|kapan-kapan kita ketemu/i }
+    ])
+  ];
+
+  let specPassed = 0;
+  const specFailures = [];
+  for (const sc of specificEventCases) {
+    const r = engine.matchReply(sc.input, defaultPrefs);
+    const b = r.status === 'matched'
+      ? engine.selectDiverseBatch(r.options, new Set(), defaultPrefs, {
+          isSensitive: r.safety, isBoundary: r.isBoundary, target: r.targetSweetSpot, sceneType: r.topic.sceneType
+        }).batch
+      : [];
+    let ok = r.status === 'matched' && b.length > 0;
+    let reason = '';
+    if (!ok) reason = `status=${r.status} batchLen=${b.length}`;
+    if (ok && sc.expectTopic && r.topic.id !== sc.expectTopic) {
+      ok = false;
+      reason = `topic expected=${sc.expectTopic} actual=${r.topic.id}`;
+    }
+    if (ok && sc.forbidRe) {
+      for (const item of b) {
+        const txt = `${item.primary} ${item.secondary} ${item.adviceText || ''}`;
+        if (sc.forbidRe.test(txt)) {
+          ok = false;
+          reason = `forbidRe matched in ${item.id}: ${txt.slice(0, 70)}`;
+          break;
+        }
+      }
+    }
+    if (ok) specPassed++;
+    else specFailures.push({ dim: sc.dim, input: sc.input, topic: r.topic?.id || r.status, reason });
+  }
+
   const matchAccPct = Number(((matchPass / fullMatchSuite.length) * 100).toFixed(2));
   const rankRatePct = Number(((rankPassed / rankTotal) * 100).toFixed(2));
   const sweetSpotPct = Number(((funInSweetSpot / Math.max(1, funEligibleTopics)) * 100).toFixed(2));
@@ -839,6 +995,13 @@ function run() {
       accuracyPct: Number(((factPassed / Math.max(1, factRuns)) * 100).toFixed(2)),
       failures: factFailures // COMPLETE output, never truncated
     },
+    specificEventConsistency: {
+      distinctInputs: specificEventCases.length,
+      passed: specPassed,
+      failed: specFailures.length,
+      accuracyPct: Number(((specPassed / Math.max(1, specificEventCases.length)) * 100).toFixed(2)),
+      failures: specFailures
+    },
     rankingComparisons: {
       totalRuns: rankTotal,
       passed: rankPassed,
@@ -873,6 +1036,8 @@ function run() {
   if (uniqueFactInputs.size < 150) gates.push(`Distinct fact inputs ${uniqueFactInputs.size} < 150`);
   if (factRuns < 450) gates.push(`Total fact consistency runs ${factRuns} < 450`);
   if (factFailures.length > 0) gates.push(`Factual consistency failures: ${factFailures.length}`);
+  if (specificEventCases.length < 50) gates.push(`Specific-event consistency tests ${specificEventCases.length} < 50`);
+  if (specFailures.length > 0) gates.push(`Specific-event consistency failures: ${specFailures.length}`);
   if (rankRatePct < 98) gates.push(`Dynamic ranking comparison rate ${rankRatePct}% < 98%`);
   if (sweetSpotPct < 95) gates.push(`Sweet-spot hit rate ${sweetSpotPct}% < 95%`);
   if (withinDup > 0) gates.push(`Within-group duplicates: ${withinDup}`);

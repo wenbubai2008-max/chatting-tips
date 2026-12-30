@@ -2013,6 +2013,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "covering_others"
+      ],
       "text": {
         "zh": "自己的活干完了还得替别人收尾，难怪你这么气。"
       },
@@ -8778,6 +8781,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "revisions"
+      ],
       "text": {
         "zh": "明明改来改去不是你的问题，最后却要你来兜底，换谁都会火大。"
       },
@@ -21531,6 +21537,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "after_hours_msg"
+      ],
       "text": {
         "zh": "下班时间还被工作群轰炸真的太影响心情了。如果不是火烧眉毛的事，先让消息躺一会儿，先把晚饭安稳吃完。"
       }
@@ -21560,6 +21569,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "want_resign"
+      ],
       "text": {
         "zh": "能把你逼到想辞职，说明这段时间真的太委屈自己了。今晚别做决定，先把气撒出来，我站你这边。"
       }
@@ -21618,6 +21630,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "revisions"
+      ],
       "text": {
         "zh": "辛辛苦苦做了两天说改就改，换谁都要气炸了！这真的不是你的问题，纯属上面没想清楚。"
       },
@@ -21653,6 +21668,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "blamed"
+      ],
       "text": {
         "zh": "被甩锅真的太憋屈了，凭什么别人偷懒要你来善后。你现在肯定一肚子火，要不要细说说怎么回事？"
       }
@@ -21682,6 +21700,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "empty_promise"
+      ],
       "text": {
         "zh": "这饼画得都快把人撑着了，实际好处一点没见到。你心里门儿清就行，别被那些空话内耗到自己。"
       }
@@ -21711,6 +21732,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "public_scold"
+      ],
       "text": {
         "zh": "在大家面前甩脸色也太没分寸了，你当时能忍住没发作已经很有修养了，别拿别人的没礼貌惩罚自己。"
       }
@@ -21740,6 +21764,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "meeting"
+      ],
       "text": {
         "zh": "两个小时无效开会简直是对生命的消耗，辛苦你的耳朵和耐心了，赶紧去喝杯喜欢的缓一缓。"
       }
@@ -28272,6 +28299,9 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "dinner_explain"
+      ],
       "text": {
         "zh": "老熟人聚餐啦，全程都在聊工作和抢最后一块肉，不过听你这么问，我还有点开心。"
       },

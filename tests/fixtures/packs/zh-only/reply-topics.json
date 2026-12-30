@@ -530,7 +530,8 @@
           "zh": "今天肯定太耗神了，脑子一时停不下来。别硬逼自己睡，我陪你待会儿等你放松下来。"
         }
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "woke",
@@ -5295,8 +5296,66 @@
         "text": {
           "zh": "你生气太正常了，这种工作确实让人心累。想继续吐槽的话我听着呢。"
         }
+      },
+      {
+        "optionId": "rep-workrant-02",
+        "direction": "understanding",
+        "stageMin": 1,
+        "surprise": 20,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "comfort"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "听着就让人觉得心累。今天遇到这种事生气太正常了，不用一个人憋着。"
+        }
+      },
+      {
+        "optionId": "rep-workrant-03",
+        "direction": "accompany",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "辛苦了，今天确实挺让人消耗的。如果你还想接着吐槽或者说说话，我都在这儿听着。"
+        }
+      },
+      {
+        "optionId": "rep-workrant-04",
+        "direction": "support",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 70,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "support"
+        ],
+        "text": {
+          "zh": "忙完手头先让自己喘口气吧，今晚尽量别再反复想这些烦心事了，别让别人的问题继续消耗你。"
+        }
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "ask_you_where",
@@ -6704,10 +6763,11 @@
           "curiosity"
         ],
         "text": {
-          "zh": "嗨，昨天的消息不用在意啦。刚好想到件挺好玩的事，顺手跟你分享一下。"
+          "zh": "嗨，刚才忙的话不用在意啦。刚好想到件挺好玩的事，顺手跟你分享一下。"
         }
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "slow_reply",
@@ -6850,7 +6910,8 @@
       {
         "ref": "chat-415"
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "awkward_silence",
@@ -10891,7 +10952,8 @@
       {
         "ref": "chat-065"
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "concert_event",
