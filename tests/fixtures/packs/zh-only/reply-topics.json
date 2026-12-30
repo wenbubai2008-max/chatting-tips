@@ -291,6 +291,7 @@
         "technique": [
           "empathy"
         ],
+        "timeOfDay": "evening",
         "text": {
           "zh": "肯定是累着了，今晚就别熬夜了，早点睡个好觉。"
         }
@@ -351,10 +352,16 @@
         "ref": "chat-458"
       },
       {
-        "ref": "chat-459"
+        "ref": "chat-459",
+        "applicableDirections": [
+          "user_self_state"
+        ]
       },
       {
-        "ref": "chat-465"
+        "ref": "chat-465",
+        "applicableDirections": [
+          "user_self_state"
+        ]
       },
       {
         "ref": "chat-468",
@@ -363,6 +370,9 @@
         ],
         "requires": [
           "late_night"
+        ],
+        "applicableDirections": [
+          "user_self_state"
         ]
       },
       {
@@ -1282,6 +1292,7 @@
         "technique": [
           "teasing"
         ],
+        "timeOfDay": "evening",
         "text": {
           "zh": "恭喜解锁下班成就！今晚的自由时间正式开始。"
         }
@@ -4003,6 +4014,7 @@
         "technique": [
           "empathy"
         ],
+        "timeOfDay": "evening",
         "text": {
           "zh": "听到你平安到家就踏实多了，今晚好好放松一下吧。"
         }
@@ -8924,22 +8936,40 @@
     ],
     "options": [
       {
-        "ref": "chat-042"
+        "ref": "chat-042",
+        "excludes": [
+          "day_off"
+        ]
       },
       {
-        "ref": "chat-488"
+        "ref": "chat-488",
+        "excludes": [
+          "day_off"
+        ]
       },
       {
-        "ref": "chat-489"
+        "ref": "chat-489",
+        "excludes": [
+          "day_off"
+        ]
       },
       {
-        "ref": "chat-515"
+        "ref": "chat-515",
+        "excludes": [
+          "day_off"
+        ]
       },
       {
-        "ref": "chat-644"
+        "ref": "chat-644",
+        "excludes": [
+          "day_off"
+        ]
       },
       {
-        "ref": "chat-849"
+        "ref": "chat-849",
+        "excludes": [
+          "day_off"
+        ]
       },
       {
         "optionId": "rep-didnth-01",
@@ -8956,6 +8986,9 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "day_off"
         ],
         "text": {
           "zh": "完全没关系呀，有时候什么都不安排的一天反而最能让脑子歇过来。"
@@ -8976,6 +9009,9 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "day_off"
         ],
         "text": {
           "zh": "平时那么辛苦，偶尔这样彻彻底底放空一天本来就是你应得的。"

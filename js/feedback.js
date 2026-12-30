@@ -12,6 +12,7 @@
   const MAX_BYTES = 500 * 1024;
   const COMPACT_THRESHOLD_BYTES = 450 * 1024;
   const SURPRISE_BUCKETS = ['0-20', '21-40', '41-60', '61-80', '81-100'];
+  const VALID_SOURCES = new Set(['reply', 'opener', 'polish', 'library']);
 
   function getSurpriseBucket(val) {
     const n = Number(val ?? 45);
@@ -22,22 +23,36 @@
     return '81-100';
   }
 
+  function normSource(src) {
+    const s = String(src || 'reply').toLowerCase();
+    return VALID_SOURCES.has(s) ? s : 'reply';
+  }
+
   function createEmptyState() {
     return {
-      schemaVersion: 1,
+      schemaVersion: 2,
       enabled: true,
       shownRecent: [],
       copiedRecent: [],
       dislikedIds: [],
+      // Current display impression tracking (not persisted forever; bounded to active session)
+      currentVotes: {}, // { [phraseId]: 'like' | 'dislike' }
+      copiedInCurrentDisplay: {}, // { [phraseId]: true }
       byPhrase: {},
       byTopic: {},
+      bySource: {
+        reply: { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 },
+        opener: { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 },
+        polish: { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 },
+        library: { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 }
+      },
       byDirection: {},
       bySurpriseBucket: {
-        '0-20': { shown: 0, copied: 0, liked: 0, disliked: 0 },
-        '21-40': { shown: 0, copied: 0, liked: 0, disliked: 0 },
-        '41-60': { shown: 0, copied: 0, liked: 0, disliked: 0 },
-        '61-80': { shown: 0, copied: 0, liked: 0, disliked: 0 },
-        '81-100': { shown: 0, copied: 0, liked: 0, disliked: 0 }
+        '0-20': { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 },
+        '21-40': { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 },
+        '41-60': { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 },
+        '61-80': { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 },
+        '81-100': { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 }
       },
       byPosition: {},
       byTechnique: {}
@@ -57,6 +72,16 @@
     return map[key];
   }
 
+  function decNonNeg(obj, field) {
+    obj[field] = Math.max(0, (obj[field] || 0) - 1);
+  }
+
+  function safeRate(num, den) {
+    if (!den || den <= 0) return null;
+    const pct = (Math.min(num, den) / den) * 100;
+    return Number(pct.toFixed(2));
+  }
+
   function createStore(storageKey, storage) {
     const storeKey = `${storageKey || 'liaoliangju-id-v1'}-feedback-v1`;
     const ls = storage || (typeof localStorage !== 'undefined' ? localStorage : null);
@@ -68,14 +93,16 @@
         const raw = ls.getItem(storeKey);
         if (!raw) return;
         const parsed = JSON.parse(raw);
-        if (parsed && typeof parsed === 'object' && parsed.schemaVersion === 1) {
+        if (parsed && typeof parsed === 'object' && (parsed.schemaVersion === 1 || parsed.schemaVersion === 2)) {
+          const base = createEmptyState();
           state = {
-            ...createEmptyState(),
+            ...base,
             ...parsed,
-            bySurpriseBucket: {
-              ...createEmptyState().bySurpriseBucket,
-              ...(parsed.bySurpriseBucket || {})
-            }
+            schemaVersion: 2,
+            bySource: { ...base.bySource, ...(parsed.bySource || {}) },
+            bySurpriseBucket: { ...base.bySurpriseBucket, ...(parsed.bySurpriseBucket || {}) },
+            currentVotes: parsed.currentVotes || {},
+            copiedInCurrentDisplay: parsed.copiedInCurrentDisplay || {}
           };
         }
       } catch {}
@@ -108,10 +135,13 @@
       } catch {}
     }
 
-    function recordShown(batch, topicId) {
-      if (!state.enabled || !Array.isArray(batch)) return;
+    function recordShown(batch, topicId, source = 'reply') {
+      if (!state.enabled || !Array.isArray(batch)) return { recorded: false };
       const tpKey = topicId || 'unknown';
-      const tp = ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, liked: 0, disliked: 0, refreshes: 0 });
+      const srcKey = normSource(source);
+      const tp = ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0, refreshes: 0 });
+      const srcBucket = ensureBucket(state.bySource, srcKey, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 });
+
       batch.forEach((item, idx) => {
         if (!item || !item.id || item.contentType === 'advice' || item.contentType === 'noReply') return;
         const pid = item.id;
@@ -119,85 +149,177 @@
         const sb = getSurpriseBucket(item.surprise);
         const pos = String(idx + 1);
 
+        // Start a fresh display impression for this phraseId
+        delete state.currentVotes[pid];
+        delete state.copiedInCurrentDisplay[pid];
+
         pushUniqueCap(state.shownRecent, pid, MAX_SHOWN_RECENT);
 
-        const p = ensureBucket(state.byPhrase, pid, { shown: 0, copied: 0, liked: 0, disliked: 0, topicId: tpKey, dir, surpriseBucket: sb });
+        const p = ensureBucket(state.byPhrase, pid, {
+          shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0,
+          topicId: tpKey, dir, surpriseBucket: sb, source: srcKey
+        });
         p.shown++;
         p.topicId = tpKey;
         p.dir = dir;
         p.surpriseBucket = sb;
+        p.source = srcKey;
 
         tp.shown++;
-        ensureBucket(state.byDirection, dir, { shown: 0, copied: 0, liked: 0, disliked: 0 }).shown++;
-        ensureBucket(state.bySurpriseBucket, sb, { shown: 0, copied: 0, liked: 0, disliked: 0 }).shown++;
-        ensureBucket(state.byPosition, pos, { shown: 0, copied: 0 }).shown++;
+        srcBucket.shown++;
+        ensureBucket(state.byDirection, dir, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 }).shown++;
+        ensureBucket(state.bySurpriseBucket, sb, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 }).shown++;
+        ensureBucket(state.byPosition, pos, { shown: 0, copied: 0, copiedRaw: 0 }).shown++;
 
         for (const tech of (item.technique || [])) {
           ensureBucket(state.byTechnique, tech, { shown: 0, liked: 0, disliked: 0 }).shown++;
         }
       });
       save();
+      return { recorded: true };
     }
 
     function recordRefresh(topicId) {
-      if (!state.enabled) return;
+      if (!state.enabled) return false;
       const tpKey = topicId || 'unknown';
-      ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, liked: 0, disliked: 0, refreshes: 0 }).refreshes++;
+      ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0, refreshes: 0 }).refreshes++;
       save();
+      return true;
     }
 
-    function recordCopy(item, topicId, position) {
-      if (!state.enabled || !item || !item.id) return;
-      if (item.contentType === 'advice' || item.contentType === 'noReply') return;
+    /**
+     * Records a copy ONLY when copySucceeded is explicitly true (default true when omitted for callers that guard beforehand).
+     * Repeated copies of the same displayed phrase increment `copiedRaw`,
+     * while `copied` (unique copied impressions) increments only once per impression so copyRate <= 100%.
+     */
+    function recordCopy(item, topicId, position, source = 'reply', copySucceeded = true) {
+      if (!state.enabled || !copySucceeded || !item || !item.id) return { recorded: false };
+      if (item.contentType === 'advice' || item.contentType === 'noReply') return { recorded: false };
+
       const pid = item.id;
-      const tpKey = topicId || item.topicId || state.byPhrase[pid]?.topicId || 'unknown';
-      const dir = item.displayDirection || item.direction || state.byPhrase[pid]?.dir || 'natural';
+      const pExisting = state.byPhrase[pid];
+      const tpKey = topicId || item.topicId || pExisting?.topicId || 'unknown';
+      const srcKey = normSource(source || pExisting?.source || 'reply');
+      const dir = item.displayDirection || item.direction || pExisting?.dir || 'natural';
       const sb = getSurpriseBucket(item.surprise);
 
       pushUniqueCap(state.copiedRecent, pid, MAX_COPIED_RECENT);
-      const p = ensureBucket(state.byPhrase, pid, { shown: 0, copied: 0, liked: 0, disliked: 0, topicId: tpKey, dir, surpriseBucket: sb });
-      p.copied++;
 
-      ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, liked: 0, disliked: 0, refreshes: 0 }).copied++;
-      ensureBucket(state.byDirection, dir, { shown: 0, copied: 0, liked: 0, disliked: 0 }).copied++;
-      ensureBucket(state.bySurpriseBucket, sb, { shown: 0, copied: 0, liked: 0, disliked: 0 }).copied++;
-      if (position) {
-        ensureBucket(state.byPosition, String(position), { shown: 0, copied: 0 }).copied++;
+      const p = ensureBucket(state.byPhrase, pid, {
+        shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0,
+        topicId: tpKey, dir, surpriseBucket: sb, source: srcKey
+      });
+      p.copiedRaw = (p.copiedRaw || 0) + 1;
+
+      const tp = ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0, refreshes: 0 });
+      const srcB = ensureBucket(state.bySource, srcKey, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 });
+      const dB = ensureBucket(state.byDirection, dir, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 });
+      const sB = ensureBucket(state.bySurpriseBucket, sb, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 });
+      tp.copiedRaw = (tp.copiedRaw || 0) + 1;
+      srcB.copiedRaw = (srcB.copiedRaw || 0) + 1;
+      dB.copiedRaw = (dB.copiedRaw || 0) + 1;
+      sB.copiedRaw = (sB.copiedRaw || 0) + 1;
+
+      // Only count toward unique `copied` impression rate once per display (prevents copyRate > 100%)
+      const alreadyCopiedInImpression = Boolean(state.copiedInCurrentDisplay[pid]);
+      if (!alreadyCopiedInImpression) {
+        state.copiedInCurrentDisplay[pid] = true;
+        // Ensure shown >= copied if copied directly from library without prior recordShown
+        if (p.shown === 0) {
+          p.shown = 1;
+          tp.shown++;
+          srcB.shown++;
+          dB.shown++;
+          sB.shown++;
+          if (position) ensureBucket(state.byPosition, String(position), { shown: 0, copied: 0, copiedRaw: 0 }).shown++;
+        }
+        p.copied++;
+        tp.copied++;
+        srcB.copied++;
+        dB.copied++;
+        sB.copied++;
+        if (position) {
+          const posB = ensureBucket(state.byPosition, String(position), { shown: 0, copied: 0, copiedRaw: 0 });
+          posB.copied++;
+          posB.copiedRaw = (posB.copiedRaw || 0) + 1;
+        }
+      } else if (position) {
+        const posB = ensureBucket(state.byPosition, String(position), { shown: 0, copied: 0, copiedRaw: 0 });
+        posB.copiedRaw = (posB.copiedRaw || 0) + 1;
       }
+
       save();
+      return { recorded: true, duplicateInImpression: alreadyCopiedInImpression };
     }
 
-    function recordVote(item, vote, topicId) {
-      if (!state.enabled || !item || !item.id || (vote !== 'like' && vote !== 'dislike')) return;
-      const pid = item.id;
-      const tpKey = topicId || item.topicId || state.byPhrase[pid]?.topicId || 'unknown';
-      const dir = item.displayDirection || item.direction || state.byPhrase[pid]?.dir || 'natural';
-      const sb = getSurpriseBucket(item.surprise);
-      const p = ensureBucket(state.byPhrase, pid, { shown: 0, copied: 0, liked: 0, disliked: 0, topicId: tpKey, dir, surpriseBucket: sb });
-      const tp = ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, liked: 0, disliked: 0, refreshes: 0 });
-      const d = ensureBucket(state.byDirection, dir, { shown: 0, copied: 0, liked: 0, disliked: 0 });
-      const s = ensureBucket(state.bySurpriseBucket, sb, { shown: 0, copied: 0, liked: 0, disliked: 0 });
+    /**
+     * Mutually exclusive vote per current displayed phrase:
+     * - Repeating the same vote cancels it (activeVote -> null) and decrements all counters.
+     * - Switching like <-> dislike decrements old counters and increments new counters.
+     */
+    function recordVote(item, vote, topicId, source = 'reply') {
+      if (!state.enabled || !item || !item.id || (vote !== 'like' && vote !== 'dislike')) {
+        return { recorded: false, activeVote: state.currentVotes[item?.id] || null };
+      }
 
-      if (vote === 'like') {
-        p.liked++;
-        tp.liked++;
-        d.liked++;
-        s.liked++;
-        state.dislikedIds = state.dislikedIds.filter(x => x !== pid);
+      const pid = item.id;
+      const pExisting = state.byPhrase[pid];
+      const tpKey = topicId || item.topicId || pExisting?.topicId || 'unknown';
+      const srcKey = normSource(source || pExisting?.source || 'reply');
+      const dir = item.displayDirection || item.direction || pExisting?.dir || 'natural';
+      const sb = getSurpriseBucket(item.surprise);
+
+      const p = ensureBucket(state.byPhrase, pid, {
+        shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0,
+        topicId: tpKey, dir, surpriseBucket: sb, source: srcKey
+      });
+      const tp = ensureBucket(state.byTopic, tpKey, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0, refreshes: 0 });
+      const srcB = ensureBucket(state.bySource, srcKey, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 });
+      const dB = ensureBucket(state.byDirection, dir, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 });
+      const sB = ensureBucket(state.bySurpriseBucket, sb, { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 });
+
+      const prevVote = state.currentVotes[pid] || null;
+
+      // Helper to apply/revert vote across all aggregated buckets synchronously
+      function adjustCounters(kind, delta) {
+        const field = kind === 'like' ? 'liked' : 'disliked';
+        const fn = delta > 0 ? (o => { o[field] = (o[field] || 0) + 1; }) : (o => decNonNeg(o, field));
+        fn(p);
+        fn(tp);
+        fn(srcB);
+        fn(dB);
+        fn(sB);
         for (const tech of (item.technique || [])) {
-          ensureBucket(state.byTechnique, tech, { shown: 0, liked: 0, disliked: 0 }).liked++;
-        }
-      } else {
-        p.disliked++;
-        tp.disliked++;
-        d.disliked++;
-        s.disliked++;
-        pushUniqueCap(state.dislikedIds, pid, 200);
-        for (const tech of (item.technique || [])) {
-          ensureBucket(state.byTechnique, tech, { shown: 0, liked: 0, disliked: 0 }).disliked++;
+          const tb = ensureBucket(state.byTechnique, tech, { shown: 0, liked: 0, disliked: 0 });
+          fn(tb);
         }
       }
+
+      if (prevVote === vote) {
+        // Toggle off / cancel
+        adjustCounters(prevVote, -1);
+        delete state.currentVotes[pid];
+        if (prevVote === 'dislike') {
+          state.dislikedIds = state.dislikedIds.filter(x => x !== pid);
+        }
+        save();
+        return { recorded: true, activeVote: null, action: 'cancelled' };
+      }
+
+      if (prevVote) {
+        // Revert previous vote before applying the new mutually exclusive vote
+        adjustCounters(prevVote, -1);
+      }
+      adjustCounters(vote, +1);
+      state.currentVotes[pid] = vote;
+      if (vote === 'like') {
+        state.dislikedIds = state.dislikedIds.filter(x => x !== pid);
+      } else {
+        pushUniqueCap(state.dislikedIds, pid, 200);
+      }
+
       save();
+      return { recorded: true, activeVote: vote, action: prevVote ? 'switched' : 'added' };
     }
 
     function setEnabled(flag) {
@@ -231,13 +353,14 @@
       const totalShown = phraseEntries.reduce((s, [, v]) => s + (v.shown || 0), 0);
       if (totalShown === 0 && Object.keys(state.byTopic).length === 0) {
         return {
-          schemaVersion: 1,
+          schemaVersion: 2,
           enabled: state.enabled,
           hasData: false,
           storageBytes: getStorageBytes(),
+          sources: createEmptyState().bySource,
           topics: [],
           directions: {},
-          surpriseBuckets: SURPRISE_BUCKETS.reduce((acc, b) => { acc[b] = { shown: 0, copied: 0, copyRate: null }; return acc; }, {}),
+          surpriseBuckets: SURPRISE_BUCKETS.reduce((acc, b) => { acc[b] = { shown: 0, copied: 0, copyRatePct: null }; return acc; }, {}),
           techniques: {},
           positions: {},
           topDislikedPhrases: [],
@@ -245,32 +368,36 @@
         };
       }
 
-      const rate = (num, den) => (den > 0 ? Number(((num / den) * 100).toFixed(2)) : null);
       const topics = Object.entries(state.byTopic).map(([id, v]) => ({
         topicId: id,
         shown: v.shown || 0,
         copied: v.copied || 0,
+        copiedRaw: v.copiedRaw || v.copied || 0,
         liked: v.liked || 0,
         disliked: v.disliked || 0,
         refreshes: v.refreshes || 0,
-        copyRatePct: rate(v.copied || 0, v.shown || 0)
+        copyRatePct: safeRate(v.copied || 0, v.shown || 0)
       }));
+      const sources = {};
+      for (const [k, v] of Object.entries(state.bySource)) {
+        sources[k] = { ...v, copyRatePct: safeRate(v.copied || 0, v.shown || 0) };
+      }
       const directions = {};
       for (const [k, v] of Object.entries(state.byDirection)) {
-        directions[k] = { ...v, copyRatePct: rate(v.copied || 0, v.shown || 0) };
+        directions[k] = { ...v, copyRatePct: safeRate(v.copied || 0, v.shown || 0) };
       }
       const surpriseBuckets = {};
       for (const b of SURPRISE_BUCKETS) {
-        const v = state.bySurpriseBucket[b] || { shown: 0, copied: 0, liked: 0, disliked: 0 };
-        surpriseBuckets[b] = { ...v, copyRatePct: rate(v.copied || 0, v.shown || 0) };
+        const v = state.bySurpriseBucket[b] || { shown: 0, copied: 0, copiedRaw: 0, liked: 0, disliked: 0 };
+        surpriseBuckets[b] = { ...v, copyRatePct: safeRate(v.copied || 0, v.shown || 0) };
       }
       const techniques = {};
       for (const [k, v] of Object.entries(state.byTechnique)) {
-        techniques[k] = { ...v, likeRatePct: rate(v.liked || 0, v.shown || 0) };
+        techniques[k] = { ...v, likeRatePct: safeRate(v.liked || 0, v.shown || 0) };
       }
       const positions = {};
       for (const [k, v] of Object.entries(state.byPosition)) {
-        positions[k] = { ...v, copyRatePct: rate(v.copied || 0, v.shown || 0) };
+        positions[k] = { ...v, copyRatePct: safeRate(v.copied || 0, v.shown || 0) };
       }
       const topDislikedPhrases = phraseEntries
         .filter(([, v]) => (v.disliked || 0) > 0)
@@ -283,10 +410,11 @@
         .slice(0, 20);
 
       return {
-        schemaVersion: 1,
+        schemaVersion: 2,
         enabled: state.enabled,
         hasData: true,
         storageBytes: getStorageBytes(),
+        sources,
         topics,
         directions,
         surpriseBuckets,
@@ -298,15 +426,17 @@
     }
 
     function exportCsv() {
-      const rows = ['phraseId,topicId,direction,surpriseBucket,shown,copied,liked,disliked'];
+      const rows = ['phraseId,source,topicId,direction,surpriseBucket,shown,copied,copiedRaw,liked,disliked'];
       for (const [pid, v] of Object.entries(state.byPhrase)) {
         rows.push([
           pid,
+          v.source || 'reply',
           v.topicId || '',
           v.dir || '',
           v.surpriseBucket || '',
           v.shown || 0,
           v.copied || 0,
+          v.copiedRaw || v.copied || 0,
           v.liked || 0,
           v.disliked || 0
         ].join(','));

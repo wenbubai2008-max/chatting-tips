@@ -267,6 +267,35 @@
       const conversationDirection = detectConversationDirection(rawMessage, words || [], subject, opts);
       facts.add(`dir:${conversationDirection}`);
 
+      // Structured mealType detection (V2.3.1)
+      let mealType = 'unknown';
+      if (facts.has('breakfast')) mealType = 'breakfast';
+      else if (facts.has('lunch')) mealType = 'lunch';
+      else if (facts.has('dinner')) mealType = 'dinner';
+      else if (facts.has('late_snack')) mealType = 'supper';
+      if (mealType !== 'unknown') facts.add(`meal:${mealType}`);
+
+      // Structured timeOfDay detection (V2.3.1)
+      let timeOfDay = 'unknown';
+      if (/早上|早晨|今早|明早|清晨|上午|\btadi\s+pagi\b|\bbesok\s+pagi\b|\bpagi\s+ini\b|\bpagi\b|\bsarapan\b/i.test(combined)) {
+        timeOfDay = 'morning';
+      } else if (/中午|下午|午后|午饭|午餐|\bsiang\s+ini\b|\bsiang\b|\bsore\s+ini\b|\bsore\b/i.test(combined)) {
+        timeOfDay = 'afternoon';
+      } else if (/今晚|晚上|傍晚|晚饭|晚餐|\bmalam\s+ini\b|\bsore\s+nanti\b/i.test(combined)) {
+        timeOfDay = 'evening';
+      } else if (/半夜|深夜|凌晨|熬夜|夜宵|宵夜|\btengah\s+malam\b|\bdini\s+hari\b/i.test(combined)) {
+        timeOfDay = 'night';
+      } else if (mealType === 'breakfast') {
+        timeOfDay = 'morning';
+      } else if (mealType === 'lunch') {
+        timeOfDay = 'afternoon';
+      } else if (mealType === 'dinner') {
+        timeOfDay = 'evening';
+      } else if (mealType === 'supper') {
+        timeOfDay = 'night';
+      }
+      if (timeOfDay !== 'unknown') facts.add(`tod:${timeOfDay}`);
+
       const polarity = (
         eventState === 'cancelled' ||
         resultState === 'negative' ||
@@ -274,7 +303,9 @@
         facts.has('exam_fail') ||
         facts.has('no_promotion') ||
         facts.has('not_tired') ||
-        facts.has('day_off')
+        facts.has('day_off') ||
+        facts.has('not_home') ||
+        facts.has('not_overtime')
       ) ? 'negative' : 'affirmative';
 
       // Backward-compatible timeState alias
@@ -287,6 +318,8 @@
         timeState,
         resultState,
         relativeTime,
+        mealType,
+        timeOfDay,
         polarity,
         facts,
         words
@@ -335,6 +368,9 @@
         timeState: p.timeState || 'any',
         resultState: p.resultState || 'any',
         relativeTime: p.relativeTime || 'any',
+        mealType: p.mealType || 'any',
+        timeOfDay: p.timeOfDay || 'any',
+        applicableDirections: Array.isArray(p.applicableDirections) ? p.applicableDirections : null,
         polarity: p.polarity || 'affirmative',
         intent: p.intent || 'share',
         contentType: p.contentType || 'reply',
@@ -426,6 +462,9 @@
           timeState: option.timeState || base.timeState || 'any',
           resultState: option.resultState || base.resultState || 'any',
           relativeTime: option.relativeTime || base.relativeTime || 'any',
+          mealType: option.mealType || base.mealType || 'any',
+          timeOfDay: option.timeOfDay || base.timeOfDay || 'any',
+          applicableDirections: Array.isArray(option.applicableDirections) ? option.applicableDirections : (base.applicableDirections || null),
           polarity: option.polarity || base.polarity || 'affirmative',
           intent: option.intent || base.intent || 'share',
           contentType: option.contentType || base.contentType || 'reply',
@@ -469,6 +508,9 @@
         timeState: option.timeState || 'any',
         resultState: option.resultState || 'any',
         relativeTime: option.relativeTime || 'any',
+        mealType: option.mealType || 'any',
+        timeOfDay: option.timeOfDay || 'any',
+        applicableDirections: Array.isArray(option.applicableDirections) ? option.applicableDirections : null,
         polarity: option.polarity || 'affirmative',
         intent: option.intent || 'share',
         contentType,
@@ -531,7 +573,26 @@
         if ((optRelTime === 'past' || optRelTime === 'future') && inRelTime !== 'unknown' && optRelTime !== inRelTime) return false;
       }
 
-      // 7. polarity conflict
+      // 7. applicableDirections conflict (strict speaker-direction guard, V2.3.1)
+      if (Array.isArray(opt.applicableDirections) && opt.applicableDirections.length > 0 && inputFacts.conversationDirection) {
+        if (!opt.applicableDirections.includes(inputFacts.conversationDirection)) return false;
+      }
+
+      // 8. mealType conflict (breakfast vs lunch vs dinner vs supper, V2.3.1)
+      const optMeal = opt.mealType || 'any';
+      const inMeal = inputFacts.mealType || 'unknown';
+      if (optMeal !== 'any') {
+        if (inMeal !== 'unknown' && optMeal !== inMeal) return false;
+      }
+
+      // 9. timeOfDay conflict (morning vs afternoon vs evening vs night, V2.3.1)
+      const optTod = opt.timeOfDay || 'any';
+      const inTod = inputFacts.timeOfDay || 'unknown';
+      if (optTod !== 'any') {
+        if (inTod !== 'unknown' && optTod !== inTod) return false;
+      }
+
+      // 10. polarity conflict
       if (opt.polarity === 'affirmative' && inputFacts.polarity === 'negative' && (opt.excludes?.includes('cancelled') || optResult === 'positive')) {
         return false;
       }
@@ -1025,8 +1086,18 @@
       // 3b. Hard local-negation topic suppression (prevents negated event from matching affirmative topic)
       if (inputFacts) {
         if (inputFacts.facts.has('day_off')) {
-          const nsIdx = topicById.get('night_shift_work');
-          if (nsIdx !== undefined) hits.delete(nsIdx);
+          for (const suppressId of ['night_shift_work', 'busy', 'overtime']) {
+            const sIdx = topicById.get(suppressId);
+            if (sIdx !== undefined) hits.delete(sIdx);
+          }
+        }
+        if (inputFacts.facts.has('not_home')) {
+          const hIdx = topicById.get('home');
+          if (hIdx !== undefined) hits.delete(hIdx);
+        }
+        if (inputFacts.facts.has('not_overtime')) {
+          const otIdx = topicById.get('overtime');
+          if (otIdx !== undefined) hits.delete(otIdx);
         }
         if (inputFacts.facts.has('not_tired')) {
           const tIdx = topicById.get('tired');
