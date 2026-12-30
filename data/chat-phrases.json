@@ -463,13 +463,13 @@
       "categoryId": "reconnect",
       "category": "久未联系",
       "situation": "隔了一阵想问候",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "好久没听到你的消息了。你这阵子过得还好吗？",
         "id": "Udah lama nggak dengar kabar kamu. Gimana kabarmu belakangan ini?"
       },
-      "surprise": 42,
+      "surprise": 38,
       "warmth": 80,
       "clarity": 93,
       "engagement": 82,
@@ -635,13 +635,13 @@
       "categoryId": "reconnect",
       "category": "久未联系",
       "situation": "隔很久才敢联系",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "好几次想给你发消息，结果拖得越久越不知道怎么开口。干脆先说一声，嗨。",
         "id": "Beberapa kali mau ngechat kamu, tapi makin lama malah makin bingung mau mulai dari mana. Jadi… hai. 😄"
       },
-      "surprise": 67,
+      "surprise": 46,
       "warmth": 80,
       "clarity": 93,
       "engagement": 82,
@@ -1312,7 +1312,7 @@
         "zh": "那今天就聊到这儿，剩下的故事留给睡醒的你。",
         "id": "Udah dulu ya, sisa ceritanya aku simpan buat nanti pas kamu bangun. 😄"
       },
-      "surprise": 64,
+      "surprise": 40,
       "warmth": 75,
       "clarity": 91,
       "engagement": 86,
@@ -2125,7 +2125,7 @@
       "followUp": {
         "expectedReply": "对方说差点骂人",
         "text": {
-          "zh": "当时你忍住没说的那一句是什么？😂",
+          "zh": "当时你忍住没说的那一句是什么？",
           "id": "Kalimat yang tadi udah di ujung lidah tapi kamu tahan itu apa? 😂"
         }
       },
@@ -3772,8 +3772,8 @@
       "categoryId": "holiday_wish",
       "category": "节日和祝福",
       "situation": "回老家 mudik",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "路上人多吗？到家了记得跟我报个平安。",
         "id": "Perjalanannya ramai nggak? Kabarin aku ya kalau udah sampai rumah."
@@ -4023,8 +4023,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "今天临时取消真的很抱歉。下次时间你来定，我一定准时到。",
-        "id": "Maaf banget hari ini aku batalin janji mendadak. Lain kali kamu yang tentuin waktunya, aku pasti datang tepat waktu."
+        "zh": "今天临时取消真的很抱歉，下次如果你还方便，时间全由你来定。",
+        "id": "Maaf banget hari ini aku batalin mendadak. Kalau lain kali kamu masih luang, waktunya kamu aja yang tentuin ya."
       },
       "surprise": 18,
       "warmth": 90,
@@ -4204,8 +4204,8 @@
       "stageMin": 3,
       "relationship": "暧昧",
       "text": {
-        "zh": "那我们算和好了吧？为了庆祝，下次我请你喝冰茶。",
-        "id": "Berarti kita udah baikan ya? Buat ngerayainnya, nanti aku traktir es teh. 😄"
+        "zh": "那我们算和好了吧？心里这块石头总算落地了，真好。",
+        "id": "Berarti kita udah baikan ya? Rasanya lega banget akhirnya udah aman lagi."
       },
       "surprise": 18,
       "warmth": 90,
@@ -4754,12 +4754,12 @@
       "id": "chat-148",
       "categoryId": "boundary_respect",
       "category": "尊重和边界",
-      "situation": "对方不肯收礼物",
+      "situation": "对方明确表达边界或婉拒好意，大方尊重不勉强",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "好，我尊重你的意思。那下次你来挑地方，我们各付各的。",
-        "id": "Oke, aku hargai keputusanmu. Lain kali kamu yang pilih tempat, kita bayar masing-masing aja."
+        "zh": "好，我完全尊重你的意思，按你觉得舒服的方式来就好。",
+        "id": "Oke, aku sepenuhnya menghargai keputusanmu, ikut cara yang paling bikin kamu nyaman aja ya."
       },
       "surprise": 8,
       "warmth": 90,
@@ -5552,7 +5552,7 @@
       "followUp": {
         "expectedReply": "对方说风很大 kencang banget",
         "text": {
-          "zh": "那头发这么整齐的照片是怎么拍到的？😂",
+          "zh": "那头发这么整齐的照片是怎么拍到的？",
           "id": "Terus kok rambut kamu bisa rapi gitu di foto? 😂"
         }
       },
@@ -5806,7 +5806,7 @@
         "zh": "这一路有没有哪个地方，本来只是路过，结果舍不得走？",
         "id": "Ada tempat yang tadinya cuma mau kamu lewatin, tapi malah bikin betah nggak?"
       },
-      "surprise": 64,
+      "surprise": 48,
       "warmth": 80,
       "clarity": 93,
       "engagement": 86,
@@ -5920,7 +5920,7 @@
       "followUp": {
         "expectedReply": "对方说直接讲 cepetan",
         "text": {
-          "zh": "好好好，悬念到此结束。😂",
+          "zh": "好好好，悬念到此结束。",
           "id": "Iya, iya, langsung ke intinya aja deh. 😂"
         }
       },
@@ -6637,7 +6637,7 @@
       "followUp": {
         "expectedReply": "对方说你先 kamu dulu",
         "text": {
-          "zh": "好，我翻翻相册，尽量挑张看起来过得不错的。😂",
+          "zh": "好，我翻翻相册，尽量挑张看起来过得不错的。",
           "id": "Oke, aku cari dulu foto yang bikin hidupku kelihatan lumayan. 😂"
         }
       },
@@ -7455,8 +7455,8 @@
       "categoryId": "voice_call",
       "category": "语音和电话",
       "situation": "想约个语音时间",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "你比较喜欢提前约好打电话，还是想聊了就发消息问一声？",
         "id": "Kamu lebih suka janjian dulu buat teleponan atau langsung ditanya lewat chat pas lagi pengen ngobrol?"
@@ -8013,7 +8013,7 @@
       "followUp": {
         "expectedReply": "对方问你希望什么",
         "text": {
-          "zh": "我希望你是想约我出去。😄",
+          "zh": "我希望你是想约我出去。",
           "id": "Aku sih berharap kamu mau ngajak aku jalan. 😄"
         }
       },
@@ -8268,7 +8268,7 @@
       "followUp": {
         "expectedReply": "对方说我也是 aku juga",
         "text": {
-          "zh": "那下次见面，开场白也能省了。😄",
+          "zh": "那下次见面，开场白也能省了。",
           "id": "Berarti lain kali ketemu bisa langsung lanjut cerita ya. 😄"
         }
       },
@@ -8580,7 +8580,7 @@
         "zh": "今天这太阳也太敬业了。你现在是在吹空调，还是靠冰饮续命？",
         "id": "Matahari hari ini rajin banget ya. Kamu sekarang lagi ngadem pakai AC atau bertahan hidup pakai minuman dingin? 😄"
       },
-      "surprise": 70,
+      "surprise": 48,
       "warmth": 78,
       "clarity": 93,
       "engagement": 84,
@@ -8728,7 +8728,7 @@
         "zh": "这杯咖啡是用来提神的，还是纯粹给今天一点甜头？",
         "id": "Kopi ini tugasnya buat bikin melek, atau cuma buat kasih hadiah manis buat hari ini? 😄"
       },
-      "surprise": 62,
+      "surprise": 48,
       "warmth": 78,
       "clarity": 93,
       "engagement": 84,
@@ -8762,8 +8762,8 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "刚吃完，今天总算没糊弄肚子。你呢，吃过了还是还在挑？",
-        "id": "Baru aja selesai makan nih, hari ini lumayan niat makannya. Kamu gimana, udah makan atau masih pilih-pilih menu?"
+        "zh": "肚子这边正在认真对待呢，你呢，今天吃得合胃口吗？",
+        "id": "Urusan perut lagi aman terkendali kok. Kamu sendiri gimana, hari ini makannya enak nggak?"
       },
       "surprise": 58,
       "warmth": 78,
@@ -8802,7 +8802,7 @@
         "zh": "早呀！今天醒来是精神满满，还是还想跟枕头再续五分钟？",
         "id": "Pagi! Bangun hari ini udah langsung segar, atau masih pengen nego lima menit lagi sama bantal? 😄"
       },
-      "surprise": 64,
+      "surprise": 48,
       "warmth": 78,
       "clarity": 93,
       "engagement": 84,
@@ -9080,7 +9080,7 @@
       "followUp": {
         "expectedReply": "对方讲了做法",
         "text": {
-          "zh": "听你讲完觉得更厉害了，换我做大概在第二步就放弃点外卖了。😂",
+          "zh": "听你讲完觉得更厉害了，换我做大概第二步就放弃点外卖了。",
           "id": "Dengar prosesnya malah makin salut. Kalau aku yang bikin, kayaknya langkah kedua udah nyerah terus buka aplikasi pesan makan. 😂"
         }
       },
@@ -9958,12 +9958,12 @@
       "id": "chat-303",
       "categoryId": "first_meet",
       "category": "初次认识",
-      "situation": "在线下活动或聚会上聊过几句，回去后加上联系方式",
+      "situation": "刚加上联系方式初次问候，真诚表达聊得投机",
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "刚到家就想起刚才那段聊得挺投机的，留个联系方式感觉挺好的。",
-        "id": "Baru sampai rumah langsung kepikiran obrolan kita tadi, seneng deh bisa tukeran kontak."
+        "zh": "刚才那段聊得挺投机的，能留个联系方式感觉挺好的。",
+        "id": "Obrolan kita tadi nyambung banget, senang deh bisa saling simpan kontak."
       },
       "surprise": 36,
       "warmth": 82,
@@ -9995,7 +9995,7 @@
         "zh": "在群里刷到你好几次了，这次总算把人从群里捞出来了。",
         "id": "Udah beberapa kali lihat kamu di grup, akhirnya kesampaian juga kenalan langsung."
       },
-      "surprise": 58,
+      "surprise": 48,
       "warmth": 74,
       "clarity": 91,
       "engagement": 83,
@@ -11331,8 +11331,8 @@
       "followUp": {
         "expectedReply": "对方笑说快讲听着呢",
         "text": {
-          "zh": "刚才我点外卖备注不要香菜，结果老板给我单装了一整袋香菜当赠品，我直接看傻了。",
-          "id": "Tadi aku pesan makan pakai catatan tanpa seledri, eh malah dikasih satu plastik penuh seledri bonus. Bengong langsung aku."
+          "zh": "长话短说就是今天计划全被打乱了，还好能跟你吐个槽顺顺气。",
+          "id": "Singkatnya rencana hari ini jadi berantakan semua, untung bisa numpang curhat ke kamu biar agak lega."
         }
       },
       "subject": "any",
@@ -11680,7 +11680,7 @@
         "callback",
         "detail"
       ],
-      "direction": "natural",
+      "direction": "accompany",
       "qualityScore": 91,
       "subject": "any",
       "timeState": "any",
@@ -12862,7 +12862,7 @@
         "zh": "你这两字回得很有领导批复的气场，我是不是该回一句‘收到’？",
         "id": "Balasan singkat kamu auranya kayak bos lagi acc laporan nih, aku harus jawab 'siap laksanakan' nggak?"
       },
-      "surprise": 68,
+      "surprise": 48,
       "warmth": 80,
       "clarity": 93,
       "engagement": 89,
@@ -13388,7 +13388,7 @@
         "zh": "这周过得怎么样？感觉时间一溜烟就过去一半了。",
         "id": "Minggu ini gimana? Kerasa cepet banget ya, tahu-tahu udah mau lewat aja."
       },
-      "surprise": 28,
+      "surprise": 34,
       "warmth": 77,
       "clarity": 95,
       "engagement": 82,
@@ -13400,7 +13400,7 @@
         "detail",
         "empathy"
       ],
-      "direction": "natural",
+      "direction": "understanding",
       "qualityScore": 89,
       "subject": "any",
       "timeState": "any",
@@ -13448,7 +13448,7 @@
         "zh": "感觉咱们俩像在写跨洋信件，一天一封，反而有种复古的慢节奏。",
         "id": "Obrolan kita rasanya kayak surat-suratan zaman dulu ya, sehari sekali balas tapi malah ada sensasi santainya."
       },
-      "surprise": 68,
+      "surprise": 44,
       "warmth": 80,
       "clarity": 92,
       "engagement": 86,
@@ -13950,7 +13950,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "等你的消息等到咖啡都凉了，罚你今晚多跟我聊五分钟不过分吧？",
-        "id": "Nungguin balasan kamu sampai kopiku keburu dingin nih, boleh minta denda ngobrol tambahan lima menit malam ini nggak?"
+        "id": "Nungguin balasan kamu sampai kopiku keburu dingin nih, tebus pakai ngobrol tambahan lima menit malam ini boleh dong?"
       },
       "surprise": 66,
       "warmth": 87,
@@ -14130,7 +14130,7 @@
       "followUp": {
         "expectedReply": "对方被逗笑说刚才确实词穷了",
         "text": {
-          "zh": "正常，聊天哪有一直不卡壳的，我来抛个轻松的：你最近单曲循环最多的是哪首歌？",
+          "zh": "正常，聊天哪有不卡壳的，换个轻松的：你最近单曲循环最多的是哪首歌？",
           "id": "Wajar kok, ngobrol kan nggak mungkin selalu mulus. Aku lempar topik ringan deh: lagu apa yang paling sering kamu puter belakangan?"
         }
       },
@@ -14881,10 +14881,10 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "时间不早啦，今天跟你聊得挺开心的，你早点休息，晚安。",
-        "id": "Udah lumayan malam nih, seneng banget bisa ngobrol sama kamu hari ini. Istirahat ya, selamat malam."
+        "zh": "今天跟你聊得挺开心的，先把今天收个尾，晚安。",
+        "id": "Seneng banget ngobrol sama kamu hari ini. Kita tutup hari ini dulu ya, selamat malam."
       },
-      "surprise": 26,
+      "surprise": 42,
       "warmth": 84,
       "clarity": 97,
       "engagement": 76,
@@ -14896,7 +14896,7 @@
         "recognition",
         "empathy"
       ],
-      "direction": "gentle_close",
+      "direction": "heartfelt",
       "qualityScore": 92,
       "subject": "any",
       "timeState": "any",
@@ -14944,8 +14944,8 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "你明天还要早起吧？我不拉着你熬夜了，赶紧睡个好觉。",
-        "id": "Besok kamu harus bangun pagi kan? Jangan begadang gara-gara ngobrol sama aku, buruan tidur yang nyenyak ya."
+        "zh": "你明天还要早起吧？我不拉着你聊晚了，早点休息，晚安。",
+        "id": "Besok kamu harus bangun pagi kan? Aku nggak mau bikin kamu kemaleman, istirahat ya, selamat malam."
       },
       "surprise": 30,
       "warmth": 87,
@@ -15174,8 +15174,8 @@
       "categoryId": "natural_close",
       "category": "自然收尾",
       "situation": "熟悉阶段，晚上聊得很开心，准备去洗澡睡觉自然收尾",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "我去洗个澡准备睡啦，今晚听你讲这些挺解压的，早点休息哦。",
         "id": "Aku mau mandi terus tidur nih. Obrolan malam ini beneran bikin rileks, kamu juga jangan tidur kemaleman ya."
@@ -15509,7 +15509,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "感觉你今天挺消耗精力的，快去歇着吧，不用撑着陪我聊，晚安。",
-        "id": "Kerasa banget hari ini kamu udah terkuras energinya. Langsung istirahat aja ya, nggak usah dipaksain nemenin aku chat, selamat malam."
+        "id": "Kerasa banget hari ini kamu udah capek banget. Langsung istirahat aja ya, nggak usah dipaksain nemenin aku chat, tidur nyenyak ya."
       },
       "surprise": 34,
       "warmth": 92,
@@ -15741,7 +15741,7 @@
         "zh": "我盲猜一下，今天是认真干饭派，还是随便糊弄一口派？",
         "id": "Aku tebak ya, hari ini tim makan beneran atau tim yang penting keisi dulu?"
       },
-      "surprise": 64,
+      "surprise": 48,
       "warmth": 68,
       "clarity": 92,
       "engagement": 88,
@@ -17189,12 +17189,12 @@
       "id": "chat-525",
       "categoryId": "good_news",
       "category": "分享好消息",
-      "situation": "对方说项目上线没出bug，反响还很好",
+      "situation": "对方说完成了重要任务或项目，轻松送上肯定与庆祝",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "零事故顺利上线还拿了好评，今天你在公司绝对走路带风！",
-        "id": "Launch mulus tanpa masalah dan langsung dapat respons positif, hari ini di kantor kamu pasti jalan penuh percaya diri ya!"
+        "zh": "这么漂亮地搞定一件大事，今天走路都该带风了吧！",
+        "id": "Berhasil beresin hal besar semulus itu, hari ini rasanya pasti lega dan bangga banget ya!"
       },
       "surprise": 64,
       "warmth": 82,
@@ -19475,7 +19475,7 @@
         "zh": "大晚上发这个多少有点不讲武德了，我刚准备睡觉，肚子直接抗议了。",
         "id": "Upload foto makanan jam segini agak keterlaluan sih, baru mau tidur perutku langsung protes nih."
       },
-      "surprise": 68,
+      "surprise": 48,
       "warmth": 76,
       "clarity": 93,
       "engagement": 89,
@@ -20048,8 +20048,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "雨天配一杯热饮，画面安静得像部慢节奏电影，今天心情还不错吧？",
-        "id": "Hujan ditemani minuman hangat, suasananya tenang banget kayak film santai. Hari ini mood lagi bagus ya?"
+        "zh": "下雨天整个画面都静下来了，今天心情还不错吧？",
+        "id": "Hari hujan gini suasananya jadi tenang banget, mood kamu hari ini lumayan bagus kan?"
       },
       "surprise": 36,
       "warmth": 86,
@@ -20416,8 +20416,8 @@
       "stageMin": 4,
       "relationship": "恋爱",
       "text": {
-        "zh": "太拼了！快去拉伸喝点温水，今晚的按摩名额先给你留着。",
-        "id": "Hebat banget usahanya! Jangan lupa stretching sama minum air hangat, jatah pijat malam ini udah aku siapin buat kamu."
+        "zh": "太拼了！今晚好好歇着，专属按摩名额先给你留着。",
+        "id": "Hebat banget usahanya! Malam ini istirahat total ya, jatah pijat spesialnya udah aku siapin buat kamu."
       },
       "surprise": 44,
       "warmth": 94,
@@ -20477,8 +20477,8 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "今晚夜班辛苦啦，记得带件薄外套和温水，后半夜降温容易着凉。",
-        "id": "Semangat ya buat shift malam hari ini, jangan lupa bawa jaket tipis sama air hangat biar nggak kedinginan pas dini hari."
+        "zh": "今晚夜班辛苦啦，后半夜降温挺折腾人的，希望这班能安安稳稳过去。",
+        "id": "Semangat ya buat shift malam hari ini, dini hari biasanya makin dingin, semoga shift-nya lancar sampai pagi."
       },
       "surprise": 30,
       "warmth": 88,
@@ -20553,10 +20553,10 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "大家都在准备洗漱躺平的时候你还得开工，这种反差确实最磨人，给你远程充点电！",
-        "id": "Pas orang lain udah siap tidur kamu malah baru mulai kerja, rasanya pasti berat banget. Aku kirim tambahan energi dari jauh ya!"
+        "zh": "大家都要躺平了你还得开工，先给你远程充点电。",
+        "id": "Pas orang lain udah mau rebahan, kamu baru mulai kerja. Aku kirim energi dulu dari jauh ya."
       },
-      "surprise": 60,
+      "surprise": 42,
       "warmth": 84,
       "clarity": 93,
       "engagement": 84,
@@ -20821,8 +20821,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "白天补觉确实不如晚上睡得踏实，先别猛地起太快，喝杯温水缓一缓。",
-        "id": "Tidur siang buat ganti jam tidur emang nggak sepuas tidur malam. Jangan langsung buru-buru bangun, minum air hangat dulu biar nggak pusing."
+        "zh": "白天补觉确实很难睡踏实，醒来昏沉沉的先赖会儿缓一缓，别急着忙。",
+        "id": "Tidur siang buat ganti jam tidur emang susah nyenyak ya, kalau masih pusing santai dulu aja, nggak usah buru-buru gerak."
       },
       "surprise": 32,
       "warmth": 88,
@@ -21492,7 +21492,7 @@
       "followUp": {
         "expectedReply": "对方笑着说半夜吃最香",
         "text": {
-          "zh": "那你是干拌派（goreng）还是带汤派（kuah）？这可是决定阵营的大问题。",
+          "zh": "你是干拌派(goreng)还是带汤派(kuah)？这可是阵营大事。",
           "id": "Kamu tim mi goreng atau tim mi kuah nih? Ini pertanyaan serius buat nentuin kubu."
         }
       },
@@ -21958,8 +21958,8 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "越逼自己睡越清醒，要不喝口温水，或者随便聊点别的转转注意力？",
-        "id": "Makin dipaksa tidur emang makin melek ya. Minum air hangat dulu yuk, atau ngobrol santai aja biar pikiran agak teralihkan?"
+        "zh": "越逼自己睡反而越清醒，要不我陪你随便聊点轻松的，困了直接睡？",
+        "id": "Makin dipaksa tidur emang makin melek ya. Mau ngobrol santai dulu nggak, nanti kalau ngantuk langsung tidur aja?"
       },
       "surprise": 14,
       "warmth": 91,
@@ -22148,7 +22148,7 @@
         "zh": "身体沉得要命、神经却亮着灯最折磨人了。先放暗屏幕躺着，我不打扰你。",
         "id": "Badan udah berat tapi pikiran masih nyala terang itu nyiksa banget ya. Redupin layar dulu terus rebahan santai, aku nggak ganggu kok."
       },
-      "surprise": 15,
+      "surprise": 30,
       "warmth": 94,
       "clarity": 94,
       "engagement": 70,
@@ -22245,7 +22245,7 @@
         "zh": "听着就好心疼，身体明明在求救了。先松开肩膀歇会儿，别跟自己较劲。",
         "id": "Dengernya jadi ikutan kasihan, badan udah minta istirahat tuh. Lemesin bahu dulu ya, nggak usah dilawan terus."
       },
-      "surprise": 10,
+      "surprise": 30,
       "warmth": 93,
       "clarity": 94,
       "engagement": 68,
@@ -22352,7 +22352,7 @@
       "followUp": {
         "expectedReply": "突然特别想吃家里做的热汤面",
         "text": {
-          "zh": "家的味道真的最难替代，说得我都跟着嘴馋了，有空跟我讲讲你家那碗面是什么味儿的。",
+          "zh": "家的味道最难替代，听得我都嘴馋了，有空跟我讲讲你家那碗面是什么味儿。",
           "id": "Rasa masakan rumah emang nggak ada gantinya, denger kamu cerita aku juga jadi kepengen. Kapan-kapan ceritain dong rasanya kayak gimana."
         }
       },
@@ -22796,7 +22796,7 @@
       "followUp": {
         "expectedReply": "气死我了，而且老板还觉得理所当然",
         "text": {
-          "zh": "这种自己拍脑袋还理直气壮的最让人无语，你尽管吐槽，今晚我当你的专属情绪垃圾桶。",
+          "zh": "这种拍脑袋还理直气壮的最让人无语，你尽管吐槽，今晚我认真听着。",
           "id": "Yang kayak gitu tuh yang paling bikin geleng-geleng, udah salah tapi santai aja. Keluarin aja semua unek-unekmu, malam ini aku dengerin."
         }
       },
@@ -22852,7 +22852,7 @@
         "zh": "这饼画得都快把人撑着了，实际好处影子都没见着，别被空话内耗自己。",
         "id": "Janjinya manis terus tapi nyatanya nggak kelihatan ya, jangan sampai kepikiran terus sama omongan kosongnya deh."
       },
-      "surprise": 22,
+      "surprise": 42,
       "warmth": 90,
       "clarity": 93,
       "engagement": 80,
@@ -23866,8 +23866,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "淋雨发冷最容易着凉，快冲个热水澡吹干头发，喝点热的暖暖身子。",
-        "id": "Habis kehujanan kedinginan gampang masuk angin, buruan mandi air hangat, keringin rambut, terus minum yang hangat ya."
+        "zh": "淋了雨发冷最难受了，回家先让自己暖和起来，别的先放一边吧。",
+        "id": "Habis kehujanan kedinginan itu paling nggak enak ya, sampai rumah bikin badan hangat dulu, urusan lain tunda aja."
       },
       "surprise": 10,
       "warmth": 93,
@@ -23896,8 +23896,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "退烧出汗说明身体在慢慢好转啦，记得赶紧换件干爽的衣服，别吹到风又着凉了。",
-        "id": "Keringetan habis demam itu tanda badan mulai pulih, tapi langsung ganti baju yang kering ya biar nggak kena angin lagi."
+        "zh": "退烧出汗总算让人松口气啦，这会儿最虚，先窝暖和了好好歇着。",
+        "id": "Keringetan habis demam itu lega banget dengernya, badan pasti masih lemas, istirahat di tempat yang hangat dulu ya."
       },
       "surprise": 10,
       "warmth": 94,
@@ -24018,8 +24018,8 @@
       "stageMin": 4,
       "relationship": "恋爱",
       "text": {
-        "zh": "醒啦？现在量一下体温看看降了没，头还晕吗？别急着下床，先靠着喝两口温水缓一缓。",
-        "id": "Udah bangun ya? Coba cek suhu badan udah turun belum, masih pusing nggak? Jangan buru-buru bangun dulu, minum air hangat pelan-pelan ya."
+        "zh": "醒啦？睡了这一觉头有没有轻一点，不舒服就继续窝着，我陪着你。",
+        "id": "Udah bangun ya? Habis tidur pusingnya agak berkurang belum? Kalau masih lemas rebahan terus aja, aku temenin."
       },
       "surprise": 8,
       "warmth": 97,
@@ -24355,8 +24355,8 @@
       "followUp": {
         "expectedReply": "总觉得自己离家太远了",
         "text": {
-          "zh": "出门在外谁都会有这种无力感，先把家里的情况问清楚，需要查什么资料或安排什么我也能帮你一起看。",
-          "id": "Perasaan kayak gitu wajar banget buat yang merantau. Pastikan dulu kabar dari rumah ya, kalau ada info atau apa pun yang bisa aku bantu cariin, bilang aja."
+          "zh": "出门在外谁都会有这种无力感，先问清楚家里情况，需要帮忙查什么随时说。",
+          "id": "Perasaan kayak gitu wajar banget buat yang merantau. Pastikan dulu kabar dari rumah ya, kalau ada info yang bisa aku bantu cariin, bilang aja."
         }
       },
       "subject": "family",
@@ -24553,7 +24553,7 @@
       "followUp": {
         "expectedReply": "其实我挂了电话就后悔语气重了",
         "text": {
-          "zh": "能意识到说明你真的很在意他们，等心里平复些发个温和点的消息，家人其实很容易软下来的。",
+          "zh": "会后悔说明你很在意他们，等平复些发个温和的消息，家人很容易软下来的。",
           "id": "Kamu kepikiran begitu aja udah nunjukin seberapa sayangnya kamu. Nanti kalau udah agak tenang coba chat pelan-pelan, keluarga biasanya cepat luluh kok."
         }
       },
@@ -25179,8 +25179,8 @@
       "stageMin": 3,
       "relationship": "暧昧",
       "text": {
-        "zh": "确实太晚了，出门不方便也不安全，就在家舒舒服服待着吧，改天白天再约。",
-        "id": "Emang udah kemalaman sih, nggak nyaman dan kurang aman juga keluar malam-malam. Santai di rumah aja ya, lain kali kita atur siang aja."
+        "zh": "确实太晚了，出门不方便也不安全，就在家舒舒服服待着吧。",
+        "id": "Emang udah kemalaman sih, nggak nyaman dan kurang aman juga keluar malam-malam. Santai di rumah aja ya."
       },
       "surprise": 4,
       "warmth": 93,
@@ -25491,8 +25491,8 @@
       "followUp": {
         "expectedReply": "好，那我先去静音啦",
         "text": {
-          "zh": "去吧去吧，学习顺利，记得别忘了起来活动一下。",
-          "id": "Sip, semangat belajarnya ya, jangan lupa peregangan sebentar kalau udah lama duduk."
+          "zh": "去吧去吧，学习顺利，坐久了也歇会儿再继续。",
+          "id": "Sip, semangat belajarnya ya, kalau udah lama duduk istirahat bentar juga ya."
         }
       },
       "subject": "any",
@@ -25847,7 +25847,7 @@
       "followUp": {
         "expectedReply": "也不是多大的事，就是觉得你没上心",
         "text": {
-          "zh": "我懂，让人难过的不是事情本身，是觉得没被放在心上。以后你的事我都标重点记住。",
+          "zh": "我懂，让人难过的不是小事，是觉得没被放在心上。以后你的事我都记牢。",
           "id": "Aku ngerti, yang bikin kecewa bukan hal kecilnya tapi rasa nggak diprioritaskan. Ke depannya aku bakal lebih serius inget hal-hal tentang kamu."
         }
       },
@@ -26143,7 +26143,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "刚才急眼的话一句都不是真心的，出口我就后悔了。再怎么吵都不该伤你，对不起。",
-        "id": "Kata-kata pas emosi tadi sama sekali nggak tulus, begitu keluar langsung nyesel. Sebeda apa pun kita, nggak seharusnya aku nyakitin kamu, maaf ya."
+        "id": "Kata-kata pas emosi tadi sama sekali nggak dari hati, begitu keluar langsung nyesel. Sehebat apa pun kita berantem, aku nggak boleh nyakitin kamu, maaf ya."
       },
       "surprise": 5,
       "warmth": 96,
@@ -26367,7 +26367,7 @@
         "zh": "真没关系，谁都有忙的时候。聊天图个轻松，有空看到再回，别有压力。",
         "id": "Nggak apa-apa banget kok, tiap orang ada sibuknya. Ngobrol santai aja, balas pas sempat ya, jangan jadi beban."
       },
-      "surprise": 6,
+      "surprise": 20,
       "warmth": 92,
       "clarity": 97,
       "engagement": 72,
@@ -26397,7 +26397,7 @@
         "zh": "别自责啦，这点小事我根本没往心里去，你这么认真跟我说一声，我反而觉得你特别靠谱。",
         "id": "Jangan nyalahin diri sendiri ya, hal kecil gitu nggak aku masukin hati kok. Kamu sampai minta maaf serius gini malah bikin aku makin respek."
       },
-      "surprise": 10,
+      "surprise": 18,
       "warmth": 93,
       "clarity": 96,
       "engagement": 76,
@@ -26424,10 +26424,10 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "道歉收下了，知道你不是针对我，只是当时压力大。翻篇啦，别再放心里难受。",
-        "id": "Permintaan maafnya diterima ya, aku tahu kamu nggak bermaksud gitu, cuma lagi capek aja. Udah selesai kok, jangan dipikirin terus."
+        "zh": "道歉收下了，知道你不是针对我，只是当时压力大。翻篇啦，不用自责。",
+        "id": "Permintaan maafnya aku terima ya, aku tahu kamu cuma lagi banyak tekanan. Udah lewat kok, nggak usah merasa bersalah."
       },
-      "surprise": 6,
+      "surprise": 20,
       "warmth": 95,
       "clarity": 96,
       "engagement": 74,
@@ -26492,9 +26492,9 @@
       "relationship": "初识",
       "text": {
         "zh": "一点没耽误，能听你说说心里话我挺开心的。你不用为自己的真实情绪道歉呀。",
-        "id": "Sama sekali nggak ngerepotin kok, aku justru senang kamu mau berbagi cerita. Kamu nggak perlu minta maaf buat perasaanmu yang jujur."
+        "id": "Sama sekali nggak ngerepotin kok, aku malah seneng kamu mau cerita. Nggak perlu minta maaf cuma gara-gara jujur sama perasaan sendiri."
       },
-      "surprise": 10,
+      "surprise": 18,
       "warmth": 94,
       "clarity": 96,
       "engagement": 76,
@@ -26962,7 +26962,7 @@
       "followUp": {
         "expectedReply": "哈哈真的吗，我总觉得自己录语音怪怪的",
         "text": {
-          "zh": "每个人都觉得自己录音怪，但别人听起来真的很自然，以后懒得打字尽管发语音。",
+          "zh": "每个人都觉得自己录音怪，其实听着很自然，以后懒得打字尽管发语音。",
           "id": "Semua orang emang suka ngerasa aneh sama rekaman suara sendiri, padahal aslinya natural banget. Lain kali kalau males ngetik kirim VN aja."
         }
       },
@@ -27069,10 +27069,10 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "刚看到你的未接来电！不好意思刚才手机静音没听到，现在还方便吗，我回拨给你？",
-        "id": "Baru liat ada panggilan tak terjawab darimu! Maaf tadi HP-ku di-silent jadi nggak kedengeran, sekarang masih bisa aku telepon balik?"
+        "zh": "刚看到你的未接来电，真不好意思没听到！现在方便我回拨吗？",
+        "id": "Baru lihat ada panggilan tak terjawab darimu, maaf banget tadi nggak kedengeran! Sekarang masih bisa aku telepon balik?"
       },
-      "surprise": 6,
+      "surprise": 40,
       "warmth": 90,
       "clarity": 97,
       "engagement": 78,
@@ -27084,7 +27084,7 @@
         "detail",
         "choice"
       ],
-      "direction": "natural",
+      "direction": "heartfelt",
       "qualityScore": 92,
       "subject": "any",
       "timeState": "any",
@@ -27648,7 +27648,7 @@
       "relationship": "初识",
       "text": {
         "zh": "我这儿有两项服务：一是陪你瞎聊，二是听你吐槽今天为什么这么无聊，你选哪个？",
-        "id": "Aku punya dua layanan nih: nemenin kamu ngobrol ngalor-ngidul, atau dengerin kamu curhat kenapa hari ini gabut banget. Pilih yang mana?"
+        "id": "Aku punya dua pilihan nih: nemenin kamu ngobrol ngalor-ngidul, atau dengerin kamu curhat kenapa hari ini gabut banget. Pilih yang mana?"
       },
       "surprise": 42,
       "warmth": 81,
@@ -27678,7 +27678,7 @@
       "relationship": "初识",
       "text": {
         "zh": "放心，这种程度的迷糊在我这儿属于正常发挥，不算扣分项。",
-        "id": "Tenang aja, linglung level segitu di mataku masih terhitung normal kok, nggak kena pengurangan poin."
+        "id": "Tenang aja, linglung level segitu di mataku masih wajar banget kok, nggak ngurangin nilai kamu."
       },
       "surprise": 44,
       "warmth": 82,
@@ -28005,8 +28005,8 @@
       "categoryId": "playful_tease",
       "category": "轻松调侃",
       "situation": "对方说你最近怎么老是猜中对方的想法",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "没有读心术，就是跟你聊多了，慢慢记住你的出牌套路了。",
         "id": "Bukan bisa baca pikiran kok, cuma gara-gara sering ngobrol sama kamu jadi hafal pola pikirnya."
@@ -29809,8 +29809,8 @@
       "categoryId": "emotional_test",
       "category": "试探与吃醋",
       "situation": "对方问你觉得自己是个什么样的人，试探你的看法",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "表面看着挺淡定，其实内心很细腻，熟了之后还有点藏不住的可爱，我猜中几成？",
         "id": "Dari luar kelihatan tenang, padahal aslinya perasa dan teliti banget, terus kalau udah akrab sisi lucunya nggak bisa disembunyiin. Tebakanku bener berapa persen?"
@@ -30296,7 +30296,7 @@
       "followUp": {
         "expectedReply": "对方语气软下来说知道你是忙工作，就是有点闷",
         "text": {
-          "zh": "我知道，你有点小情绪的时候反而让我觉得你在乎我，下次我会提前跟你说一声。",
+          "zh": "我知道，你有点小情绪反而让我觉得你在乎我，下次我会提前跟你说一声。",
           "id": "Aku ngerti kok, pas kamu agak cemburu gitu aku malah ngerasa diperhatiin, lain kali aku kabarin duluan ya biar kamu tenang."
         }
       },
@@ -32238,12 +32238,12 @@
       "id": "chat-987",
       "categoryId": "after_date",
       "category": "见面之后",
-      "situation": "熟悉阶段见面后，对方刚上车或刚回家，顺手延续刚才聊的话题",
+      "situation": "熟悉阶段见面后，意犹未尽地延续刚才的话题",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "刚到家就想起车上没聊完的话，今天时间还是太短，下次得留足一整下午。",
-        "id": "Baru sampai rumah langsung kepikiran topik tadi yang belum kelar, waktu hari ini kurang lama deh, lain kali harus siapin satu sore penuh."
+        "zh": "刚才还有很多话没聊完，今天时间过太快了，下次得留足时间。",
+        "id": "Masih banyak obrolan tadi yang belum kelar, waktu hari ini kerasa cepet banget, lain kali harus lebih lama ya."
       },
       "surprise": 42,
       "warmth": 88,
@@ -32341,7 +32341,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "严重怀疑你今天自带快乐传染源，回到家洗完澡心情还是莫名很好，这算售后保障吗？",
-        "id": "Curiga banget kamu hari ini bawa aura pembawa happy, udah sampai rumah dan mandi pun mood-ku masih enak terus. Ini termasuk garansi setelah ketemu ya?"
+        "id": "Curiga banget kamu hari ini nularin aura happy deh, udah sampai rumah dan mandi pun mood-ku masih enak terus. Efek ketemu kamu awet banget ya?"
       },
       "surprise": 64,
       "warmth": 88,
@@ -33270,7 +33270,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "纪念日快乐，谢谢你一直这么耐心温柔地接住我，跟你在一起每天都很踏实。",
-        "id": "Selamat hari jadi buat kita! Makasih udah selalu sabar dan hangat selama ini, tiap hari bareng kamu rasanya tenang dan bersyukur banget."
+        "id": "Happy anniversary buat kita! Makasih udah selalu sabar dan hangat selama ini, tiap hari bareng kamu rasanya tenang dan bersyukur banget."
       },
       "surprise": 38,
       "warmth": 96,
@@ -33300,7 +33300,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "纪念日快乐！合作这么久，我这边续约意愿百分百，请问你同意继续搭档吗？",
-        "id": "Selamat hari jadi kita! Udah sejauh ini bareng, dari pihakku niat perpanjang kontraknya seratus persen nih, kamu setuju lanjut jadi partner-ku?"
+        "id": "Happy anniversary buat kita! Udah sejauh ini bareng, aku sih seratus persen masih mau lanjut terus sama kamu, kamu masih mau sama aku kan?"
       },
       "surprise": 64,
       "warmth": 93,
@@ -33319,8 +33319,8 @@
       "followUp": {
         "expectedReply": "对方笑着说同意续约，不过要看看今天的表现",
         "text": {
-          "zh": "没问题，今晚的庆祝流程已经准备好了，保证让你满意签字。",
-          "id": "Beres, rencana perayaan malam ini udah aku siapin, dijamin bikin kamu puas langsung tanda tangan."
+          "zh": "没问题，今晚怎么庆祝都听你的安排，我全力配合续约。",
+          "id": "Siap, mau rayain kayak gimana malam ini aku ikut kamu aja, biar kontraknya langsung diperpanjang."
         }
       },
       "subject": "any",
@@ -33507,7 +33507,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "早安，今天份的好心情我先替你签收了，醒透了过来领。",
-        "id": "Pagi sayang, jatah mood bagus hari ini udah aku terima duluan ya, nanti kalau udah melek penuh tinggal ambil."
+        "id": "Pagi sayang, mood bagus buat hari ini udah aku siapin duluan ya, nanti kalau udah melek tinggal ambil."
       },
       "surprise": 68,
       "warmth": 92,
@@ -34798,7 +34798,7 @@
         "zh": "走出公司大门那一刻空气都变轻了吧，今天辛苦了。",
         "id": "Begitu keluar gerbang kantor rasanya udara langsung enteng ya, hebat udah ngelewatin hari ini."
       },
-      "surprise": 44,
+      "surprise": 38,
       "warmth": 85,
       "clarity": 95,
       "engagement": 79,
@@ -34810,7 +34810,7 @@
         "detail",
         "empathy"
       ],
-      "direction": "natural",
+      "direction": "heartfelt",
       "qualityScore": 92,
       "subject": "any",
       "timeState": "completed",
@@ -34865,7 +34865,7 @@
         "zh": "下班打卡那一秒，脸上的班味应该已经自动清零一半了。",
         "id": "Begitu absen pulang, aura capek kerja di muka kayaknya langsung otomatis ilang setengah deh."
       },
-      "surprise": 70,
+      "surprise": 44,
       "warmth": 82,
       "clarity": 94,
       "engagement": 86,
@@ -34895,7 +34895,7 @@
         "zh": "终于下班了，今晚的快乐额度你打算怎么花？",
         "id": "Akhirnya pulang kerja juga, jatah senang-senang malam ini mau dipakai buat apa nih?"
       },
-      "surprise": 60,
+      "surprise": 42,
       "warmth": 86,
       "clarity": 95,
       "engagement": 89,
@@ -34933,7 +34933,7 @@
         "zh": "收工啦，把工作情绪全留在公司门口，剩下的时间归我管。",
         "id": "Kelar juga ya, semua stres kerjaan tinggalin aja di depan kantor, sisa waktumu malam ini punya aku."
       },
-      "surprise": 65,
+      "surprise": 44,
       "warmth": 93,
       "clarity": 94,
       "engagement": 91,
@@ -35146,7 +35146,7 @@
       "relationship": "初识",
       "text": {
         "zh": "顺利到家就行，今晚时间都是自己的，慢慢安排。",
-        "id": "Yang penting udah sampai rumah dengan aman, sisa malam ini sepenuhnya milikmu, santai aja."
+        "id": "Yang penting udah sampai rumah dengan aman, sisa malam ini waktunya santai buat diri sendiri ya."
       },
       "surprise": 32,
       "warmth": 81,
@@ -35530,7 +35530,7 @@
         "zh": "看来大脑已经悄悄提交了休眠申请，就差你点同意了。",
         "id": "Kayaknya otakmu udah diem-diem ngajuin izin mode tidur nih, tinggal nunggu kamu klik setuju aja."
       },
-      "surprise": 74,
+      "surprise": 42,
       "warmth": 82,
       "clarity": 95,
       "engagement": 86,
@@ -35548,7 +35548,7 @@
         "expectedReply": "对方笑着说可惜老板不批",
         "text": {
           "zh": "那只能先开个极速省电模式，表面清醒内心休眠。",
-          "id": "Kalau gitu nyalain mode hemat daya aja dulu, muka kelihatan melek tapi jiwa udah istirahat."
+          "id": "Kalau gitu jalanin santai aja dulu, muka kelihatan melek tapi pikiran udah setengah istirahat."
         }
       },
       "subject": "any",
@@ -35597,7 +35597,7 @@
         "zh": "困得迷迷糊糊还在回我，你这敬业程度我都于心不忍了。",
         "id": "Udah ngantuk berat aja masih maksain bales aku, liat dedikasimu jadi nggak tega sendiri nih."
       },
-      "surprise": 64,
+      "surprise": 44,
       "warmth": 89,
       "clarity": 95,
       "engagement": 88,
@@ -35822,8 +35822,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "手机马上该交公了，不许说晚安后又偷偷刷半小时短视频。",
-        "id": "HP-nya udah waktunya ditaruh tuh, awas ya habis bilang mau tidur malah lanjut scroll setengah jam lagi."
+        "zh": "晚安归晚安，可别嘴上说睡了，转头又刷半小时短视频呀。",
+        "id": "Selamat tidur ya, tapi awas lho habis pamit tidur malah lanjut scroll setengah jam lagi. 😄"
       },
       "surprise": 74,
       "warmth": 83,
@@ -35881,7 +35881,7 @@
         "expectedReply": "对方笑着说好，明天记得续费",
         "text": {
           "zh": "放心，我自动续费早就开了，快闭眼吧。",
-          "id": "Tenang aja, udah aku setel perpanjang otomatis kok. Merem gih sekarang."
+          "id": "Tenang aja, besok udah pasti lanjut otomatis kok. Merem gih sekarang."
         }
       },
       "subject": "any",
@@ -36124,7 +36124,7 @@
         "zh": "辛苦了，今天已经做得够好了，剩下的明天再说。",
         "id": "Capek ya, hari ini kamu udah lakuin yang terbaik kok, sisanya biar jadi urusan besok aja."
       },
-      "surprise": 32,
+      "surprise": 34,
       "warmth": 88,
       "clarity": 97,
       "engagement": 76,
@@ -36136,7 +36136,7 @@
         "recognition",
         "empathy"
       ],
-      "direction": "natural",
+      "direction": "heartfelt",
       "qualityScore": 92,
       "subject": "any",
       "timeState": "any",
@@ -36191,7 +36191,7 @@
         "zh": "累成这样还愿意跟我说一声，我必须把今天的最佳耐力奖颁给你。",
         "id": "Udah secapek ini masih mau cerita ke aku, piala paling kuat hari ini wajib aku kasih ke kamu sih."
       },
-      "surprise": 66,
+      "surprise": 42,
       "warmth": 90,
       "clarity": 95,
       "engagement": 87,
@@ -36229,7 +36229,7 @@
         "zh": "今晚什么正事都靠边站，你的唯一任务就是当个被宠坏的懒人。",
         "id": "Malam ini semua urusan serius minggir dulu, tugasmu cuma satu: jadi pemalas yang dimanja."
       },
-      "surprise": 64,
+      "surprise": 44,
       "warmth": 94,
       "clarity": 95,
       "engagement": 88,
@@ -36258,7 +36258,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "这种掏空一样的累最难熬，不用强打精神，允许自己摊一会儿。",
-        "id": "Capek yang rasanya sampai kosong gitu emang paling berat ya, nggak usah sok kuat, biarin diri sendiri lemes bentar."
+        "id": "Capek yang rasanya sampai kosong gitu emang paling berat ya, nggak perlu dipaksain kuat terus kok, istirahat dulu aja bentar."
       },
       "surprise": 40,
       "warmth": 92,
@@ -36277,8 +36277,8 @@
       "followUp": {
         "expectedReply": "对方说谢谢，感觉终于能松口气",
         "text": {
-          "zh": "那就先好好待着，想说点什么的时候我随时都在。",
-          "id": "Iya santai aja dulu, kalau nanti pengen ngomong sesuatu aku selalu ada kok."
+          "zh": "那就先好好歇着，想说点什么的时候跟我说就行。",
+          "id": "Iya santai aja dulu, kalau nanti pengen ngomong sesuatu tinggal kabarin aku ya."
         }
       },
       "subject": "any",
@@ -36326,7 +36326,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "在外面撑了一整天已经很了不起了，到我这儿就放心卸下劲儿来。",
-        "id": "Seharian udah bertahan di luar aja kamu udah hebat banget, di depanku nggak perlu sok kuat lagi ya."
+        "id": "Seharian udah berjuang di luar aja kamu udah hebat banget, di depanku nggak perlu maksain diri terus ya, santai aja."
       },
       "surprise": 36,
       "warmth": 96,
@@ -36453,7 +36453,7 @@
         "zh": "辛苦了，这阵熬过去就好，记得顺手垫口东西别饿着。",
         "id": "Semangat ya, semoga bentar lagi kelar, jangan lupa ganjel perut dikit biar nggak masuk angin."
       },
-      "surprise": 32,
+      "surprise": 34,
       "warmth": 85,
       "clarity": 96,
       "engagement": 75,
@@ -36465,7 +36465,7 @@
         "empathy",
         "detail"
       ],
-      "direction": "natural",
+      "direction": "heartfelt",
       "qualityScore": 90,
       "subject": "any",
       "timeState": "ongoing",
@@ -36483,7 +36483,7 @@
         "zh": "这会儿还在工位顶着，明天老板不请你喝咖啡都说不过去。",
         "id": "Jam segini masih stay di meja kerja, besok bosmu wajib traktir kopi sih biar adil."
       },
-      "surprise": 68,
+      "surprise": 42,
       "warmth": 84,
       "clarity": 95,
       "engagement": 85,
@@ -36557,7 +36557,7 @@
         "zh": "又是被工作强行留堂的一晚，等放学了一定要好好犒劳自己。",
         "id": "Malam ini kena tahan lembur lagi ya kayak anak sekolah dihukum, nanti kelar wajib traktir diri sendiri yang enak sih."
       },
-      "surprise": 66,
+      "surprise": 44,
       "warmth": 88,
       "clarity": 95,
       "engagement": 86,
@@ -36587,7 +36587,7 @@
         "zh": "真想直接冲进你们公司把你打包带走，这班加得太欺负人了。",
         "id": "Pengen banget rasanya langsung nyelonong ke kantormu terus bawa kamu pulang, lembur segini keterlaluan banget sih."
       },
-      "surprise": 70,
+      "surprise": 44,
       "warmth": 93,
       "clarity": 95,
       "engagement": 90,
@@ -36683,7 +36683,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "我先不睡等你忙完，不用急着回，至少知道你不是一个人熬着。",
-        "id": "Aku belum tidur dulu nungguin kamu kelar, nggak usah buru-buru bales, yang penting kamu tahu kamu nggak berjuang sendirian."
+        "id": "Aku belum tidur kok sambil nunggu kamu kelar, nggak usah buru-buru balas, yang penting kamu tahu kamu nggak begadang sendirian."
       },
       "surprise": 40,
       "warmth": 96,
@@ -36702,8 +36702,8 @@
       "followUp": {
         "expectedReply": "对方感动说你先睡别熬着",
         "text": {
-          "zh": "没事我不困，等你安全到家了我再踏实睡。",
-          "id": "Nggak apa-apa kok aku belum ngantuk, nunggu kamu sampai rumah dengan aman baru aku tidur tenang."
+          "zh": "没事，我还不急着睡，等你忙完报个平安我就安心睡。",
+          "id": "Nggak apa-apa, aku belum buru-buru tidur kok, nanti kamu kabarin aja kalau udah kelar biar aku tidur tenang."
         }
       },
       "subject": "any",
@@ -37261,7 +37261,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "那我先安静在旁边云蹭一口，你慢慢吃，吃完再继续聊。",
-        "id": "Aku numpang ikut nyicip secara virtual dari sini deh, makan pelan-pelan ya, nanti lanjut lagi."
+        "id": "Aku ikutan ngiler dari jauh aja deh, makan pelan-pelan ya, nanti lanjut ngobrol lagi."
       },
       "surprise": 68,
       "warmth": 87,
@@ -37395,7 +37395,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "知道你在好好吃饭我就踏实了，慢慢嚼别着急，我一直都在。",
-        "id": "Tenang rasanya tahu kamu lagi makan dengan benar, pelan-pelan aja ya, aku nggak ke mana-mana kok."
+        "id": "Lega deh denger kamu lagi makan beneran, pelan-pelan aja ya, aku nggak ke mana-mana kok."
       },
       "surprise": 34,
       "warmth": 95,
@@ -37455,7 +37455,7 @@
       "relationship": "初识",
       "text": {
         "zh": "刚吃完正是大脑准备进入省电模式的时候，你现在困意上线了吗？",
-        "id": "Habis makan gini biasanya otak langsung masuk mode hemat daya nih, kamu udah mulai ngantuk belum?"
+        "id": "Habis makan gini biasanya otak langsung ikutan lemes nih, kamu udah mulai ngantuk belum?"
       },
       "surprise": 64,
       "warmth": 82,
@@ -37618,7 +37618,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "你居然已经自己悄悄吃饱了，连给我一个云陪吃的机会都不留。",
-        "id": "Wah kamu udah kenyang duluan nih, nggak ngasih kesempatan aku nemenin makan secara virtual ya."
+        "id": "Wah kamu udah kenyang duluan nih, nggak ngasih kesempatan aku nemenin makan dari jauh ya."
       },
       "surprise": 70,
       "warmth": 86,
@@ -37747,12 +37747,12 @@
       "id": "chat-1157",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "初识阶段对方问你吃饭了吗，自然如实回应并反问拉回双向交流",
+      "situation": "初识阶段对方问你吃饭了吗，自然回应并反问拉回双向交流",
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "刚解决完没多久，感觉整个人活过来了，你那边吃了吗？",
-        "id": "Baru aja selesai makan nih, langsung kerasa balik lagi tenaganya. Kamu sendiri udah makan?"
+        "zh": "谢谢问起呀，吃饭这事不敢马虎，你那边今天吃得怎么样？",
+        "id": "Makasih udah nanyain ya, urusan makan pasti kujaga kok. Kamu sendiri gimana hari ini?"
       },
       "surprise": 34,
       "warmth": 82,
@@ -37777,12 +37777,12 @@
       "id": "chat-1158",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "初识阶段对方问你吃了没，还没吃时用幽默方式把球抛给她参考",
+      "situation": "初识阶段对方问你吃了没，幽默邀请对方推荐美食",
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "还没呢，正卡在世纪难题里纠结吃什么，你有什么救命推荐吗？",
-        "id": "Belum nih, masih kejebak pertanyaan tersulit sejagat mau makan apa, kamu ada rekomendasi penyelamat nggak?"
+        "zh": "每次被问吃什么我都容易陷入世纪难题，你有什么救命推荐吗？",
+        "id": "Tiap ditanya soal makan aku suka bingung sendiri mau pilih apa, kamu ada rekomendasi penyelamat nggak?"
       },
       "surprise": 64,
       "warmth": 83,
@@ -37818,8 +37818,8 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "吃过啦，谢谢你还惦记着问一声，你也要记得按时吃饭呀。",
-        "id": "Udah kok, makasih ya udah nanyain. Kamu juga jangan sampai telat makan lho."
+        "zh": "谢谢你还惦记着问一声，你也要记得好好按时吃饭呀。",
+        "id": "Makasih ya udah ingat nanyain, kamu juga jangan sampai telat makan lho."
       },
       "surprise": 30,
       "warmth": 87,
@@ -37844,12 +37844,12 @@
       "id": "chat-1160",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "熟悉后对方问你吃饭没，用轻松自嘲接梗显得有趣不敷衍",
+      "situation": "熟悉后对方问你吃饭没，用轻松幽默接话不敷衍",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "吃完了，虽然只是随便糊弄了一顿，但总算没让胃白等。",
-        "id": "Udah beres sih, walaupun cuma makan seadanya, yang penting perut nggak jadi ngambek."
+        "zh": "放心，我可不敢亏待自己的胃，你呢，今天吃了什么硬菜？",
+        "id": "Tenang, aku nggak bakal biarin perutku protes kok. Kamu sendiri makan enak apa hari ini?"
       },
       "surprise": 60,
       "warmth": 82,
@@ -37874,12 +37874,12 @@
       "id": "chat-1161",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "熟悉后对方问你吃没吃，还没吃且正准备去，自然接话",
+      "situation": "熟悉后对方问你吃没吃，自然接话并表达被提醒的轻松感",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "正准备去觅食呢，被你一问刚好提醒我该收手歇会儿了。",
-        "id": "Baru aja mau cari makan nih, pas banget kamu nanya jadi sekalian ngingetin buat istirahat."
+        "zh": "被你一问刚好提醒我该歇口气了，你那边吃得合胃口吗？",
+        "id": "Pas banget kamu nanya jadi sekalian ngingetin aku buat istirahat. Kamu sendiri makannya enak?"
       },
       "surprise": 40,
       "warmth": 86,
@@ -37908,8 +37908,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "刚吃完，不过被人这样随口问一句吃饭没，感觉比饭本身还暖。",
-        "id": "Baru selesai makan nih, tapi ditanyain simpel kayak gini rasanya malah lebih hangat dari makanannya."
+        "zh": "被人这样随口问一句吃饭没，心里莫名觉得比饭本身还暖。",
+        "id": "Ditanyain simpel udah makan atau belum gini, rasanya malah lebih hangat daripada makanannya sendiri."
       },
       "surprise": 46,
       "warmth": 92,
@@ -37945,8 +37945,8 @@
       "stageMin": 3,
       "relationship": "暧昧",
       "text": {
-        "zh": "还没呢，怎么，你这是打算给我当远程点菜顾问吗？",
-        "id": "Belum nih, kenapa, kamu mau jadi konsultan menu jarak jauh buat aku ya?"
+        "zh": "怎么，你这是打算兼职给我当远程点菜顾问吗？",
+        "id": "Kenapa nih, kamu mau sekalian jadi konsultan menu jarak jauh buat aku ya?"
       },
       "surprise": 70,
       "warmth": 86,
@@ -37982,8 +37982,8 @@
       "stageMin": 3,
       "relationship": "暧昧",
       "text": {
-        "zh": "有乖乖吃过了，被你这样惦记着，我可不敢随便饿着自己。",
-        "id": "Udah makan dengan benar kok, kalau diingetin kamu gini mana berani aku sampai telat makan."
+        "zh": "被你这样惦记着，我可不敢随便糊弄自己的胃，你也要吃好。",
+        "id": "Kalau diingetin kamu gini mana berani aku sampai telat makan, kamu juga jaga makan ya."
       },
       "surprise": 44,
       "warmth": 93,
@@ -38008,12 +38008,12 @@
       "id": "chat-1165",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "暧昧期对方问你吃没吃，自然分享自己的进食状态并留余味",
+      "situation": "暧昧期对方问你吃没吃，自然表达想要饭搭子的感觉",
       "stageMin": 3,
       "relationship": "暧昧",
       "text": {
-        "zh": "刚垫了一口，味道一般，感觉还是缺个能边吃边聊的饭搭子。",
-        "id": "Baru aja makan dikit, rasanya biasa aja sih, kayaknya emang kurang teman ngobrol pas makan."
+        "zh": "一个人吃饭总觉得少了点意思，还是缺个能边吃边聊的饭搭子。",
+        "id": "Makan sendirian tuh kadang rasanya kurang seru, emang paling enak kalau ada teman ngobrolnya."
       },
       "surprise": 52,
       "warmth": 88,
@@ -38042,8 +38042,8 @@
       "stageMin": 4,
       "relationship": "恋爱",
       "text": {
-        "zh": "报告长官，刚按时吃完，一粒米没剩，今天表现可以加分吧。",
-        "id": "Lapor komandan, udah makan tepat waktu sampai habis tak bersisa, hari ini dapat nilai plus kan."
+        "zh": "报告长官，有乖乖按你叮嘱照顾好肚子，今天表现能加分吧？",
+        "id": "Lapor komandan, aku udah nurut jaga makan sesuai pesanmu, hari ini dapat nilai plus kan?"
       },
       "surprise": 68,
       "warmth": 92,
@@ -38079,8 +38079,8 @@
       "stageMin": 4,
       "relationship": "恋爱",
       "text": {
-        "zh": "吃过了别担心，每次收到你问我吃没吃，就觉得被人好好放心里了。",
-        "id": "Udah makan kok, jangan khawatir. Tiap kamu nanya gini, rasanya tuh selalu hangat karena diperhatiin."
+        "zh": "别担心啦，每次收到你问我吃没吃，就觉得被人好好放心里了。",
+        "id": "Jangan khawatir ya, tiap kamu nanya udah makan belum, rasanya selalu hangat karena diperhatiin."
       },
       "surprise": 36,
       "warmth": 96,
@@ -39915,7 +39915,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "明白了，今天你跟床大概是签了全天绑定协议，谁都拆不散。",
-        "id": "Paham banget, kamu sama kasur hari ini kayaknya udah tanda tangan kontrak seharian ya, susah banget dipisahin."
+        "id": "Paham banget, kamu sama kasur hari ini kayaknya udah lengket banget seharian ya, susah banget dipisahin."
       },
       "surprise": 66,
       "warmth": 85,
@@ -42108,7 +42108,7 @@
         "zh": "周一的重力确实比平时大两倍，能起来已经是英雄了。",
         "id": "Gravitasi hari Senin emang dua kali lebih berat sih, bisa bangun aja udah pahlawan banget."
       },
-      "surprise": 68,
+      "surprise": 42,
       "warmth": 82,
       "clarity": 96,
       "engagement": 88,
@@ -42138,7 +42138,7 @@
         "zh": "别自责，周一上午本来就是人类系统的开机自检时间。",
         "id": "Santai aja, Senin pagi tuh emang waktu loading buat otak manusia nyala lagi kok."
       },
-      "surprise": 70,
+      "surprise": 44,
       "warmth": 83,
       "clarity": 95,
       "engagement": 89,
@@ -42175,7 +42175,7 @@
         "zh": "怀疑周末偷偷开了两倍速，周一又被调回慢动作了。",
         "id": "Curiga banget weekend kemarin disetel 2x speed, eh pas Senin langsung slow motion lagi."
       },
-      "surprise": 66,
+      "surprise": 40,
       "warmth": 80,
       "clarity": 96,
       "engagement": 88,
@@ -42369,7 +42369,7 @@
         "zh": "既然周一这么讨厌，那我就负责当今天唯一顺眼的事吧。",
         "id": "Karena hari Senin nyebelin banget, biar aku aja deh yang jadi satu-satunya hal enak hari ini."
       },
-      "surprise": 64,
+      "surprise": 44,
       "warmth": 90,
       "clarity": 95,
       "engagement": 91,
@@ -43695,7 +43695,7 @@
       "relationship": "初识",
       "text": {
         "zh": "老板现在估计还在复盘刚才到底发生了什么。",
-        "id": "Penjualnya pasti masih bengong mikirin tadi kok bisa kebobolan segitu 😂"
+        "id": "Penjualnya pasti masih bengong mikirin tadi kok bisa kebobolan segitu"
       },
       "surprise": 72,
       "warmth": 76,
@@ -43755,7 +43755,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "感觉你以后进店，光是站柜台旁边都能自带折扣。",
-        "id": "Kayaknya kamu masuk toko berdiri di depan kasir aja udah otomatis bikin harga turun deh 😄"
+        "id": "Kayaknya kamu masuk toko berdiri di depan kasir aja udah otomatis bikin harga turun deh"
       },
       "surprise": 68,
       "warmth": 82,
@@ -43822,7 +43822,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "你这嘴皮子，老板最后是不是笑着亏本卖给你的？",
-        "id": "Jago banget ngomongnya, jangan-jangan penjualnya tadi rugi tapi malah ikutan senyum ya? 😂"
+        "id": "Jago banget ngomongnya, jangan-jangan penjualnya tadi rugi tapi malah ikutan senyum ya?"
       },
       "surprise": 70,
       "warmth": 84,
@@ -43958,7 +43958,7 @@
       "relationship": "初识",
       "text": {
         "zh": "公司总算醒过神来，知道留住你得花点本钱了。",
-        "id": "Akhirnya kantor kamu sadar juga ya kalau mempertahankan kamu tuh nggak murah 😄"
+        "id": "Akhirnya kantor kamu sadar juga ya kalau nahan kamu di sana tuh nggak murah"
       },
       "surprise": 70,
       "warmth": 82,
@@ -43995,7 +43995,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "涨薪消息一落地，明天早起的闹钟都顺眼多了。",
-        "id": "Begitu kabar naik gaji turun, alarm besok pagi kayaknya mendadak terdengar lebih merdu nih 😂"
+        "id": "Begitu kabar naik gaji turun, alarm besok pagi kayaknya mendadak kedengeran lebih merdu nih"
       },
       "surprise": 68,
       "warmth": 80,
@@ -44160,7 +44160,7 @@
       "relationship": "初识",
       "text": {
         "zh": "以后跟你聊天，是不是得先预约一下你的档期了？",
-        "id": "Wah, habis ini kalau mau chat kamu harus bikin janji temu dulu nih kayaknya? 😄"
+        "id": "Wah, habis ini kalau mau chat kamu harus bikin janji dulu nih kayaknya?"
       },
       "surprise": 66,
       "warmth": 80,
@@ -44227,7 +44227,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "恭喜新头衔到手，今天下班走路都该带点风。",
-        "id": "Selamat buat jabatan barunya! Pulang kerja hari ini jalannya udah boleh agak gaya dikit nih 😎"
+        "id": "Selamat buat jabatan barunya! Pulang kerja hari ini jalannya udah boleh agak gaya dikit nih"
       },
       "surprise": 64,
       "warmth": 83,
@@ -44392,7 +44392,7 @@
       "relationship": "初识",
       "text": {
         "zh": "那些熬夜背过的题，今天总算没白费交情。",
-        "id": "Soal-soal yang kamu pelototin tengah malam kemarin akhirnya balas budi juga ya 😄"
+        "id": "Soal-soal yang kamu pelototin tengah malam kemarin akhirnya kebayar juga ya"
       },
       "surprise": 68,
       "warmth": 82,
@@ -44526,7 +44526,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "看来你的实力，比考前那点紧张靠谱多了。",
-        "id": "Ternyata kemampuan kamu jauh lebih jago daripada rasa panikmu kemarin ya 😄"
+        "id": "Ternyata kemampuan kamu jauh lebih jago daripada rasa panikmu kemarin ya"
       },
       "surprise": 64,
       "warmth": 86,
@@ -44623,7 +44623,7 @@
       "relationship": "初识",
       "text": {
         "zh": "别人总算发现了，你平时藏着不少本事。",
-        "id": "Akhirnya orang lain sadar juga ya kalau kamu tuh diem-diem jago banget 😄"
+        "id": "Akhirnya orang lain sadar juga ya kalau kamu tuh diem-diem jago banget"
       },
       "surprise": 62,
       "warmth": 83,
@@ -44660,7 +44660,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "这种夸奖得记下来存着，以后累了拿出来回血。",
-        "id": "Pujian kayak gini wajib disimpan nih, buat isi ulang energi pas lagi capek nanti 😂"
+        "id": "Pujian kayak gini wajib disimpan nih, buat naikin mood pas lagi capek nanti"
       },
       "surprise": 66,
       "warmth": 84,
@@ -44848,7 +44848,7 @@
       "relationship": "初识",
       "text": {
         "zh": "到账短信一响，整个月的疲惫瞬间被清空了一半。",
-        "id": "Bunyi notif gajian tuh emang obat paling ampuh, capek sebulan langsung ilang setengah 😂"
+        "id": "Bunyi notif gajian tuh emang obat paling ampuh, capek sebulan langsung ilang setengah"
       },
       "surprise": 66,
       "warmth": 80,
@@ -44943,7 +44943,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "发薪日快乐，购物车里蹲了半个月的宝贝要解放了吧？",
-        "id": "Happy payday! Barang-barang di keranjang yang udah nunggu berminggu-minggu akhirnya bakal checkout juga nih? 😆"
+        "id": "Happy payday! Barang-barang di keranjang yang udah nunggu berminggu-minggu akhirnya bakal checkout juga nih?"
       },
       "surprise": 66,
       "warmth": 83,
@@ -45078,7 +45078,7 @@
       "relationship": "初识",
       "text": {
         "zh": "压在心口的大石头搬走，感觉你整个人都轻了两斤。",
-        "id": "Beban beratnya udah ilang, kayaknya badan kamu langsung berasa lebih enteng dua kilo nih 😄"
+        "id": "Beban beratnya udah ilang, kayaknya badan kamu langsung berasa lebih enteng dua kilo nih"
       },
       "surprise": 66,
       "warmth": 82,
@@ -45144,7 +45144,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "搞定收工，现在轮到大脑正式打卡下班了。",
-        "id": "Misi selesai! Sekarang giliran otak kamu yang resmi absen pulang nih 😂"
+        "id": "Misi selesai! Sekarang giliran otak kamu yang resmi libur dulu nih"
       },
       "surprise": 64,
       "warmth": 82,
@@ -45307,7 +45307,7 @@
       "relationship": "初识",
       "text": {
         "zh": "恭喜冠军，现在找你签名还不用排队吧？",
-        "id": "Selamat juara! Sekarang minta tanda tangan masih belum antre panjang kan? 😄"
+        "id": "Selamat juara! Sekarang minta tanda tangan masih belum antre panjang kan?"
       },
       "surprise": 68,
       "warmth": 82,
@@ -45374,7 +45374,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "对手输给你应该挺服气的，你认真起来确实不好惹。",
-        "id": "Lawannya pasti ikhlas deh kalah, soalnya kalau kamu udah serius emang susah dilawan 😂"
+        "id": "Lawannya pasti ikhlas deh kalah, soalnya kalau kamu udah serius emang susah dilawan"
       },
       "surprise": 68,
       "warmth": 84,
@@ -45404,7 +45404,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "赢比赛的人自带光环，你现在嘴角肯定压不住了。",
-        "id": "Aura pemenang tuh beda ya, sekarang pasti lagi senyum-senyum sendiri kan? 😄"
+        "id": "Aura pemenang tuh beda ya, sekarang pasti lagi senyum-senyum sendiri kan?"
       },
       "surprise": 60,
       "warmth": 88,
@@ -45733,7 +45733,7 @@
       "relationship": "初识",
       "text": {
         "zh": "好运这是终于找到你家门牌号了，顺手沾点喜气。",
-        "id": "Keberuntungan akhirnya nemu alamat rumah kamu juga nih, bagi dikit dong hokinya 😄"
+        "id": "Keberuntungan akhirnya nemu alamat rumah kamu juga nih, bagi dikit dong hokinya"
       },
       "surprise": 70,
       "warmth": 82,
@@ -45800,7 +45800,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "这种好消息多来点，我随时准备当你的气氛组。",
-        "id": "Kabar bagus kayak gini boleh sering-sering nih, aku selalu siap jadi tim sorakmu 😂"
+        "id": "Kabar bagus kayak gini boleh sering-sering nih, aku selalu siap jadi tim hore kamu"
       },
       "surprise": 62,
       "warmth": 85,
@@ -45958,7 +45958,7 @@
       "relationship": "初识",
       "text": {
         "zh": "看这架势，外卖软件今天要少一个大客户了。",
-        "id": "Liat hasilnya gini, aplikasi pesan antar hari ini kehilangan pelanggan setia nih kayaknya 😂"
+        "id": "Liat hasilnya gini, aplikasi delivery hari ini kehilangan pelanggan setia nih kayaknya"
       },
       "surprise": 68,
       "warmth": 82,
@@ -46062,7 +46062,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "你这道菜要是开店，我估计能先混个常客头衔。",
-        "id": "Kalau masakan kamu ini dibuka jadi resto, aku kayaknya udah pasti jadi pelanggan tetap nih 😄"
+        "id": "Kalau masakan kamu ini dibuka jadi resto, aku kayaknya udah pasti jadi pelanggan tetap nih"
       },
       "surprise": 64,
       "warmth": 88,
@@ -46161,7 +46161,7 @@
       "relationship": "初识",
       "text": {
         "zh": "别人在跟床铺难舍难分，你已经把汗流完了，佩服。",
-        "id": "Orang lain masih susah lepas dari kasur, kamu udah kelar keringetan aja nih, salut banget 😂"
+        "id": "Orang lain masih susah lepas dari kasur, kamu udah kelar keringetan aja nih, salut banget"
       },
       "surprise": 70,
       "warmth": 82,
@@ -46198,7 +46198,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "练完这一身汗，今晚吃顿好的都显得特别合理。",
-        "id": "Habis keringetan sebanyak ini, makan enak malam ini jadi kerasa sah-sah aja ya 😄"
+        "id": "Habis keringetan sebanyak ini, makan enak malam ini jadi kerasa sah-sah aja ya"
       },
       "surprise": 62,
       "warmth": 83,
@@ -46224,8 +46224,8 @@
       "categoryId": "praise_detail",
       "category": "夸人和欣赏",
       "situation": "对方坚持健身，真诚夸赞对方由内而外的好状态",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "你这股自律劲儿真让人佩服，精气神都不一样。",
         "id": "Disiplin kamu bikin kagum sih, aura sama energinya kelihatan beda banget."
@@ -46258,7 +46258,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "你这么坚持练，搞得我都觉得自己该坐直一点了。",
-        "id": "Kamu rajin banget olahraga, aku yang baca chat aja mendadak ikut benerin posisi duduk nih 😂"
+        "id": "Kamu rajin banget olahraga, aku yang baca chat aja mendadak ikut benerin posisi duduk nih"
       },
       "surprise": 72,
       "warmth": 85,
@@ -46356,7 +46356,7 @@
       "relationship": "初识",
       "text": {
         "zh": "战果看起来很丰盛，今天钱包应该也出了一把大力。",
-        "id": "Hasil buruannya mantap banget nih, dompetnya hari ini kerja lembur ya kayaknya? 😂"
+        "id": "Hasil buruannya mantap banget nih, dompetnya hari ini kerja lembur ya kayaknya?"
       },
       "surprise": 64,
       "warmth": 80,
@@ -46393,7 +46393,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "买到喜欢的东西不叫乱花钱，叫精准投资好心情。",
-        "id": "Beli barang yang bikin seneng tuh bukan boros, tapi investasi mood yang tepat sasaran 😄"
+        "id": "Beli barang yang bikin seneng tuh bukan boros, tapi investasi mood yang tepat sasaran"
       },
       "surprise": 68,
       "warmth": 85,
@@ -46549,7 +46549,7 @@
       "relationship": "初识",
       "text": {
         "zh": "这次理发师没自由发挥，看来真是手艺在线。",
-        "id": "Kali ini tukang cukurnya beneran dengerin request ya, nggak ngarang bebas, hasilnya cakep banget 😂"
+        "id": "Kali ini tukang cukurnya beneran dengerin request ya, nggak ngarang bebas, hasilnya cakep banget"
       },
       "surprise": 70,
       "warmth": 83,
@@ -46616,7 +46616,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "换完这身造型出门，回头率今天肯定悄悄涨了一截。",
-        "id": "Keluar rumah pakai gaya baru gini, pasti banyak yang curi-curi pandang hari ini deh 😎"
+        "id": "Keluar rumah pakai gaya baru gini, pasti banyak yang curi-curi pandang hari ini deh"
       },
       "surprise": 60,
       "warmth": 85,
@@ -46744,7 +46744,7 @@
       "relationship": "初识",
       "text": {
         "zh": "嗓子现在还好吗，大合唱那段肯定喊得最起劲。",
-        "id": "Suaranya masih aman nggak tuh? Pas bagian sing-along pasti ikut teriak paling kenceng ya 😄"
+        "id": "Suaranya masih aman nggak tuh? Pas bagian sing-along pasti ikut teriak paling kenceng ya"
       },
       "surprise": 64,
       "warmth": 84,
@@ -46811,7 +46811,7 @@
       "relationship": "熟悉",
       "text": {
         "zh": "演出刚散场那股后劲，估计够你回味好几天了。",
-        "id": "Efek susah move on habis konser tuh biasanya masih kebawa sampai beberapa hari ke depan nih 😂"
+        "id": "Efek susah move on habis konser tuh biasanya masih kebawa sampai beberapa hari ke depan nih"
       },
       "surprise": 58,
       "warmth": 83,
@@ -46947,7 +46947,7 @@
       "relationship": "初识",
       "text": {
         "zh": "这本是让你一口气停不下来的，还是自带催眠效果？",
-        "id": "Buku yang ini tipe yang bikin nggak bisa berhenti baca, atau malah sukses bikin ngantuk nih? 😂"
+        "id": "Buku yang ini tipe yang bikin nggak bisa berhenti baca, atau malah sukses bikin ngantuk nih?"
       },
       "surprise": 66,
       "warmth": 82,
@@ -49482,8 +49482,8 @@
       "stageMin": 4,
       "relationship": "恋爱",
       "text": {
-        "zh": "刚才是我没顾及到你的感受，以后这种事我一定提前跟你说清楚。",
-        "id": "Tadi aku kurang peka sama perasaan kamu, lain kali hal kayak gini pasti aku jelasin duluan ya."
+        "zh": "你能直接告诉我心里不舒服，我很珍惜。放心，别人根本比不上你。",
+        "id": "Aku senang kamu mau jujur kalau lagi kurang nyaman. Tenang aja, nggak ada yang bisa gantiin posisi kamu buat aku."
       },
       "surprise": 30,
       "warmth": 93,
@@ -50314,7 +50314,7 @@
         "zh": "这需求听着不像招员工，像在招许愿池。",
         "id": "Request-nya kedengaran bukan lagi cari karyawan, tapi lagi cari jin lampu ajaib deh."
       },
-      "surprise": 74,
+      "surprise": 42,
       "warmth": 78,
       "clarity": 95,
       "engagement": 88,
@@ -50351,7 +50351,7 @@
         "zh": "你这份工资里，至少有一半是精神损失费。",
         "id": "Gaji kamu tuh minimal setengahnya harusnya masuk kategori uang ganti rugi mental sih."
       },
-      "surprise": 66,
+      "surprise": 42,
       "warmth": 80,
       "clarity": 96,
       "engagement": 86,
@@ -50485,7 +50485,7 @@
         "zh": "他们每次改主意的速度，比我点外卖纠结还快。",
         "id": "Mereka ganti-ganti maunya cepet banget, kalah cepat sama aku mikir mau pesan makan apa."
       },
-      "surprise": 70,
+      "surprise": 44,
       "warmth": 78,
       "clarity": 93,
       "engagement": 85,
@@ -50619,7 +50619,7 @@
         "zh": "今晚的咖啡或茶得给点力，别让时间走得像慢动作。",
         "id": "Kopi atau teh malam ini harus kerja ekstra nih, biar waktu nggak kerasa jalan slow motion."
       },
-      "surprise": 60,
+      "surprise": 42,
       "warmth": 80,
       "clarity": 94,
       "engagement": 84,
@@ -50686,7 +50686,7 @@
         "zh": "你这作息一换，感觉咱俩像隔了半个地球在倒时差。",
         "id": "Begitu kamu kena shift malam, rasanya kita kayak beda zona waktu setengah bumi deh."
       },
-      "surprise": 64,
+      "surprise": 44,
       "warmth": 82,
       "clarity": 94,
       "engagement": 86,
@@ -50779,10 +50779,10 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "恭喜顺利通关这一夜，现在床位才是你的头号大事。",
-        "id": "Selamat udah berhasil namatin malam ini, sekarang kasur jadi prioritas nomor satu kamu ya."
+        "zh": "好，那今天聊天的工作也给你放假。",
+        "id": "Oke, kalau gitu tugas chat hari ini juga aku kasih libur buat kamu."
       },
-      "surprise": 58,
+      "surprise": 42,
       "warmth": 86,
       "clarity": 95,
       "engagement": 78,
@@ -50849,7 +50849,7 @@
         "zh": "别人都刚说早安，你这边专属定制一句晚安，辛苦啦。",
         "id": "Orang-orang baru pada bilang selamat pagi, khusus buat kamu aku ucapin selamat tidur ya, makasih udah kerja keras."
       },
-      "surprise": 54,
+      "surprise": 40,
       "warmth": 94,
       "clarity": 96,
       "engagement": 82,
@@ -50939,7 +50939,7 @@
         "zh": "看来你大脑今晚忘记点关机，还在后台偷偷跑程序。",
         "id": "Kayaknya otak kamu lupa diklik shutdown malam ini, masih jalan terus di background nih."
       },
-      "surprise": 68,
+      "surprise": 44,
       "warmth": 82,
       "clarity": 95,
       "engagement": 86,
@@ -50976,7 +50976,7 @@
         "zh": "睡不着就别跟自己较劲，我刚好也还醒着，陪你耗一会儿。",
         "id": "Kalau belum bisa tidur jangan dipaksain, kebetulan aku juga masih melek, aku temenin bentar yuk."
       },
-      "surprise": 34,
+      "surprise": 36,
       "warmth": 92,
       "clarity": 96,
       "engagement": 84,
@@ -50987,7 +50987,7 @@
       "technique": [
         "empathy"
       ],
-      "direction": "natural",
+      "direction": "heartfelt",
       "qualityScore": 94,
       "subject": "any",
       "timeState": "any",
@@ -51035,7 +51035,7 @@
         "zh": "要不我给你讲点无聊的事，说不定讲到第三句你就困了。",
         "id": "Mau aku ceritain hal yang super ngebosenin nggak? Siapa tahu baru tiga kalimat kamu langsung ketiduran."
       },
-      "surprise": 64,
+      "surprise": 42,
       "warmth": 86,
       "clarity": 94,
       "engagement": 89,
@@ -51180,7 +51180,7 @@
       "technique": [
         "empathy"
       ],
-      "direction": "natural",
+      "direction": "support",
       "qualityScore": 93,
       "subject": "any",
       "timeState": "any",
@@ -51198,7 +51198,7 @@
         "zh": "困了随时直接放手机，不用管有没有说完，你睡着最重要。",
         "id": "Begitu kerasa ngantuk langsung taruh HP aja ya, nggak usah mikirin obrolan belum selesai, tidur kamu paling penting."
       },
-      "surprise": 28,
+      "surprise": 30,
       "warmth": 95,
       "clarity": 97,
       "engagement": 75,
@@ -51209,7 +51209,7 @@
       "technique": [
         "empathy"
       ],
-      "direction": "heartfelt",
+      "direction": "accompany",
       "qualityScore": 95,
       "subject": "any",
       "timeState": "any",
@@ -51227,7 +51227,7 @@
         "zh": "你今天累成这样还不放你睡，失眠这事儿太不讲道理了。",
         "id": "Udah capek seharian gini masih aja nggak dikasih tidur, insomnia tuh beneran nggak ada akhlak ya."
       },
-      "surprise": 56,
+      "surprise": 44,
       "warmth": 86,
       "clarity": 94,
       "engagement": 82,
@@ -51264,7 +51264,7 @@
         "zh": "今天应该把你的力气都榨干了，现在什么都别想，慢一点。",
         "id": "Hari ini kayaknya beneran nguras habis tenaga kamu ya, sekarang nggak usah mikirin apa-apa dulu, pelan-pelan aja."
       },
-      "surprise": 30,
+      "surprise": 32,
       "warmth": 94,
       "clarity": 95,
       "engagement": 78,
@@ -51276,7 +51276,7 @@
         "empathy",
         "detail"
       ],
-      "direction": "heartfelt",
+      "direction": "understanding",
       "qualityScore": 94,
       "subject": "any",
       "timeState": "any",
@@ -51324,7 +51324,7 @@
         "zh": "下雨天通勤像在闯关，鞋没湿透就算今天赢了一半。",
         "id": "Berangkat pas hujan tuh berasa lagi main game rintangan, sepatu nggak basah aja udah menang setengah hari."
       },
-      "surprise": 66,
+      "surprise": 42,
       "warmth": 80,
       "clarity": 95,
       "engagement": 86,
@@ -51361,7 +51361,7 @@
         "zh": "这雨专门挑通勤点下，简直比打卡机还准时。",
         "id": "Hujannya hobi banget turun pas jam berangkat kerja, lebih tepat waktu daripada mesin absen."
       },
-      "surprise": 68,
+      "surprise": 44,
       "warmth": 78,
       "clarity": 95,
       "engagement": 85,
@@ -51517,7 +51517,7 @@
         "zh": "这堵车架势，前面是不是在办露天大型停车场？",
         "id": "Macetnya udah separah ini, di depan lagi buka parkiran outdoor massal ya?"
       },
-      "surprise": 70,
+      "surprise": 44,
       "warmth": 78,
       "clarity": 95,
       "engagement": 87,
@@ -51621,7 +51621,7 @@
         "zh": "照你这个挪动速度，感觉走路都快赢过四轮了。",
         "id": "Dengan kecepatan geser segitu, kayaknya jalan kaki udah hampir menang lawan mobil deh."
       },
-      "surprise": 64,
+      "surprise": 42,
       "warmth": 80,
       "clarity": 95,
       "engagement": 86,
@@ -51917,7 +51917,7 @@
         "zh": "大脑偶尔也会自动切换成省电模式，硬逼反而更卡。",
         "id": "Otak tuh emang kadang otomatis masuk mode hemat daya, makin dipaksa malah makin nge-lag."
       },
-      "surprise": 60,
+      "surprise": 42,
       "warmth": 84,
       "clarity": 96,
       "engagement": 84,
@@ -51983,7 +51983,7 @@
         "zh": "看来你人坐在工位上，魂已经提前下班去逛街了。",
         "id": "Kayaknya badan kamu masih duduk di meja, tapi jiwanya udah pulang duluan jalan-jalan nih."
       },
-      "surprise": 68,
+      "surprise": 44,
       "warmth": 80,
       "clarity": 95,
       "engagement": 87,
@@ -52087,7 +52087,7 @@
         "zh": "那我先不打扰你太久，免得你回头把走神的锅推我头上。",
         "id": "Aku nggak ganggu lama-lama dulu deh, nanti malah aku yang dituduh bikin kamu gagal fokus."
       },
-      "surprise": 64,
+      "surprise": 42,
       "warmth": 86,
       "clarity": 94,
       "engagement": 89,
@@ -52310,7 +52310,7 @@
         "zh": "搬家最神奇的是，平时觉得东西不多，一装箱直接翻倍。",
         "id": "Ajaibnya pindahan tuh, perasaan barang nggak banyak, pas mulai dikardusin malah jadi dua kali lipat."
       },
-      "surprise": 64,
+      "surprise": 42,
       "warmth": 82,
       "clarity": 96,
       "engagement": 88,
@@ -52406,7 +52406,7 @@
         "zh": "箱子只要能当临时床头柜用，晚两天拆也没什么不对。",
         "id": "Selama kardusnya masih bisa dipakai jadi meja darurat, telat bongkar dua hari juga sah-sah aja kok."
       },
-      "surprise": 70,
+      "surprise": 44,
       "warmth": 82,
       "clarity": 95,
       "engagement": 87,
@@ -52480,7 +52480,7 @@
         "zh": "每次搬家都在“以后可能用得上”和“好重不想扛”之间拉扯。",
         "id": "Tiap pindahan pasti galau antara 'siapa tahu nanti kepakai' sama 'berat banget males angkutnya'."
       },
-      "surprise": 62,
+      "surprise": 40,
       "warmth": 83,
       "clarity": 95,
       "engagement": 86,
@@ -52510,7 +52510,7 @@
         "zh": "人没事就好，先挪到安全点的边上，别在路中间干急。",
         "id": "Syukur kamu nggak apa-apa, minggir ke tempat yang lebih aman dulu ya, jangan panik di tengah jalan."
       },
-      "surprise": 26,
+      "surprise": 28,
       "warmth": 94,
       "clarity": 97,
       "engagement": 80,
@@ -52521,7 +52521,7 @@
       "technique": [
         "empathy"
       ],
-      "direction": "heartfelt",
+      "direction": "support",
       "qualityScore": 95,
       "followUp": {
         "expectedReply": "对方说已经在路边等修车或拖车了",
@@ -52570,8 +52570,8 @@
       "categoryId": "comfort_care",
       "category": "安慰和陪伴",
       "situation": "对方车抛锚觉得今天倒霉透顶，温和安抚",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "遇上这种突发事确实心烦，就当把这周的小倒霉一次清零了。",
         "id": "Kena kejadian mendadak gitu emang bikin kesel banget ya, anggap aja jatah apes minggu ini udah lunas sekalian."
@@ -52629,13 +52629,13 @@
       "categoryId": "comfort_care",
       "category": "安慰和陪伴",
       "situation": "对方已经修好或脱困后吐槽修车费心疼，轻松站队",
-      "stageMin": 2,
-      "relationship": "熟悉",
+      "stageMin": 1,
+      "relationship": "初识",
       "text": {
         "zh": "你这车今天不仅闹脾气，还顺手给你钱包来了个突击检查。",
         "id": "Kendaraan kamu hari ini nggak cuma ngambek, sekalian ngecek isi dompet juga nih."
       },
-      "surprise": 66,
+      "surprise": 42,
       "warmth": 84,
       "clarity": 95,
       "engagement": 86,
@@ -53020,7 +53020,7 @@
       "relationship": "初识",
       "text": {
         "zh": "工资每个月都像来账户里旅了个游，拍张照就走了。",
-        "id": "Gaji tiap bulan tuh kayak cuma mampir wisata di rekening, numpang foto bentar terus langsung pergi."
+        "id": "Gaji tiap bulan tuh kayak cuma numpang lewat di rekening, mampir bentar terus langsung pamit."
       },
       "surprise": 74,
       "warmth": 82,
@@ -53214,7 +53214,7 @@
       "relationship": "初识",
       "text": {
         "zh": "夜里吃进去的都不算热量，算辛苦一整天的补偿金。",
-        "id": "Yang dimakan tengah malam tuh bukan kalori, tapi uang kompensasi capek seharian."
+        "id": "Yang dimakan tengah malam tuh bukan kalori, tapi hadiah buat capek seharian."
       },
       "surprise": 70,
       "warmth": 84,
@@ -53728,7 +53728,7 @@
         "zh": "看来你今天被现实生活抓去当苦力了，忙完再聊。",
         "id": "Kayaknya hari ini kamu lagi sibuk banget ya di dunia nyata, santai aja ngobrolnya nanti pas udah senggang."
       },
-      "surprise": 62,
+      "surprise": 44,
       "warmth": 80,
       "clarity": 94,
       "engagement": 78,
@@ -53765,7 +53765,7 @@
         "zh": "我就当你心里已经回了我三百字小作文了。",
         "id": "Aku anggap aja di dalam hati kamu udah ngetik balasan panjang lebar ya."
       },
-      "surprise": 74,
+      "surprise": 46,
       "warmth": 82,
       "clarity": 93,
       "engagement": 84,
@@ -53813,7 +53813,7 @@
       "technique": [
         "empathy"
       ],
-      "direction": "heartfelt",
+      "direction": "understanding",
       "qualityScore": 91,
       "subject": "any",
       "timeState": "any",
@@ -53964,7 +53964,7 @@
         "zh": "你这消息像坐慢车过来的，但到站了我还是挺开心。",
         "id": "Balasan kamu kayak naik kereta ekonomi nih, pelan sih tapi pas nyampe tetap bikin senang."
       },
-      "surprise": 72,
+      "surprise": 48,
       "warmth": 86,
       "clarity": 93,
       "engagement": 86,
@@ -54059,7 +54059,7 @@
         "zh": "没事，我们这属于佛系笔友模式，来信就当收惊喜。",
         "id": "Santai aja, anggap aja kita lagi mode sahabat pena santuy, pas ada balasan rasanya kayak dapat kejutan."
       },
-      "surprise": 68,
+      "surprise": 46,
       "warmth": 85,
       "clarity": 93,
       "engagement": 84,
@@ -54126,7 +54126,7 @@
         "zh": "听起来你现在手头挺忙的，那我先不打扰你，忙完再说。",
         "id": "Kayaknya kamu lagi sibuk ya sekarang, aku gak ganggu dulu deh, nanti aja ngobrol lagi."
       },
-      "surprise": 34,
+      "surprise": 36,
       "warmth": 84,
       "clarity": 96,
       "engagement": 72,
@@ -54137,7 +54137,7 @@
       "technique": [
         "empathy"
       ],
-      "direction": "natural",
+      "direction": "heartfelt",
       "qualityScore": 91,
       "subject": "any",
       "timeState": "any",
@@ -54155,7 +54155,7 @@
         "zh": "我猜你现在正一只手刷手机，另一只手拿吃的。",
         "id": "Tebakanku sih tangan kanan lagi pegang HP, tangan kiri lagi pegang cemilan ya."
       },
-      "surprise": 68,
+      "surprise": 46,
       "warmth": 80,
       "clarity": 94,
       "engagement": 84,
@@ -54192,7 +54192,7 @@
         "zh": "看来这个话题有点催眠，换个提神的，你今晚打算吃啥。",
         "id": "Kayaknya topik ini agak bikin ngantuk deh, ganti ah, malam ini rencana mau makan apa?"
       },
-      "surprise": 58,
+      "surprise": 44,
       "warmth": 80,
       "clarity": 94,
       "engagement": 84,
@@ -55220,12 +55220,12 @@
       "id": "chat-1693",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "对方问你在哪或到家没，报平安带画面感",
+      "situation": "对方问你在哪，自然轻松回应并反问对方动态",
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "刚进家门踢掉鞋，整个人瞬间从打工人变回自由身。",
-        "id": "Baru banget nyampe rumah langsung lepas sepatu, rasanya langsung balik jadi manusia bebas."
+        "zh": "人在线呢，怎么啦，突然找我是有什么好事要分享吗？",
+        "id": "Lagi pegang HP kok, kenapa nih? Ada hal seru yang mau diceritain?"
       },
       "surprise": 48,
       "warmth": 84,
@@ -55250,12 +55250,12 @@
       "id": "chat-1694",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "对方问你在哪，幽默汇报方位",
+      "situation": "对方问你在哪，幽默俏皮接话不暴露固定地点",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "正卡在回家的路上，和前车尾灯深情对视呢。",
-        "id": "Lagi kejebak di jalan pulang nih, dari tadi tatap-tatapan sama lampu rem mobil depan."
+        "zh": "在随时能回你消息的地方，怎么，要开启远程查岗模式了？",
+        "id": "Di tempat yang selalu siap balas chat kamu dong. Kenapa, lagi mode ngecek posisi ya?"
       },
       "surprise": 72,
       "warmth": 80,
@@ -55287,12 +55287,12 @@
       "id": "chat-1695",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "对方关心到家没，真诚回应这份惦记",
+      "situation": "对方问你在哪或惦记你，温暖回应这份关心",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "安全到家啦，有人惦记着问一句感觉挺暖的。",
-        "id": "Udah nyampe rumah dengan selamat kok, senang deh rasanya ada yang nanyain gini."
+        "zh": "人好好的呢，被你突然问一句在哪，莫名觉得挺暖的。",
+        "id": "Aku aman dan baik-baik aja kok, ditanyain gini tiba-tiba rasanya hangat banget."
       },
       "surprise": 36,
       "warmth": 92,
@@ -55316,12 +55316,12 @@
       "id": "chat-1696",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "对方问你在哪，俏皮回应正在沙发里",
+      "situation": "对方问你在哪，用轻松玩笑反客为主",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "已成功着陆沙发，目前和抱枕融为一体。",
-        "id": "Udah mendarat mulus di sofa nih, sekarang udah nyatu sama bantal."
+        "zh": "定位信号良好，随时待命，说吧，找我有什么指示？",
+        "id": "Sinyal lokasi aman dan selalu siap sedia nih. Ada arahan apa nih buat aku?"
       },
       "surprise": 64,
       "warmth": 82,
@@ -55346,12 +55346,12 @@
       "id": "chat-1697",
       "categoryId": "daily_reply",
       "category": "日常接话",
-      "situation": "对方问到家没，还在路上时自然报备",
+      "situation": "对方问你在哪，大方自然回应并把话题递回去",
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "还差最后一段路，吹着晚风慢悠悠往回走呢。",
-        "id": "Tinggal dikit lagi nyampe, lagi jalan santai aja sambil kena angin malam."
+        "zh": "一切顺利着呢，你那边呢，今天节奏还算轻松吗？",
+        "id": "Aman-aman aja kok di sini. Kamu sendiri gimana, hari ini cukup santai nggak?"
       },
       "surprise": 40,
       "warmth": 85,
@@ -56148,8 +56148,8 @@
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "刚看到未接，手机静音没听见，你现在方便回拨吗。",
-        "id": "Baru lihat ada missed call nih, HP-ku tadi ke-silent, sekarang masih senggang buat aku telepon balik?"
+        "zh": "刚看到你的未接来电，不好意思漏接了，你现在方便回拨吗？",
+        "id": "Maaf ya tadi kelewat panggilan kamu. Sekarang masih senggang kalau aku telepon balik?"
       },
       "surprise": 30,
       "warmth": 86,
@@ -56173,12 +56173,12 @@
       "id": "chat-1723",
       "categoryId": "voice_call",
       "category": "语音和电话",
-      "situation": "错过对方电话，幽默懊恼一下",
+      "situation": "错过对方电话，幽默懊恼一下不编造借口",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "刚去倒了杯水就完美错过你来电，手机真会挑时间。",
-        "id": "Baru aja ditinggal ambil minum bentar langsung kelewatan telepon kamu, pas banget deh timing-nya."
+        "zh": "居然完美错过你的来电，感觉手机是故意跟我作对呢。",
+        "id": "Kok bisa pas banget kelewat telepon kamu sih, HP-ku kayaknya lagi iseng sama aku nih."
       },
       "surprise": 58,
       "warmth": 84,
@@ -56210,12 +56210,12 @@
       "id": "chat-1724",
       "categoryId": "voice_call",
       "category": "语音和电话",
-      "situation": "对方没接到你的电话后发消息道歉，大度安抚",
+      "situation": "没接到对方电话，礼貌询问是否有事并给出文字或回拨选择",
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "没事儿，不是急事，本来就是顺手打个招呼。",
-        "id": "Santai aja bukan hal darurat kok, tadi cuma iseng pengen nyapa aja."
+        "zh": "不好意思刚漏接了你的电话，有急事吗？打字或回拨都行。",
+        "id": "Maaf banget tadi nggak sempat angkat teleponmu, ada hal penting ya? Balas lewat chat atau aku telepon balik juga boleh."
       },
       "surprise": 32,
       "warmth": 88,
@@ -56239,12 +56239,12 @@
       "id": "chat-1725",
       "categoryId": "voice_call",
       "category": "语音和电话",
-      "situation": "漏接熟悉的人的电话，温暖补救",
+      "situation": "漏接熟悉的人的电话，第一时间温暖回应",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "刚忙完一抬头就看到你来电，差点以为有大新闻，现在打过去行吗。",
-        "id": "Baru selesai kerja langsung lihat missed call kamu, kirain ada kabar seru nih, boleh aku telepon balik sekarang?"
+        "zh": "一看到你的未接就马上来找你了，现在方便吗，我打给你？",
+        "id": "Begitu lihat missed call dari kamu langsung aku kabarin nih. Sekarang masih luang buat aku telepon balik?"
       },
       "surprise": 48,
       "warmth": 88,
@@ -56269,12 +56269,12 @@
       "id": "chat-1726",
       "categoryId": "voice_call",
       "category": "语音和电话",
-      "situation": "对方误触拨了电话马上挂断，轻松化解尴尬",
+      "situation": "漏接对方电话，轻松幽默表达随时在线",
       "stageMin": 1,
       "relationship": "初识",
       "text": {
-        "zh": "猜你是手滑了，不过也算远程跟我打了个响指。",
-        "id": "Pasti kepencet ya tadi, gak apa-apa anggap aja say hi jarak jauh."
+        "zh": "哎呀错过一通重要来电，我现在人在线，随时等你再打过来。",
+        "id": "Aduh kelewat satu panggilan penting nih. Sekarang aku udah standby, siap kalau kamu mau telepon lagi."
       },
       "surprise": 68,
       "warmth": 84,
@@ -56571,9 +56571,9 @@
       "relationship": "熟悉",
       "text": {
         "zh": "给你个超能力：听懂小动物说话，还是看一眼就知道谁真喜欢你。",
-        "id": "Kalau boleh punya kekuatan super: bisa ngerti bahasa hewan, atau sekali lihat langsung tahu siapa yang tulus suka sama kamu?"
+        "id": "Andai dapat satu kekuatan super: bisa ngerti bahasa hewan, atau langsung tahu siapa yang tulus suka sama kamu."
       },
-      "surprise": 54,
+      "surprise": 56,
       "warmth": 88,
       "clarity": 95,
       "engagement": 90,
@@ -57082,7 +57082,7 @@
       "relationship": "初识",
       "text": {
         "zh": "遇到这种破事换谁都会心烦，真不是你脾气不好。",
-        "id": "Ketemu hal nyebelin kayak gitu siapa pun pasti kesel sih, bukan kamu yang baperan."
+        "id": "Ketemu hal nyebelin kayak gitu siapa pun pasti kesel sih, wajar banget kok kalau kamu jadi kesel."
       },
       "surprise": 24,
       "warmth": 88,
@@ -57462,12 +57462,12 @@
       "id": "chat-1763",
       "categoryId": "family_health",
       "category": "生病与家人",
-      "situation": "对方因家人生病精神紧绷、两头奔波",
+      "situation": "对方因家人生病精神紧绷，给予真诚理解与关怀",
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "家里人一病心里那根弦就一直绷着，辛苦你两头跑了。",
-        "id": "Begitu orang rumah sakit pikiran langsung tegang terus ya, pasti capek banget bolak-balik ngurusin."
+        "zh": "家里人不舒服时心里那根弦最容易绷着，你也要多顾好自己。",
+        "id": "Kalau orang rumah lagi sakit pikiran pasti tegang terus ya, kamu juga jangan lupa jaga diri sendiri."
       },
       "surprise": 18,
       "warmth": 93,
@@ -58573,8 +58573,8 @@
       "followUp": {
         "expectedReply": "对方吐槽公司画大饼不给钱",
         "text": {
-          "zh": "画大饼最省成本，你以后也别把全部力气白搭在他们身上。",
-          "id": "Janji manis emang paling murah ya, ke depan jangan sampai kamu habis tenaga percuma buat mereka."
+          "zh": "画大饼确实最省成本，难怪听着就让人提不起劲。",
+          "id": "Janji manis emang paling murah ya, wajar banget kalau jadi males lihatnya."
         }
       },
       "subject": "any",
@@ -59476,8 +59476,8 @@
       "followUp": {
         "expectedReply": "对方说其实也不是故意冲你发火",
         "text": {
-          "zh": "我知道，刚才大家都太急了，先抱一抱别跟自己较劲了。",
-          "id": "Aku ngerti kok, tadi kita sama-sama keburu emosi, udah ya jangan terlalu dipikirin lagi."
+          "zh": "我知道，刚才大家都太急了，先抱一抱，慢慢缓一缓就好。",
+          "id": "Aku ngerti kok, tadi kita sama-sama keburu emosi, sini peluk dulu biar sama-sama tenang lagi."
         }
       },
       "subject": "any",
@@ -60017,7 +60017,7 @@
       "relationship": "初识",
       "text": {
         "zh": "好的，我完全尊重你的决定，以后不再打扰你了，祝你顺利。",
-        "id": "Baik, aku sepenuhnya menghargai keputusanmu dan tidak akan menghubungi lagi. Semoga semuanya berjalan lancar untukmu."
+        "id": "Oke, aku hargai banget keputusanmu dan nggak bakal ganggu lagi ya. Semoga semuanya lancar buat kamu."
       },
       "surprise": 10,
       "warmth": 84,
@@ -60179,7 +60179,7 @@
       "relationship": "初识",
       "text": {
         "zh": "刚才人多没怎么聊上，现在终于能安安静静跟你打个招呼了。",
-        "id": "Tadi pas rame belum sempat ngobrol banyak, akhirnya sekarang bisa nyapa kamu lebih santai deh."
+        "id": "Tadi lagi rame banget jadi belum sempat ngobrol banyak, akhirnya sekarang bisa nyapa kamu dengan santai."
       },
       "surprise": 38,
       "warmth": 84,
@@ -60196,10 +60196,10 @@
       "direction": "natural",
       "qualityScore": 91,
       "followUp": {
-        "expectedReply": "对呀刚才太吵了，你到家了吗",
+        "expectedReply": "对呀刚才太吵了，你现在安顿好了吗",
         "text": {
-          "zh": "刚到家坐下，耳边总算安静了，你今天玩得还尽兴吗？",
-          "id": "Baru banget nyampe rumah nih, kuping akhirnya tenang. Tadi seru nggak menurut kamu?"
+          "zh": "安顿好啦，耳边总算安静了，你今天玩得还尽兴吗？",
+          "id": "Udah aman kok sekarang, kuping akhirnya tenang. Tadi seru nggak menurut kamu?"
         }
       },
       "subject": "any",
@@ -60507,7 +60507,7 @@
       "relationship": "初识",
       "text": {
         "zh": "下午三点一到，我的脑子就自动切换成待机模式，你那边扛住了没。",
-        "id": "Begitu jam 3 sore, otakku langsung otomatis masuk mode hemat daya nih. Di sana masih kuat nggak?"
+        "id": "Begitu jam 3 sore, otakku langsung otomatis melambat nih. Di sana masih kuat nggak?"
       },
       "surprise": 64,
       "warmth": 80,
@@ -63078,8 +63078,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "刚到家复盘了一下，今天唯一美中不足的就是时间过得太快了。",
-        "id": "Baru nyampe rumah terus kepikiran, satu-satunya kekurangan hari ini cuma waktunya kecepetan habis sih."
+        "zh": "回味了一下今天，唯一美中不足的就是时间过得太快了。",
+        "id": "Pas diinget-inget lagi, satu-satunya kekurangan hari ini cuma waktunya kecepetan habis sih."
       },
       "surprise": 60,
       "warmth": 88,
@@ -63668,7 +63668,7 @@
         "expectedReply": "对方说电量归零或快没电了",
         "text": {
           "zh": "那直接切省电模式，回我消息都允许用两个字糊弄。",
-          "id": "Langsung masuk mode hemat daya aja deh, bales chat aku pakai dua kata doang juga aku izinin."
+          "id": "Santai aja nggak usah dipaksain, bales chat aku singkat-singkat juga nggak apa-apa kok."
         }
       },
       "subject": "any",
@@ -63685,7 +63685,7 @@
       "relationship": "暧昧",
       "text": {
         "zh": "熬到现在辛苦了，今晚别再当懂事的大人了，想吃啥就吃点好的。",
-        "id": "Capek banget ya sampai jam segini, malam ini nggak usah sok kuat dulu, makan aja apa pun yang lagi kamu mau."
+        "id": "Capek banget ya sampai jam segini, malam ini manjain diri dulu aja, makan apa pun yang lagi kamu pengen."
       },
       "surprise": 46,
       "warmth": 94,
@@ -63747,7 +63747,7 @@
         "zh": "那今天确实太不讲武德了，能撑到现在你已经算很抗打了。",
         "id": "Hari ini emang keterlaluan sih, bisa bertahan sampai sekarang aja kamu udah keren banget."
       },
-      "surprise": 60,
+      "surprise": 42,
       "warmth": 86,
       "clarity": 93,
       "engagement": 84,
@@ -63878,7 +63878,7 @@
       "relationship": "恋爱",
       "text": {
         "zh": "今天别硬撑了，想吐槽我就听着，不想说话就挂着语音发呆。",
-        "id": "Hari ini nggak usah sok kuat ya, kalau mau cerita aku dengerin, kalau nggak pengen ngomong kita diem-dieman aja sambil telponan."
+        "id": "Hari ini nggak usah dipaksain kuat ya, kalau mau cerita aku dengerin, kalau nggak pengen ngomong kita diem-dieman aja sambil telponan."
       },
       "surprise": 40,
       "warmth": 96,
@@ -65431,7 +65431,7 @@
         "expectedReply": "对方说自己也有同感",
         "text": {
           "zh": "那咱俩就算达成秘密协议了，以后在这儿不用装大人。",
-          "id": "Berarti kita sepakat ya, di ruang chat ini nggak perlu sok kuat atau jaim."
+          "id": "Berarti kita deal ya, di chat ini nggak perlu jaim atau maksain diri."
         }
       },
       "subject": "any",
@@ -66235,8 +66235,8 @@
       "stageMin": 2,
       "relationship": "熟悉",
       "text": {
-        "zh": "到家就把外面的疲惫都关门外吧，你先去忙自己的，咱改天接着聊。",
-        "id": "Udah sampai rumah tinggalin semua capeknya di luar pintu ya, beres-beres dulu aja, nanti kita lanjut ngobrol lagi."
+        "zh": "到家就把外面的事都关门外吧，今晚终于可以按自己的节奏来了。",
+        "id": "Begitu sampai rumah tinggalin aja semua urusan luar di balik pintu, malam ini santai sesuai ritmemu sendiri ya."
       },
       "surprise": 44,
       "warmth": 88,
@@ -66268,7 +66268,7 @@
         "zh": "今天的聊天先存档到这儿，剩下的留给明天的咱们继续解锁。",
         "id": "Obrolan hari ini kita save sampai sini dulu ya, sisanya biar jadi bahan seru-seruan besok."
       },
-      "surprise": 60,
+      "surprise": 52,
       "warmth": 86,
       "clarity": 95,
       "engagement": 84,

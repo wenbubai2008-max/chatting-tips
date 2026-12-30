@@ -1175,7 +1175,7 @@
           "stageMin": 3,
           "direction": "accompany",
           "text": {
-            "id": "Kalau hari ini rasanya berat banget, nggak perlu sok kuat ya. Nanti pas udah santai, cerita aja pelan-pelan.",
+            "id": "Kalau hari ini rasanya berat banget, nggak perlu dipaksain kuat terus ya. Nanti pas udah agak lega, cerita aja pelan-pelan.",
             "zh": "要是今天特别累，不用硬撑着。等你歇过来了，想说再慢慢跟我说。"
           },
           "surprise": 32,
@@ -1760,8 +1760,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Sabtu atau Minggu ini kamu udah ada acara seru, atau masih santai aja?",
-            "zh": "这周末你已经有好玩的安排了，还是打算轻松歇着？"
+            "id": "Kalau Sabtu-Minggu kamu biasanya tipe yang udah bikin jadwal, atau ngikutin mood hari itu aja?",
+            "zh": "周六周日你平时习惯提前定计划，还是看当天心情随缘？"
           },
           "surprise": 42,
           "warmth": 80,
@@ -2551,8 +2551,8 @@
           "stageMin": 1,
           "direction": "support",
           "text": {
-            "id": "Hari ini jangan terlalu diforsir ya. Minum yang hangat terus istirahat lebih awal malam ini.",
-            "zh": "今天别硬撑太久啦，喝点温热的，今晚早点歇着。"
+            "id": "Hari ini jangan terlalu diforsir ya, kalau capek langsung istirahat lebih awal biar cepat pulih.",
+            "zh": "今天别硬撑着了，实在累了就早点歇着，慢慢缓过来。"
           },
           "surprise": 24,
           "warmth": 90,
@@ -2593,8 +2593,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Jangan lupa makan dikit terus minum obat kalau perlu ya. Semoga cepat enakan badannya!",
-            "zh": "记得先垫点东西，需要吃药别忘了，希望快点好起来！"
+            "id": "Lagi kurang enak badan jangan dipaksain apa-apa dulu, istirahat aja yang banyak. Semoga cepat membaik ya!",
+            "zh": "不舒服就别折腾自己了，能睡就多睡会儿，希望快点好起来！"
           },
           "surprise": 24,
           "warmth": 88,
@@ -2655,8 +2655,8 @@
           "stageMin": 4,
           "direction": "accompany",
           "text": {
-            "id": "Sayang jangan bandel ya, sekarang taruh HP-nya, minum air hangat terus langsung tidur. Besok pagi kabarin aku kondisi kamu.",
-            "zh": "宝贝听话，现在放下手机喝口温水马上睡觉，明早起来告诉我好点没。"
+            "id": "Sayang, HP-nya taruh dulu ya, tidur yang nyenyak malam ini. Besok pagi kabarin aku udah enakan belum.",
+            "zh": "宝贝今天先别管手机了，好好睡一觉，明早醒来告诉我好点没。"
           },
           "surprise": 26,
           "warmth": 96,
@@ -2698,8 +2698,8 @@
           "stageMin": 1,
           "direction": "support",
           "text": {
-            "id": "Yang penting sekarang kamu hangat, cukup makan ringan, dan banyak tidur. Sisanya urusan nanti.",
-            "zh": "现在最重要的就是盖暖和、吃点清淡的、多睡会儿，别的先放一边。"
+            "id": "Sekarang nggak usah mikirin yang lain dulu, lakuin aja yang bikin kamu paling nyaman, istirahat itu nomor satu.",
+            "zh": "现在别管别的啦，怎么舒服怎么来，好好歇着比什么都重要。"
           },
           "surprise": 22,
           "warmth": 90,
@@ -3176,7 +3176,7 @@
           "direction": "understanding",
           "text": {
             "id": "Nggak apa-apa kok kalau sekarang rasanya masih kesel atau sedih, nggak perlu maksa langsung ceria. Aku di sini kalau mau cerita.",
-            "zh": "现在心里还难受或者生气都没关系，不用强迫自己马上开心起来，想说了我随时听。"
+            "zh": "现在难受或生气都没关系，不用逼自己马上开心，想说了我听着。"
           },
           "surprise": 20,
           "warmth": 92,
@@ -3384,8 +3384,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Maaf ya baru sempat pegang HP, tadi lagi fokus beresin kerjaan dulu. Sekarang udah senggang nih, tadi kamu cerita apa?",
-            "zh": "抱歉刚腾出手看手机，刚才一直专心把活赶完。现在空下来啦，你刚说的那件事怎么样了？"
+            "id": "Maaf ya baru sempat pegang HP, tadi lagi fokus beresin kerjaan dulu. Sekarang udah senggang nih, maaf bikin nunggu.",
+            "zh": "抱歉刚腾出手看手机，刚才一直赶着把活弄完。现在空下来啦，久等了。"
           },
           "surprise": 24,
           "warmth": 86,
@@ -3489,8 +3489,8 @@
           "stageMin": 4,
           "direction": "accompany",
           "text": {
-            "id": "Maaf ya sayang baru balas, tadi rapatnya molor terus. Sekarang aku udah full free buat kamu nih.",
-            "zh": "抱歉呀宝贝现在才回，刚才一直拖堂忙到现在。现在时间全归你啦。"
+            "id": "Maaf ya sayang baru balas, tadi beneran nggak bisa lepas dari urusan. Sekarang udah beres dan waktuku buat kamu.",
+            "zh": "抱歉呀宝贝现在才回，刚才实在脱不开身。现在忙完啦，时间归你。"
           },
           "surprise": 28,
           "warmth": 95,
@@ -3907,8 +3907,8 @@
           "stageMin": 4,
           "direction": "heartfelt",
           "text": {
-            "id": "Sayang udah bangun? Ayo minum air putih dulu terus sarapan biar kuat sampai sore nanti.",
-            "zh": "宝贝醒了吗？快先喝口温水再吃早饭，不然撑不到下午呀。"
+            "id": "Sayang udah bangun? Pagi ini sarapan yang kamu suka dulu ya biar siangnya lebih semangat.",
+            "zh": "宝贝醒了吗？早上先吃口顺嘴的早饭，上午才更有精神呀。"
           },
           "surprise": 42,
           "warmth": 95,
@@ -4012,8 +4012,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Aku nemu tempat kopi yang suasananya tenang banget. Kalau minggu ini kamu sempat, mau coba bareng?",
-            "zh": "我发现一家氛围特别舒服的咖啡馆。这周你要是有空，要不要一起去试试？"
+            "id": "Kalau minggu ini kamu sempat, mau cari tempat kopi yang suasananya tenang buat duduk santai bareng?",
+            "zh": "这周你要是有空，要不要一起找家氛围舒服的咖啡馆坐坐？"
           },
           "surprise": 42,
           "warmth": 82,
@@ -4033,8 +4033,8 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "id": "Aku lagi butuh partner buat nguji apakah menu di kafe baru itu beneran enak atau cuma menang estetik. Mau ikut? 😄",
-            "zh": "我正缺一位搭档帮我鉴定那家新咖啡馆是真好喝，还是只适合拍照。要不要一起？"
+            "id": "Lagi butuh partner buat nyobain kafe baru, ngecek menunya beneran enak atau cuma menang estetik. Mau ikut? 😄",
+            "zh": "想找个搭档一起挑家新咖啡馆，看看是真好喝还是只适合拍照，去吗？"
           },
           "surprise": 64,
           "warmth": 80,
@@ -4241,8 +4241,8 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "id": "Aku lagi pengen nonton film baru minggu ini, tapi malas bahas ending-nya sendirian. Mau jadi partner diskusi aku nggak? 😄",
-            "zh": "这周想去看部新片，但不想散场后一个人憋着没处吐槽。要不要当我的观影搭子？"
+            "id": "Minggu ini lagi pengen nonton film baru, tapi males kalau habis keluar bioskop nggak ada teman bahas. Mau jadi partner nontonku? 😄",
+            "zh": "这周想看部新片，但不想散场后一个人没处吐槽。要不要当我的观影搭子？"
           },
           "surprise": 64,
           "warmth": 82,
@@ -4262,8 +4262,8 @@
           "stageMin": 1,
           "direction": "heartfelt",
           "text": {
-            "id": "Lagi ada film yang kayaknya cocok sama selera kamu. Kalau akhir pekan ini kamu santai, kita nonton bareng yuk.",
-            "zh": "最近有部片子看着特别合你口味。周末你要是刚好有空，咱们一起去看吧。"
+            "id": "Kalau akhir pekan ini kamu santai, yuk pilih film yang cocok sama selera kita terus nonton bareng.",
+            "zh": "周末你要是刚好有空，咱们一起挑部合胃口的电影去看吧。"
           },
           "surprise": 46,
           "warmth": 86,
@@ -4471,8 +4471,8 @@
           "stageMin": 1,
           "direction": "heartfelt",
           "text": {
-            "id": "Kalau hari ini kepala lagi penuh sama kerjaan, jalan pelan-pelan sore ini sambil ngobrol santai kayaknya enak banget. Kamu mau?",
-            "zh": "如果今天脑子被工作塞满了，傍晚慢慢走一走、随便聊几句应该很解压。你要不要一起？"
+            "id": "Kalau hari ini kepala lagi penuh sama kerjaan, jalan pelan-pelan sore ini sambil ngobrol santai kayaknya enak banget. Mau?",
+            "zh": "要是今天被工作塞满脑子了，傍晚慢慢走走、随便聊几句挺解压的，去吗？"
           },
           "surprise": 44,
           "warmth": 88,
@@ -4911,8 +4911,8 @@
           "stageMin": 2,
           "direction": "natural",
           "text": {
-            "id": "Aku masuk rapat dulu sekitar sejam ya. Kalau kamu mau kirim cerita duluan, tulis aja nanti langsung aku baca semua.",
-            "zh": "我先去开大概一小时会。你要是有想说的先发过来，我出来逐条看。"
+            "id": "Aku beresin urusan dulu sebentar ya. Kalau kamu mau kirim cerita duluan, tulis aja nanti kelar langsung aku baca semua.",
+            "zh": "我先去处理点事，大概忙一阵。你有想说的先发过来，我忙完逐条看。"
           },
           "surprise": 36,
           "warmth": 86,
@@ -5514,7 +5514,7 @@
           "direction": "respect",
           "text": {
             "id": "Maaf ya kalau omonganku tadi menyinggung kamu. Aku beneran nggak ada niat buruk, dan aku bakal lebih hati-hati ke depannya.",
-            "zh": "如果刚才那句话冒犯到你，真的很抱歉。我绝对没有恶意，以后一定会更注意分寸。"
+            "zh": "如果刚才那句话冒犯到你，真的很抱歉。我绝没有恶意，以后更注意分寸。"
           },
           "surprise": 16,
           "warmth": 88,
@@ -5535,7 +5535,7 @@
           "direction": "understanding",
           "text": {
             "id": "Aku kepikiran terus soal tadi. Boleh kasih tahu bagian mana yang paling bikin kamu nggak enak, biar aku nggak ulangi lagi?",
-            "zh": "刚才那事我一直心里过意不去。你能告诉我哪一句最让你不舒服吗，我以后一定改。"
+            "zh": "刚才那事我心里一直过意不去，哪一句最让你不舒服可以告诉我吗，我改。"
           },
           "surprise": 20,
           "warmth": 90,
@@ -5556,7 +5556,7 @@
           "direction": "accompany",
           "text": {
             "id": "Maaf banget ya, aku beneran nyesel bikin mood kamu turun. Ambil waktu kamu dulu, aku di sini kalau kamu udah siap ngobrol.",
-            "zh": "真的很抱歉，把你的好心情弄坏了我特别过意不去。你先缓一缓，想聊的时候我都在。"
+            "zh": "真抱歉把你的好心情弄坏了，我特别过意不去。你先缓一缓，想聊我都在。"
           },
           "surprise": 18,
           "warmth": 94,
@@ -5577,7 +5577,7 @@
           "direction": "accompany",
           "text": {
             "id": "Sayang, aku minta maaf banget soal tadi. Aku salah dan aku nggak mau bikin kamu sedih. Boleh aku tebus sambil dengerin kamu?",
-            "zh": "宝贝，刚才是我错了，真心跟你道歉，我最不想让你难过。让我好好听你说，补偿你好不好？"
+            "zh": "宝贝，刚才是我错了，真心道歉，最不想让你难过。让我好好听你说好吗？"
           },
           "surprise": 20,
           "warmth": 96,
@@ -5681,8 +5681,8 @@
           "stageMin": 1,
           "direction": "support",
           "text": {
-            "id": "Maaf banget ya, tiba-tiba ada urusan mendadak yang nggak bisa ditinggal. Aku nggak enak banget harus ubah jadwal mepet gini—boleh kita atur ulang minggu depan?",
-            "zh": "真的非常抱歉，突然冒出件走不开的急事。这么临时改期太不好意思了——下周我们重新约一次，我来迁就你的时间可以吗？"
+            "id": "Maaf banget ya, tiba-tiba ada urusan mendadak yang nggak bisa ditinggal. Boleh kita atur ulang minggu depan sesuai waktu kamu?",
+            "zh": "真抱歉突然有走不开的急事只能改期。下周重新约一次，我迁就你的时间？"
           },
           "surprise": 20,
           "warmth": 88,
@@ -5702,8 +5702,8 @@
           "stageMin": 1,
           "direction": "understanding",
           "text": {
-            "id": "Maaf banget bikin rencana kamu jadi berubah gara-gara aku. Aku hargai banget waktu yang udah kamu luangin, lain kali giliran aku yang atur semuanya.",
-            "zh": "太抱歉因为我打乱了你的安排。你特意空出时间我很珍惜，下次一定由我来安排好请你。"
+            "id": "Maaf banget bikin rencana kamu jadi berubah gara-gara aku. Aku hargai banget waktu kamu, lain kali giliran aku yang atur semuanya.",
+            "zh": "太抱歉打乱你的安排，你特意空出时间我很珍惜，下次一定由我安排好请你。"
           },
           "surprise": 18,
           "warmth": 90,
@@ -5723,8 +5723,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Sorry banget ya, hari ini beneran di luar kendali dan aku terpaksa reschedule. Kamu biasanya lebih luang hari apa buat gantinya?",
-            "zh": "真不好意思，今天实在碰上突发状况只能改期。你平时哪天更方便，我先把下次补上？"
+            "id": "Sorry banget ya, hari ini beneran di luar kendali dan aku terpaksa reschedule. Kamu lebih luang hari apa buat gantinya?",
+            "zh": "真不好意思，今天碰上突发状况只能改期。你哪天更方便，我先把下次补上？"
           },
           "surprise": 20,
           "warmth": 86,
@@ -5745,7 +5745,7 @@
           "direction": "support",
           "text": {
             "id": "Aku ngerasa nggak enak banget harus batalin rencana kita. Sebagai gantinya, pertemuan berikutnya kopi dan makan biar aku yang traktir ya.",
-            "zh": "临时取消咱们的约会我特别过意不去。作为赔罪，下次见面咖啡和饭都必须我来请。"
+            "zh": "临时取消咱们的约会我特别过意不去，下次见面咖啡和饭都必须我来请。"
           },
           "surprise": 24,
           "warmth": 90,
@@ -5766,7 +5766,7 @@
           "direction": "heartfelt",
           "text": {
             "id": "Padahal aku udah nunggu-nunggu banget ketemu kamu hari ini. Maaf banget ya harus ditunda, begitu urusan ini kelar langsung aku ganti harinya.",
-            "zh": "我本来今天特别期待见到你的，真抱歉只能推迟。等这摊急事一完，我第一时间把约会补上。"
+            "zh": "今天我本来特别期待见到你的，真抱歉只能推迟。忙完这摊急事我立刻补上。"
           },
           "surprise": 26,
           "warmth": 92,
@@ -5931,8 +5931,8 @@
           "stageMin": 1,
           "direction": "support",
           "text": {
-            "id": "Maaf ya udah bikin kamu kesel. Kasih tahu aja apa yang bisa aku lakuin sekarang biar kamu merasa lebih dihargai.",
-            "zh": "抱歉惹你生气了。你直接告诉我现在怎么做，能让你觉得舒服一点、被重视一点。"
+            "id": "Maaf ya udah bikin kamu kesel. Kasih tahu aja apa yang bisa aku lakuin sekarang biar kamu merasa lebih nyaman.",
+            "zh": "抱歉惹你生气了。你直接告诉我现在怎么做，能让你觉得舒服一点。"
           },
           "surprise": 18,
           "warmth": 90,
@@ -5953,7 +5953,7 @@
           "direction": "accompany",
           "text": {
             "id": "Aku tahu kalimat maaf doang kadang belum cukup. Aku pengen benerin bareng kamu, bukan cuma nyuruh kamu lupa gitu aja.",
-            "zh": "我知道光说一句对不起有时候不够。我是真想跟你一起把问题解决好，不是敷衍让你翻篇。"
+            "zh": "我知道光说对不起不够，我是真想跟你一起解决好，不是敷衍让你翻篇。"
           },
           "surprise": 18,
           "warmth": 92,
@@ -6605,8 +6605,8 @@
           "stageMin": 3,
           "direction": "heartfelt",
           "text": {
-            "id": "Jujur sedikit aja ya, kadang aku agak cemburu kecil kalau lihat kamu lagi asyik banget sama yang lain—soalnya aku suka waktu kita ngobrol berdua.",
-            "zh": "稍微坦白一点点，看你跟别人聊那么开心我其实会有点小吃醋——因为我很喜欢咱俩单独聊天的感觉。"
+            "id": "Jujur sedikit aja ya, aku agak cemburu kecil lihat kamu asyik banget sama yang lain—soalnya aku suka waktu kita ngobrol berdua.",
+            "zh": "坦白一点点，看你跟别人聊那么开心我有点小吃醋，因为喜欢咱俩单独聊。"
           },
           "surprise": 56,
           "warmth": 90,
@@ -6958,8 +6958,8 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "id": "Biar aku nebak ya: kalau lagi libur, kamu lebih sering tenggelam di musik/film, kulineran, atau malah petualangan ke luar? 😄",
-            "zh": "让我猜猜：放假的时候，你是更容易沉迷追剧听歌、到处找吃的，还是往户外跑？"
+            "id": "Coba aku tebak: pas libur kamu lebih sering maraton nonton, berburu kuliner, atau jalan-jalan ke luar? 😄",
+            "zh": "让我猜猜：放假时你是更容易追剧听歌、到处找吃的，还是往户外跑？"
           },
           "surprise": 62,
           "warmth": 80,
@@ -7583,8 +7583,8 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "id": "Permisi guru bahasa Indonesia, aku lagi bingung satu frasa nih—kalau aku ngomong begini kedengarannya aneh nggak? 😄",
-            "zh": "印尼语老师打扰一下，我卡在一个词上了——我这么说听起来会不会很像机器人？"
+            "id": "Permisi guru bahasa Indonesia, aku lagi mentok satu kata—kalau ngomong gini kedengarannya kayak robot nggak? 😂",
+            "zh": "印尼语老师打扰一下，我卡在一个词上了，这么说听起来会不会像机器人？"
           },
           "surprise": 62,
           "warmth": 82,
@@ -7876,8 +7876,8 @@
           "stageMin": 4,
           "direction": "gentle_close",
           "text": {
-            "id": "Aku beres-beres dulu ya sayang, nanti habis ini aku kabarin lagi. Jangan lupa minum air dan istirahat.",
-            "zh": "宝贝我先收拾一下，忙完再找你。记得喝水休息哦。"
+            "id": "Aku beres-beres urusan dulu ya sayang, nanti pas udah longgar aku kabarin lagi.",
+            "zh": "宝贝我先去忙一阵，等手头空下来再找你聊呀。"
           },
           "surprise": 38,
           "warmth": 94,
@@ -8040,8 +8040,8 @@
           "stageMin": 2,
           "direction": "natural",
           "text": {
-            "id": "Baru nyampe rumah langsung keinget tempat yang tadi kita bahas. Next time kita wajib coba yang itu ya!",
-            "zh": "刚进家门就想起咱们刚才聊到的那家店。下次一定得去打卡！"
+            "id": "Baru nyampe rumah masih kebayang serunya obrolan tadi. Next time kita cari tempat enak lagi buat lanjut ngobrol ya!",
+            "zh": "刚进家门还在回味今天的聊天，下次再挑个舒服的地方接着聊吧。"
           },
           "surprise": 48,
           "warmth": 86,
@@ -8292,8 +8292,8 @@
           "stageMin": 4,
           "direction": "heartfelt",
           "text": {
-            "id": "Sayang, di luar hujan deras. Jangan nekad nerobos hujan ya—kalau kehujanan dikit pun, sampai rumah langsung mandi air hangat.",
-            "zh": "宝贝外面雨挺大的，千万别硬淋着走——哪怕沾了点雨，到家也马上去洗个热水澡。"
+            "id": "Sayang, di luar hujan deras. Jangan nekad nerobos hujan ya, tunggu agak reda atau naik mobil aja biar aman.",
+            "zh": "宝贝外面雨挺大的，别硬淋着走，等雨小点或者打车回去更稳妥。"
           },
           "surprise": 40,
           "warmth": 96,
@@ -8499,8 +8499,8 @@
           "stageMin": 4,
           "direction": "accompany",
           "text": {
-            "id": "Sayang, semangat ya shift malamnya. Aku mungkin ketiduran duluan nanti, tapi pas kamu pulang pagi udah ada pesan semangat dari aku nungguin.",
-            "zh": "宝贝夜班辛苦啦。我等会可能先睡了，但明早你下班时，我的加油消息肯定在这儿等着你。"
+            "id": "Semangat shift malamnya sayang. Nanti aku tidur duluan ya, pas kamu pulang pagi nanti pesanku udah nungguin kamu.",
+            "zh": "宝贝夜班辛苦啦，我等会儿先睡了，明早你下班肯定能看到我的消息。"
           },
           "surprise": 36,
           "warmth": 96,
@@ -8602,8 +8602,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Hai! Tadi aku lewat tempat yang mengingatkanku sama obrolan kita dulu, jadi kepikiran nyapa sebentar. Minggu ini lancar?",
-            "zh": "嗨！刚才路过一个地方，突然想起咱们以前聊过的话，就过来打个招呼。这周还顺利吗？"
+            "id": "Hai! Tiba-tiba keinget obrolan kita dulu, jadi kepikiran nyapa sebentar. Minggu ini lancar?",
+            "zh": "嗨！突然想起咱们以前聊过的话题，就过来打个招呼。这周还顺利吗？"
           },
           "surprise": 38,
           "warmth": 82,
@@ -8623,7 +8623,7 @@
           "stageMin": 1,
           "direction": "fun",
           "text": {
-            "id": "Halo, numpang lewat sebentar—cuma mau cek apakah sinyal chat kita masih nyambung di planet yang sama. 😄",
+            "id": "Halo, numpang lewat sebentar—cuma mau ngecek sinyal chat kita masih nyambung nggak nih. 😄",
             "zh": "嗨，路过打个卡——顺便确认一下咱俩的聊天信号还在不在同一个频道。"
           },
           "surprise": 54,
@@ -8645,7 +8645,7 @@
           "direction": "understanding",
           "text": {
             "id": "Belakangan kayaknya kita sama-sama lagi padat ya. Nggak ada maksud ganggu kok, cuma pengen bilang semoga hari-hari kamu baik-baik aja.",
-            "zh": "最近感觉咱俩都各忙各的。不是想打扰你，就是顺口问候一句，希望你一切都好。"
+            "zh": "最近感觉咱俩各忙各的，不是想打扰你，顺口问候一句，希望你一切都好。"
           },
           "surprise": 32,
           "warmth": 88,
@@ -8665,8 +8665,8 @@
           "stageMin": 2,
           "direction": "natural",
           "text": {
-            "id": "Tiba-tiba nemu sesuatu yang kelihatannya cocok banget sama selera kamu. Walau belakangan jarang ngobrol, tetap kepikiran buat share ke kamu.",
-            "zh": "突然刷到一个特别合你口味的东西。虽然最近聊得少了，但还是想顺手分享给你。"
+            "id": "Walau belakangan jarang ngobrol, tetap sering kepikiran kamu kok. Cuma pengen nyapa aja, kabar kamu gimana?",
+            "zh": "虽然最近聊得少了，但还是经常想起你，过来问候一声近况怎么样。"
           },
           "surprise": 42,
           "warmth": 84,
@@ -8686,8 +8686,8 @@
           "stageMin": 3,
           "direction": "heartfelt",
           "text": {
-            "id": "Jujur, belakangan pas agak sepi aku baru sadar ternyata cukup kangen ngobrol santai sama kamu. Kalau kamu lagi senggang, yuk cerita lagi.",
-            "zh": "老实说，最近安静下来才发现还挺想念跟你轻松聊天的。如果你有空，咱们再随便聊聊吧。"
+            "id": "Jujur, belakangan aku baru sadar ternyata cukup kangen ngobrol santai sama kamu. Kalau kamu lagi senggang, yuk cerita lagi.",
+            "zh": "老实说，最近才发现还挺想念跟你轻松聊天的。有空的话，咱们随便聊聊？"
           },
           "surprise": 46,
           "warmth": 90,
@@ -8729,8 +8729,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Hai, barusan lihat sesuatu yang langsung ngingetin sama obrolan kita dulu. Semoga minggu kamu lancar ya.",
-            "zh": "嗨，刚看到个东西突然想起以前跟你聊过的话题，希望你最近都顺利。"
+            "id": "Hai, udah agak lama nggak ngobrol, tiba-tiba kepikiran kamu jadi mampir nyapa bentar. Semoga minggu kamu lancar ya.",
+            "zh": "嗨，好一阵没怎么聊了，突然想到你就顺手发个消息，希望你最近都顺利。"
           },
           "surprise": 40,
           "warmth": 84,

@@ -95,7 +95,7 @@
           "stageMin": 3,
           "direction": "heartfelt",
           "text": {
-            "id": "Dari sekian banyak orang yang baru kenal, entah kenapa ngobrol sama kamu rasanya paling nggak perlu jaim. 😄",
+            "id": "Padahal baru kenal sebentar, tapi entah kenapa ngobrol sama kamu rasanya paling nggak perlu jaim. 😄",
             "zh": "明明才认识不久，不知道为什么跟你聊天就是最不用端着。"
           },
           "surprise": 58,
@@ -674,8 +674,8 @@
           "stageMin": 1,
           "direction": "natural",
           "text": {
-            "id": "Barusan lewat depan tempat yang kelihatannya bakal cocok sama selera kamu, jadi kepikiran nyapa sebentar. Minggu ini lancar?",
-            "zh": "刚路过一个看着挺合你胃口的地方，顺手过来打个招呼。这周还顺利吗？"
+            "id": "Tiba-tiba kepikiran kita udah agak lama nggak ngobrol, jadi mampir nyapa bentar. Minggu ini lancar?",
+            "zh": "突然想起咱们好一阵没聊了，顺手过来打个招呼。这周过得还顺吗？"
           },
           "surprise": 40,
           "warmth": 80,
@@ -1480,8 +1480,8 @@
           "stageMin": 1,
           "direction": "heartfelt",
           "text": {
-            "id": "Entah kenapa tiap kali ada hal seru hari ini, kamu jadi salah satu orang pertama yang kepikiran buat aku ceritain.",
-            "zh": "不知道为什么，今天遇到好玩的事，你总是我第一批想分享的人。"
+            "id": "Entah kenapa tiap kali ada hal seru, kamu selalu jadi salah satu orang pertama yang pengen aku ceritain.",
+            "zh": "不知道为什么，每次遇到好玩的事，你总是我最先想分享的人。"
           },
           "surprise": 54,
           "warmth": 86,

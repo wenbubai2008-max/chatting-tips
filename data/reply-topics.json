@@ -77,7 +77,7 @@
           "id": "Baterai kamu hari ini tinggal berapa persen nih? 😄",
           "zh": "今天电量还剩百分之几呀？"
         },
-        "surprise": 62,
+        "surprise": 40,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -98,7 +98,7 @@
           "id": "Kalau hari ini ada tombol skip, bagian mana yang mau kamu lewatin? 😄",
           "zh": "要是今天有个跳过键，你最想跳过哪一段？"
         },
-        "surprise": 62,
+        "surprise": 44,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -520,13 +520,13 @@
       },
       {
         "optionId": "rep-bed-nat2",
-        "direction": "natural",
+        "direction": "fun",
         "stageMin": 1,
         "text": {
-          "id": "Oke, selamat tidur ya. Besok kalau udah bangun baru lanjut ngobrol lagi.",
-          "zh": "好呀，快去睡吧，晚安。明天醒了咱们再聊。"
+          "id": "Oke, obrolan hari ini kita save dulu ya, sisanya lanjut besok.",
+          "zh": "好，那今天聊天先存档，剩下的留给明天继续。"
         },
-        "surprise": 22,
+        "surprise": 46,
         "warmth": 84,
         "clarity": 96,
         "engagement": 74,
@@ -689,7 +689,7 @@
           "id": "Jangan-jangan kopi sore tadi baru mulai kerja lembur ya? 😄",
           "zh": "该不会是下午那杯咖啡现在才开始加班吧？"
         },
-        "surprise": 62,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -790,8 +790,8 @@
         "stageMin": 1,
         "direction": "natural",
         "text": {
-          "id": "Capek tapi nggak bisa tidur itu emang paling nyebelin. Coba taruh HP sebentar, tarik napas pelan dulu ya.",
-          "zh": "又累又睡不着真的最折磨人了。先放下手机，慢慢深呼吸一会儿试试。"
+          "zh": "又累脑子还停不下来，这种卡在半空的感觉真挺折磨人的。",
+          "id": "Badan udah capek tapi pikiran masih muter terus, rasanya nanggung dan nyiksa banget ya."
         },
         "surprise": 34,
         "warmth": 78,
@@ -814,7 +814,7 @@
           "id": "Badan udah minta shutdown, eh otak malah masih buka banyak tab ya. 😄 Pelan-pelan tutup satu-satu yuk.",
           "zh": "身体已经想关机了，脑子还开着一堆网页呢。咱们慢慢关掉几个。"
         },
-        "surprise": 62,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -2100,7 +2100,7 @@
           "id": "Selamat terbebas dari meja kerja! Mode santai resmi dibuka sekarang.",
           "zh": "恭喜解锁下班成就！今晚的自由时间正式开始。"
         },
-        "surprise": 48,
+        "surprise": 42,
         "warmth": 80,
         "clarity": 96,
         "engagement": 80,
@@ -3488,7 +3488,7 @@
           "id": "Kombo hujan plus jam pulang kerja itu emang ujian kesabaran level maksimal. 😄 Nanti sampai rumah langsung mandi air hangat ya!",
           "zh": "下雨加下班高峰真是满级耐心考验。待会儿到家赶紧洗个热水澡！"
         },
-        "surprise": 62,
+        "surprise": 40,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -3967,9 +3967,6 @@
         "ref": "chat-244"
       },
       {
-        "ref": "chat-331"
-      },
-      {
         "ref": "chat-335"
       },
       {
@@ -4010,7 +4007,7 @@
           "id": "Lagi mikirin mau makan apa nanti, eh kebetulan kamu chat duluan. 😄 Kamu lagi ngapain?",
           "zh": "正在纠结待会儿吃啥呢，结果你先发消息来了。你在干嘛？"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -4584,7 +4581,7 @@
           "id": "Syukur deh kalau aman-aman aja. Kadang hari yang tenang tanpa drama justru paling enak ya. 😄",
           "zh": "平安顺心就好啦，有时候平平淡淡没有波折的一天反而是最舒服的。"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -5496,9 +5493,6 @@
         "ref": "chat-514"
       },
       {
-        "ref": "chat-331"
-      },
-      {
         "optionId": "rep-ate-01",
         "stageMin": 1,
         "direction": "natural",
@@ -5527,7 +5521,7 @@
           "id": "Habis makan biasanya langsung muncul dua godaan: ngopi atau ngantuk. Kamu tim yang mana? 😄",
           "zh": "刚吃完饭一般有两个诱惑：喝咖啡还是犯困。你是哪一派？"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -5721,22 +5715,12 @@
         ]
       },
       {
-        "ref": "chat-342"
-      },
-      {
-        "ref": "chat-502",
-        "excludes": [
-          "breakfast",
-          "lunch"
-        ]
-      },
-      {
         "optionId": "rep-askeat-01",
         "stageMin": 1,
         "direction": "natural",
         "text": {
-          "id": "Udah barusan nih, makan yang simpel aja. Kamu sendiri udah makan belum?",
-          "zh": "刚吃过啦，随便吃了点简单的。你自己吃了吗？"
+          "id": "Lagi ngurusin urusan makan nih. Kamu sendiri gimana, hari ini makan enak apa?",
+          "zh": "正顾着吃饭这件大事呢，你那边呢，今天吃什么好东西了？"
         },
         "surprise": 34,
         "warmth": 78,
@@ -5756,10 +5740,10 @@
         "stageMin": 1,
         "direction": "fun",
         "text": {
-          "id": "Belum nih, lagi nunggu inspirasi dari kamu. Menurut kamu enaknya makan apa hari ini? 😄",
-          "zh": "还没呢，正等你给我点灵感呢。你觉得今天吃点啥好？"
+          "id": "Begitu kamu nanya perut langsung semangat nih, ada rekomendasi makanan enak hari ini nggak?",
+          "zh": "你这一问我肚子都来精神了，今天有什么好吃的推荐吗？"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -5777,8 +5761,8 @@
         "stageMin": 1,
         "direction": "heartfelt",
         "text": {
-          "id": "Makasih udah nanyain ya, baru aja selesai makan. Kamu juga jangan sampai telat makan lho.",
-          "zh": "谢谢关心呀，刚吃完。你也别忘了按时吃饭哦。"
+          "id": "Makasih udah perhatian ya, kamu juga jangan lupa makan tepat waktu lho.",
+          "zh": "谢谢关心呀，你也别光顾着问我，自己也要按时吃饭哦。"
         },
         "surprise": 40,
         "warmth": 86,
@@ -5798,8 +5782,8 @@
         "stageMin": 2,
         "direction": "fun",
         "text": {
-          "id": "Udah dong, tapi kalau kamu yang ngajak makan lagi kayaknya perut masih bisa diajak kompromi. 😂",
-          "zh": "吃过啦，不过要是你约我再吃一顿，我的胃好像还能商量一下。"
+          "id": "Udah atau belum, kalau kamu yang kasih rekomendasi makanan enak, perutku selalu siap sedia kok.",
+          "zh": "不管吃没吃，只要你开口推荐好吃的，我的胃随时能腾位置。"
         },
         "surprise": 62,
         "warmth": 76,
@@ -5819,8 +5803,8 @@
         "stageMin": 2,
         "direction": "natural",
         "text": {
-          "id": "Baru mau cari makan nih. Kamu udah ada rekomendasi menu yang lagi enak banget?",
-          "zh": "正准备去觅食呢，你最近有没有特别推荐的好吃的？"
+          "id": "Makasih udah ngingetin soal urusan makan nih, kamu hari ini makannya gimana?",
+          "zh": "总算有人提醒我关注干饭大事了，你今天吃得怎么样？"
         },
         "surprise": 34,
         "warmth": 78,
@@ -5840,8 +5824,8 @@
         "stageMin": 2,
         "direction": "heartfelt",
         "text": {
-          "id": "Belum, lagi sedikit sibuk tadi. Begitu kamu nanya jadi langsung sadar ternyata udah jam makan.",
-          "zh": "还没呢，刚才有点忙。你一问我才反应过来已经到饭点了。"
+          "id": "Begitu kamu nanya baru sadar udah jam makan, makasih udah ngingetin ya, kamu udah makan?",
+          "zh": "被你这么一问才意识到到饭点了，谢谢惦记，你吃过了吗？"
         },
         "surprise": 40,
         "warmth": 86,
@@ -5861,8 +5845,8 @@
         "stageMin": 3,
         "direction": "heartfelt",
         "text": {
-          "id": "Udah kok, perhatian banget sih kamu. Hari ini kamu makan enak nggak?",
-          "zh": "吃啦，你真贴心。你今天吃得怎么样？"
+          "id": "Kamu selalu perhatian deh nanyain gini, hari ini kamu makan enak nggak?",
+          "zh": "你总是这么贴心记得问一声，你今天吃得合胃口吗？"
         },
         "surprise": 40,
         "warmth": 86,
@@ -5882,8 +5866,8 @@
         "direction": "natural",
         "stageMin": 1,
         "text": {
-          "id": "Udah makan kok, tadi cukup kenyang. Kamu sendiri gimana, udah makan?",
-          "zh": "吃过了呀，刚吃完挺满足的。你呢，吃过了吗？"
+          "id": "Tenang, aku jaga pola makan kok. Kamu sendiri gimana, hari ini makan apa?",
+          "zh": "放心，我有好好照顾自己的胃，你呢，今天吃了啥？"
         },
         "surprise": 26,
         "warmth": 80,
@@ -5996,7 +5980,7 @@
           "id": "Tadinya agak capek, tapi pas ditanyain kamu baterai langsung naik 20% nih. 😄",
           "zh": "本来有点累的，结果被你这么一问，电量瞬间回升20%！"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -6093,18 +6077,6 @@
       "到家啦"
     ],
     "options": [
-      {
-        "ref": "chat-108"
-      },
-      {
-        "ref": "chat-495"
-      },
-      {
-        "ref": "chat-500"
-      },
-      {
-        "ref": "chat-641"
-      },
       {
         "ref": "chat-662"
       },
@@ -6987,7 +6959,7 @@
           "id": "Waduh, sinyalnya lagi ikut liburan juga ya. 😄 Yang penting HP masih cukup baterai kan?",
           "zh": "哎呀，信号也跟着摸鱼去了。手机电量还够用吧？"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -7510,9 +7482,6 @@
         "ref": "chat-500"
       },
       {
-        "ref": "chat-641"
-      },
-      {
         "ref": "chat-653"
       },
       {
@@ -7544,7 +7513,7 @@
           "id": "Siap, jangan lupa konser mini di kamar mandi ya! 😄",
           "zh": "收到，记得在浴室里开场迷你演唱会呀！"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -9014,9 +8983,6 @@
     ],
     "options": [
       {
-        "ref": "chat-108"
-      },
-      {
         "ref": "chat-244"
       },
       {
@@ -9024,8 +8990,8 @@
         "stageMin": 1,
         "direction": "natural",
         "text": {
-          "id": "Udah sampai rumah dengan aman kok barusan. Kamu sendiri lagi di mana?",
-          "zh": "刚安全到家啦。你自己现在在哪呢？"
+          "id": "Aku di sini aman-aman aja kok. Kamu sendiri lagi ngapain nih?",
+          "zh": "我这边一切安好呢，你现在在忙什么呀？"
         },
         "surprise": 34,
         "warmth": 78,
@@ -9045,10 +9011,10 @@
         "stageMin": 1,
         "direction": "fun",
         "text": {
-          "id": "Baru aja mendarat di rumah dengan selamat! Lapor komandan, situasi aman terkendali. 😄",
-          "zh": "刚平安降落在家！报告长官，一切正常。"
+          "id": "Lapor komandan, orangnya aman dan online, situasi terkendali!",
+          "zh": "报告长官，人在线、状态良好，一切正常！"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -9066,8 +9032,8 @@
         "stageMin": 1,
         "direction": "heartfelt",
         "text": {
-          "id": "Makasih udah ngecek ya, aku udah di rumah sekarang. Kamu juga udah santai kan?",
-          "zh": "谢谢惦记呀，我已经到家了。你也放松下来了吧？"
+          "id": "Makasih udah nanyain ya, aku aman kok di sini. Hari kamu gimana, lancar?",
+          "zh": "谢谢惦记呀，我这边一切顺利，你今天过得还好吗？"
         },
         "surprise": 40,
         "warmth": 86,
@@ -9087,8 +9053,8 @@
         "stageMin": 2,
         "direction": "natural",
         "text": {
-          "id": "Masih di jalan pulang nih, sebentar lagi sampai. Nanti kalau udah di rumah aku kabarin ya.",
-          "zh": "还在回家的路上呢，快到了。到了再跟你说。"
+          "id": "Aku aman-aman aja kok, tumben nih nanyain lagi di mana?",
+          "zh": "我这边顺顺利利的，怎么突然问起这个啦？"
         },
         "surprise": 34,
         "warmth": 78,
@@ -9108,8 +9074,8 @@
         "stageMin": 2,
         "direction": "fun",
         "text": {
-          "id": "Lagi di luar sebentar cari angin, kenapa nih, mau nitip sesuatu? 😄",
-          "zh": "在外面透透气呢，怎么啦，想让我顺手带点什么吗？"
+          "id": "Selalu siap dipanggil nih, kenapa? Ada rencana seru ya?",
+          "zh": "随时在线等召唤呢，怎么啦，有好玩的要叫上我吗？"
         },
         "surprise": 62,
         "warmth": 76,
@@ -9129,8 +9095,8 @@
         "stageMin": 2,
         "direction": "heartfelt",
         "text": {
-          "id": "Baru aja sampai. Senang sih kalau ada yang nanyain udah sampai apa belum.",
-          "zh": "刚到家。有人问一句到了没有，感觉挺暖的。"
+          "id": "Tenang aja, aku baik-baik aja kok. Senang deh rasanya ada yang peduli dan nanyain gini.",
+          "zh": "放心，我这边好好的，有人这样惦记着问一句挺暖的。"
         },
         "surprise": 40,
         "warmth": 86,
@@ -10749,7 +10715,7 @@
       {
         "optionId": "rep-readnr-01",
         "stageMin": 1,
-        "direction": "natural",
+        "direction": "support",
         "text": {
           "id": "Halo, santai aja ya kalau tadi lagi sibuk. Kebetulan aku lagi kepikiran sesuatu yang seru, mau cerita dikit.",
           "zh": "嗨，刚才忙的话不用在意啦。刚好想到件挺好玩的事，顺手跟你分享一下。"
@@ -11435,9 +11401,6 @@
         "ref": "chat-633"
       },
       {
-        "ref": "chat-634"
-      },
-      {
         "ref": "chat-639"
       },
       {
@@ -11474,7 +11437,7 @@
           "night_shift_ongoing"
         ],
         "eventState": "planned",
-        "surprise": 48,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 94,
         "engagement": 76,
@@ -12392,8 +12355,8 @@
         "stageMin": 1,
         "direction": "gentle_close",
         "text": {
-          "id": "Oke, paham banget. Nanti kapan-kapan kalau kamu lagi longgar baru kita atur lagi ya.",
-          "zh": "好的我完全理解，等以后你哪天有空咱们再约。"
+          "id": "Oke, paham banget kok. Fokus aja sama urusanmu dulu, nggak usah merasa nggak enak ya.",
+          "zh": "好的我完全理解，你先安心忙自己的事，完全别有压力。"
         },
         "surprise": 22,
         "warmth": 88,
@@ -13807,7 +13770,7 @@
           "id": "Kalau macet udah nggak gerak gini, rasanya jalan kaki pun bisa menang balapan ya. 😂",
           "zh": "堵成这样，感觉下车走路都能赢过汽车了。"
         },
-        "surprise": 62,
+        "surprise": 42,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -15323,10 +15286,10 @@
         "stageMin": 1,
         "direction": "fun",
         "text": {
-          "id": "Aduh kelewat nih teleponnya, HP tadi lagi diem-diem aja. Ada kabar seru apa nih?",
-          "zh": "哎呀漏接啦，手机刚才悄悄静音了。有什么好玩的事找我呀？"
+          "id": "Aduh kelewat nih teleponnya, tadi nggak sempat keangkat. Ada kabar seru apa nih?",
+          "zh": "哎呀漏接啦，刚才没赶上接起来。有什么好玩的事找我呀？"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 76,
         "clarity": 92,
         "engagement": 84,
@@ -16179,6 +16142,12 @@
       },
       {
         "ref": "chat-1736"
+      },
+      {
+        "ref": "chat-1003"
+      },
+      {
+        "ref": "chat-1008"
       }
     ]
   },
@@ -16543,7 +16512,7 @@
           "id": "Cepat cari colokan sebelum HP kamu resmi pensiun hari ini! 😂",
           "zh": "快找插座抢救一下，不然手机今天要提前下班了。"
         },
-        "surprise": 64,
+        "surprise": 48,
         "warmth": 78,
         "clarity": 94,
         "engagement": 82,
@@ -16774,7 +16743,7 @@
           "id": "Wah pasti menunya spesial nih! Nanti kasih tahu ya lauk mana yang paling laris di meja.",
           "zh": "那今晚菜肯定很丰盛！回头告诉我哪道菜最先被光盘。"
         },
-        "surprise": 60,
+        "surprise": 48,
         "warmth": 80,
         "clarity": 94,
         "engagement": 84,
@@ -17018,12 +16987,12 @@
       {
         "optionId": "rep-car-02",
         "stageMin": 1,
-        "direction": "fun",
+        "direction": "understanding",
         "text": {
           "id": "Kejadian kayak gini selalu aja milih waktu yang paling nggak pas ya. Tarik napas dulu, yang penting kamu aman.",
           "zh": "这种倒霉事总是专挑最不凑巧的时候来。先深呼吸，人安全最重要。"
         },
-        "surprise": 36,
+        "surprise": 34,
         "warmth": 86,
         "clarity": 95,
         "engagement": 76,
@@ -17039,12 +17008,12 @@
       {
         "optionId": "rep-car-03",
         "stageMin": 1,
-        "direction": "heartfelt",
+        "direction": "accompany",
         "text": {
           "id": "Kalau butuh teman ngobrol sambil nunggu bantuan datang, aku masih pegang HP ya.",
           "zh": "等救援的时候要是无聊或者心慌，我一直拿着手机陪你聊着。"
         },
-        "surprise": 22,
+        "surprise": 24,
         "warmth": 92,
         "clarity": 96,
         "engagement": 78,
@@ -17259,7 +17228,7 @@
           "id": "Kalau udah sampai tahap lupa waktu, berarti bukunya lolos sensor nih. Boleh masuk daftar rekomendasi aku?",
           "zh": "能让你看进去忘了时间，说明这本书稳了，能放进我的待看清单不？"
         },
-        "surprise": 62,
+        "surprise": 48,
         "warmth": 78,
         "clarity": 94,
         "engagement": 86,
@@ -17712,6 +17681,9 @@
       },
       {
         "ref": "chat-1560"
+      },
+      {
+        "ref": "chat-641"
       }
     ]
   },
