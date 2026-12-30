@@ -1,0 +1,12 @@
+{
+  "lang": "id-ID",
+  "primaryField": "id",
+  "primaryLangTag": "id",
+  "uiLang": "id-ID",
+  "displayMode": "monolingual",
+  "packId": "id-ID-standalone",
+  "storageKey": "liaoliangju-id-only-v2",
+  "prefsKey": "liaoliangju-id-only-prefs-v2",
+  "isTestPack": false,
+  "allowCjkInTranslation": false
+}

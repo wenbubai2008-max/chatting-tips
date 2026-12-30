@@ -939,7 +939,9 @@
       "走不开",
       "手头有事",
       "正忙",
-      "忙着"
+      "忙着",
+      "lagi kerja",
+      "在上班"
     ],
     "options": [
       {
@@ -955,19 +957,7 @@
         "ref": "chat-398"
       },
       {
-        "ref": "chat-457"
-      },
-      {
-        "ref": "chat-466"
-      },
-      {
         "ref": "chat-467"
-      },
-      {
-        "ref": "chat-473"
-      },
-      {
-        "ref": "chat-478"
       },
       {
         "ref": "chat-773"
@@ -1018,6 +1008,46 @@
         "technique": [
           "empathy",
           "recognition"
+        ]
+      },
+      {
+        "optionId": "rep-busy-03",
+        "direction": "natural",
+        "stageMin": 1,
+        "text": {
+          "id": "Oke, semangat kerjanya ya. Nggak usah buru-buru balas, nanti aja pas senggang.",
+          "zh": "好呀，工作加油。不用急着回我，等空了再聊就行。"
+        },
+        "surprise": 28,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ]
+      },
+      {
+        "optionId": "rep-busy-04",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "text": {
+          "id": "Fokus kerja dulu aja ya, aku nggak ganggu. Semangat terus hari ini.",
+          "zh": "你先专心工作吧，我不打扰你。今天也加油呀。"
+        },
+        "surprise": 30,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 70,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
         ]
       }
     ]
@@ -1121,7 +1151,8 @@
       "烦躁",
       "不爽",
       "气人",
-      "抓狂"
+      "抓狂",
+      "kesal banget"
     ],
     "options": [
       {
@@ -1436,6 +1467,11 @@
         "technique": [
           "empathy",
           "detail"
+        ],
+        "excludes": [
+          "result_positive",
+          "result_negative",
+          "cancelled"
         ]
       },
       {
@@ -1462,6 +1498,14 @@
         "technique": [
           "empathy",
           "detail"
+        ],
+        "relativeTime": "today",
+        "excludes": [
+          "tomorrow",
+          "future",
+          "result_positive",
+          "result_negative",
+          "cancelled"
         ]
       },
       {
@@ -1484,6 +1528,9 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "excludes": [
+          "result_positive"
         ]
       },
       {
@@ -1558,6 +1605,12 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "eventState": "completed",
+        "resultState": "any",
+        "excludes": [
+          "cancelled",
+          "result_negative"
         ]
       },
       {
@@ -1577,6 +1630,165 @@
         "reward": [
           "security",
           "attention"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-wait-01",
+        "direction": "accompany",
+        "stageMin": 1,
+        "subject": "family",
+        "resultState": "pending",
+        "requires": [
+          "waiting_result"
+        ],
+        "excludes": [
+          "result_positive",
+          "result_negative",
+          "cancelled"
+        ],
+        "text": {
+          "id": "Nunggu hasil pemeriksaan memang bikin deg-degan ya. Semoga nanti hasilnya baik dan menenangkan. Kalau mau cerita sambil nunggu, aku di sini.",
+          "zh": "等检查结果确实很让人悬着心。希望一会儿出来的是好消息，等的时候想说话我都在。"
+        },
+        "surprise": 22,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-neg-01",
+        "direction": "accompany",
+        "stageMin": 1,
+        "subject": "family",
+        "resultState": "negative",
+        "requires": [
+          "result_negative"
+        ],
+        "text": {
+          "id": "Pasti berat banget dengar hasil yang kurang bagus. Pelan-pelan dulu ya, kamu nggak harus kuat terus. Fokus dampingi keluarga dulu, aku di sini kalau kamu butuh teman cerita.",
+          "zh": "听到结果不太理想心里肯定特别沉重。先别慌，也不用在我面前硬撑，安心陪着家人，想倾诉我随时都在。"
+        },
+        "surprise": 20,
+        "warmth": 95,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-neg-02",
+        "direction": "support",
+        "stageMin": 1,
+        "subject": "family",
+        "resultState": "negative",
+        "requires": [
+          "result_negative"
+        ],
+        "text": {
+          "id": "Turut prihatin dengarnya. Ikuti arahan dokter pelan-pelan ya, dan jangan lupa jaga kesehatan kamu sendiri juga.",
+          "zh": "听到这个真让人揪心。先听听医生接下来的安排，一步步来，你自己也千万别熬坏了。"
+        },
+        "surprise": 20,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-cancel-01",
+        "direction": "understanding",
+        "stageMin": 1,
+        "subject": "family",
+        "eventState": "cancelled",
+        "requires": [
+          "cancelled"
+        ],
+        "text": {
+          "id": "Oh, jadi dibatalkan ya. Semoga kondisinya tetap aman dan dokter sudah kasih rencana terbaik selanjutnya. Kamu sendiri gimana perasaannya sekarang?",
+          "zh": "原来取消了呀。希望家里人现在状态稳妥，医生那边有更合适的安排。你这会儿心里还好吗？"
+        },
+        "surprise": 22,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "understanding",
+          "comfort"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-cancel-02",
+        "direction": "accompany",
+        "stageMin": 1,
+        "subject": "family",
+        "eventState": "cancelled",
+        "requires": [
+          "cancelled"
+        ],
+        "text": {
+          "id": "Pasti rencana yang berubah mendadak bikin kepikiran juga. Pelan-pelan aja ya, urus keluarga dulu, nggak usah buru-buru balas aku.",
+          "zh": "临时取消肯定也挺折腾心情的。你先安心处理家里的事，不用急着回我，有事随时说。"
+        },
+        "surprise": 20,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-fam-chk-neutral-01",
+        "direction": "understanding",
+        "stageMin": 1,
+        "subject": "family",
+        "requires": [
+          "checkup"
+        ],
+        "excludes": [
+          "result_positive",
+          "result_negative",
+          "cancelled"
+        ],
+        "text": {
+          "id": "Semoga pemeriksaan dan semuanya berjalan lancar ya. Kamu juga jangan lupa istirahat setelah antar keluarga.",
+          "zh": "希望复查一切顺顺利利的。陪家人跑一趟你也辛苦了，回来记得歇一歇。"
+        },
+        "surprise": 22,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
         ],
         "technique": [
           "empathy"
@@ -1601,7 +1813,6 @@
       "lagi marah",
       "marah banget",
       "sebel banget",
-      "kesal banget",
       "emosi banget",
       "ngambek",
       "生气了",
@@ -1614,7 +1825,8 @@
       "好气",
       "很生气",
       "生气",
-      "气死"
+      "气死",
+      "kesal banget"
     ],
     "options": [
       {
@@ -1990,7 +2202,8 @@
       "想你啦",
       "有点想你",
       "超级想你",
-      "好想见你"
+      "好想见你",
+      "想你"
     ],
     "options": [
       {
@@ -3195,7 +3408,11 @@
       "吃了没",
       "你吃饭没",
       "吃过饭了吗",
-      "吃饭了没"
+      "吃饭了没",
+      "你吃早饭了吗",
+      "吃早饭了吗",
+      "sarapan belum",
+      "udah sarapan belum"
     ],
     "options": [
       {
@@ -3504,7 +3721,8 @@
       "刚到家",
       "已经到家",
       "回到家了",
-      "刚进家门"
+      "刚进家门",
+      "到家啦"
     ],
     "options": [
       {
@@ -5891,19 +6109,59 @@
     ],
     "options": [
       {
-        "ref": "chat-555"
+        "ref": "chat-555",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-556"
+        "ref": "chat-556",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-570"
+        "ref": "chat-570",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-580"
+        "ref": "chat-580",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-585"
+        "ref": "chat-585",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
         "optionId": "rep-raise-01",
@@ -5924,6 +6182,14 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       },
       {
@@ -5945,6 +6211,14 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       },
       {
@@ -5966,6 +6240,14 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       }
     ]
@@ -6138,19 +6420,59 @@
     ],
     "options": [
       {
-        "ref": "chat-151"
+        "ref": "chat-151",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-516"
+        "ref": "chat-516",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-517"
+        "ref": "chat-517",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-530"
+        "ref": "chat-530",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-537"
+        "ref": "chat-537",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
         "optionId": "rep-exam-01",
@@ -6171,6 +6493,14 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       },
       {
@@ -6192,6 +6522,14 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       },
       {
@@ -6213,6 +6551,14 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       }
     ]
@@ -6578,19 +6924,59 @@
     ],
     "options": [
       {
-        "ref": "chat-153"
+        "ref": "chat-153",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-522"
+        "ref": "chat-522",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-523"
+        "ref": "chat-523",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-541"
+        "ref": "chat-541",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
-        "ref": "chat-547"
+        "ref": "chat-547",
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
+        ]
       },
       {
         "optionId": "rep-offer-01",
@@ -6611,6 +6997,14 @@
         "technique": [
           "detail",
           "curiosity"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       },
       {
@@ -6632,6 +7026,14 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       },
       {
@@ -6653,6 +7055,14 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "cancelled",
+          "result_negative",
+          "waiting_result",
+          "no_raise",
+          "exam_fail",
+          "no_promotion"
         ]
       }
     ]
@@ -7982,25 +8392,46 @@
     ],
     "options": [
       {
-        "ref": "chat-143"
+        "ref": "chat-143",
+        "excludes": [
+          "reject_meet"
+        ]
       },
       {
-        "ref": "chat-762"
+        "ref": "chat-762",
+        "excludes": [
+          "reject_meet"
+        ]
       },
       {
-        "ref": "chat-763"
+        "ref": "chat-763",
+        "excludes": [
+          "reject_meet"
+        ]
       },
       {
-        "ref": "chat-764"
+        "ref": "chat-764",
+        "excludes": [
+          "reject_meet"
+        ]
       },
       {
-        "ref": "chat-765"
+        "ref": "chat-765",
+        "excludes": [
+          "reject_meet"
+        ]
       },
       {
-        "ref": "chat-766"
+        "ref": "chat-766",
+        "excludes": [
+          "reject_meet"
+        ]
       },
       {
-        "ref": "chat-767"
+        "ref": "chat-767",
+        "excludes": [
+          "reject_meet"
+        ]
       },
       {
         "optionId": "rep-rejdate-01",
@@ -8019,6 +8450,9 @@
         ],
         "technique": [
           "empathy"
+        ],
+        "excludes": [
+          "reject_meet"
         ]
       },
       {
@@ -8040,6 +8474,77 @@
         "technique": [
           "detail",
           "callback"
+        ],
+        "excludes": [
+          "reject_meet"
+        ]
+      },
+      {
+        "optionId": "rep-rejmeet-01",
+        "direction": "respect",
+        "stageMin": 1,
+        "requires": [
+          "reject_meet"
+        ],
+        "text": {
+          "id": "Oke, aku menghargai keputusan kamu. Aku nggak akan memaksa atau mengganggu lagi.",
+          "zh": "好，我尊重你的决定，不会勉强，也不会再打扰你。"
+        },
+        "surprise": 18,
+        "warmth": 74,
+        "clarity": 98,
+        "engagement": 50,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "respect"
+        ]
+      },
+      {
+        "optionId": "rep-rejmeet-02",
+        "direction": "space",
+        "stageMin": 1,
+        "requires": [
+          "reject_meet"
+        ],
+        "text": {
+          "id": "Aku paham, makasih sudah jujur. Semoga kamu baik-baik selalu ya.",
+          "zh": "我明白了，谢谢你坦诚告诉我。祝你以后一切都好。"
+        },
+        "surprise": 18,
+        "warmth": 74,
+        "clarity": 98,
+        "engagement": 48,
+        "reward": [
+          "security",
+          "understanding"
+        ],
+        "technique": [
+          "respect"
+        ]
+      },
+      {
+        "optionId": "rep-rejmeet-03",
+        "direction": "gentle_close",
+        "stageMin": 1,
+        "requires": [
+          "reject_meet"
+        ],
+        "text": {
+          "id": "Baik, aku terima keputusanmu. Jaga diri baik-baik ya.",
+          "zh": "好的，我接受你的决定，照顾好自己。"
+        },
+        "surprise": 18,
+        "warmth": 72,
+        "clarity": 98,
+        "engagement": 45,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "respect"
         ]
       }
     ]
@@ -9084,7 +9589,8 @@
       "梦到你了",
       "梦见你",
       "做了个好梦",
-      "昨晚梦到你"
+      "昨晚梦到你",
+      "梦到你"
     ],
     "options": [
       {
@@ -11667,11 +12173,7 @@
       {
         "optionId": "rep-stop-03",
         "stageMin": 1,
-        "direction": "gentle_close",
-        "text": {
-          "id": "（建议不再回复，直接尊重对方意愿停止联系）",
-          "zh": "对方已明确要求停止联系，最体面的做法是不再回复、不追问、不纠缠。"
-        },
+        "direction": "respect",
         "surprise": 0,
         "warmth": 80,
         "clarity": 98,
@@ -11682,7 +12184,13 @@
         ],
         "technique": [
           "recognition"
-        ]
+        ],
+        "contentType": "noReply",
+        "advice": {
+          "zh-CN": "对方已明确要求停止联系。最尊重边界的做法是不再回复、不追问、不纠缠，直接停止联系。",
+          "id-ID": "Pihak lain sudah meminta dengan jelas untuk berhenti menghubungi. Cara terbaik menghormati batasnya adalah tidak membalas lagi dan menghentikan kontak.",
+          "en-US": "They have clearly asked to stop contact. The most respectful choice is not to reply further and to stop reaching out."
+        }
       },
       {
         "optionId": "rep-stop-04",
@@ -12029,16 +12537,32 @@
         ]
       },
       {
-        "ref": "chat-705",
-        "direction": "understanding"
-      },
-      {
         "ref": "chat-706",
         "direction": "accompany"
       },
       {
         "ref": "chat-709",
         "direction": "support"
+      },
+      {
+        "optionId": "rep-exf-04",
+        "direction": "accompany",
+        "stageMin": 1,
+        "text": {
+          "id": "Nggak apa-apa kok kalau hari ini masih kesal atau kecewa. Istirahat dulu aja, nanti pelan-pelan kita lihat langkah berikutnya.",
+          "zh": "今天觉得难过或郁闷都很正常，先好好歇一歇，后面的事等缓过来再说。"
+        },
+        "surprise": 22,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ]
       }
     ]
   },

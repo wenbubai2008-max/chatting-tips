@@ -465,6 +465,785 @@
       ]
     },
     {
+      "id": "read_restart",
+      "label": "已读不回重启",
+      "subtitle": "不提旧账不施压，轻松把对话接回来",
+      "icon": "chat",
+      "sceneType": "cooling",
+      "options": [
+        {
+          "ref": "chat-408"
+        },
+        {
+          "ref": "chat-409"
+        },
+        {
+          "ref": "chat-410"
+        },
+        {
+          "ref": "chat-411"
+        },
+        {
+          "ref": "chat-412"
+        },
+        {
+          "ref": "chat-414"
+        },
+        {
+          "ref": "chat-415"
+        },
+        {
+          "ref": "chat-417"
+        },
+        {
+          "ref": "chat-418"
+        },
+        {
+          "ref": "chat-419"
+        },
+        {
+          "ref": "chat-420"
+        },
+        {
+          "ref": "chat-421"
+        },
+        {
+          "ref": "chat-423"
+        },
+        {
+          "ref": "chat-425"
+        },
+        {
+          "optionId": "open-read-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "刚路过一个看着挺合你胃口的地方，顺手过来打个招呼。这周还顺利吗？"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "open-read-02",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "不是来催你回消息的，就是刚好想到你。等你忙完松快点再聊就行。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "understanding",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "awkward_save",
+      "label": "冷场救场",
+      "subtitle": "聊干了不用硬撑，换个有趣角度破冰",
+      "icon": "refresh",
+      "sceneType": "bored",
+      "options": [
+        {
+          "ref": "chat-431"
+        },
+        {
+          "ref": "chat-432"
+        },
+        {
+          "ref": "chat-433"
+        },
+        {
+          "ref": "chat-434"
+        },
+        {
+          "ref": "chat-435"
+        },
+        {
+          "ref": "chat-436"
+        },
+        {
+          "ref": "chat-437"
+        },
+        {
+          "ref": "chat-438"
+        },
+        {
+          "ref": "chat-439"
+        },
+        {
+          "ref": "chat-442"
+        },
+        {
+          "ref": "chat-443"
+        },
+        {
+          "ref": "chat-445"
+        },
+        {
+          "ref": "chat-446"
+        },
+        {
+          "ref": "chat-447"
+        },
+        {
+          "ref": "chat-449"
+        },
+        {
+          "ref": "chat-450"
+        }
+      ]
+    },
+    {
+      "id": "weekend_open",
+      "label": "周末开场",
+      "subtitle": "借周五或周末放松节奏自然切入",
+      "icon": "sun",
+      "sceneType": "happy",
+      "options": [
+        {
+          "ref": "chat-163"
+        },
+        {
+          "ref": "chat-333"
+        },
+        {
+          "ref": "chat-339"
+        },
+        {
+          "ref": "chat-346"
+        },
+        {
+          "ref": "chat-364"
+        },
+        {
+          "ref": "chat-417"
+        },
+        {
+          "ref": "chat-895"
+        },
+        {
+          "ref": "chat-963"
+        },
+        {
+          "ref": "chat-966"
+        },
+        {
+          "ref": "chat-970"
+        },
+        {
+          "ref": "chat-972"
+        },
+        {
+          "ref": "chat-973"
+        },
+        {
+          "ref": "chat-975"
+        },
+        {
+          "ref": "chat-979"
+        },
+        {
+          "ref": "chat-980"
+        },
+        {
+          "optionId": "open-wknd-01",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "周末模式正式开启！你今天是彻底躺平派，还是出门透透气派？"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "open-wknd-02",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "周末就该先把工作放一边。这两天有没有什么让你有点期待的小安排？"
+          },
+          "surprise": 44,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "understanding",
+            "expression"
+          ],
+          "technique": [
+            "empathy",
+            "curiosity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night_chat",
+      "label": "睡前夜聊",
+      "subtitle": "夜晚节奏慢下来，温柔又容易拉近距离",
+      "icon": "clock",
+      "sceneType": "flirt",
+      "options": [
+        {
+          "ref": "chat-003"
+        },
+        {
+          "ref": "chat-200"
+        },
+        {
+          "ref": "chat-229"
+        },
+        {
+          "ref": "chat-285"
+        },
+        {
+          "ref": "chat-298"
+        },
+        {
+          "ref": "chat-313"
+        },
+        {
+          "ref": "chat-340"
+        },
+        {
+          "ref": "chat-349"
+        },
+        {
+          "ref": "chat-352"
+        },
+        {
+          "ref": "chat-442"
+        },
+        {
+          "ref": "chat-615"
+        },
+        {
+          "ref": "chat-881"
+        },
+        {
+          "ref": "chat-885"
+        },
+        {
+          "ref": "chat-904"
+        },
+        {
+          "optionId": "open-night-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "这么晚已经在家歇着了吧？要是还不困，介意聊两句吗？"
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "open-night-02",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "又到了容易无意识刷手机的深夜时段。你是在看什么，还是干躺着等困意上门？"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "choice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morning_open",
+      "label": "早安开启",
+      "subtitle": "清爽不油腻的早安问候，开启好心情",
+      "icon": "sun",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "chat-337"
+        },
+        {
+          "ref": "chat-339"
+        },
+        {
+          "ref": "chat-353"
+        },
+        {
+          "ref": "chat-799"
+        },
+        {
+          "ref": "chat-902"
+        },
+        {
+          "ref": "chat-219"
+        },
+        {
+          "ref": "chat-191"
+        },
+        {
+          "optionId": "open-mrn-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "早安呀！开始忙之前，有空先吃口早饭或者喝杯咖啡了吗？"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "open-mrn-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "早呀！今天醒来是满血复活，还是还卡在开机加载中？"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "open-mrn-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "早安！希望今天对你温柔一点，别碰上什么烦心事。"
+          },
+          "surprise": 40,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "open-mrn-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "zh": "早上好！你那边今天天气晴朗吗？希望出门一路顺畅。"
+          },
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "open-mrn-05",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "早间汇报：我今天成功战胜床铺了。你跟闹钟的战绩怎么样？"
+          },
+          "surprise": 64,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "open-mrn-06",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "早安！不知道为什么，每天先跟你打个招呼，总觉得今天更有干劲。"
+          },
+          "surprise": 56,
+          "warmth": 90,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "open-mrn-07",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "早安我家宝贝，昨晚睡得香吗？记得吃早饭呀，今天也要加油！"
+          },
+          "surprise": 46,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food_weather",
+      "label": "美食与天气",
+      "subtitle": "聊吃的、聊咖啡、聊下雨，人人好接话",
+      "icon": "cup",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "chat-002"
+        },
+        {
+          "ref": "chat-006"
+        },
+        {
+          "ref": "chat-079"
+        },
+        {
+          "ref": "chat-219"
+        },
+        {
+          "ref": "chat-298"
+        },
+        {
+          "ref": "chat-334"
+        },
+        {
+          "ref": "chat-335"
+        },
+        {
+          "ref": "chat-336"
+        },
+        {
+          "ref": "chat-342"
+        },
+        {
+          "ref": "chat-348"
+        },
+        {
+          "ref": "chat-408"
+        },
+        {
+          "ref": "chat-442"
+        },
+        {
+          "ref": "chat-449"
+        },
+        {
+          "ref": "chat-882"
+        },
+        {
+          "ref": "chat-886"
+        },
+        {
+          "ref": "chat-899"
+        }
+      ]
+    },
+    {
+      "id": "fun_game",
+      "label": "趣味二选一",
+      "subtitle": "用轻巧小游戏和脑洞瞬间活跃气氛",
+      "icon": "dice",
+      "sceneType": "bored",
+      "options": [
+        {
+          "ref": "chat-211"
+        },
+        {
+          "ref": "chat-213"
+        },
+        {
+          "ref": "chat-214"
+        },
+        {
+          "ref": "chat-215"
+        },
+        {
+          "ref": "chat-216"
+        },
+        {
+          "ref": "chat-217"
+        },
+        {
+          "ref": "chat-218"
+        },
+        {
+          "ref": "chat-219"
+        },
+        {
+          "ref": "chat-220"
+        },
+        {
+          "ref": "chat-996"
+        },
+        {
+          "ref": "chat-997"
+        },
+        {
+          "ref": "chat-998"
+        },
+        {
+          "ref": "chat-999"
+        },
+        {
+          "ref": "chat-1000"
+        },
+        {
+          "ref": "chat-1001"
+        },
+        {
+          "ref": "chat-1002"
+        },
+        {
+          "ref": "chat-1003"
+        },
+        {
+          "ref": "chat-1004"
+        }
+      ]
+    },
+    {
+      "id": "flirt_open",
+      "label": "暧昧升温",
+      "subtitle": "带点偏爱和俏皮，把好感说得刚刚好",
+      "icon": "star",
+      "sceneType": "flirt",
+      "options": [
+        {
+          "ref": "chat-008"
+        },
+        {
+          "ref": "chat-079"
+        },
+        {
+          "ref": "chat-080"
+        },
+        {
+          "ref": "chat-200"
+        },
+        {
+          "ref": "chat-220"
+        },
+        {
+          "ref": "chat-350"
+        },
+        {
+          "ref": "chat-351"
+        },
+        {
+          "ref": "chat-352"
+        },
+        {
+          "ref": "chat-354"
+        },
+        {
+          "ref": "chat-377"
+        },
+        {
+          "ref": "chat-882"
+        },
+        {
+          "ref": "chat-886"
+        },
+        {
+          "ref": "chat-897"
+        },
+        {
+          "ref": "chat-899"
+        },
+        {
+          "optionId": "open-flirt-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "不知道为什么，今天遇到好玩的事，你总是我第一批想分享的人。"
+          },
+          "surprise": 54,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "open-flirt-02",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "刚才本来想找个高级借口来找你聊天，后来放弃了——纯粹就是想找你聊。"
+          },
+          "surprise": 68,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_meet",
+      "label": "见面后延续",
+      "subtitle": "约会完报平安、夸细节，顺势埋下下次伏笔",
+      "icon": "spark",
+      "sceneType": "happy",
+      "options": [
+        {
+          "ref": "chat-251"
+        },
+        {
+          "ref": "chat-252"
+        },
+        {
+          "ref": "chat-253"
+        },
+        {
+          "ref": "chat-254"
+        },
+        {
+          "ref": "chat-255"
+        },
+        {
+          "ref": "chat-259"
+        },
+        {
+          "ref": "chat-981"
+        },
+        {
+          "ref": "chat-982"
+        },
+        {
+          "ref": "chat-983"
+        },
+        {
+          "ref": "chat-984"
+        },
+        {
+          "ref": "chat-985"
+        },
+        {
+          "ref": "chat-986"
+        },
+        {
+          "ref": "chat-987"
+        },
+        {
+          "ref": "chat-989"
+        },
+        {
+          "ref": "chat-990"
+        },
+        {
+          "ref": "chat-992"
+        },
+        {
+          "ref": "chat-993"
+        },
+        {
+          "ref": "chat-994"
+        }
+      ]
+    },
+    {
       "id": "random",
       "label": "随便来一句",
       "subtitle": "随机挑几句有趣又好接的开场",

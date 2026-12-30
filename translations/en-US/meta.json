@@ -1,0 +1,12 @@
+{
+  "lang": "en-US",
+  "primaryField": "en",
+  "primaryLangTag": "en",
+  "uiLang": "en-US",
+  "displayMode": "monolingual",
+  "packId": "en-US-test-pack",
+  "storageKey": "liaoliangju-en-test-v2",
+  "prefsKey": "liaoliangju-en-test-prefs-v2",
+  "isTestPack": true,
+  "allowCjkInTranslation": false
+}

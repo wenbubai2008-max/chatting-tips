@@ -260,27 +260,27 @@
   <!-- Add / Edit Custom Phrase Dialog -->
   <dialog id="editor">
     <div class="dialog-head">
-      <h2 id="etitle">新增话术</h2>
-      <button type="button" class="icon-btn" aria-label="Close" data-close>✕</button>
+      <h2 id="etitle" data-i18n="editorTitleAdd">新增话术</h2>
+      <button type="button" class="icon-btn" aria-label="Close" data-i18n-aria-label="ariaClose" data-close>✕</button>
     </div>
     <form id="edit">
       <div class="form-row">
-        <label>场景<select name="cat"></select></label>
-        <label>关系<select name="level"></select></label>
+        <label><span data-i18n="editorCatLabel">场景</span><select name="cat"></select></label>
+        <label><span data-i18n="editorLevelLabel">关系</span><select name="level"></select></label>
       </div>
-      <label>情境或关键词<input name="title" required maxlength="120" placeholder="比如对方说 capek"></label>
-      <label>主句正文<textarea name="indo" required rows="2" maxlength="2000"></textarea></label>
-      <label id="edit-zh-wrap">辅助释义<textarea name="zh" rows="2" required maxlength="2000"></textarea></label>
+      <label><span data-i18n="editorTitleLabel">情境或关键词</span><input name="title" required maxlength="120" data-i18n-placeholder="editorTitlePlaceholder" placeholder="比如对方说 capek"></label>
+      <label><span data-i18n="editorPrimaryLabel">主句正文</span><textarea name="indo" required rows="2" maxlength="2000"></textarea></label>
+      <label id="edit-zh-wrap"><span data-i18n="editorSecondaryLabel">辅助释义</span><textarea name="zh" rows="2" required maxlength="2000"></textarea></label>
       <details>
-        <summary>添加下一句（选填）</summary>
-        <label>对方可能的回应<input name="when" maxlength="300"></label>
-        <label>接话主句<textarea name="nextid" rows="2" maxlength="2000"></textarea></label>
-        <label id="edit-nextzh-wrap">接话释义<textarea name="nextzh" rows="2" maxlength="2000"></textarea></label>
+        <summary data-i18n="editorNextSummary">添加下一句（选填）</summary>
+        <label><span data-i18n="editorWhenLabel">对方可能的回应</span><input name="when" maxlength="300"></label>
+        <label><span data-i18n="editorNextPrimaryLabel">接话主句</span><textarea name="nextid" rows="2" maxlength="2000"></textarea></label>
+        <label id="edit-nextzh-wrap"><span data-i18n="editorNextSecondaryLabel">接话释义</span><textarea name="nextzh" rows="2" maxlength="2000"></textarea></label>
       </details>
       <p id="error" class="danger-text"></p>
       <div class="dialog-footer">
-        <button type="button" data-close>取消</button>
-        <button type="submit" class="primary">保存</button>
+        <button type="button" data-close data-i18n="cancelButton">取消</button>
+        <button type="submit" class="primary" data-i18n="saveButton">保存</button>
       </div>
     </form>
   </dialog>

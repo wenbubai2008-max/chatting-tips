@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 2,
+  "phrases": [
+    {
+      "id": "en-001",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "They are tired",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Sounds like a long day. Go rest first — no need to reply tonight."
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "understanding",
+      "qualityScore": 92
+    },
+    {
+      "id": "en-002",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "They are tired",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Is it physical exhaustion or mostly dealing-with-people exhaustion?"
+      },
+      "surprise": 38,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "accompany",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-003",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "They are tired",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Put your phone down and grab something warm to drink. We can catch up tomorrow."
+      },
+      "surprise": 26,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 72,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "recognition"
+      ],
+      "direction": "support",
+      "qualityScore": 90
+    },
+    {
+      "id": "en-004",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "They are tired (extra)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "You carried a lot today. Give yourself permission to do absolutely nothing tonight."
+      },
+      "surprise": 32,
+      "warmth": 91,
+      "clarity": 95,
+      "engagement": 74,
+      "reward": [
+        "recognition",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-005",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Great bargain",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "What did you say to the seller to get that kind of discount?"
+      },
+      "surprise": 42,
+      "warmth": 76,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "recognition"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-006",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Great bargain",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Next time I buy a car, you're officially coming with me."
+      },
+      "surprise": 72,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "joy",
+        "recognition"
+      ],
+      "technique": [
+        "exaggeration",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 93
+    },
+    {
+      "id": "en-007",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Great bargain",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Honestly impressive — you know both how to enjoy life and how not to overpay."
+      },
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "appreciation",
+        "recognition"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90
+    },
+    {
+      "id": "en-008",
+      "categoryId": "boundary_respect",
+      "category": "Boundaries",
+      "situation": "Need space",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Totally understand. Take all the time you need — I'm here whenever you feel like talking."
+      },
+      "surprise": 8,
+      "warmth": 92,
+      "clarity": 97,
+      "engagement": 60,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "respect",
+      "qualityScore": 93
+    },
+    {
+      "id": "en-009",
+      "categoryId": "boundary_respect",
+      "category": "Boundaries",
+      "situation": "Need space",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Got it, giving you some quiet time now. No pressure to reply."
+      },
+      "surprise": 6,
+      "warmth": 88,
+      "clarity": 97,
+      "engagement": 58,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "space",
+      "qualityScore": 92
+    },
+    {
+      "id": "en-010",
+      "categoryId": "boundary_respect",
+      "category": "Boundaries",
+      "situation": "Need space",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Hope things feel lighter soon. Catch up whenever you're ready."
+      },
+      "surprise": 8,
+      "warmth": 89,
+      "clarity": 96,
+      "engagement": 62,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "callback"
+      ],
+      "direction": "gentle_close",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-011",
+      "categoryId": "active_opener",
+      "category": "Openers",
+      "situation": "Casual opener",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Quick question: if tonight suddenly turned into a free holiday, would you go out or stay in?"
+      },
+      "surprise": 48,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-012",
+      "categoryId": "active_opener",
+      "category": "Openers",
+      "situation": "Playful opener",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Be honest — if someone only saw your photo gallery, what would they guess your job is?"
+      },
+      "surprise": 68,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 92
+    },
+    {
+      "id": "en-013",
+      "categoryId": "active_opener",
+      "category": "Openers",
+      "situation": "Warm opener",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Has there been one tiny moment this week that quietly made your day better?"
+      },
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-014",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Asking if eaten",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Just finished eating actually — how about you, eaten yet?"
+      },
+      "surprise": 38,
+      "warmth": 78,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-015",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Asking if eaten (fun)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Already ate, though I can always make room for dessert if you are inviting."
+      },
+      "surprise": 64,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-016",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Asking if eaten (warm)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Thanks for checking in — I grabbed lunch earlier. Hope you did not skip yours today."
+      },
+      "surprise": 36,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-017",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Homesick",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Being away from home really hits out of nowhere sometimes. What do you miss most right now?"
+      },
+      "surprise": 34,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-018",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Homesick (accompany)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "If you want to talk about your hometown or favorite home dish, I would genuinely love to hear it."
+      },
+      "surprise": 30,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "accompany",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-019",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Homesick (support)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Maybe a quick video call home tonight will make the room feel a little warmer."
+      },
+      "surprise": 24,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-020",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Insomnia",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Wide awake at this hour is the worst. Racing thoughts or too much coffee earlier?"
+      },
+      "surprise": 42,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-021",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Insomnia (accompany)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "I am still up if you want some low-key company — and if you drift off, no need to say goodnight."
+      },
+      "surprise": 26,
+      "warmth": 92,
+      "clarity": 96,
+      "engagement": 76,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "accompany",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-022",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Insomnia (support)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Put the screen brightness way down and let yourself just rest even if sleep takes a minute."
+      },
+      "surprise": 20,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "support",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-023",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Bored",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Slow day? Tell me if you want a distraction or a ridiculous two-option debate."
+      },
+      "surprise": 56,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-024",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Bored (fun)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Send three random emojis and I will try to reconstruct your entire day from them."
+      },
+      "surprise": 70,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-025",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Bored (warm)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Honestly glad you texted when bored — I was looking for a good reason to take a break anyway."
+      },
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "reversal"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-026",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Got a raise",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Huge congrats! You put in the work for that — how are you celebrating tonight?"
+      },
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 88,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "recognition",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-027",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Got a raise (fun)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Officially promoted to the person who picks the coffee spot next time."
+      },
+      "surprise": 68,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "recognition"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-028",
+      "categoryId": "daily_reply",
+      "category": "Daily Chat",
+      "situation": "Got a raise (warm)",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Really happy for you — it always feels good when effort actually gets recognized."
+      },
+      "surprise": 38,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-029",
+      "categoryId": "active_opener",
+      "category": "Openers",
+      "situation": "Reconnect opener",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Been a while! Hope your week has been treating you kindly lately."
+      },
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "callback"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-030",
+      "categoryId": "active_opener",
+      "category": "Openers",
+      "situation": "Story reply opener",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "That spot in your photo looks super peaceful — is it as quiet in person?"
+      },
+      "surprise": 44,
+      "warmth": 80,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "appreciation"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-031",
+      "categoryId": "active_opener",
+      "category": "Openers",
+      "situation": "Date invite opener",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "I have been wanting to try a new coffee shop this weekend — feel like joining if you are free?"
+      },
+      "surprise": 42,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 88,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-032",
+      "categoryId": "boundary_respect",
+      "category": "Boundaries",
+      "situation": "Stop contact",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Understood. I respect your boundary and will not message you again. Take care."
+      },
+      "surprise": 4,
+      "warmth": 82,
+      "clarity": 98,
+      "engagement": 15,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "respect",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-033",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Family sick",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Really sorry to hear your family member is unwell. Focus on them first — no rush to reply at all."
+      },
+      "surprise": 8,
+      "warmth": 95,
+      "clarity": 97,
+      "engagement": 68,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91
+    },
+    {
+      "id": "en-034",
+      "categoryId": "comfort_care",
+      "category": "Comfort & Care",
+      "situation": "Rainy day",
+      "stageMin": 1,
+      "relationship": "Just Met",
+      "text": {
+        "en": "Hope you are staying dry out there! Rainy weather always makes warm food sound ten times better."
+      },
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "attention",
+        "joy"
+      ],
+      "technique": [
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91
+    }
+  ]
+}

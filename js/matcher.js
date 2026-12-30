@@ -106,7 +106,9 @@
     // Pre-compile Layer-1 fact extractors
     const fx = rules.factExtractors || {};
     const subjectExtractors = (fx.subjects || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
-    const timeExtractors = (fx.timeStates || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
+    const eventStateExtractors = (fx.eventStates || fx.timeStates || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
+    const resultStateExtractors = (fx.resultStates || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
+    const relativeTimeExtractors = (fx.relativeTimes || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
     const factExtractors = (fx.facts || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
 
     const negCfg = rules.negations || {};
@@ -146,6 +148,12 @@
       return normalizeBase(stripped).replace(/\s+/g, ' ').trim();
     }
 
+    function normalizeEventState(val) {
+      if (!val || val === 'any') return 'any';
+      if (val === 'preparing') return 'planned';
+      return val;
+    }
+
     function extractFacts(rawMessage, normalized, words) {
       const combined = `${rawMessage} ${normalized}`;
       let subject = 'unknown';
@@ -153,23 +161,68 @@
         if (se.re.test(combined)) { subject = se.id; break; }
       }
 
-      let timeState = 'unknown';
-      for (const te of timeExtractors) {
-        if (te.re.test(combined)) { timeState = te.id; break; }
+      let eventState = 'unknown';
+      for (const ee of eventStateExtractors) {
+        if (ee.re.test(combined)) { eventState = normalizeEventState(ee.id); break; }
+      }
+
+      let resultState = 'unknown';
+      for (const re of resultStateExtractors) {
+        if (re.re.test(combined)) { resultState = re.id; break; }
+      }
+
+      let relativeTime = 'unknown';
+      for (const rte of relativeTimeExtractors) {
+        if (rte.re.test(combined)) { relativeTime = rte.id; break; }
       }
 
       const facts = new Set();
       for (const fe of factExtractors) {
         if (fe.re.test(combined)) facts.add(fe.id);
       }
-      if (timeState !== 'unknown') facts.add(timeState);
+
+      // Guard: cancelled event overrides pre_surgery / post_surgery / positive result
+      if (eventState === 'cancelled') {
+        facts.add('cancelled');
+        facts.delete('pre_surgery');
+        facts.delete('post_surgery');
+        if (resultState === 'positive') resultState = 'negative';
+      }
+
+      // Guard: pending or negative result overrides any accidental positive flag
+      if (facts.has('waiting_result')) {
+        if (resultState === 'unknown' || resultState === 'positive') resultState = 'pending';
+      }
+      if (facts.has('no_raise') || facts.has('exam_fail') || facts.has('no_promotion')) {
+        resultState = 'negative';
+      }
+
+      if (eventState !== 'unknown') {
+        facts.add(eventState);
+        if (eventState === 'planned') facts.add('preparing');
+      }
+      if (resultState !== 'unknown') {
+        facts.add(`result_${resultState}`);
+        if (resultState === 'pending') facts.add('waiting_result');
+      }
+      if (relativeTime !== 'unknown') {
+        facts.add(`time_${relativeTime}`);
+        facts.add(relativeTime);
+      }
       if (subject !== 'unknown') facts.add(`subject:${subject}`);
 
-      const polarity = (timeState === 'cancelled' || facts.has('no_raise') || facts.has('exam_fail') || facts.has('no_promotion'))
-        ? 'negative'
-        : 'affirmative';
+      const polarity = (
+        eventState === 'cancelled' ||
+        resultState === 'negative' ||
+        facts.has('no_raise') ||
+        facts.has('exam_fail') ||
+        facts.has('no_promotion')
+      ) ? 'negative' : 'affirmative';
 
-      return { subject, timeState, polarity, facts, words };
+      // Backward-compatible timeState alias
+      const timeState = eventState === 'planned' ? 'preparing' : eventState;
+
+      return { subject, eventState, timeState, resultState, relativeTime, polarity, facts, words };
     }
 
     // Build phraseMap with factual metadata
@@ -210,9 +263,14 @@
         direction: p.direction || 'natural',
         qualityScore: p.qualityScore ?? 88,
         subject: p.subject || 'any',
+        eventState: normalizeEventState(p.eventState || p.timeState || 'any'),
         timeState: p.timeState || 'any',
+        resultState: p.resultState || 'any',
+        relativeTime: p.relativeTime || 'any',
         polarity: p.polarity || 'affirmative',
         intent: p.intent || 'share',
+        contentType: p.contentType || 'reply',
+        adviceText: p.adviceText || '',
         requires: Array.isArray(p.requires) ? p.requires : [],
         excludes: Array.isArray(p.excludes) ? p.excludes : [],
         libraryOnly: Boolean(p.libraryOnly),
@@ -255,6 +313,18 @@
       normKeys: (intent.keys || []).map(k => normalizeForMatch(k)).filter(Boolean)
     }));
 
+    function resolveAdviceText(option) {
+      if (!option) return '';
+      if (typeof option.adviceText === 'string' && option.adviceText) return option.adviceText;
+      if (option.advice && typeof option.advice === 'object') {
+        const uiLang = settings?.uiLang || 'zh-CN';
+        const shortLang = uiLang.split('-')[0];
+        return option.advice[uiLang] || option.advice[shortLang] || option.advice.default || option.advice.zh || option.advice.id || option.advice.en || '';
+      }
+      if (typeof option.advice === 'string') return option.advice;
+      return '';
+    }
+
     function resolveOption(option, sourceType, sourceLabel) {
       if (!option) return null;
       if (option.ref) {
@@ -284,15 +354,24 @@
           reward: option.reward || base.reward,
           technique: option.technique || base.technique,
           subject: option.subject || base.subject || 'any',
+          eventState: normalizeEventState(option.eventState || option.timeState || base.eventState || base.timeState || 'any'),
           timeState: option.timeState || base.timeState || 'any',
+          resultState: option.resultState || base.resultState || 'any',
+          relativeTime: option.relativeTime || base.relativeTime || 'any',
           polarity: option.polarity || base.polarity || 'affirmative',
           intent: option.intent || base.intent || 'share',
+          contentType: option.contentType || base.contentType || 'reply',
+          adviceText: resolveAdviceText(option) || base.adviceText || '',
           requires: option.requires || base.requires || [],
           excludes: option.excludes || base.excludes || [],
           _searchBlob: base._searchBlob
         };
       }
-      const tf = resolveTextFields(option, settings);
+      const contentType = option.contentType || 'reply';
+      const adviceText = resolveAdviceText(option);
+      const tf = contentType === 'reply'
+        ? resolveTextFields(option, settings)
+        : { primary: '', secondary: '' };
       const fuText = option.followUp ? resolveTextFields(option.followUp, settings) : { primary: '', secondary: '' };
       return {
         id: option.optionId || option.id,
@@ -318,12 +397,17 @@
         reward: Array.isArray(option.reward) ? option.reward : ['understanding'],
         technique: Array.isArray(option.technique) ? option.technique : ['detail'],
         subject: option.subject || 'any',
+        eventState: normalizeEventState(option.eventState || option.timeState || 'any'),
         timeState: option.timeState || 'any',
+        resultState: option.resultState || 'any',
+        relativeTime: option.relativeTime || 'any',
         polarity: option.polarity || 'affirmative',
         intent: option.intent || 'share',
+        contentType,
+        adviceText,
         requires: Array.isArray(option.requires) ? option.requires : [],
         excludes: Array.isArray(option.excludes) ? option.excludes : [],
-        _searchBlob: normalizeBase(`${sourceLabel || ''} ${tf.primary} ${tf.secondary}`)
+        _searchBlob: normalizeBase(`${sourceLabel || ''} ${tf.primary} ${tf.secondary} ${adviceText}`)
       };
     }
 
@@ -351,13 +435,36 @@
         if (!isFamilyCompat && opt.subject !== inputFacts.subject) return false;
       }
 
-      // 4. timeState conflict
-      if (opt.timeState && opt.timeState !== 'any' && inputFacts.timeState && inputFacts.timeState !== 'unknown') {
-        if (opt.timeState !== inputFacts.timeState) return false;
+      // 4. eventState conflict (event occurrence / stage)
+      const optEvent = normalizeEventState(opt.eventState || opt.timeState || 'any');
+      const inEvent = normalizeEventState(inputFacts.eventState || inputFacts.timeState || 'unknown');
+      if (optEvent !== 'any') {
+        if (inEvent === 'cancelled' && optEvent !== 'cancelled') return false;
+        if (inEvent !== 'unknown' && optEvent !== inEvent) return false;
+        if (inEvent === 'unknown' && (optEvent === 'planned' || optEvent === 'cancelled')) return false;
       }
 
-      // 5. polarity conflict
-      if (opt.polarity === 'affirmative' && inputFacts.polarity === 'negative' && opt.excludes?.includes('cancelled')) {
+      // 5. resultState conflict (strict: never infer positive/negative/pending result from event alone!)
+      const optResult = opt.resultState || 'any';
+      const inResult = inputFacts.resultState || 'unknown';
+      if (optResult !== 'any') {
+        if (optResult === 'positive' && inResult !== 'positive') return false;
+        if (optResult === 'negative' && inResult !== 'negative') return false;
+        if (optResult === 'pending' && inResult !== 'pending') return false;
+        if (optResult === 'neutral' && (inResult === 'positive' || inResult === 'negative')) return false;
+      }
+
+      // 6. relativeTime conflict (strict: never say "today" for tomorrow, never say "tomorrow" unless tomorrow!)
+      const optRelTime = opt.relativeTime || 'any';
+      const inRelTime = inputFacts.relativeTime || 'unknown';
+      if (optRelTime !== 'any') {
+        if (optRelTime === 'tomorrow' && inRelTime !== 'tomorrow') return false;
+        if (optRelTime === 'today' && inRelTime !== 'unknown' && inRelTime !== 'today') return false;
+        if ((optRelTime === 'past' || optRelTime === 'future') && inRelTime !== 'unknown' && optRelTime !== inRelTime) return false;
+      }
+
+      // 7. polarity conflict
+      if (opt.polarity === 'affirmative' && inputFacts.polarity === 'negative' && (opt.excludes?.includes('cancelled') || optResult === 'positive')) {
         return false;
       }
 
@@ -377,18 +484,19 @@
         fit += 4;
       }
 
-      // Specific required facts matched (+24 for 1, +30 for 2+); low-assumption bonus (+10) when input has sparse facts
+      // Specific required facts matched (+28 for 1, +38 for 2+); low-assumption bonus (+10) when input has sparse facts
       if (opt.requires && opt.requires.length) {
         const matchedReq = opt.requires.filter(r => inFacts.has(r)).length;
-        fit += Math.min(30, matchedReq * 20);
+        fit += Math.min(38, matchedReq === 1 ? 28 : matchedReq * 22);
       } else if (inFacts.size <= 2) {
         fit += 10;
       }
 
-      // TimeState exact alignment (+14)
-      if (opt.timeState && opt.timeState !== 'any' && opt.timeState === inputFacts.timeState) {
-        fit += 14;
-      }
+      // eventState / resultState / relativeTime exact alignment bonuses
+      const optEvent = normalizeEventState(opt.eventState || opt.timeState || 'any');
+      if (optEvent !== 'any' && optEvent === inputFacts.eventState) fit += 14;
+      if (opt.resultState && opt.resultState !== 'any' && opt.resultState === inputFacts.resultState) fit += 18;
+      if (opt.relativeTime && opt.relativeTime !== 'any' && opt.relativeTime === inputFacts.relativeTime) fit += 12;
 
       // Lexical / situation overlap with actual input tokens (up to +10)
       if (rawNorm && opt._searchBlob) {
@@ -519,7 +627,9 @@
       let factRejected = 0;
 
       for (const opt of options) {
-        if (!opt || !opt.id || !opt.primary) continue;
+        if (!opt || !opt.id) continue;
+        const isAdviceLike = opt.contentType === 'advice' || opt.contentType === 'noReply';
+        if (isAdviceLike ? !opt.adviceText : !opt.primary) continue;
         if (seen.has(opt.id)) continue;
         if (opt.stageMin > stage) continue;
         if ((opt.clarity ?? 90) < minClarity) continue;
@@ -546,9 +656,10 @@
           rawNorm: ctx?.rawNorm,
           disableSurprise: Boolean(ctx?.disableSurprise)
         });
+        const boundaryBoost = (isBoundary && opt.contentType === 'noReply') ? 15 : 0;
         return {
           ...opt,
-          _score: sc.total,
+          _score: sc.total + boundaryBoost,
           _scenarioFit: sc.scenarioScore,
           _inSweetSpot: (opt.surprise ?? 45) >= target.lo && (opt.surprise ?? 45) <= target.hi
         };

@@ -1,16 +1,17 @@
 {
   "schemaVersion": 2,
-  "packId": "zh-only-standalone",
+  "packId": "zh-CN-standalone",
   "displayMode": "monolingual",
   "primaryField": "zh",
   "secondaryField": null,
   "primaryLangTag": "zh-CN",
   "uiLang": "zh-CN",
-  "storageKey": "liaoliangju-zh-test-v1",
-  "prefsKey": "liaoliangju-zh-prefs-v1",
+  "storageKey": "liaoliangju-zh-v2",
+  "prefsKey": "liaoliangju-zh-prefs-v2",
+  "isTestPack": false,
   "brand": {
     "name": "聊两句",
-    "sub": "",
+    "sub": "中文单语言版",
     "title": "聊两句 · 中文聊天助手"
   },
   "ui": {
@@ -35,8 +36,8 @@
     "replyHeroTitle": "这句话，怎么回？",
     "replyHeroSub": "",
     "replyInputLabel": "对方发来的消息",
-    "replyInputHint": "支持印尼语或中文",
-    "replyPlaceholder": "粘贴对方发来的话，例如：今天好累啊",
+    "replyInputHint": "粘贴或输入对方发来的中文消息",
+    "replyPlaceholder": "粘贴对方发来的话，例如：今天好累呀",
     "replyPaste": "粘贴",
     "replyClear": "清空",
     "replySubmit": "看看怎么回",
@@ -51,9 +52,9 @@
     "polishPlaceholder": "例如：你在干嘛？ / 多喝热水 / 周末有空吗？",
     "polishSubmit": "换个说法",
     "polishSampleTitle": "常见短句一键试",
-    "copyButton": "复制",
+    "copyButton": "复制回复",
     "copyNextButton": "复制下一句",
-    "copiedToast": "已复制",
+    "copiedToast": "已复制回复",
     "followToggleOpen": "怎么接",
     "followToggleClose": "收起",
     "followPrefix": "对方可能回应：",
@@ -84,7 +85,7 @@
     "libraryShuffleNext": "换一句",
     "libraryBackup": "备份",
     "libraryAdd": "新增话术",
-    "librarySearchPlaceholder": "搜场景、关键词或想说的话",
+    "librarySearchPlaceholder": "搜场景、关键词或话术正文",
     "libraryHotLabel": "常用",
     "libraryAllLevels": "全部关系",
     "libraryNextOnly": "有后续",
@@ -128,32 +129,59 @@
     "libraryFavorites": "我的收藏",
     "libraryStatsTpl": "{cats}个分类 · {phrases}条话术 · {custom}条个人新增",
     "loadMore": "加载更多",
-    "ownBadge": "自建"
+    "ownBadge": "自建",
+    "adviceBadge": "系统建议 · 仅供阅读",
+    "noReplyBadge": "建议停止回复",
+    "noReplyHint": "此条为处理建议，不作为发送内容。",
+    "editorCatLabel": "场景",
+    "editorLevelLabel": "关系",
+    "editorTitleLabel": "情境或关键词",
+    "editorTitlePlaceholder": "比如对方说今天好累",
+    "editorPrimaryLabel": "主句正文",
+    "editorSecondaryLabel": "辅助释义",
+    "editorNextSummary": "添加下一句（选填）",
+    "editorWhenLabel": "对方可能的回应",
+    "editorNextPrimaryLabel": "接话主句",
+    "editorNextSecondaryLabel": "接话释义",
+    "cancelButton": "取消",
+    "saveButton": "保存",
+    "backupDesc": "收藏和自建内容仅保存在当前浏览器中，不会上传服务器。导入会合并收藏和自建内容，相同编号的自建话术保留本机版本，并兼容旧版备份文件。",
+    "backupExport": "导出个人备份",
+    "backupImport": "导入备份",
+    "backupAllDesc": "需要整理或复用全部内容时，可以导出完整数据。",
+    "backupExportAll": "导出全部话术 JSON",
+    "manualCopyTitle": "手动复制",
+    "manualCopyDesc": "当前浏览器限制自动复制，请长按或按 Ctrl / ⌘ + C 复制：",
+    "ariaMainNav": "主导航",
+    "ariaBottomNav": "底部导航",
+    "ariaPreferences": "偏好设置",
+    "ariaClose": "关闭",
+    "ariaSearch": "搜索话术",
+    "ariaCategory": "选择分类",
+    "ariaStage": "选择关系阶段",
+    "ariaPersonality": "选择对方性格",
+    "ariaGoal": "选择本次目的"
   },
   "stages": [
     {
       "id": 1,
       "key": "new",
-      "label": "刚认识",
-      "legacyLabel": "初识"
+      "label": "刚认识"
     },
     {
       "id": 2,
       "key": "pursuing",
-      "label": "正在追求",
-      "legacyLabel": "熟悉"
+      "label": "正在追求"
     },
     {
       "id": 3,
       "key": "flirting",
-      "label": "相互暧昧",
-      "legacyLabel": "暧昧"
+      "label": "相互暧昧"
     },
     {
       "id": 4,
       "key": "dating",
-      "label": "已经恋爱",
-      "legacyLabel": "恋爱"
+      "label": "已经恋爱"
     }
   ],
   "personalities": [
@@ -258,7 +286,6 @@
     {
       "id": "short_reply",
       "label": "回得很短",
-      "legacy": "她回得很短",
       "icon": "chat"
     },
     {
@@ -379,20 +406,24 @@
   ],
   "samples": {
     "reply": [
-      "今天好累啊",
+      "今天好累呀",
       "爸爸今天去医院复查了",
       "今天买衣服五十万砍到二十五万",
-      "我想家了"
+      "好累但是睡不着"
     ],
     "polish": [
       "你在干嘛？",
       "周末有空吗？",
+      "多喝热水，照顾好自己",
       "晚安"
     ]
   },
   "hotTags": [
     "开场",
     "久未联系",
+    "累了",
+    "想你",
+    "下雨",
     "砍价",
     "夜班"
   ],
