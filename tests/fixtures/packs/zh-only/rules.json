@@ -1296,7 +1296,7 @@
     },
     {
       "id": "compound_offwork_so_tired_pat",
-      "pattern": "(?:刚下班|下班了).{0,6}(?:好累|累死|累瘫)|\\b(?:baru\\s+)?pulang\\s+kerja.{0,12}capek\\b",
+      "pattern": "(?<!夜班)(?:刚下班|下班了).{0,6}(?:好累|累死|累瘫)|\\b(?:baru\\s+)?pulang\\s+kerja.{0,12}capek\\b",
       "flags": "i",
       "targetTopicId": "offwork",
       "score": 62,
@@ -2043,7 +2043,7 @@
       },
       {
         "id": "compound_offwork_so_tired",
-        "pattern": "(?:刚下班|下班了).{0,6}(?:好累|累死|累瘫)|\\b(?:baru\\s+)?pulang\\s+kerja.{0,12}capek\\b",
+        "pattern": "(?<!夜班)(?:刚下班|下班了).{0,6}(?:好累|累死|累瘫)|\\b(?:baru\\s+)?pulang\\s+kerja.{0,12}capek\\b",
         "flags": "i"
       },
       {
