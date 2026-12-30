@@ -9,9 +9,9 @@
   "storageKey": "liaoliangju-id-v1",
   "prefsKey": "liaoliangju-prefs-v1",
   "brand": {
-    "name": "聊两句",
+    "name": "Spario",
     "sub": "中文 × Bahasa Indonesia",
-    "title": "聊两句 · 中印尼双语聊天助手"
+    "title": "Spario · 中印尼双语聊天助手"
   },
   "ui": {
     "navChat": "聊天",

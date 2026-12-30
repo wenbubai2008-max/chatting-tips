@@ -2877,7 +2877,7 @@
       },
       {
         "id": "not_overtime",
-        "pattern": "不用加班|不加班|没加班|取消加班|\\bnggak\\s+jadi\\s+lembur\\b|\\bnggak\\s+lembur\\b|\\bbatal\\s+lembur\\b",
+        "pattern": "不用加班|不加班|没加班|不想加班|不愿加班|取消加班|\\bnggak\\s+jadi\\s+lembur\\b|\\bnggak\\s+lembur\\b|\\b(?:gak|nggak|ga|ngga)\\s+mau\\s+lembur\\b|\\bmales\\s+lembur\\b|\\bbatal\\s+lembur\\b",
         "flags": "i"
       },
       {

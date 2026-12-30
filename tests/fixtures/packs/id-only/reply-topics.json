@@ -1485,7 +1485,9 @@
       "lagi rapat",
       "lagi meeting",
       "bentar ya lagi kerja",
-      "lagi kerja"
+      "lagi kerja",
+      "meeting terus",
+      "rapat terus"
     ],
     "options": [
       {
@@ -6306,6 +6308,69 @@
         "text": {
           "id": "Seneng deh diajakin! Kalau hari ini waktunya kurang pas, lain kali kita atur waktu santai bareng ya."
         }
+      },
+      {
+        "optionId": "rep-soloeat-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 30,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Makan sendirian emang suka kerasa sepi ya, mau aku temenin ngobrol sambil makan?"
+        }
+      },
+      {
+        "optionId": "rep-soloeat-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 94,
+        "engagement": 82,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Oke aku daftar jadi teman makan online kamu nih, meski nggak bisa ikutan nyomot lauknya."
+        }
+      },
+      {
+        "optionId": "rep-soloeat-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 28,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 76,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Kalau lagi nggak pengen makan sendiri bilang aja ya, lain kali pas sama-sama luang kita makan bareng."
+        }
       }
     ]
   },
@@ -9618,6 +9683,7 @@
         "technique": [
           "validate"
         ],
+        "qualityScore": 98,
         "text": {
           "id": "Udah sampai rumah nih, baru aja duduk santai. Kamu sendiri lagi di mana?"
         }
@@ -9640,6 +9706,7 @@
         "technique": [
           "validate"
         ],
+        "qualityScore": 98,
         "text": {
           "id": "Masih di jalan pulang nih, sebentar lagi nyampe. Makasih udah nanyain ya."
         }
@@ -12858,7 +12925,10 @@
       {
         "ref": "chat-762",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
@@ -12870,19 +12940,28 @@
       {
         "ref": "chat-764",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
         "ref": "chat-765",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
         "ref": "chat-766",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
@@ -20140,7 +20219,9 @@
     "keys": [
       "kapan ketemu",
       "ketemuan yuk",
-      "pengen ketemu langsung"
+      "pengen ketemu langsung",
+      "yuk ketemu",
+      "ketemu weekend"
     ],
     "options": [
       {
@@ -22605,10 +22686,12 @@
     ],
     "options": [
       {
-        "ref": "chat-2620"
+        "ref": "chat-2620",
+        "qualityScore": 98
       },
       {
-        "ref": "chat-2621"
+        "ref": "chat-2621",
+        "qualityScore": 98
       },
       {
         "ref": "chat-2622"
@@ -22660,10 +22743,12 @@
     ],
     "options": [
       {
-        "ref": "chat-2631"
+        "ref": "chat-2631",
+        "qualityScore": 98
       },
       {
-        "ref": "chat-2632"
+        "ref": "chat-2632",
+        "qualityScore": 98
       },
       {
         "ref": "chat-2633"

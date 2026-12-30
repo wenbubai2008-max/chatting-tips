@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Spario">
+  <!-- Purple rounded square background (Option A) -->
+  <rect x="0" y="0" width="1024" height="1024" rx="236" ry="236" fill="#640FF0"/>
+
+  <!-- White speech bubble with lower-left tail -->
+  <path d="M512 200
+           C288 200 132 336 132 508
+           C132 595 170 672 232 726
+           L178 852
+           C172 866 186 879 200 872
+           L354 792
+           C403 808 456 816 512 816
+           C736 816 892 680 892 508
+           C892 336 736 200 512 200 Z"
+        fill="#FFFFFF"/>
+
+  <!-- Smooth, bold purple rounded S -->
+  <path d="M618 394
+           C588 358 548 342 496 342
+           C426 342 376 376 376 424
+           C376 472 420 492 506 508
+           C594 524 646 550 646 606
+           C646 660 590 694 508 694
+           C452 694 406 674 374 636"
+        fill="none"
+        stroke="#640FF0"
+        stroke-width="96"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Upper-right coral-red heart with crisp purple halo -->
+  <g transform="translate(768 250) rotate(10)">
+    <path d="M0 98
+             C-10 88 -98 20 -98 -42
+             C-98 -88 -64 -116 -26 -116
+             C-8 -116 0 -104 0 -92
+             C0 -104 8 -116 26 -116
+             C64 -116 98 -88 98 -42
+             C98 20 10 88 0 98 Z"
+          fill="#640FF0"
+          stroke="#640FF0"
+          stroke-width="32"
+          stroke-linejoin="round"/>
+    <path d="M0 98
+             C-10 88 -98 20 -98 -42
+             C-98 -88 -64 -116 -26 -116
+             C-8 -116 0 -104 0 -92
+             C0 -104 8 -116 26 -116
+             C64 -116 98 -88 98 -42
+             C98 20 10 88 0 98 Z"
+          fill="#FF6B5B"/>
+  </g>
+</svg>

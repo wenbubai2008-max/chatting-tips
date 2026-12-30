@@ -9,9 +9,9 @@
   "storageKey": "chatting-tips-en-test-v1",
   "prefsKey": "chatting-tips-en-prefs-v1",
   "brand": {
-    "name": "Chatting Tips",
+    "name": "Spario",
     "sub": "English [TEST PACK]",
-    "title": "Chatting Tips · English Test Pack"
+    "title": "Spario · English Test Pack"
   },
   "ui": {
     "navChat": "Chat",

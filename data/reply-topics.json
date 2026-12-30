@@ -630,7 +630,9 @@
       "翻来覆去",
       "失眠了",
       "还醒着",
-      "睡意全无"
+      "睡意全无",
+      "还没睡呢",
+      "还没睡"
     ],
     "options": [
       {
@@ -1602,7 +1604,14 @@
       "正忙",
       "忙着",
       "lagi kerja",
-      "在上班"
+      "在上班",
+      "开会",
+      "好忙",
+      "太忙",
+      "忙到现在",
+      "还没停",
+      "meeting terus",
+      "rapat terus"
     ],
     "options": [
       {
@@ -6710,6 +6719,72 @@
           "zh": "开心你约我呀！要是今天时间凑不上，咱们改天挑个都轻松的时候慢慢吃。",
           "id": "Seneng deh diajakin! Kalau hari ini waktunya kurang pas, lain kali kita atur waktu santai bareng ya."
         }
+      },
+      {
+        "optionId": "rep-soloeat-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 30,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "一个人吃饭确实容易冷清，要不我这会儿陪你边吃边聊？",
+          "id": "Makan sendirian emang suka kerasa sepi ya, mau aku temenin ngobrol sambil makan?"
+        }
+      },
+      {
+        "optionId": "rep-soloeat-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 94,
+        "engagement": 82,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "那我申请当你的线上饭搭子，虽然隔着屏幕没法抢你菜。",
+          "id": "Oke aku daftar jadi teman makan online kamu nih, meski nggak bisa ikutan nyomot lauknya."
+        }
+      },
+      {
+        "optionId": "rep-soloeat-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 28,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 76,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "不想一个人吃就跟我说一声呀，下次有空咱们约着一起吃顿好的。",
+          "id": "Kalau lagi nggak pengen makan sendiri bilang aja ya, lain kali pas sama-sama luang kita makan bareng."
+        }
       }
     ]
   },
@@ -10261,7 +10336,8 @@
         "text": {
           "id": "Udah sampai rumah nih, baru aja duduk santai. Kamu sendiri lagi di mana?",
           "zh": "刚回到家正歇着呢，你呢？"
-        }
+        },
+        "qualityScore": 98
       },
       {
         "optionId": "rep-ahome-02",
@@ -10284,7 +10360,8 @@
         "text": {
           "id": "Masih di jalan pulang nih, sebentar lagi nyampe. Makasih udah nanyain ya.",
           "zh": "还在路上呢，快到了，谢谢你记得问我呀。"
-        }
+        },
+        "qualityScore": 98
       },
       {
         "optionId": "rep-ahome-03",
@@ -13712,7 +13789,10 @@
       {
         "ref": "chat-762",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
@@ -13724,19 +13804,28 @@
       {
         "ref": "chat-764",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
         "ref": "chat-765",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
         "ref": "chat-766",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
@@ -21404,7 +21493,9 @@
       "想见你了",
       "kapan ketemu",
       "ketemuan yuk",
-      "pengen ketemu langsung"
+      "pengen ketemu langsung",
+      "yuk ketemu",
+      "ketemu weekend"
     ],
     "options": [
       {
@@ -22145,7 +22236,10 @@
       "jalan sore bareng",
       "cari angin bareng",
       "jalan santai yuk",
-      "mutar-mutar sore yuk"
+      "mutar-mutar sore yuk",
+      "逛逛",
+      "出门逛",
+      "出去走走"
     ],
     "options": [
       {
@@ -24031,10 +24125,12 @@
     ],
     "options": [
       {
-        "ref": "chat-2620"
+        "ref": "chat-2620",
+        "qualityScore": 98
       },
       {
-        "ref": "chat-2621"
+        "ref": "chat-2621",
+        "qualityScore": 98
       },
       {
         "ref": "chat-2622"
@@ -24093,10 +24189,12 @@
     ],
     "options": [
       {
-        "ref": "chat-2631"
+        "ref": "chat-2631",
+        "qualityScore": 98
       },
       {
-        "ref": "chat-2632"
+        "ref": "chat-2632",
+        "qualityScore": 98
       },
       {
         "ref": "chat-2633"

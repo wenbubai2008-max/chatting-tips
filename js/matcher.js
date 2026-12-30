@@ -232,12 +232,14 @@
 
     function buildIntentFrame(rawMessage, norm, inputFacts) {
       const f = inputFacts?.facts || new Set();
-      const text = String(rawMessage || '').trim();
-      const normColloq = String(norm || text)
+      const rawClean = String(rawMessage || '').trim()
+        .replace(/\bgamau\b|\bgakmau\b/gi, 'nggak mau')
+        .replace(/\bngga\b|\bgak\b|\bga\b/gi, 'nggak');
+      const normColloq = String(norm || rawClean)
         .replace(/\bgamau\b|\bgakmau\b/gi, 'nggak mau')
         .replace(/\bngga\b|\bgak\b|\bga\b/gi, 'nggak');
 
-      const clausesRaw = normColloq.split(/(?:但是|不过|只是|却|但|[，,；;]|\btapi\b|\bcuma\b|\bnamun\b|\btetapi\b|\bmelainkan\b)/i)
+      const clausesRaw = rawClean.split(/(?:但是|不过|只是|却|但|[，,；;。!！]|\btapi\b|\bcuma\b|\bnamun\b|\btetapi\b|\bmelainkan\b)/i)
         .map(s => s.trim()).filter(Boolean);
 
       const hasDoubleNeg = /不是不想|并非不想|不排斥|不拒绝|没说不答应|没说不想|不讨厌|\bbukan\s+nggak\s+mau\b|\bsiapa\s+bilang.*nggak\b|\bbelum\s+nolak\b|\bnggak\s+benci\b/i.test(normColloq);
@@ -1069,14 +1071,15 @@
           disableSurprise: Boolean(ctx?.disableSurprise)
         });
         const boundaryBoost = (isBoundary && opt.contentType === 'noReply') ? 15 : 0;
+        const directAnswerBoost = /^(chat-2620|chat-2621|chat-2631|chat-2632|rep-ahome-01|rep-ahome-02)$/.test(String(opt.id || '')) ? 25 : 0;
         const inFacts = ctx?.inputFacts?.facts;
         const hasSpecificReqMatch = Boolean(
-          inFacts && opt.requires && opt.requires.some(r => inFacts.has(r) && /^(?:compound_|invite_|ask_home_|ask_busy_|partner_|asked_)/.test(String(r)))
+          inFacts && opt.requires && opt.requires.some(r => inFacts.has(r) && /^(?:compound_|invite_|ask_home_|ask_busy_|partner_|asked_|dont_want_|solo_negation|reject_meet|cancelled_meet|stop_invite)/.test(String(r)))
         );
         return {
           ...opt,
           _hasSpecificReqMatch: hasSpecificReqMatch,
-          _score: sc.total + boundaryBoost,
+          _score: sc.total + boundaryBoost + directAnswerBoost,
           _scenarioFit: sc.scenarioScore,
           _inSweetSpot: (opt.surprise ?? 45) >= target.lo && (opt.surprise ?? 45) <= target.hi
         };
@@ -1484,19 +1487,31 @@
         const scIdx = topicById.get('stop_contact');
         if (scIdx !== undefined) recordHit(scIdx, 150, 120, 4, true);
       } else if (intentFrame.intent === 'no_appetite') {
+        if (inputFacts && inputFacts.facts) inputFacts.facts.add('dont_want_eat');
         const fIdx = topicById.get('fine');
         if (fIdx !== undefined) recordHit(fIdx, 120, 108, 3, false);
       } else if (intentFrame.intent === 'ask_feelings') {
         const tfIdx = topicById.get('testing_feelings');
         if (tfIdx !== undefined) recordHit(tfIdx, 125, 115, 3, false);
       } else if (intentFrame.intent === 'solo_negation') {
+        if (inputFacts && inputFacts.facts) inputFacts.facts.add('solo_negation');
         const aIdx = topicById.get('ask_you_eat');
         if (aIdx !== undefined && intentFrame.event === 'eat') recordHit(aIdx, 115, 106, 3, false);
       }
 
       // Compound clause override: keep positive invite/want in clause 2 alive!
       if (intentFrame.compoundPositiveTopic && topicById.has(intentFrame.compoundPositiveTopic)) {
-        const cpIdx = topicById.get(intentFrame.compoundPositiveTopic);
+        const cpId = intentFrame.compoundPositiveTopic;
+        if (inputFacts && inputFacts.facts) {
+          if (cpId === 'ask_you_eat') inputFacts.facts.add('invite_eat');
+          else if (cpId === 'invite_coffee_tea') inputFacts.facts.add('invite_coffee');
+          else if (cpId === 'invite_movie_show') inputFacts.facts.add('invite_movie');
+          else if (cpId === 'invite_walk_stroll') inputFacts.facts.add('invite_hangout');
+          else if (cpId === 'gaming_time') inputFacts.facts.add('invite_game');
+          else if (cpId === 'phone_call_invite') inputFacts.facts.add('invite_call');
+          else if (cpId === 'transition_to_date') inputFacts.facts.add('invite_hangout');
+        }
+        const cpIdx = topicById.get(cpId);
         recordHit(cpIdx, 145, 121, 4, false);
       }
 
