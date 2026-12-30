@@ -4477,28 +4477,140 @@
     ],
     "options": [
       {
-        "ref": "chat-037"
+        "ref": "chat-037",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
-        "ref": "chat-069"
+        "ref": "chat-069",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
-        "ref": "chat-187"
+        "ref": "chat-187",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
-        "ref": "chat-385"
+        "ref": "chat-385",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
-        "ref": "chat-395"
+        "ref": "chat-395",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
-        "ref": "chat-401"
+        "ref": "chat-401",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
-        "ref": "chat-515"
+        "ref": "chat-515",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
-        "ref": "chat-854"
+        "ref": "chat-854",
+        "excludes": [
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad",
+          "no_night_shift",
+          "not_sleep_yet",
+          "dont_want_work",
+          "dont_want_eat",
+          "negated_sick",
+          "negated_tired",
+          "cancelled_sleep"
+        ]
       },
       {
         "optionId": "rep-fine-01",
@@ -4523,7 +4635,12 @@
           "dont_want_eat",
           "negated_sick",
           "negated_tired",
-          "cancelled_sleep"
+          "cancelled_sleep",
+          "not_tired",
+          "not_angry",
+          "not_hungry",
+          "not_sleepy",
+          "not_sad"
         ],
         "text": {
           "zh": "平安顺心就好啦，有时候平平淡淡没有波折的一天反而是最舒服的。"
@@ -5104,6 +5221,270 @@
         ],
         "text": {
           "zh": "听你这么说我就放心了，状态轻松一点挺好的。"
+        }
+      },
+      {
+        "optionId": "rep-not-angry-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_angry"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "没生气就好呀，我就是顺口确认一下。"
+        }
+      },
+      {
+        "optionId": "rep-not-angry-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_angry"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "那就好，气氛还是稳稳平和的。"
+        }
+      },
+      {
+        "optionId": "rep-not-angry-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_angry"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "听你这么直接说我就放心啦。"
+        }
+      },
+      {
+        "optionId": "rep-not-hungry-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_hungry"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "好呀，不饿就先不用急，等饿了再吃。"
+        }
+      },
+      {
+        "optionId": "rep-not-hungry-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_hungry"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "看来肚子现在挺踏实的，省得纠结吃什么啦。"
+        }
+      },
+      {
+        "optionId": "rep-not-hungry-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_hungry"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "挺好的，按自己的节奏来就行。"
+        }
+      },
+      {
+        "optionId": "rep-not-sleepy-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_sleepy"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "还挺精神呀！现在是随便歇着还是打算做点别的？"
+        }
+      },
+      {
+        "optionId": "rep-not-sleepy-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_sleepy"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "看来你的精力还在线呢，刚好随便聊两句。"
+        }
+      },
+      {
+        "optionId": "rep-not-sleepy-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_sleepy"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "不困就轻松待会儿，等真想睡了再去歇着。"
+        }
+      },
+      {
+        "optionId": "rep-not-sad-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_sad"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "不难过就好呀，看来你现在心情挺稳的。"
+        }
+      },
+      {
+        "optionId": "rep-not-sad-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_sad"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "收到，是我刚才多想啦，开心顺心就好。"
+        }
+      },
+      {
+        "optionId": "rep-not-sad-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "not_sad"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "听你这么说我就安心了。"
         }
       }
     ]
@@ -8955,9 +9336,6 @@
     ],
     "options": [
       {
-        "ref": "chat-244"
-      },
-      {
         "optionId": "rep-askwhere-01",
         "stageMin": 1,
         "direction": "natural",
@@ -9091,6 +9469,138 @@
       },
       {
         "ref": "chat-1697"
+      },
+      {
+        "optionId": "rep-ahome-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "ask_home_yet"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "刚回到家正歇着呢，你呢？"
+        }
+      },
+      {
+        "optionId": "rep-ahome-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "ask_home_yet"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "还在路上呢，快到了，谢谢你记得问我呀。"
+        }
+      },
+      {
+        "optionId": "rep-ahome-03",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "ask_home_yet"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "马上就要进入躺平模式啦，怎么，找我有啥好事？"
+        }
+      },
+      {
+        "optionId": "rep-abusy-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "ask_busy_done"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "手头的事已经弄好啦，现在有空，怎么啦？"
+        }
+      },
+      {
+        "optionId": "rep-abusy-02",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "ask_busy_done"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "还差一点点就弄完了，忙完马上找你。"
+        }
+      },
+      {
+        "optionId": "rep-abusy-03",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "ask_busy_done"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "刚好摸鱼歇一口气，你就发消息来了。"
+        }
       }
     ]
   },
@@ -13036,34 +13546,64 @@
     ],
     "options": [
       {
-        "ref": "chat-091"
+        "ref": "chat-091",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-172"
+        "ref": "chat-172",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-265"
+        "ref": "chat-265",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-305"
+        "ref": "chat-305",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-490"
+        "ref": "chat-490",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-491"
+        "ref": "chat-491",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-509"
+        "ref": "chat-509",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-604"
+        "ref": "chat-604",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-605"
+        "ref": "chat-605",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-617"
+        "ref": "chat-617",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
         "optionId": "rep-coffee-01",
@@ -13080,6 +13620,9 @@
         "technique": [
           "empathy",
           "recognition"
+        ],
+        "excludes": [
+          "invite_coffee"
         ],
         "text": {
           "zh": "好好享受这杯咖啡吧，忙里偷闲歇一会儿特别治愈。"
@@ -13100,6 +13643,9 @@
         "technique": [
           "empathy"
         ],
+        "excludes": [
+          "invite_coffee"
+        ],
         "text": {
           "zh": "能抽空喝杯咖啡缓口气真好，愿你接下来半天都顺心。"
         }
@@ -13119,42 +13665,144 @@
         "technique": [
           "empathy"
         ],
+        "excludes": [
+          "invite_coffee"
+        ],
         "text": {
           "zh": "好好享受这几分钟的小确幸吧，休息好了状态才会更稳。"
         }
       },
       {
-        "ref": "chat-1168"
+        "ref": "chat-1168",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1169"
+        "ref": "chat-1169",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1170"
+        "ref": "chat-1170",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1171"
+        "ref": "chat-1171",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1172"
+        "ref": "chat-1172",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1173"
+        "ref": "chat-1173",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1174"
+        "ref": "chat-1174",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1175"
+        "ref": "chat-1175",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1176"
+        "ref": "chat-1176",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1177"
+        "ref": "chat-1177",
+        "excludes": [
+          "invite_coffee"
+        ]
       },
       {
-        "ref": "chat-1178"
+        "ref": "chat-1178",
+        "excludes": [
+          "invite_coffee"
+        ]
+      },
+      {
+        "optionId": "rep-invcoffee-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_coffee"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "好呀一起喝杯咖啡！你有没有想去的店？"
+        }
+      },
+      {
+        "optionId": "rep-invcoffee-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_coffee"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "喝咖啡当然要答应，不过小心喝完晚上精神到数羊。"
+        }
+      },
+      {
+        "optionId": "rep-invcoffee-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_coffee"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "开心你约我呀！要是今天赶不及，咱们挑个都轻松的时间慢慢喝。"
+        }
       }
     ]
   },
@@ -13247,34 +13895,64 @@
     ],
     "options": [
       {
-        "ref": "chat-007"
+        "ref": "chat-007",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-217"
+        "ref": "chat-217",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-341"
+        "ref": "chat-341",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-496"
+        "ref": "chat-496",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-497"
+        "ref": "chat-497",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-512"
+        "ref": "chat-512",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-618"
+        "ref": "chat-618",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-863"
+        "ref": "chat-863",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-870"
+        "ref": "chat-870",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-971"
+        "ref": "chat-971",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
         "optionId": "rep-mm-fun1",
@@ -13290,6 +13968,9 @@
         ],
         "technique": [
           "teasing"
+        ],
+        "excludes": [
+          "invite_movie"
         ],
         "text": {
           "zh": "先说好不准剧透呀！满分十分你给它打几分？"
@@ -13310,6 +13991,9 @@
         "technique": [
           "teasing"
         ],
+        "excludes": [
+          "invite_movie"
+        ],
         "text": {
           "zh": "已火速记进我的片单！配什么零食看最合适？"
         }
@@ -13329,39 +14013,138 @@
         "technique": [
           "empathy"
         ],
+        "excludes": [
+          "invite_movie"
+        ],
         "text": {
           "zh": "很喜欢听你分享这些喜欢的东西，感觉你整个人都亮起来了。"
         }
       },
       {
-        "ref": "chat-1231"
+        "ref": "chat-1231",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1232"
+        "ref": "chat-1232",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1233"
+        "ref": "chat-1233",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1234"
+        "ref": "chat-1234",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1235"
+        "ref": "chat-1235",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1236"
+        "ref": "chat-1236",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1237"
+        "ref": "chat-1237",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1238"
+        "ref": "chat-1238",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1239"
+        "ref": "chat-1239",
+        "excludes": [
+          "invite_movie"
+        ]
       },
       {
-        "ref": "chat-1240"
+        "ref": "chat-1240",
+        "excludes": [
+          "invite_movie"
+        ]
+      },
+      {
+        "optionId": "rep-invmovie-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_movie"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "好呀一起看！你最近有特别想看的片子吗？"
+        }
+      },
+      {
+        "optionId": "rep-invmovie-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_movie"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "可以呀，不过选片权咱俩一人一半，看谁眼光更好。"
+        }
+      },
+      {
+        "optionId": "rep-invmovie-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_movie"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "听着就很惬意呀！要是这会儿时间凑不上，咱们留到下次有空一起看。"
+        }
       }
     ]
   },
@@ -14997,10 +15780,22 @@
         ]
       },
       {
-        "ref": "chat-828"
+        "ref": "chat-828",
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [
+          "asked_missed_call"
+        ]
       },
       {
-        "ref": "chat-829"
+        "ref": "chat-829",
+        "requires": [
+          "partner_missed_call"
+        ],
+        "excludes": [
+          "asked_missed_call"
+        ]
       },
       {
         "ref": "chat-830",
@@ -15124,19 +15919,39 @@
         }
       },
       {
-        "ref": "chat-1722"
+        "ref": "chat-1722",
+        "excludes": [
+          "partner_missed_call",
+          "asked_missed_call"
+        ]
       },
       {
-        "ref": "chat-1723"
+        "ref": "chat-1723",
+        "excludes": [
+          "partner_missed_call",
+          "asked_missed_call"
+        ]
       },
       {
-        "ref": "chat-1724"
+        "ref": "chat-1724",
+        "excludes": [
+          "partner_missed_call",
+          "asked_missed_call"
+        ]
       },
       {
-        "ref": "chat-1725"
+        "ref": "chat-1725",
+        "excludes": [
+          "partner_missed_call",
+          "asked_missed_call"
+        ]
       },
       {
-        "ref": "chat-1726"
+        "ref": "chat-1726",
+        "excludes": [
+          "partner_missed_call",
+          "asked_missed_call"
+        ]
       },
       {
         "optionId": "rep-amc-01",
@@ -17148,6 +17963,9 @@
           "choice",
           "curiosity"
         ],
+        "excludes": [
+          "invite_game"
+        ],
         "text": {
           "zh": "今天是连胜上分中，还是正在经历队友的耐心考验？"
         }
@@ -17168,6 +17986,9 @@
           "teasing",
           "exaggeration"
         ],
+        "excludes": [
+          "invite_game"
+        ],
         "text": {
           "zh": "你先专心打团，可别因为回我消息掉了星。"
         }
@@ -17187,42 +18008,144 @@
         "technique": [
           "empathy"
         ],
+        "excludes": [
+          "invite_game"
+        ],
         "text": {
           "zh": "玩得开心呀！打完这把不急，空下来咱们再接着聊。"
         }
       },
       {
-        "ref": "chat-1241"
+        "ref": "chat-1241",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1242"
+        "ref": "chat-1242",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1243"
+        "ref": "chat-1243",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1244"
+        "ref": "chat-1244",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1245"
+        "ref": "chat-1245",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1246"
+        "ref": "chat-1246",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1247"
+        "ref": "chat-1247",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1248"
+        "ref": "chat-1248",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1249"
+        "ref": "chat-1249",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-1250"
+        "ref": "chat-1250",
+        "excludes": [
+          "invite_game"
+        ]
       },
       {
-        "ref": "chat-2040"
+        "ref": "chat-2040",
+        "excludes": [
+          "invite_game"
+        ]
+      },
+      {
+        "optionId": "rep-invgame-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "invite_game"
+        ],
+        "excludes": [],
+        "surprise": 38,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "好呀一起玩！你想玩哪个，我准备一下就来。"
+        }
+      },
+      {
+        "optionId": "rep-invgame-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "invite_game"
+        ],
+        "excludes": [],
+        "surprise": 54,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "playful"
+        ],
+        "technique": [
+          "light_tease"
+        ],
+        "text": {
+          "zh": "可以呀，不过先说好，待会儿如果我有点坑你可别嫌弃。"
+        }
+      },
+      {
+        "optionId": "rep-invgame-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "invite_game"
+        ],
+        "excludes": [],
+        "surprise": 44,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "warmth"
+        ],
+        "technique": [
+          "validate"
+        ],
+        "text": {
+          "zh": "挺想跟你一起玩的！要是这会儿刚好走不开，咱们晚点或者明天约一把。"
+        }
       }
     ]
   },

@@ -1268,7 +1268,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -2309,7 +2314,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -6099,7 +6109,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -7350,7 +7365,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-224",
@@ -12631,7 +12650,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -12954,7 +12978,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -13157,7 +13186,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -16836,7 +16870,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -27093,7 +27132,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-827",
@@ -27123,7 +27166,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-828",
@@ -27160,7 +27207,13 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "partner_missed_call"
+      ],
+      "excludes": [
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-829",
@@ -27190,7 +27243,13 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "partner_missed_call"
+      ],
+      "excludes": [
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-830",
@@ -27220,7 +27279,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-831",
@@ -28001,7 +28064,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ]
     },
     {
@@ -54774,7 +54842,14 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
+      ]
     },
     {
       "id": "chat-1679",
@@ -55248,7 +55323,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "ask_home_yet",
+        "ask_busy_done"
+      ]
     },
     {
       "id": "chat-1694",
@@ -56171,7 +56250,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-1723",
@@ -56208,7 +56291,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-1724",
@@ -56237,7 +56324,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-1725",
@@ -56267,7 +56358,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-1726",
@@ -56297,7 +56392,11 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ]
     },
     {
       "id": "chat-1727",
@@ -66259,7 +66358,10 @@
       "subject": "any",
       "timeState": "completed",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "compound_home_rain_stop"
+      ]
     },
     {
       "id": "chat-2033",
