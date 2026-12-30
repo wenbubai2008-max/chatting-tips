@@ -584,7 +584,7 @@
     },
     {
       "id": "reject_date_pat",
-      "pattern": "(?:akhir\\s+pekan|weekend|minggu\\s+ini).{0,18}nggak\\s+bisa\\s+ketemu|(?:周末|这周).{0,6}没空|改天再约",
+      "pattern": "(?:周末|这周).{0,6}没空|改天再约|(?:akhir\\s+pekan|weekend|minggu\\s+ini).{0,18}nggak\\s+bisa\\s+ketemu",
       "flags": "i",
       "targetTopicId": "reject_date",
       "score": 42,
@@ -2209,7 +2209,7 @@
     {
       "id": "invite_walk_pat",
       "priority": 107,
-      "pattern": "(?:一起|要不要|要不|出去|出门).{0,4}(?:散[个]?步|走走|出去玩)|\\b(?:jalan(?:-jalan)?|nongkrong)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong)\\b",
+      "pattern": "(?:一起|要不要|要不|出去|出门).{0,4}(?:(?:出去)?散[个]?步|走走|出去玩)|\\b(?:jalan(?:-jalan)?|nongkrong)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong)\\b",
       "flags": "i",
       "targetTopicId": "invite_walk_stroll",
       "score": 66
@@ -2365,6 +2365,46 @@
       "targetTopicId": "after_date_agreed_next",
       "score": 70,
       "priority": 112
+    },
+    {
+      "id": "stop_contact_v263_pat",
+      "pattern": "别再?联系我|不要再?联系我|(?<!先)别再?找我|不要再?找我|\\bjangan\\s+(?:hubungi|chat|kontak|cari)\\s+(?:aku\\s+)?lagi\\b",
+      "flags": "i",
+      "targetTopicId": "stop_contact",
+      "score": 80,
+      "priority": 120
+    },
+    {
+      "id": "stop_invite_pat",
+      "pattern": "别再?约我|不要再?约我|不用再?约我|别再?叫我|\\bjangan\\s+(?:ajak|ngajak)\\s+(?:aku\\s+)?(?:lagi|keluar|ketemu)?\\b",
+      "flags": "i",
+      "targetTopicId": "stop_contact",
+      "score": 78,
+      "priority": 119
+    },
+    {
+      "id": "reject_invite_pat",
+      "pattern": "(?:不想|不愿意|不太想|不想再|没心情|不打算|不想去|不去)(?:和|跟|陪)(?:你)(?:一起)?(?:吃[个顿点]?饭|吃早饭|吃午饭|吃晚饭|吃夜宵|看[场部]?电影|追剧|玩游戏|打游戏|开黑|喝[杯个]?咖啡|喝[杯个]?奶茶|(?:出去)?散[个]?步|走走|逛街|出门|出去玩|见面|见你|约会|打电话|打语音|旅行|旅游)|我暂时不想见面|\\b(?:nggak|gak|ga|tidak|engga|belum)\\s+(?:mau|pengen|pengin|bisa|tertarik)\\s+(?:makan|sarapan|nonton|ngopi|minum|main|jalan(?:-jalan)?|nongkrong|belanja|ketemu|ketemuan|telepon(?:an)?|telpon(?:an)?|call|liburan|trip)\\s+(?:bareng|sama)\\s+(?:kamu|lu)\\b|\\b(?:nggak|gak|ga|tidak|engga)\\s+(?:mau|pengen|pengin)\\s+(?:diajak|ketemu|ketemuan|pergi\\s+bareng|makan\\s+bareng|nonton\\s+bareng|ngopi\\s+bareng|main\\s+bareng|jalan\\s+bareng|belanja\\s+bareng|liburan\\s+bareng|teleponan)\\b",
+      "flags": "i",
+      "targetTopicId": "reject_date",
+      "score": 76,
+      "priority": 118
+    },
+    {
+      "id": "temp_reschedule_pat",
+      "pattern": "(?:今天|今晚|明天).{0,8}(?:没空|有事|不方便|去不了).{0,6}(?:改天|下次|换一天|改期|另约)|(?:今天|今晚|明天)(?:有事|没空).{0,4}改天|\\b(?:hari\\s+ini|besok|malam\\s+ini|weekend\\s+ini).{0,16}(?:nggak|gak|ga|tidak)\\s+bisa.{0,12}(?:ganti\\s+hari|lain\\s+kali|reschedule|kapan-kapan)\\b",
+      "flags": "i",
+      "targetTopicId": "date_reschedule",
+      "score": 75,
+      "priority": 117
+    },
+    {
+      "id": "just_added_nervous_pat",
+      "pattern": "(?:刚刚|刚)(?:加了|加上|认识).{0,8}(?:微信|好友|你)?.{0,6}(?:有点|好|挺|还有点)(?:紧张|不好意思|害羞|慌)|\\bbaru\\s+(?:kenal|save\\s+kontak|add).{0,16}(?:gugup|grogi|malu|deg-degan|canggung)\\b",
+      "flags": "i",
+      "targetTopicId": "just_added_contact",
+      "score": 74,
+      "priority": 116
     }
   ],
   "ambiguousShortInputs": {
@@ -2652,7 +2692,7 @@
       },
       {
         "id": "stop_contact",
-        "pattern": "别再联系我|不要再联系|不想再联系|不想再找你|不要再给我发(?:消息|微信|短信)|别再给我发(?:消息|微信|短信)|别再发(?:消息|微信|短信)|不要再发(?:消息|微信|短信)|不要再找我|别再找我|(?<!先)别找我了|不要联系我|\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+(?:chat|cari)\\s+aku\\b|\\bjangan\\s+cari\\s+aku\\s+lagi\\b|\\bjangan\\s+gangguin\\s+aku\\s+lagi\\b",
+        "pattern": "别再?联系我|不要再?联系我|(?<!先)别再?找我|不要再?找我|拉黑|删除好友|\\bjangan\\s+(?:hubungi|chat|kontak|cari|ganggu)\\s+(?:aku\\s+)?lagi\\b|\\bblock\\s+aku\\b|\\bhapus\\s+kontak\\b",
         "flags": "i"
       },
       {
@@ -3067,7 +3107,7 @@
       },
       {
         "id": "invite_hangout",
-        "pattern": "(?:一起|要不要(?:一起)?|要不(?:一起)?|出去|出门).{0,4}(?:出门|出去玩|逛街|逛逛|散[个]?步|走走|见[一]?面|见面|约会)|(?:散[个]?步|逛街|见[一]?面)(?:吗|吧|不)|\\b(?:jalan(?:-jalan)?|nongkrong|keluar|ketemuan|belanja)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong|keluar|ketemuan|belanja)\\b|\\bayo\\s+(?:jalan(?:-jalan)?|nongkrong|ketemuan)\\b",
+        "pattern": "(?:一起|要不要(?:一起)?|要不(?:一起)?|出去|出门).{0,4}(?:出门|出去玩|逛街|逛逛|(?:出去)?散[个]?步|走走|见[一]?面|见面|约会)|(?:散[个]?步|逛街|见[一]?面)(?:吗|吧|不)|\\b(?:jalan(?:-jalan)?|nongkrong|keluar|ketemuan|belanja)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong|keluar|ketemuan|belanja)\\b|\\bayo\\s+(?:jalan(?:-jalan)?|nongkrong|ketemuan)\\b",
         "flags": "i"
       },
       {
@@ -3123,6 +3163,16 @@
       {
         "id": "received_location",
         "pattern": "发你定位了|定位发你|收到定位|时间地点.{0,4}定好|那就这么定了|那就定晚上|\\bshareloc\\b|\\bfix\\s+ya\\b|\\budah\\s+sampai\\s+di\\s+lokasi\\b|\\blokasi\\s+udah\\s+dikirim\\b",
+        "flags": "i"
+      },
+      {
+        "id": "stop_invite",
+        "pattern": "别再?约我|不要再?约我|不用再?约我|别再?叫我|\\bjangan\\s+(?:ajak|ngajak)\\s+(?:aku\\s+)?(?:lagi|keluar|ketemu)?\\b",
+        "flags": "i"
+      },
+      {
+        "id": "reject_invite",
+        "pattern": "(?:不想|不愿意|不太想|不想再|没心情|不打算|不想去|不去)(?:和|跟|陪)?(?:你)?(?:一起|去|打|玩|吃|看|喝|逛|见|聊)?(?:[个顿场部局通]?)(?:吃饭|吃早饭|吃午饭|吃晚饭|吃夜宵|饭|看电影|电影|追剧|玩游戏|打游戏|开黑|游戏|喝咖啡|喝奶茶|咖啡|(?:出去)?散步|走走|逛街|出门|出去玩|见面|见你|约会|打电话|打语音|语音|旅行|旅游)|我暂时不想见面|\\b(?:nggak|gak|ga|tidak|engga|belum)\\s+(?:mau|pengen|pengin|bisa|tertarik)\\s+(?:makan|sarapan|nonton|ngopi|minum|main|jalan(?:-jalan)?|nongkrong|belanja|ketemu|ketemuan|telepon(?:an)?|telpon(?:an)?|call|liburan|trip)\\s+(?:bareng|sama)\\s+(?:kamu|lu)\\b|\\b(?:nggak|gak|ga|tidak|engga)\\s+(?:mau|pengen|pengin)\\s+(?:diajak|ketemu|ketemuan|pergi\\s+bareng|makan\\s+bareng|nonton\\s+bareng|ngopi\\s+bareng|main\\s+bareng|jalan\\s+bareng|belanja\\s+bareng|liburan\\s+bareng|teleponan)\\b",
         "flags": "i"
       }
     ],
