@@ -688,11 +688,11 @@
         fit += 4;
       }
 
-      // Specific required facts matched (+28 for 1, +38 for 2+; +18 extra for compound_* match); low-assumption bonus (+10) when input has sparse facts
+      // Specific required facts matched (+28 for 1, +38 for 2+; +18 extra for compound_*/invite_* match); low-assumption bonus (+10) when input has sparse facts
       if (opt.requires && opt.requires.length) {
         const matchedList = opt.requires.filter(r => inFacts.has(r));
-        const hasCompound = matchedList.some(r => String(r).startsWith('compound_'));
-        fit += Math.min(48, (matchedList.length === 1 ? 28 : matchedList.length * 22) + (hasCompound ? 18 : 0));
+        const hasSpecific = matchedList.some(r => /^(?:compound_|invite_|ask_home_|ask_busy_)/.test(String(r)));
+        fit += Math.min(48, (matchedList.length === 1 ? 28 : matchedList.length * 22) + (hasSpecific ? 18 : 0));
       } else if (inFacts.size <= 2) {
         fit += 10;
       }

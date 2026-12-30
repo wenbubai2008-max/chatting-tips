@@ -1207,7 +1207,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Hari yang biasa-biasa aja juga enak kok. Aku ada cerita kecil nih."
@@ -2202,7 +2207,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Oke, aku nggak tanya-tanya lagi. Kalau nanti kamu mau cerita, aku siap dengerin."
@@ -5807,7 +5817,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Oke, aku ngerti. Mau ngobrol yang ringan-ringan aja?"
@@ -6982,6 +6997,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Tadi telepon kamu nggak sempat aku angkat. Masih bisa ngobrol? Aku bisa telepon balik."
       },
@@ -12022,7 +12041,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Biasanya jawaban 'biasa aja' itu ada lanjutannya lho—ini tenang-tenang aja atau lagi ada yang bikin agak suntuk?"
@@ -12333,7 +12357,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Di kamus kamu, kata 'lumayan' biasanya artinya udah bagus banget kan? Bener nggak tebakanku?"
@@ -12522,7 +12551,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Kalau hari ini mood kamu lagi biasa aja, nggak usah maksain cari topik ya. Mau cerita atau cuma pengen santai juga nggak apa-apa, aku nemenin."
@@ -16017,7 +16051,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Hari yang biasa-biasa aja juga enak kok, bisa dengerin cerita harianmu tiap hari tuh bikin aku ngerasa tenang."
@@ -25853,6 +25892,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Baru lihat ada panggilan tak terjawab darimu, maaf banget tadi nggak kedengeran! Sekarang masih bisa aku telepon balik?"
       }
@@ -25882,6 +25925,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Maaf banget tadi lagi nggak bisa angkat, ada hal penting ya? Kalau kamu masih luang, lima menit lagi aku telepon balik ya."
       }
@@ -25911,6 +25958,12 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "partner_missed_call"
+      ],
+      "excludes": [
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Nggak ada hal darurat kok, tadi cuma kebetulan lewat tempat yang bikin inget kamu jadi iseng nelepon. Santai aja, balas chat nanti kalau udah luang."
       },
@@ -25946,6 +25999,12 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "partner_missed_call"
+      ],
+      "excludes": [
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Nggak apa-apa banget kok, nggak keangkat itu wajar, aku juga sering nggak denger kalau HP di tas. Lewat chat atau telepon nanti terserah kamu."
       }
@@ -25975,6 +26034,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Baru bangun liat missed call semalam, maaf ketiduran pulas! Semalam nggak kenapa-napa kan? Kabarin ya atau aku langsung telepon sekarang."
       }
@@ -26714,7 +26777,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "id": "Biasanya yang bilang nggak apa-apa justru paling butuh ditemenin ngobrol santai. Aku mulai duluan deh, hari ini hal apa yang bikin kamu kesel?"
@@ -52330,6 +52398,13 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
+      ],
       "text": {
         "id": "Kalau beneran gak apa-apa aku lega deh, tapi kalau ada yang ganjel dikit juga boleh banget cerita."
       },
@@ -52791,6 +52866,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "ask_home_yet",
+        "ask_busy_done"
+      ],
       "text": {
         "id": "Lagi pegang HP kok, kenapa nih? Ada hal seru yang mau diceritain?"
       }
@@ -53676,6 +53755,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Maaf ya tadi kelewat panggilan kamu. Sekarang masih senggang kalau aku telepon balik?"
       }
@@ -53705,6 +53788,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Kok bisa pas banget kelewat telepon kamu sih, HP-ku kayaknya lagi iseng sama aku nih."
       },
@@ -53739,6 +53826,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Maaf banget tadi nggak sempat angkat teleponmu, ada hal penting ya? Balas lewat chat atau aku telepon balik juga boleh."
       }
@@ -53768,6 +53859,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Begitu lihat missed call dari kamu langsung aku kabarin nih. Sekarang masih luang buat aku telepon balik?"
       }
@@ -53797,6 +53892,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "id": "Aduh kelewat satu panggilan penting nih. Sekarang aku udah standby, siap kalau kamu mau telepon lagi."
       }
@@ -63332,6 +63431,9 @@
       "timeState": "completed",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "compound_home_rain_stop"
+      ],
       "text": {
         "id": "Begitu sampai rumah tinggalin aja semua urusan luar di balik pintu, malam ini santai sesuai ritmemu sendiri ya."
       }

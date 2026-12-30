@@ -1207,7 +1207,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "挺平常的一天也不错。我今天倒有件小事想跟你讲。"
@@ -2202,7 +2207,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "好，我不追问。以后你想说了，我愿意听。"
@@ -5807,7 +5817,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "嗯，知道了。要不要聊点轻松的？"
@@ -6982,6 +6997,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "刚没接到你的电话。你现在还方便吗？我可以打回去。"
       },
@@ -12022,7 +12041,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "‘还好’一般藏着半句没说完的话，是平平淡淡的那种还好，还是有点小烦？"
@@ -12333,7 +12357,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "在你的词典里，‘还行’通常代表其实挺不错，我没猜错吧？"
@@ -12522,7 +12551,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "要是今天状态一般，不用勉强自己找话题，想吐槽或者安静待会儿我都可以陪你。"
@@ -16017,7 +16051,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "平平淡淡也挺好的呀，能每天听你碎碎念这些日常，我就觉得很踏实。"
@@ -25853,6 +25892,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "刚看到你的未接来电，真不好意思没听到！现在方便我回拨吗？"
       }
@@ -25882,6 +25925,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "抱歉刚刚在忙走不开没接到，是有急事吗？如果方便的话，我五分钟后打给你。"
       }
@@ -25911,6 +25958,12 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "partner_missed_call"
+      ],
+      "excludes": [
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "没事儿不是急事，就是刚好路过一家店想起你顺手打了一下，你忙完看到回个消息就行。"
       },
@@ -25946,6 +25999,12 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "requires": [
+        "partner_missed_call"
+      ],
+      "excludes": [
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "真没关系，漏接太正常了，我也常把手机放包里听不见。文字聊或方便再打都行。"
       }
@@ -25975,6 +26034,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "刚醒看到昨晚未接来电，睡太沉没听到！你昨晚没事吧？醒了回我或我现在打过去。"
       }
@@ -26714,7 +26777,12 @@
         "dont_want_eat",
         "negated_sick",
         "negated_tired",
-        "cancelled_sleep"
+        "cancelled_sleep",
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
       ],
       "text": {
         "zh": "嘴上说没事的人，一般最需要有人陪着说点废话。我先来，今天哪件事惹你了？"
@@ -52330,6 +52398,13 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "not_tired",
+        "not_angry",
+        "not_hungry",
+        "not_sleepy",
+        "not_sad"
+      ],
       "text": {
         "zh": "真没事我就放心了，要是有一点点事我也能听你说。"
       },
@@ -52791,6 +52866,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "ask_home_yet",
+        "ask_busy_done"
+      ],
       "text": {
         "zh": "人在线呢，怎么啦，突然找我是有什么好事要分享吗？"
       }
@@ -53676,6 +53755,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "刚看到你的未接来电，不好意思漏接了，你现在方便回拨吗？"
       }
@@ -53705,6 +53788,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "居然完美错过你的来电，感觉手机是故意跟我作对呢。"
       },
@@ -53739,6 +53826,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "不好意思刚漏接了你的电话，有急事吗？打字或回拨都行。"
       }
@@ -53768,6 +53859,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "一看到你的未接就马上来找你了，现在方便吗，我打给你？"
       }
@@ -53797,6 +53892,10 @@
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "partner_missed_call",
+        "asked_missed_call"
+      ],
       "text": {
         "zh": "哎呀错过一通重要来电，我现在人在线，随时等你再打过来。"
       }
@@ -63332,6 +63431,9 @@
       "timeState": "completed",
       "polarity": "affirmative",
       "intent": "share",
+      "excludes": [
+        "compound_home_rain_stop"
+      ],
       "text": {
         "zh": "到家就把外面的事都关门外吧，今晚终于可以按自己的节奏来了。"
       }
