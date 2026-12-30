@@ -46,6 +46,16 @@
     return Math.max(lo, Math.min(hi, v));
   }
 
+  function createSeededRandom(seed) {
+    let s = (Number(seed) >>> 0) || 1;
+    return function () {
+      s = (s + 0x6D2B79F5) >>> 0;
+      let t = Math.imul(s ^ (s >>> 15), 1 | s);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
   function isQuestionText(text) {
     return /[?？]/.test(String(text || ''));
   }
@@ -154,7 +164,38 @@
       return val;
     }
 
-    function extractFacts(rawMessage, normalized, words) {
+    function detectConversationDirection(rawMessage, words, subject, opts) {
+      if (opts?.isUserSelf) return 'user_self_state';
+      const trimmed = String(rawMessage || '').trim();
+      const hasQPunc = qPunc.some(p => trimmed.includes(p));
+      const hasSecond = words.some(w => qSecondTokens.has(w)) || qSecondChars.some(c => trimmed.includes(c));
+      const hasFirst = words.some(w => qFirstTokens.has(w)) || qFirstChars.some(c => trimmed.includes(c));
+      const endsQ = (words.length > 0 && qEndTokens.has(words[words.length - 1])) ||
+        qEndChars.some(c => trimmed.replace(/[?？!！。.\s]+$/, '').endsWith(c));
+      const isAdviceReq = /(?:怎么办|怎么回|帮我想|给我建议|该不该|好不好\?|menurutmu|gimana\s+nih|sarannya|minta\s+saran|bagusnya\s+gimana|为什么喜欢我|喜欢我哪里|算什么关系|对别人也|为什么还单身|kenapa\s+suka|chat\s+orang\s+lain|kita\s+ini\s+apa|masih\s+jomblo)/i.test(trimmed);
+
+      if (subject === 'father' || subject === 'mother' || subject === 'family' || subject === 'friend') {
+        return 'third_person_state';
+      }
+      if (isAdviceReq) {
+        return 'request_response';
+      }
+      if ((hasQPunc || endsQ) && ((hasSecond && !hasFirst) || /\bposisi\s+di\s+mana\b/i.test(trimmed))) {
+        return 'ask_user_state';
+      }
+      if (hasSecond && !hasFirst && /(?:lagi\s+makan|udah\s+makan|makan\s+belum|sarapan\s+belum|capek\s+nggak|di\s+mana|吃了吗|吃饭了吗|吃早饭了吗|累不累|在哪)/i.test(trimmed)) {
+        return 'ask_user_state';
+      }
+      if (hasFirst || subject === 'self') {
+        return 'partner_state';
+      }
+      if (hasQPunc || endsQ) {
+        return 'request_response';
+      }
+      return 'partner_state';
+    }
+
+    function extractFacts(rawMessage, normalized, words, opts) {
       const combined = `${rawMessage} ${normalized}`;
       let subject = 'unknown';
       for (const se of subjectExtractors) {
@@ -196,6 +237,18 @@
       if (facts.has('no_raise') || facts.has('exam_fail') || facts.has('no_promotion')) {
         resultState = 'negative';
       }
+      if (facts.has('day_off')) {
+        facts.delete('night_shift_ongoing');
+        facts.delete('work_ongoing');
+        facts.delete('overtime');
+      }
+      if (facts.has('not_offwork')) {
+        facts.delete('offwork');
+      }
+      if (facts.has('breakfast')) {
+        facts.delete('dinner');
+        facts.delete('late_snack');
+      }
 
       if (eventState !== 'unknown') {
         facts.add(eventState);
@@ -211,18 +264,33 @@
       }
       if (subject !== 'unknown') facts.add(`subject:${subject}`);
 
+      const conversationDirection = detectConversationDirection(rawMessage, words || [], subject, opts);
+      facts.add(`dir:${conversationDirection}`);
+
       const polarity = (
         eventState === 'cancelled' ||
         resultState === 'negative' ||
         facts.has('no_raise') ||
         facts.has('exam_fail') ||
-        facts.has('no_promotion')
+        facts.has('no_promotion') ||
+        facts.has('not_tired') ||
+        facts.has('day_off')
       ) ? 'negative' : 'affirmative';
 
       // Backward-compatible timeState alias
       const timeState = eventState === 'planned' ? 'preparing' : eventState;
 
-      return { subject, eventState, timeState, resultState, relativeTime, polarity, facts, words };
+      return {
+        subject,
+        conversationDirection,
+        eventState,
+        timeState,
+        resultState,
+        relativeTime,
+        polarity,
+        facts,
+        words
+      };
     }
 
     // Build phraseMap with factual metadata
@@ -682,6 +750,16 @@
       const target = ctx?.target || computeTargetSweetSpot(prefs, sceneType);
       const maxQuestions = (isSensitive || sceneType === 'tired') ? 1 : 2;
 
+      // Lightweight freshness / rotation state (V2.3)
+      const rot = ctx?.rotation || null;
+      const shownSet = new Set(Array.isArray(rot?.shownIds) ? rot.shownIds.slice(-50) : []);
+      const copiedSet = new Set(Array.isArray(rot?.copiedIds) ? rot.copiedIds.slice(-30) : []);
+      const dislikedSet = new Set(Array.isArray(rot?.dislikedIds) ? rot.dislikedIds : []);
+      const scoreGap = Number(rot?.scoreGap ?? 5);
+      const rng = (rot && rot.seed !== undefined && rot.seed !== null)
+        ? createSeededRandom(rot.seed)
+        : (rot?.enableRandom ? Math.random : null);
+
       let slotOrder;
       if (isBoundary) {
         slotOrder = ['respect', 'space', 'gentle_close'];
@@ -722,15 +800,17 @@
             pool = exactDirPool.length ? exactDirPool : basePool;
           }
         }
+        if (dislikedSet.size > 0 && pool.length > 0 && pool.every(c => dislikedSet.has(c.id))) {
+          const nonDislikedBase = basePool.filter(c => !dislikedSet.has(c.id));
+          if (nonDislikedBase.length > 0) pool = nonDislikedBase;
+        }
 
-        let best = null;
-        let bestAdj = -Infinity;
-
+        const scored = [];
         for (const cand of pool) {
           let adj = cand._score || 0;
 
           // Sweet-spot priority: prevent direction bonus from overriding sweet-spot accuracy!
-          const inSpot = (cand.surprise ?? 45) >= target.lo && (cand.surprise ?? 45) <= target.hi;
+          const inSpot = isInSpot(cand);
           if (dirName === 'fun') {
             if (inSpot) adj += 26;
             else adj -= 12;
@@ -750,12 +830,29 @@
           const openKey = getOpeningKey(cand.primary);
           if (openKey && usedOpenings.has(openKey)) adj -= 24;
 
-          if (adj > bestAdj || (adj === bestAdj && best && String(cand.id) < String(best.id))) {
-            bestAdj = adj;
-            best = cand;
+          // Freshness / rotation penalties (never overrides hard filters or sensitive rules)
+          if (rot) {
+            if (shownSet.has(cand.id)) adj -= 4;
+            if (copiedSet.has(cand.id)) adj -= 8;
+            if (dislikedSet.has(cand.id)) adj -= 48;
+          }
+
+          scored.push({ cand, adj });
+        }
+
+        scored.sort((a, b) => (b.adj - a.adj) || String(a.cand.id).localeCompare(String(b.cand.id)));
+        if (!scored.length) return null;
+
+        // Mild random selection among top candidates within `scoreGap` (default <= 5 points)
+        if (rng && scored.length > 1) {
+          const topAdj = scored[0].adj;
+          const nearBand = scored.filter(s => (topAdj - s.adj) <= scoreGap && !dislikedSet.has(s.cand.id));
+          if (nearBand.length > 1) {
+            const idx = Math.floor(rng() * nearBand.length);
+            return nearBand[idx].cand;
           }
         }
-        return best;
+        return scored[0].cand;
       }
 
       for (let i = 0; i < Math.min(batchSize, unseen.length); i++) {
@@ -786,7 +883,7 @@
       const trimmed = String(rawMessage || '').trim();
       const normalized = normalizeForMatch(trimmed);
       const words = tokenizerFn(normalized);
-      const inputFacts = trimmed ? extractFacts(trimmed, normalized, words) : null;
+      const inputFacts = trimmed ? extractFacts(trimmed, normalized, words, opts) : null;
 
       if (manualTopicId) {
         const idx = topicById.get(manualTopicId);
@@ -915,13 +1012,37 @@
           const entry = scriptKeys[i];
           const pos = normalized.indexOf(entry.key);
           if (pos < 0) continue;
-          const prefix = normalized.slice(0, pos).trim();
+          const prefix = normalized.slice(Math.max(0, pos - 6), pos).trim();
           if (!entry.isNegKey && negPrefixRe && negPrefixRe.test(prefix)) {
             sawNegatedPositive = true;
             continue;
           }
           const score = entry.len * 5 + entry.specificity * 6 + (entry.isNegKey ? 14 : 0);
           recordHit(entry.topicIdx, score, entry.priority, entry.specificity, entry.isNegKey);
+        }
+      }
+
+      // 3b. Hard local-negation topic suppression (prevents negated event from matching affirmative topic)
+      if (inputFacts) {
+        if (inputFacts.facts.has('day_off')) {
+          const nsIdx = topicById.get('night_shift_work');
+          if (nsIdx !== undefined) hits.delete(nsIdx);
+        }
+        if (inputFacts.facts.has('not_tired')) {
+          const tIdx = topicById.get('tired');
+          if (tIdx !== undefined) hits.delete(tIdx);
+        }
+        if (inputFacts.facts.has('not_miss')) {
+          const mIdx = topicById.get('missyou');
+          if (mIdx !== undefined) hits.delete(mIdx);
+        }
+        if (inputFacts.facts.has('not_offwork')) {
+          const owIdx = topicById.get('offwork');
+          if (owIdx !== undefined) hits.delete(owIdx);
+        }
+        if (inputFacts.facts.has('not_going')) {
+          const otwIdx = topicById.get('otw');
+          if (otwIdx !== undefined) hits.delete(otwIdx);
         }
       }
 

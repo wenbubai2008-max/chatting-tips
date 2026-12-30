@@ -6,6 +6,7 @@ const { execFileSync } = require('child_process');
 const { loadSourceDb } = require('./schema');
 const { loadMeta, syncTranslations, isNonChineseLocale, CJK_RE } = require('./store');
 const { scanLanguagePack } = require('./scanner');
+const { mergeSharedLogicRules } = require('./rule-sync');
 
 function escapeHtml(s) {
   return String(s ?? '')
@@ -324,16 +325,17 @@ function buildStandaloneData({ sourceDir, translationsRoot, lang, testPack = fal
     })
   };
 
-  // 6. Build pure rules.json (localized rules file required for non-Chinese locales to guarantee zero CJK rules)
+  // 6. Build pure rules.json (localized rules file merged with canonical language-independent logic rules)
   if (!localRules) {
     throw new Error(`Missing localized rules file: ${localRulesPath}. Rules must be maintained separately per language without CJK leaks.`);
   }
+  const mergedRules = mergeSharedLogicRules(db.rules, localRules);
 
   return {
     isTestPack: false,
     files: {
       'settings.json': outSettings,
-      'rules.json': localRules,
+      'rules.json': mergedRules,
       'scoring.json': db.scoring,
       'chat-phrases.json': outPhrasesDoc,
       'reply-topics.json': outTopics,
@@ -378,6 +380,7 @@ function buildStandaloneSite({ rootDir, sourceDir, translationsRoot, lang, outRo
   fs.writeFileSync(path.join(distDir, 'index.html'), localizedHtml, 'utf8');
   fs.copyFileSync(path.join(rootDir, 'styles.css'), path.join(distDir, 'styles.css'));
   fs.copyFileSync(path.join(rootDir, 'js', 'matcher.js'), path.join(distJsDir, 'matcher.js'));
+  fs.copyFileSync(path.join(rootDir, 'js', 'feedback.js'), path.join(distJsDir, 'feedback.js'));
   fs.copyFileSync(path.join(rootDir, 'js', 'app.js'), path.join(distJsDir, 'app.js'));
 
   // Run strict post-build language purity & integrity scan

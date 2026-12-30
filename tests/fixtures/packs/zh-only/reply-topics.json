@@ -256,6 +256,63 @@
         "text": {
           "zh": "困得不行就别硬撑着回啦，先好好睡一觉。"
         }
+      },
+      {
+        "optionId": "rep-slp-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "实在犯困就别硬撑啦，先眯一会儿或者早点睡吧。"
+        }
+      },
+      {
+        "optionId": "rep-slp-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "肯定是累着了，今晚就别熬夜了，早点睡个好觉。"
+        }
+      },
+      {
+        "optionId": "rep-slp-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "困了就不用勉强回我，好好休息才是最重要的。"
+        }
       }
     ]
   },
@@ -300,7 +357,13 @@
         "ref": "chat-465"
       },
       {
-        "ref": "chat-468"
+        "ref": "chat-468",
+        "excludes": [
+          "partner_only_sleep"
+        ],
+        "requires": [
+          "late_night"
+        ]
       },
       {
         "ref": "chat-472"
@@ -319,6 +382,44 @@
       },
       {
         "ref": "chat-904"
+      },
+      {
+        "optionId": "rep-bed-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "好呀，快去睡吧，晚安。明天醒了咱们再聊。"
+        }
+      },
+      {
+        "optionId": "rep-bed-nat3",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "收到，今晚安心睡个好觉，好梦。"
+        }
       }
     ]
   },
@@ -629,6 +730,25 @@
         "text": {
           "zh": "早安世界！准备好迎接今天了吗，还是想再赖床五分钟？"
         }
+      },
+      {
+        "optionId": "rep-woke-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "醒了就先缓一缓，不用太着急，愿你今天轻松愉快。"
+        }
       }
     ]
   },
@@ -664,7 +784,11 @@
         "ref": "chat-194"
       },
       {
-        "ref": "chat-502"
+        "ref": "chat-502",
+        "excludes": [
+          "breakfast",
+          "lunch"
+        ]
       },
       {
         "ref": "chat-514"
@@ -757,6 +881,44 @@
         "text": {
           "zh": "肚子都抗议了，赶紧紧急撤离到最近的饭店吧！"
         }
+      },
+      {
+        "optionId": "rep-hung-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "现在最想吃什么？想吃点热乎的还是随便垫两口？"
+        }
+      },
+      {
+        "optionId": "rep-hung-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "饿了就别硬扛着啦，快去吃点东西，别把胃饿坏了。"
+        }
       }
     ]
   },
@@ -834,6 +996,25 @@
         ],
         "text": {
           "zh": "刚好我也闲着呢，要不要我陪你随便聊聊？"
+        }
+      },
+      {
+        "optionId": "rep-bored-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "comfort",
+          "affection"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "无聊的时候随时找我聊两句就好，能陪你解解闷我也挺开心的。"
         }
       }
     ]
@@ -963,6 +1144,44 @@
         "text": {
           "zh": "你先专心工作吧，我不打扰你。今天也加油呀。"
         }
+      },
+      {
+        "optionId": "rep-busy-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "收到收到，打工人加油！忙完了记得回来报个到。"
+        }
+      },
+      {
+        "optionId": "rep-busy-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "你先专心忙吧，希望一切顺利，别把自己累着了。"
+        }
       }
     ]
   },
@@ -1027,6 +1246,44 @@
         ],
         "text": {
           "zh": "今天终于收工啦！直接回家还是顺路买点吃的？"
+        }
+      },
+      {
+        "optionId": "rep-offw-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "终于下班啦！是直接回家还是打算顺路吃点好吃的？"
+        }
+      },
+      {
+        "optionId": "rep-offw-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 48,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "恭喜解锁下班成就！今晚的自由时间正式开始。"
         }
       }
     ]
@@ -1901,6 +2158,25 @@
         "text": {
           "zh": "你那边雨下得大吗？你现在已经在室内了吧？"
         }
+      },
+      {
+        "optionId": "rep-rain-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "这种下雨天简直是窝在家里吃热乎东西的最佳借口。"
+        }
       }
     ]
   },
@@ -2159,6 +2435,25 @@
         ],
         "text": {
           "zh": "谢谢你这么说呀，感觉今天一下子暖和了不少。"
+        }
+      },
+      {
+        "optionId": "rep-miss-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "我今天也很高兴能和你聊天呀。"
         }
       }
     ]
@@ -2456,6 +2751,25 @@
         "text": {
           "zh": "没忙什么要紧事，正好把时间留出来跟你聊天。"
         }
+      },
+      {
+        "optionId": "rep-doing-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 32,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "刚闲下来呢，正巧想到你，你的消息就来了。"
+        }
       }
     ]
   },
@@ -2650,6 +2964,63 @@
         "text": {
           "zh": "看你笑得这么开心真好，气氛一下子就轻松了。"
         }
+      },
+      {
+        "optionId": "rep-lgh-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "看到你笑得这么开心，我的心情也跟着变好了。"
+        }
+      },
+      {
+        "optionId": "rep-lgh-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "笑一笑真的最解压了，今天算没白过。"
+        }
+      },
+      {
+        "optionId": "rep-lgh-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 30,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "能逗你笑一下，我就觉得今天挺值得的。"
+        }
       }
     ]
   },
@@ -2715,6 +3086,28 @@
         ],
         "text": {
           "zh": "平安顺心就好啦，有时候平平淡淡没有波折的一天反而是最舒服的。"
+        }
+      },
+      {
+        "optionId": "rep-fine-ng1",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_going"
+        ],
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "原来还没去成呀，没关系的，等时间合适再去也一样。"
         }
       }
     ]
@@ -2941,6 +3334,25 @@
         "text": {
           "zh": "记得吃点有营养的，吃完才有精力继续忙。"
         }
+      },
+      {
+        "optionId": "rep-ceat-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "慢慢吃呀，好好享受这一顿，不用急着回我消息。"
+        }
       }
     ]
   },
@@ -3153,13 +3565,21 @@
         "ref": "chat-140"
       },
       {
-        "ref": "chat-219"
+        "ref": "chat-219",
+        "excludes": [
+          "dinner",
+          "late_snack"
+        ]
       },
       {
         "ref": "chat-342"
       },
       {
-        "ref": "chat-502"
+        "ref": "chat-502",
+        "excludes": [
+          "breakfast",
+          "lunch"
+        ]
       },
       {
         "optionId": "rep-askeat-01",
@@ -3299,6 +3719,25 @@
         ],
         "text": {
           "zh": "吃啦，你真贴心。你今天吃得怎么样？"
+        }
+      },
+      {
+        "optionId": "rep-aeat-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "吃过了呀，刚吃完挺满足的。你呢，吃过了吗？"
         }
       }
     ]
@@ -3509,6 +3948,63 @@
         ],
         "text": {
           "zh": "听到你到家我就放心啦。今晚别再想工作上的事了。"
+        }
+      },
+      {
+        "optionId": "rep-home-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "平安到家就好，先洗个澡舒舒服服歇一会吧。"
+        }
+      },
+      {
+        "optionId": "rep-home-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "今日通勤任务通关！欢迎回到最舒服的充电区。"
+        }
+      },
+      {
+        "optionId": "rep-home-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "听到你平安到家就踏实多了，今晚好好放松一下吧。"
         }
       }
     ]
@@ -3794,6 +4290,82 @@
         "text": {
           "zh": "这么热最适合吹空调配冰椰子或者冰咖啡，你选哪一个？"
         }
+      },
+      {
+        "optionId": "rep-hot-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "今天确实闷热，记得多喝点水别中暑了。"
+        }
+      },
+      {
+        "optionId": "rep-hot-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "没什么急事就先待在凉快地方，晚点凉快了再出门。"
+        }
+      },
+      {
+        "optionId": "rep-hot-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "这么热的天最消耗精力了，今天注意防晒多休息。"
+        }
+      },
+      {
+        "optionId": "rep-hot-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "大热天在外面跑一定很辛苦，照顾好自己呀。"
+        }
       }
     ]
   },
@@ -3910,6 +4482,25 @@
         ],
         "text": {
           "zh": "这么冷最适合裹上外套再来杯热可可啦。"
+        }
+      },
+      {
+        "optionId": "rep-cold-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "记得披件外套或者喝点热的，别让自己着凉了。"
         }
       }
     ]
@@ -4675,6 +5266,44 @@
         "text": {
           "zh": "别有心理负担，好好享受躺平的放松时间，你也需要喘口气。"
         }
+      },
+      {
+        "optionId": "rep-mager-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "偶尔躺平摆烂挺正常的，就当给大脑放个假吧。"
+        }
+      },
+      {
+        "optionId": "rep-mager-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "不想动就不动，不用觉得内疚，身体只是在提醒你该歇歇了。"
+        }
       }
     ]
   },
@@ -5007,6 +5636,44 @@
         "text": {
           "zh": "不用跟我客气，帮你的话我很乐意。"
         }
+      },
+      {
+        "optionId": "rep-thx-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "不客气啦，小事一桩，有需要随时说。"
+        }
+      },
+      {
+        "optionId": "rep-thx-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "不用这么客气，能帮上一点忙我也很开心。"
+        }
       }
     ]
   },
@@ -5076,6 +5743,44 @@
         ],
         "text": {
           "zh": "谢谢夸奖呀，被你一夸莫名特别有干劲。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "谢谢你这么说呀，听完心情瞬间变好了。"
+        }
+      },
+      {
+        "optionId": "rep-cmp-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "哎呀被你夸得有点不好意思了，谢谢你。"
         }
       }
     ]
@@ -5206,6 +5911,44 @@
         ],
         "text": {
           "zh": "早安，希望今天有很多让你开心的小事。"
+        }
+      },
+      {
+        "optionId": "rep-morn-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "早安呀，希望你今天事事顺心，一整天都有好心情。"
+        }
+      },
+      {
+        "optionId": "rep-morn-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "早安，记得吃早饭再出门，今天也要好好照顾自己。"
         }
       }
     ]
@@ -7303,6 +8046,28 @@
       },
       {
         "ref": "chat-859"
+      },
+      {
+        "optionId": "rep-tease-nm1",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "surprise": 46,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "好啦好啦，你没说想我，那可能只是顺手有点惦记而已？"
+        }
       }
     ]
   },
@@ -8215,6 +8980,72 @@
         "text": {
           "zh": "平时那么辛苦，偶尔这样彻彻底底放空一天本来就是你应得的。"
         }
+      },
+      {
+        "optionId": "rep-rest-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "day_off"
+        ],
+        "surprise": 28,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "joy"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "今天休息太舒服啦，好好享受假期，先别想工作的事。"
+        }
+      },
+      {
+        "optionId": "rep-rest-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "day_off"
+        ],
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 95,
+        "engagement": 82,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "休息日模式正式启动！今天打算彻底躺平还是出门逛逛？"
+        }
+      },
+      {
+        "optionId": "rep-rest-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "day_off"
+        ],
+        "surprise": 30,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "终于能好好歇一天真好，你这段时间也辛苦了，今天安心给自己充充电吧。"
+        }
       }
     ]
   },
@@ -8399,6 +9230,44 @@
         "text": {
           "zh": "好好享受这杯咖啡吧，忙里偷闲歇一会儿特别治愈。"
         }
+      },
+      {
+        "optionId": "rep-cof-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "能抽空喝杯咖啡缓口气真好，愿你接下来半天都顺心。"
+        }
+      },
+      {
+        "optionId": "rep-cof-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "好好享受这几分钟的小确幸吧，休息好了状态才会更稳。"
+        }
       }
     ]
   },
@@ -8504,6 +9373,63 @@
       },
       {
         "ref": "chat-971"
+      },
+      {
+        "optionId": "rep-mm-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 48,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "先说好不准剧透呀！满分十分你给它打几分？"
+        }
+      },
+      {
+        "optionId": "rep-mm-fun2",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "已火速记进我的片单！配什么零食看最合适？"
+        }
+      },
+      {
+        "optionId": "rep-mm-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 32,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "很喜欢听你分享这些喜欢的东西，感觉你整个人都亮起来了。"
+        }
       }
     ]
   },
@@ -9092,6 +10018,44 @@
       },
       {
         "ref": "chat-1014"
+      },
+      {
+        "optionId": "rep-wknd-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "祝你周末过得开心又放松，把一周的疲惫都清空。"
+        }
+      },
+      {
+        "optionId": "rep-wknd-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "不管周末怎么安排，只要是你喜欢的方式就最棒了。"
+        }
       }
     ]
   },
@@ -9222,6 +10186,63 @@
         "text": {
           "zh": "你平时周一是直接排满会议，还是稍微轻松点？"
         }
+      },
+      {
+        "optionId": "rep-mon-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "周一确实需要个开机过程，先慢慢进入状态就行。"
+        }
+      },
+      {
+        "optionId": "rep-mon-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "周一加油呀，希望今天比你担心的轻松顺利得多。"
+        }
+      },
+      {
+        "optionId": "rep-mon-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "不用一上来就把弦绷那么紧，一步一步来，今天也会稳稳过去的。"
+        }
       }
     ]
   },
@@ -9317,6 +10338,44 @@
         ],
         "text": {
           "zh": "这周你已经很棒了，周末好好给自己充个电。"
+        }
+      },
+      {
+        "optionId": "rep-fri-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "终于熬到周五啦！这周你也辛苦了，好好奖励自己一下吧。"
+        }
+      },
+      {
+        "optionId": "rep-fri-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "提前祝你周末愉快，这两天彻底放松别太累。"
         }
       }
     ]
@@ -9691,13 +10750,22 @@
     ],
     "options": [
       {
-        "ref": "chat-223"
+        "ref": "chat-223",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
-        "ref": "chat-826"
+        "ref": "chat-826",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
-        "ref": "chat-827"
+        "ref": "chat-827",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
         "ref": "chat-828"
@@ -9706,7 +10774,10 @@
         "ref": "chat-829"
       },
       {
-        "ref": "chat-830"
+        "ref": "chat-830",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
         "optionId": "rep-missed-01",
@@ -9723,6 +10794,9 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "partner_missed_call"
         ],
         "text": {
           "zh": "哎呀漏接啦，手机刚才悄悄静音了。有什么好玩的事找我呀？"
@@ -9744,8 +10818,77 @@
           "empathy",
           "recognition"
         ],
+        "excludes": [
+          "partner_missed_call"
+        ],
         "text": {
           "zh": "真不好意思刚才没接到。我现在空下来了，方便我给你回过去吗？"
+        }
+      },
+      {
+        "optionId": "rep-missed-p01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "没事儿，不是什么急事，刚刚就是顺手想问候你一下。"
+        }
+      },
+      {
+        "optionId": "rep-missed-p02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "surprise": 46,
+        "warmth": 82,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "joy",
+          "comfort"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "放宽心，不用不好意思啦，刚才就是想听一下你的声音而已。"
+        }
+      },
+      {
+        "optionId": "rep-missed-p03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "真没关系的，你先忙自己的事，等空下来再慢慢回我就行。"
         }
       }
     ]
@@ -10239,6 +11382,28 @@
         "text": {
           "zh": "老实说听你这么讲我真的特别开心，嘴角都压不住了。"
         }
+      },
+      {
+        "optionId": "rep-flirt-dnl1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "double_neg_like"
+        ],
+        "surprise": 42,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "affection",
+          "joy"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "zh": "你这个双重否定句我听懂啦，心里突然挺开心的。"
+        }
       }
     ]
   },
@@ -10388,6 +11553,63 @@
         ],
         "text": {
           "zh": "看你跟朋友玩得开心我也高兴，晚上别太晚回家，路上注意安全。"
+        }
+      },
+      {
+        "optionId": "rep-fr-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "听起来好热闹呀！好好和朋友玩，回来再聊。"
+        }
+      },
+      {
+        "optionId": "rep-fr-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "zh": "聚会快乐！记得多拍点照片留纪念呀。"
+        }
+      },
+      {
+        "optionId": "rep-fr-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "zh": "能抽空和老朋友见见面真的很治愈，好好享受这段放松的时光。"
         }
       }
     ]

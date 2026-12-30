@@ -4,7 +4,7 @@
   "normalizations": [],
   "negations": {
     "wordTokens": [],
-    "prefixRegex": "(?:不|没|没有|(?<!特)别|并非|不是|不算|不太|并不|没怎么|谈不上|一点也不)$",
+    "prefixRegex": "(?:不|没|没有|没说|不用|不上|已经不|(?<!特)别|并非|不是|不算|不太|并不|没怎么|谈不上|一点也不)$",
     "keyStartsNegRegex": "^[不没别]",
     "keyHasNegZhRegex": "^[不没别]|睡不着|不想|没吃|不舒服|没事|没关系|不方便|没空|回不来|不想聊|不想见",
     "skipInterveningWords": []
@@ -59,6 +59,14 @@
         "otw"
       ],
       "targetTopicId": "rain_commute"
+    },
+    {
+      "id": "late_reply_and_missed_call",
+      "requireTopics": [
+        "late_reply_sorry",
+        "missed_call"
+      ],
+      "targetTopicId": "missed_call"
     }
   ],
   "patternRules": [
@@ -312,7 +320,7 @@
     },
     {
       "id": "why_single_pat",
-      "pattern": "\\bmasih\\s+jomblo\\b|怎么还单身|为什么单身",
+      "pattern": "\\bmasih\\s+jomblo\\b|怎么还单身|为什么(?:还)?单身",
       "flags": "i",
       "targetTopicId": "why_single",
       "score": 40,
@@ -544,7 +552,7 @@
     },
     {
       "id": "busy_working_id_zh",
-      "pattern": "\\blagi\\s+kerja\\b|在上班|在公司上班|上班呢|忙得不可开交",
+      "pattern": "\\blagi\\s+kerja\\b|在上班|在公司上班|在公司工作|上班呢|忙得不可开交",
       "flags": "i",
       "targetTopicId": "busy",
       "score": 40,
@@ -581,6 +589,158 @@
       "targetTopicId": "phone_call_invite",
       "score": 42,
       "priority": 82
+    },
+    {
+      "id": "work_rant_general_zh",
+      "pattern": "(?:老板|领导|主管|上司|同事|客户).{0,10}(?:态度|太差|费劲|画饼|画大饼|开会|会议|糟心|烦|气|崩溃|离谱|难缠)|工作.{0,6}(?:糟心|破事|太烦|崩溃)|职场.{0,6}(?:破事|烦)",
+      "flags": "",
+      "targetTopicId": "work_rant",
+      "score": 44,
+      "priority": 96
+    },
+    {
+      "id": "jealous_general_zh",
+      "pattern": "对谁都.{0,4}(?:这么|这样)|跟很多人.{0,4}聊|对别人也.{0,6}(?:这样|这么|温柔|甜|好)",
+      "flags": "",
+      "targetTopicId": "jealous",
+      "score": 42,
+      "priority": 84
+    },
+    {
+      "id": "ask_you_eat_kamu_lagi",
+      "pattern": "\\bkamu\\s+lagi\\s+(?:makan|sarapan)\\b|你在吃(?:早|午|晚)?饭吗|你正在吃(?:早|午|晚)?饭吗|你正在吃饭吗",
+      "flags": "i",
+      "targetTopicId": "ask_you_eat",
+      "score": 48,
+      "priority": 94
+    },
+    {
+      "id": "currently_eating_aku_lagi",
+      "pattern": "\\baku\\s+lagi\\s+(?:makan|sarapan)\\b|我正在吃(?:早|午|晚)?饭|我在吃(?:早|午|晚)?饭|准备吃(?:早|午|晚)饭|\\bmau\\s+sarapan\\b",
+      "flags": "i",
+      "targetTopicId": "currently_eating",
+      "score": 44,
+      "priority": 86
+    },
+    {
+      "id": "homesick_family_miss_id",
+      "pattern": "\\bkangen\\s+(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|keluarga)\\b|想(?:妈妈|爸爸|家人|爸妈|外婆|奶奶|爷爷)",
+      "flags": "i",
+      "targetTopicId": "homesick",
+      "score": 46,
+      "priority": 92
+    },
+    {
+      "id": "work_planned_id_zh",
+      "pattern": "\\bmau\\s+berangkat\\s+kerja\\b|\\bbaru\\s+mau\\s+kerja\\b|准备去上班|要去上班|快要去上班",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 44,
+      "priority": 86
+    },
+    {
+      "id": "not_offwork_overtime_id_zh",
+      "pattern": "\\bbelum\\s+pulang\\s+kerja\\b|\\bbelum\\s+selesai\\s+kerja\\b|\\bbelum\\s+kelar\\s+kerja\\b|\\bbelum\\s+kelar\\b.{0,12}\\bbelum\\s+pulang\\b|还没(?:有)?下班|没下班呢",
+      "flags": "i",
+      "targetTopicId": "overtime",
+      "score": 46,
+      "priority": 94
+    },
+    {
+      "id": "day_off_rest_id_zh",
+      "pattern": "今天休息|不用上班|不上班|调休|没班|不用去公司|不上夜班|今天放假|\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bhari\\s+ini\\s+libur\\b|\\blagi\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+      "flags": "i",
+      "targetTopicId": "did_nothing",
+      "score": 48,
+      "priority": 98
+    },
+    {
+      "id": "space_dont_disturb_id_zh",
+      "pattern": "\\bnggak\\s+mau\\s+diganggu\\b|\\bjangan\\s+ganggu\\b|\\bjangan\\s+diganggu\\b|别打扰我|先别打扰我|不想被打扰",
+      "flags": "i",
+      "targetTopicId": "space",
+      "score": 48,
+      "priority": 98
+    },
+    {
+      "id": "double_neg_like_zh_id",
+      "pattern": "不是不喜欢你|并不是不喜欢你|\\bbukan\\s+nggak\\s+suka\\b",
+      "flags": "i",
+      "targetTopicId": "flirt_back",
+      "score": 46,
+      "priority": 94
+    },
+    {
+      "id": "not_tired_fine_zh_id",
+      "pattern": "已经不累|不累了|一点都不累|\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 46,
+      "priority": 96
+    },
+    {
+      "id": "not_miss_tease_zh_id",
+      "pattern": "没说想你|我没想你|并不是想你|\\bnggak\\s+bilang\\s+kangen\\b|\\bbukan\\s+kangen\\b",
+      "flags": "i",
+      "targetTopicId": "teasing_you",
+      "score": 46,
+      "priority": 96
+    },
+    {
+      "id": "not_going_yet_id_zh",
+      "pattern": "\\bbelum\\s+jadi\\s+pergi\\b|\\bnggak\\s+jadi\\s+pergi\\b|没去成|还没去成|临时不去了",
+      "flags": "i",
+      "targetTopicId": "fine",
+      "score": 44,
+      "priority": 90
+    },
+    {
+      "id": "ate_general_zh_id",
+      "pattern": "\\budah\\s+makan\\s+(?:siang|malam|pagi)\\b|\\bhabis\\s+(?:sarapan|makan)\\b|吃(?:早|午|晚)饭了",
+      "flags": "i",
+      "targetTopicId": "ate",
+      "score": 44,
+      "priority": 86
+    },
+    {
+      "id": "bedtime_prep_zh",
+      "pattern": "准备睡觉|要睡觉了",
+      "flags": "",
+      "targetTopicId": "bedtime",
+      "score": 42,
+      "priority": 80
+    },
+    {
+      "id": "tired_very_zh",
+      "pattern": "特别累|很累|真累",
+      "flags": "",
+      "targetTopicId": "tired",
+      "score": 40,
+      "priority": 74
+    },
+    {
+      "id": "ask_where_now_zh",
+      "pattern": "你现在在哪",
+      "flags": "",
+      "targetTopicId": "ask_you_where",
+      "score": 42,
+      "priority": 82
+    },
+    {
+      "id": "indecisive_food_zh_id",
+      "pattern": "(?:今天|午饭|晚饭|早饭)?吃什么好?呢?|\\bbingung\\s+mau\\s+makan\\b",
+      "flags": "i",
+      "targetTopicId": "indecisive",
+      "score": 42,
+      "priority": 86
+    },
+    {
+      "id": "weekend_free_zh",
+      "pattern": "这周末有空吗|周末有空吗",
+      "flags": "",
+      "targetTopicId": "weekend_plan",
+      "score": 42,
+      "priority": 84
     }
   ],
   "ambiguousShortInputs": {
@@ -874,6 +1034,126 @@
         "id": "pet",
         "pattern": "猫|狗|宠物|\\bkucing\\b|\\banjing\\b|\\banabul\\b",
         "flags": "i"
+      },
+      {
+        "id": "empty_promise",
+        "pattern": "画饼|画大饼|空头支票|空话|\\bjanji\\s+kosong\\b|\\bpemberi\\s+harapan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "want_resign",
+        "pattern": "想辞职|想离职|辞职|离职|\\bpengen\\s+resign\\b|\\bmau\\s+resign\\b",
+        "flags": "i"
+      },
+      {
+        "id": "blamed",
+        "pattern": "甩锅|背锅|\\bdisalahin\\b|\\bdilempar\\s+tanggung\\s+jawab\\b",
+        "flags": "i"
+      },
+      {
+        "id": "public_scold",
+        "pattern": "当众|大家面前|甩脸色|\\bdi\\s+depan\\s+orang\\b|\\bdi\\s+depan\\s+umum\\b",
+        "flags": "i"
+      },
+      {
+        "id": "after_hours_msg",
+        "pattern": "下班.{0,6}(?:工作群|消息|轰炸)|\\bchat\\s+kerja\\s+pas\\s+pulang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "revisions",
+        "pattern": "改了.{0,4}版|反复改|说改就改|一直改|\\brevisi\\s+terus\\b|\\bganti\\s+terus\\b",
+        "flags": "i"
+      },
+      {
+        "id": "covering_others",
+        "pattern": "替别人收尾|收拾烂摊子|擦屁股|\\bberesin\\s+kerjaan\\s+orang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "dinner_explain",
+        "pattern": "聚餐|吃饭|\\bmakan\\s+bareng\\b",
+        "flags": "i"
+      },
+      {
+        "id": "breakfast",
+        "pattern": "早饭|早餐|吃早饭|\\bsarapan\\b|\\bmakan\\s+pagi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "lunch",
+        "pattern": "午饭|午餐|中饭|\\bmakan\\s+siang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "dinner",
+        "pattern": "晚饭|晚餐|\\bmakan\\s+malam\\b",
+        "flags": "i"
+      },
+      {
+        "id": "late_snack",
+        "pattern": "夜宵|宵夜|\\bngemil\\s+malam\\b|\\bmartabak\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meal_planned",
+        "pattern": "准备吃|要去吃|想吃|打算吃|\\bmau\\s+(?:makan|sarapan)\\b|\\bbakal\\s+makan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meal_ongoing",
+        "pattern": "正在吃|在吃饭|吃着呢|\\blagi\\s+(?:makan|sarapan)\\b|\\bsedang\\s+makan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meal_completed",
+        "pattern": "吃过了|吃完|已经吃|刚吃完|\\budah\\s+(?:makan|sarapan)\\b|\\bhabis\\s+(?:makan|sarapan)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "day_off",
+        "pattern": "今天休息|我休息|不用上班|不上班|调休|没班|不用去公司|不上夜班|放假|\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bliburan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_offwork",
+        "pattern": "还没下班|还没有下班|没下班|还没干完|\\bbelum\\s+pulang\\s+kerja\\b|\\bbelum\\s+selesai\\s+kerja\\b|\\bbelum\\s+kelar\\s+kerja\\b|\\bbelum\\s+kelar\\b.{0,12}\\bbelum\\s+pulang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "work_planned",
+        "pattern": "准备去上班|要去上班|快上班|\\bmau\\s+berangkat\\s+kerja\\b|\\bmau\\s+kerja\\b|\\bberangkat\\s+kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "work_ongoing",
+        "pattern": "正在上班|在上班|正在工作|\\blagi\\s+kerja\\b|\\bsedang\\s+kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_tired",
+        "pattern": "已经不累|不累了|一点都不累|\\budah\\s+nggak\\s+capek\\b|\\bnggak\\s+capek\\s+lagi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_miss",
+        "pattern": "没说想你|没想你|并不是想你|\\bnggak\\s+bilang\\s+kangen\\b|\\bbukan\\s+kangen\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_going",
+        "pattern": "没去成|还没去|不去了|\\bbelum\\s+jadi\\s+pergi\\b|\\bnggak\\s+jadi\\s+pergi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "partner_missed_call",
+        "pattern": "baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call|sorry\\s+baru\\s+lihat\\s+missed\\s+call|抱歉刚看到.*未接",
+        "flags": "i"
+      },
+      {
+        "id": "double_neg_like",
+        "pattern": "不是不喜欢你|并不是不喜欢你|\\bbukan\\s+nggak\\s+suka\\b",
+        "flags": "i"
       }
     ],
     "eventStates": [
@@ -917,8 +1197,23 @@
     ],
     "relativeTimes": [
       {
+        "id": "just_now",
+        "pattern": "刚才|刚刚|刚|\\bbarusan\\b|\\btadi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "yesterday",
+        "pattern": "昨天|昨晚|前天|\\bkemarin\\b|\\btadi\\s+malam\\b",
+        "flags": "i"
+      },
+      {
         "id": "tomorrow",
         "pattern": "明天|明早|明晚|\\bbesok\\b",
+        "flags": "i"
+      },
+      {
+        "id": "later",
+        "pattern": "稍后|等会儿|一会儿|待会儿|晚点|\\bnanti\\b|\\bsebentar\\s+lagi\\b",
         "flags": "i"
       },
       {
@@ -928,7 +1223,7 @@
       },
       {
         "id": "past",
-        "pattern": "昨天|前天|昨晚|上周|上个月|\\bkemarin\\b|\\btadi\\s+malam\\b|\\bminggu\\s+lalu\\b",
+        "pattern": "上周|上个月|\\bminggu\\s+lalu\\b|\\bbulan\\s+lalu\\b",
         "flags": "i"
       },
       {

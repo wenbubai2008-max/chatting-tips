@@ -32,7 +32,9 @@
     save: 'M12 3V15M7 10L12 15L17 10M3 15V20H21V15',
     gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7.4-2.5a7.7 7.7 0 0 0 0-1l1.9-1.5-1.8-3.2-2.3.8a7.4 7.4 0 0 0-.9-.5L15.9 3h-3.8l-.4 2.1a7.4 7.4 0 0 0-.9.5l-2.3-.8L6.7 8l1.9 1.5a7.7 7.7 0 0 0 0 1L6.7 12l1.8 3.2 2.3-.8c.3.2.6.4.9.5l.4 2.1h3.8l.4-2.1c.3-.1.6-.3.9-.5l2.3.8 1.8-3.2-1.9-1.5Z',
     paste: 'M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z',
-    refresh: 'M21 12a9 9 0 1 1-2.64-6.36L21 8M21 3v5h-5'
+    refresh: 'M21 12a9 9 0 1 1-2.64-6.36L21 8M21 3v5h-5',
+    like: 'M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3m7-2V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14Z',
+    dislike: 'M17 2h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17m-7 2v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10Z'
   };
 
   const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${PATHS[n] || PATHS.chat}"/></svg>`;
@@ -47,6 +49,7 @@
 
   // Runtime state
   let engine = null;
+  let feedbackStore = null;
   let settings = {};
   let storageKey = 'liaoliangju-id-v1';
   let prefsKey = 'liaoliangju-prefs-v1';
@@ -415,7 +418,11 @@
           <div class="card-meta">
             <span class="tone-tag ${dir.cls}">${esc(dir.label)}</span>
           </div>
-          <button type="button" class="icon-btn ${liked ? 'saved' : ''}" data-do="star" aria-label="${esc(liked ? t('starRemove', '取消收藏') : t('starAdd', '收藏这条'))}" aria-pressed="${liked}">${icon('star')}</button>
+          <div class="card-foot-right">
+            <button type="button" class="icon-btn vote-btn" data-do="like" aria-label="${esc(t('voteLike', '喜欢这条'))}" title="${esc(t('voteLike', '喜欢这条'))}">${icon('like')}</button>
+            <button type="button" class="icon-btn vote-btn" data-do="dislike" aria-label="${esc(t('voteDislike', '觉得不合适'))}" title="${esc(t('voteDislike', '觉得不合适'))}">${icon('dislike')}</button>
+            <button type="button" class="icon-btn ${liked ? 'saved' : ''}" data-do="star" aria-label="${esc(liked ? t('starRemove', '取消收藏') : t('starAdd', '收藏这条'))}" aria-pressed="${liked}">${icon('star')}</button>
+          </div>
         </div>
         <div class="card-id"${langAttr}>${esc(item.primary)}</div>
         ${showSecondary ? `<p class="card-zh">${esc(item.secondary)}</p>` : ''}
@@ -511,8 +518,10 @@
       isSensitive: res.safety,
       isBoundary: res.isBoundary,
       target: res.targetSweetSpot,
-      sceneType: res.topic.sceneType
+      sceneType: res.topic.sceneType,
+      rotation: feedbackStore ? feedbackStore.getRotationState() : null
     });
+    if (feedbackStore) feedbackStore.recordShown(batch, res.topic.id);
     ui.reply.batch = batch;
     renderReplyBatch(res, batch, remaining);
   }
@@ -922,12 +931,15 @@
     if (btn.dataset.pickIntent) { ui.polish.manualIntentId = btn.dataset.pickIntent; runPolish(true); return; }
 
     if (btn.id === 'reply-more' && ui.reply.result?.status === 'matched') {
+      if (feedbackStore) feedbackStore.recordRefresh(ui.reply.result.topic.id);
       const { batch, remaining } = engine.selectDiverseBatch(ui.reply.result.options, ui.reply.seenIds, prefs, {
         isSensitive: ui.reply.result.safety,
         isBoundary: ui.reply.result.isBoundary,
         target: ui.reply.result.targetSweetSpot,
-        sceneType: ui.reply.result.topic.sceneType
+        sceneType: ui.reply.result.topic.sceneType,
+        rotation: feedbackStore ? feedbackStore.getRotationState() : null
       });
+      if (feedbackStore) feedbackStore.recordShown(batch, ui.reply.result.topic.id);
       ui.reply.batch = batch;
       renderReplyBatch(ui.reply.result, batch, remaining);
       return;
@@ -968,7 +980,21 @@
 
     if (doAct === 'copy') {
       if (item.contentType === 'advice' || item.contentType === 'noReply' || !item.primary) return;
+      if (feedbackStore) {
+        const cards = [...(card.parentElement?.querySelectorAll('article.phrase-card') || [])];
+        const pos = cards.indexOf(card) + 1;
+        const activeTopic = ui.mode === 'reply' ? ui.reply.result?.topic?.id : (ui.mode === 'opener' ? ui.opener.scenarioId : ui.polish.result?.intent?.id);
+        feedbackStore.recordCopy(item, activeTopic, pos || 1);
+      }
       copyText(item.primary);
+    } else if (doAct === 'like' || doAct === 'dislike') {
+      if (feedbackStore) {
+        const activeTopic = ui.mode === 'reply' ? ui.reply.result?.topic?.id : (ui.mode === 'opener' ? ui.opener.scenarioId : ui.polish.result?.intent?.id);
+        feedbackStore.recordVote(item, doAct, activeTopic);
+      }
+      card.querySelectorAll('.vote-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      toast(doAct === 'like' ? t('voteLikedToast', '已记录：喜欢') : t('voteDislikedToast', '已降低这条的推荐优先级'));
     } else if (doAct === 'copy2') {
       copyText(item.nextPrimary);
     } else if (doAct === 'next') {
@@ -1020,20 +1046,41 @@
     $('#editor').showModal();
   }
 
+  function renderFeedbackSummary() {
+    const el = $('#feedback-summary');
+    const toggle = $('#stats-enabled');
+    if (!el || !feedbackStore) return;
+    if (toggle) toggle.checked = feedbackStore.isEnabled();
+    const rep = feedbackStore.buildReport();
+    if (!rep.hasData) {
+      el.textContent = t('statsEmpty', '暂无使用数据');
+    } else {
+      const shown = rep.topics.reduce((s, x) => s + x.shown, 0);
+      const copied = rep.topics.reduce((s, x) => s + x.copied, 0);
+      const kb = (rep.storageBytes / 1024).toFixed(1);
+      el.textContent = `${shown} / ${copied} · ${kb} KB`;
+    }
+  }
+
   function openBackup() {
     $('#stats').textContent = `${custom.length} ${t('libraryCustom', '自建')} · ${stars.size} ${t('libraryFavOnly', '收藏')}${persist ? '' : ' · ' + t('tempModeToast', '')}`;
     $('#status').textContent = '';
+    renderFeedbackSummary();
     $('#manager').showModal();
   }
 
-  function downloadJson(name, value) {
+  function downloadText(filename, text, mime) {
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([JSON.stringify(value, null, 2)], { type: 'application/json' }));
-    a.download = `${name}.json`;
+    a.href = URL.createObjectURL(new Blob([text], { type: mime }));
+    a.download = filename;
     document.body.append(a);
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+  }
+
+  function downloadJson(name, value) {
+    downloadText(`${name}.json`, JSON.stringify(value, null, 2), 'application/json');
   }
 
   function bindEvents() {
@@ -1213,6 +1260,29 @@
 
     $('#export').addEventListener('click', () => downloadJson(`${settings.brand?.name || 'chat'}-backup`, buildBackup()));
     $('#all').addEventListener('click', () => downloadJson(`${settings.brand?.name || 'chat'}-all`, { ...buildBackup(), base: basePhrases }));
+    if ($('#stats-enabled')) {
+      $('#stats-enabled').addEventListener('change', e => {
+        if (feedbackStore) feedbackStore.setEnabled(e.target.checked);
+        renderFeedbackSummary();
+      });
+    }
+    if ($('#stats-export-json')) {
+      $('#stats-export-json').addEventListener('click', () => {
+        if (feedbackStore) downloadJson(`${settings.packId || 'chat'}-stats`, feedbackStore.buildReport());
+      });
+    }
+    if ($('#stats-export-csv')) {
+      $('#stats-export-csv').addEventListener('click', () => {
+        if (feedbackStore) downloadText(`${settings.packId || 'chat'}-stats.csv`, feedbackStore.exportCsv(), 'text/csv;charset=utf-8');
+      });
+    }
+    if ($('#stats-clear')) {
+      $('#stats-clear').addEventListener('click', () => {
+        if (feedbackStore) feedbackStore.clearStats();
+        renderFeedbackSummary();
+        toast(t('statsClearedToast', '已清空本地统计'));
+      });
+    }
     $('#import').addEventListener('click', () => $('#file').click());
     $('#file').addEventListener('change', async e => {
       const file = e.target.files[0];
@@ -1260,6 +1330,9 @@
       storageKey = settings.storageKey || 'liaoliangju-id-v1';
       prefsKey = settings.prefsKey || 'liaoliangju-prefs-v1';
       lastCatKey = `${storageKey}-last-cat`;
+      if (window.LiaoFeedback && typeof window.LiaoFeedback.createStore === 'function') {
+        feedbackStore = window.LiaoFeedback.createStore(storageKey);
+      }
 
       cats = (settings.categories || []).length
         ? settings.categories

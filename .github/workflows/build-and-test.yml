@@ -22,11 +22,12 @@ jobs:
       - name: Validate canonical database
         run: node scripts/validate-data.js
 
-      - name: Run V2.0, V2.1, V2.2 and localization automated tests
+      - name: Run V2.0, V2.1, V2.2, V2.3 and localization automated tests
         run: |
           node scripts/test-matcher.js
           node scripts/test-v21.js
           node scripts/test-v22.js
+          node scripts/test-v23.js
           node scripts/test-localization.js
 
       - name: Build standalone single-language web packages
@@ -38,7 +39,10 @@ jobs:
           node scripts/language.js validate --lang id-ID
           node scripts/language.js validate --lang en-US
 
-      - name: Run 48 real Chrome browser tests across 4 editions
+      - name: Verify rule & language matching parity
+        run: node scripts/test-parity.js
+
+      - name: Run 64 real Chrome browser tests across 4 editions
         run: node scripts/test-browser.js
 
       - name: Upload standalone zh-CN build artifact

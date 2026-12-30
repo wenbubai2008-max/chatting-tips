@@ -302,6 +302,16 @@
     <hr class="divider">
     <p class="dialog-desc" data-i18n="backupAllDesc">需要整理或复用全部内容时，可以导出完整数据。</p>
     <button type="button" id="all" data-i18n="backupExportAll">导出全部话术 JSON</button>
+    <hr class="divider">
+    <h3 class="dialog-subhead" data-i18n="statsTitle">本地匿名使用统计</h3>
+    <p class="dialog-desc" data-i18n="statsDesc">仅在本机聚合统计展示/复制/喜欢/不合适次数，绝不记录聊天原文、姓名或剪贴板内容，也不上传服务器。</p>
+    <label class="stats-toggle"><input type="checkbox" id="stats-enabled" checked> <span data-i18n="statsToggleLabel">启用本地统计与新鲜度轮换</span></label>
+    <p id="feedback-summary" class="dialog-desc"></p>
+    <div class="backup-actions">
+      <button type="button" id="stats-export-json" data-i18n="statsExportJson">导出统计 JSON</button>
+      <button type="button" id="stats-export-csv" data-i18n="statsExportCsv">导出统计 CSV</button>
+      <button type="button" id="stats-clear" data-i18n="statsClear">清空统计</button>
+    </div>
   </dialog>
 
   <!-- Manual Copy Fallback Dialog -->
@@ -320,6 +330,7 @@
   <div id="toast" role="status" hidden></div>
 
   <script src="./js/matcher.js"></script>
+  <script src="./js/feedback.js"></script>
   <script src="./js/app.js"></script>
 </body>
 </html>
