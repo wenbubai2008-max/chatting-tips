@@ -160,7 +160,19 @@
     "ariaCategory": "Category",
     "ariaStage": "Stage",
     "ariaPersonality": "Personality",
-    "ariaGoal": "Goal"
+    "ariaGoal": "Goal",
+    "voteLike": "Like",
+    "voteDislike": "Not suitable",
+    "voteLikedToast": "Saved: Like",
+    "voteDislikedToast": "Lowered priority for this reply",
+    "statsTitle": "Local Anonymous Stats",
+    "statsDesc": "Aggregated counts stored locally only. Never stores chat messages, names, or clipboard contents.",
+    "statsToggleLabel": "Enable local stats & rotation",
+    "statsExportJson": "Export Stats JSON",
+    "statsExportCsv": "Export Stats CSV",
+    "statsClear": "Clear Stats",
+    "statsClearedToast": "Local stats cleared",
+    "statsEmpty": "No usage data yet"
   },
   "stages": [
     {

@@ -159,7 +159,19 @@
     "ariaCategory": "选择分类",
     "ariaStage": "选择关系阶段",
     "ariaPersonality": "选择对方性格",
-    "ariaGoal": "选择本次目的"
+    "ariaGoal": "选择本次目的",
+    "voteLike": "喜欢这条",
+    "voteDislike": "觉得不合适",
+    "voteLikedToast": "已记录：喜欢",
+    "voteDislikedToast": "已降低这条的推荐优先级",
+    "statsTitle": "本地匿名使用统计",
+    "statsDesc": "仅在本机聚合统计展示/复制/喜欢/不合适次数，绝不记录聊天原文、姓名或剪贴板内容，也不上传服务器。",
+    "statsToggleLabel": "启用本地统计与新鲜度轮换",
+    "statsExportJson": "导出统计 JSON",
+    "statsExportCsv": "导出统计 CSV",
+    "statsClear": "清空统计",
+    "statsClearedToast": "已清空本地统计",
+    "statsEmpty": "暂无使用数据"
   },
   "stages": [
     {

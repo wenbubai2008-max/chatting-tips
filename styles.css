@@ -1402,3 +1402,37 @@ dialog label > textarea {
   font-size: 0.82rem;
   color: var(--muted, #6b7280);
 }
+
+/* V2.3 Lightweight Feedback & Local Stats */
+.vote-btn {
+  opacity: 0.72;
+  font-size: 0.85rem;
+  padding: 4px 6px;
+}
+.vote-btn:hover,
+.vote-btn.active {
+  opacity: 1;
+}
+.vote-btn[data-do="dislike"].active {
+  color: #b45309;
+}
+.vote-btn[data-do="like"].active {
+  color: #15803d;
+}
+.dialog-subhead {
+  font-size: 0.95rem;
+  margin: 8px 0 4px;
+  font-weight: 600;
+}
+.stats-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  margin: 6px 0 8px;
+  cursor: pointer;
+}
+.stats-toggle input {
+  width: auto;
+  margin: 0;
+}

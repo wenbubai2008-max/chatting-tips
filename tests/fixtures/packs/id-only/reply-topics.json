@@ -247,6 +247,63 @@
         "text": {
           "id": "Kalau udah ngantuk banget, nggak usah dipaksa bales ya. Istirahat aja dulu."
         }
+      },
+      {
+        "optionId": "rep-slp-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Kalau mata udah berat banget, istirahat sebentar atau langsung tidur aja."
+        }
+      },
+      {
+        "optionId": "rep-slp-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Kamu kelihatan capek banget deh. Tidur lebih cepat malam ini ya biar besok segar."
+        }
+      },
+      {
+        "optionId": "rep-slp-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Nggak usah maksa balas kalau udah ngantuk. Istirahat yang cukup lebih penting."
+        }
       }
     ]
   },
@@ -290,7 +347,13 @@
         "ref": "chat-465"
       },
       {
-        "ref": "chat-468"
+        "ref": "chat-468",
+        "excludes": [
+          "partner_only_sleep"
+        ],
+        "requires": [
+          "late_night"
+        ]
       },
       {
         "ref": "chat-472"
@@ -309,6 +372,44 @@
       },
       {
         "ref": "chat-904"
+      },
+      {
+        "optionId": "rep-bed-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Oke, selamat tidur ya. Besok kalau udah bangun baru lanjut ngobrol lagi."
+        }
+      },
+      {
+        "optionId": "rep-bed-nat3",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Siap, istirahat yang nyenyak ya malam ini. Selamat tidur."
+        }
       }
     ]
   },
@@ -616,6 +717,25 @@
         "text": {
           "id": "Selamat pagi dunia! Udah siap hadapin hari ini atau masih pengen 5 menit lagi di kasur? 😄"
         }
+      },
+      {
+        "optionId": "rep-woke-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Pagi, pelan-pelan aja bangunnya. Semoga hari ini terasa ringan buat kamu."
+        }
       }
     ]
   },
@@ -649,7 +769,11 @@
         "ref": "chat-194"
       },
       {
-        "ref": "chat-502"
+        "ref": "chat-502",
+        "excludes": [
+          "breakfast",
+          "lunch"
+        ]
       },
       {
         "ref": "chat-514"
@@ -742,6 +866,44 @@
         "text": {
           "id": "Kalau perut udah bunyi, itu tandanya wajib segera dievakuasi ke warung terdekat! 😂"
         }
+      },
+      {
+        "optionId": "rep-hung-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Lagi kepengen makan apa nih? Nasi, mie, atau yang ringan aja?"
+        }
+      },
+      {
+        "optionId": "rep-hung-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Jangan ditahan-tahan ya, cepetan cari makan biar perut nggak sakit."
+        }
       }
     ]
   },
@@ -819,6 +981,25 @@
         ],
         "text": {
           "id": "Kebetulan aku juga lagi santai nih, mau aku temenin ngobrol hal random nggak?"
+        }
+      },
+      {
+        "optionId": "rep-bored-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "comfort",
+          "affection"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Kalau lagi bosan gitu, aku senang kok nemenin kamu ngobrol santai sebentar."
         }
       }
     ]
@@ -945,6 +1126,44 @@
         "text": {
           "id": "Fokus kerja dulu aja ya, aku nggak ganggu. Semangat terus hari ini."
         }
+      },
+      {
+        "optionId": "rep-busy-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Siap bos, semangat berjuang! Nanti kalau udah kelar jangan lupa lapor ya."
+        }
+      },
+      {
+        "optionId": "rep-busy-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Kerja fokus dulu aja ya, semoga semuanya lancar dan nggak bikin kamu terlalu capek."
+        }
       }
     ]
   },
@@ -1009,6 +1228,44 @@
         ],
         "text": {
           "id": "Akhirnya selesai juga hari ini! Langsung pulang atau mampir beli makan dulu?"
+        }
+      },
+      {
+        "optionId": "rep-offw-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Akhirnya kelar juga ya! Mau langsung pulang atau mampir makan dulu?"
+        }
+      },
+      {
+        "optionId": "rep-offw-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 48,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Selamat terbebas dari meja kerja! Mode santai resmi dibuka sekarang."
         }
       }
     ]
@@ -1878,6 +2135,25 @@
         "text": {
           "id": "Di tempat kamu hujannya deras banget nggak? Kamu udah di dalam ruangan kan?"
         }
+      },
+      {
+        "optionId": "rep-rain-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Cuaca hujan begini tuh godaan terbesar buat rebahan sambil nyari makanan hangat."
+        }
       }
     ]
   },
@@ -2134,6 +2410,25 @@
         ],
         "text": {
           "id": "Makasih ya udah bilang gitu, bikin hari ini terasa lebih hangat."
+        }
+      },
+      {
+        "optionId": "rep-miss-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 86,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Aku juga senang banget bisa ngobrol lagi sama kamu hari ini."
         }
       }
     ]
@@ -2429,6 +2724,25 @@
         "text": {
           "id": "Lagi nggak ngapa-ngapain yang penting, jadi waktunya pas banget buat ngobrol sama kamu."
         }
+      },
+      {
+        "optionId": "rep-doing-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 32,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Lagi santai nih, kebetulan pas banget kepikiran kamu terus chatmu masuk."
+        }
       }
     ]
   },
@@ -2621,6 +2935,63 @@
         "text": {
           "id": "Senang deh lihat kamu ketawa, suasana langsung jadi lebih cair ya."
         }
+      },
+      {
+        "optionId": "rep-lgh-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Senang banget lihat kamu ketawa gitu, moodku ikut jadi enak juga."
+        }
+      },
+      {
+        "optionId": "rep-lgh-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Ketawa kayak gini tuh paling bikin hari terasa lebih ringan ya."
+        }
+      },
+      {
+        "optionId": "rep-lgh-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 30,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Bahagia banget kalau ceritaku bisa bikin kamu senyum hari ini."
+        }
       }
     ]
   },
@@ -2686,6 +3057,28 @@
         ],
         "text": {
           "id": "Syukur deh kalau aman-aman aja. Kadang hari yang tenang tanpa drama justru paling enak ya. 😄"
+        }
+      },
+      {
+        "optionId": "rep-fine-ng1",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "not_going"
+        ],
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Oh, belum jadi pergi ya. Santai aja, mungkin lain kali waktunya lebih pas."
         }
       }
     ]
@@ -2913,6 +3306,25 @@
         "text": {
           "id": "Yang penting makan yang bergizi ya, biar tenaga kamu balik lagi buat lanjut aktivitas."
         }
+      },
+      {
+        "optionId": "rep-ceat-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Selamat makan ya, makan pelan-pelan dan dinikmati, nggak usah buru-buru balas."
+        }
       }
     ]
   },
@@ -3120,13 +3532,21 @@
         "ref": "chat-140"
       },
       {
-        "ref": "chat-219"
+        "ref": "chat-219",
+        "excludes": [
+          "dinner",
+          "late_snack"
+        ]
       },
       {
         "ref": "chat-342"
       },
       {
-        "ref": "chat-502"
+        "ref": "chat-502",
+        "excludes": [
+          "breakfast",
+          "lunch"
+        ]
       },
       {
         "optionId": "rep-askeat-01",
@@ -3266,6 +3686,25 @@
         ],
         "text": {
           "id": "Udah kok, perhatian banget sih kamu. Hari ini kamu makan enak nggak?"
+        }
+      },
+      {
+        "optionId": "rep-aeat-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Udah makan kok, tadi cukup kenyang. Kamu sendiri gimana, udah makan?"
         }
       }
     ]
@@ -3474,6 +3913,63 @@
         ],
         "text": {
           "id": "Lega dengernya kamu udah sampai rumah. Malam ini nggak usah mikirin kerjaan lagi ya."
+        }
+      },
+      {
+        "optionId": "rep-home-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Syukur udah sampai rumah dengan aman. Mandi dan istirahat dulu ya."
+        }
+      },
+      {
+        "optionId": "rep-home-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Misi perjalanan hari ini sukses! Saatnya ganti mode santai di rumah."
+        }
+      },
+      {
+        "optionId": "rep-home-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Lega rasanya dengar kamu udah sampai. Semoga malam ini bisa istirahat nyenyak."
         }
       }
     ]
@@ -3755,6 +4251,82 @@
         "text": {
           "id": "Panas segini paling cocok ngadem sambil minum es kelapa atau es kopi nih, kamu pilih yang mana? 😄"
         }
+      },
+      {
+        "optionId": "rep-hot-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Panas banget ya hari ini. Jangan lupa minum air yang banyak biar nggak dehidrasi."
+        }
+      },
+      {
+        "optionId": "rep-hot-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 80,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Kalau nggak perlu keluar, mending ngadem dulu di dalam ruangan aja."
+        }
+      },
+      {
+        "optionId": "rep-hot-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Cuaca sepanas ini gampang bikin capek. Jaga kondisi badan ya hari ini."
+        }
+      },
+      {
+        "optionId": "rep-hot-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Pasti nggak nyaman banget aktivitas pas panas terik. Semangat ya, jangan lupa minum."
+        }
       }
     ]
   },
@@ -3870,6 +4442,25 @@
         ],
         "text": {
           "id": "Dingin begini paling pas pakai jaket tebal sambil minum cokelat hangat ya. 😄"
+        }
+      },
+      {
+        "optionId": "rep-cold-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Jangan sampai masuk angin ya. Pakai jaket atau minum sesuatu yang hangat."
         }
       }
     ]
@@ -4632,6 +5223,44 @@
         "text": {
           "id": "Nikmatin aja waktu santainya tanpa rasa bersalah ya, kamu juga butuh jeda."
         }
+      },
+      {
+        "optionId": "rep-mager-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Nggak apa-apa kok sesekali mode mager. Memang ada hari yang enaknya rebahan aja."
+        }
+      },
+      {
+        "optionId": "rep-mager-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Jangan merasa bersalah kalau lagi males gerak. Tubuhmu juga butuh jeda."
+        }
       }
     ]
   },
@@ -4961,6 +5590,44 @@
         "text": {
           "id": "Nggak usah sungkan ya, buat kamu aku senang hati kok."
         }
+      },
+      {
+        "optionId": "rep-thx-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Sama-sama, santai aja. Kalau butuh bantuan lagi tinggal bilang."
+        }
+      },
+      {
+        "optionId": "rep-thx-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Nggak masalah sama sekali, senang kok bisa bantu sedikit."
+        }
       }
     ]
   },
@@ -5028,6 +5695,44 @@
         ],
         "text": {
           "id": "Makasih ya, dipuji kamu tuh entah kenapa rasanya lebih bikin semangat."
+        }
+      },
+      {
+        "optionId": "rep-cmp-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Makasih ya udah bilang gitu, jadi makin semangat nih."
+        }
+      },
+      {
+        "optionId": "rep-cmp-nat2",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Waduh jadi malu nih, makasih banyak atas pujiannya!"
         }
       }
     ]
@@ -5158,6 +5863,44 @@
         ],
         "text": {
           "id": "Selamat pagi, semoga hari ini banyak hal kecil yang bikin kamu senyum ya."
+        }
+      },
+      {
+        "optionId": "rep-morn-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Selamat pagi, semoga hari ini semua urusanmu lancar dan kamu dikelilingi hal baik."
+        }
+      },
+      {
+        "optionId": "rep-morn-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Pagi! Jangan lupa sarapan biar nggak lemas, semangat buat hari ini ya."
         }
       }
     ]
@@ -7244,6 +7987,28 @@
       },
       {
         "ref": "chat-859"
+      },
+      {
+        "optionId": "rep-tease-nm1",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "not_miss"
+        ],
+        "surprise": 46,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Iya iya, nggak bilang kangen kok. Cuma agak kepikiran sedikit aja kali ya?"
+        }
       }
     ]
   },
@@ -8151,6 +8916,72 @@
         "text": {
           "id": "Kamu udah kerja keras di hari biasa, jadi hari santai gini memang hak kamu buat dinikmatin."
         }
+      },
+      {
+        "optionId": "rep-rest-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "day_off"
+        ],
+        "surprise": 28,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "joy"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Enak banget hari ini libur! Nikmatin waktu istirahatnya, nggak usah mikirin kerjaan dulu."
+        }
+      },
+      {
+        "optionId": "rep-rest-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "day_off"
+        ],
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 95,
+        "engagement": 82,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Waktunya mode santai aktif! Hari ini rencananya rebahan atau jalan-jalan?"
+        }
+      },
+      {
+        "optionId": "rep-rest-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "day_off"
+        ],
+        "surprise": 30,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Syukurlah hari ini bisa istirahat. Kamu layak banget dapet waktu buat nge-charge diri sendiri."
+        }
       }
     ]
   },
@@ -8337,6 +9168,44 @@
         "text": {
           "id": "Nikmatin waktu ngopinya ya, jeda sebentar kayak gini penting banget biar pikiran segar lagi."
         }
+      },
+      {
+        "optionId": "rep-cof-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Senang dengar kamu sempat jeda buat ngopi. Semoga sisa harimu terasa lebih tenang."
+        }
+      },
+      {
+        "optionId": "rep-cof-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Nikmati waktumu ya, kadang jeda kecil kayak gini paling ampuh balikin mood."
+        }
       }
     ]
   },
@@ -8439,6 +9308,63 @@
       },
       {
         "ref": "chat-971"
+      },
+      {
+        "optionId": "rep-mm-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 48,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Awas jangan spoiler dulu ya! Kasih rating dari 1 sampai 10 dulu dong."
+        }
+      },
+      {
+        "optionId": "rep-mm-fun2",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Masuk watchlistku nih! Bagusnya ditonton sambil ngemil apa ya?"
+        }
+      },
+      {
+        "optionId": "rep-mm-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 32,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Aku suka dengar kamu cerita hal yang bikin kamu antusias gini. Seru rasanya."
+        }
       }
     ]
   },
@@ -9026,6 +9952,44 @@
       },
       {
         "ref": "chat-1014"
+      },
+      {
+        "optionId": "rep-wknd-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Semoga akhir pekanmu menyenangkan dan bikin energimu penuh lagi ya."
+        }
+      },
+      {
+        "optionId": "rep-wknd-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Apa pun rencanamu akhir pekan ini, yang penting kamu nyaman dan bahagia."
+        }
       }
     ]
   },
@@ -9156,6 +10120,63 @@
         "text": {
           "id": "Hari Senin kamu biasanya langsung rapat padat atau masih agak santai?"
         }
+      },
+      {
+        "optionId": "rep-mon-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Hari Senin memang selalu butuh pemanasan dulu. Pelan-pelan aja ya mulainya."
+        }
+      },
+      {
+        "optionId": "rep-mon-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Semangat ya di hari Senin ini. Semoga harimu nggak seberat yang dibayangkan."
+        }
+      },
+      {
+        "optionId": "rep-mon-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Nggak apa-apa mulai dengan langkah kecil dulu. Kamu pasti bisa lewat hari ini dengan baik."
+        }
       }
     ]
   },
@@ -9251,6 +10272,44 @@
         ],
         "text": {
           "id": "Kamu udah hebat banget ngelewatin minggu ini, waktunya kasih diri sendiri istirahat yang layak."
+        }
+      },
+      {
+        "optionId": "rep-fri-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Akhirnya sampai Jumat juga! Kamu udah berjuang hebat banget minggu ini."
+        }
+      },
+      {
+        "optionId": "rep-fri-hf2",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Selamat menyambut akhir pekan ya, semoga dua hari ke depan terasa ringan."
         }
       }
     ]
@@ -9623,13 +10682,22 @@
     ],
     "options": [
       {
-        "ref": "chat-223"
+        "ref": "chat-223",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
-        "ref": "chat-826"
+        "ref": "chat-826",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
-        "ref": "chat-827"
+        "ref": "chat-827",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
         "ref": "chat-828"
@@ -9638,7 +10706,10 @@
         "ref": "chat-829"
       },
       {
-        "ref": "chat-830"
+        "ref": "chat-830",
+        "excludes": [
+          "partner_missed_call"
+        ]
       },
       {
         "optionId": "rep-missed-01",
@@ -9655,6 +10726,9 @@
         "technique": [
           "teasing",
           "reversal"
+        ],
+        "excludes": [
+          "partner_missed_call"
         ],
         "text": {
           "id": "Aduh kelewat nih teleponnya, HP tadi lagi diem-diem aja. Ada kabar seru apa nih?"
@@ -9676,8 +10750,77 @@
           "empathy",
           "recognition"
         ],
+        "excludes": [
+          "partner_missed_call"
+        ],
         "text": {
           "id": "Maaf banget tadi belum sempat angkat. Sekarang aku udah senggang, mau aku telepon balik nggak?"
+        }
+      },
+      {
+        "optionId": "rep-missed-p01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "surprise": 24,
+        "warmth": 84,
+        "clarity": 96,
+        "engagement": 72,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Santai aja, bukan hal mendesak kok. Kebetulan tadi cuma mau tanya kabar sebentar."
+        }
+      },
+      {
+        "optionId": "rep-missed-p02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "surprise": 46,
+        "warmth": 82,
+        "clarity": 94,
+        "engagement": 78,
+        "reward": [
+          "joy",
+          "comfort"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Tenang, nggak usah merasa bersalah. Cuma telepon kangen tipis-tipis aja tadi."
+        }
+      },
+      {
+        "optionId": "rep-missed-p03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "partner_missed_call"
+        ],
+        "surprise": 26,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Nggak apa-apa banget, kamu lanjut aja aktivitasnya. Kalau udah senggang baru chat lagi ya."
         }
       }
     ]
@@ -10171,6 +11314,28 @@
         "text": {
           "id": "Jujur aku senang banget sih dengar kamu ngomong gitu, bikin senyum terus nih."
         }
+      },
+      {
+        "optionId": "rep-flirt-dnl1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "double_neg_like"
+        ],
+        "surprise": 42,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "affection",
+          "joy"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Bahasa halus yang artinya cukup jelas ya. Aku senang banget dengarnya."
+        }
       }
     ]
   },
@@ -10320,6 +11485,63 @@
         ],
         "text": {
           "id": "Senang deh kamu lagi kumpul seru, nanti pulang jangan terlalu malam dan hati-hati di jalan ya."
+        }
+      },
+      {
+        "optionId": "rep-fr-nat1",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 26,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Seru banget! Nikmatin waktu bareng teman-temanmu, nanti baru cerita ya."
+        }
+      },
+      {
+        "optionId": "rep-fr-fun1",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 46,
+        "warmth": 78,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "joy",
+          "curiosity"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Jangan lupa foto bareng biar ada kenangan seru! Selamat kumpul-kumpul."
+        }
+      },
+      {
+        "optionId": "rep-fr-hf1",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 28,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Senang banget lihat kamu punya waktu buat ketemu teman. Bikin pikiran lebih segar kan."
         }
       }
     ]

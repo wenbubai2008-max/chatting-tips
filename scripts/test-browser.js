@@ -394,6 +394,62 @@ async function testEdition(chrome, spec) {
     })()`);
     rec('12. Backup restore', restoreRes && afterRestore.restoredCount >= 2 && afterRestore.hasCustomText, `restoredCards=${afterRestore.restoredCount}`);
 
+    // 13. Feedback Like/Dislike vote buttons
+    const voteRes = await client.eval(`(() => {
+      document.querySelector('#manager')?.close();
+      document.querySelector('.nav-tab[data-view="chat"]').click();
+      document.querySelector('.mode-btn[data-mode="reply"]').click();
+      const inp = document.querySelector('#reply-input');
+      inp.value = ${JSON.stringify(spec.replyInput)};
+      inp.dispatchEvent(new Event('input', { bubbles: true }));
+      document.querySelector('#reply-submit').click();
+      const cards = [...document.querySelectorAll('#reply-results .phrase-card')];
+      const likeBtn = cards[0]?.querySelector('button[data-do="like"]');
+      const dislikeBtn = cards[1]?.querySelector('button[data-do="dislike"]');
+      likeBtn?.click();
+      dislikeBtn?.click();
+      return {
+        clicked: Boolean(likeBtn && dislikeBtn),
+        likeActive: likeBtn?.classList.contains('active') || false,
+        dislikeActive: dislikeBtn?.classList.contains('active') || false
+      };
+    })()`);
+    rec('13. Feedback Like/Dislike', voteRes.clicked && voteRes.likeActive && voteRes.dislikeActive, `like=${voteRes.likeActive}, dislike=${voteRes.dislikeActive}`);
+
+    // 14. Local stats summary & JSON/CSV export controls
+    const statsRes = await client.eval(`(() => {
+      document.querySelector('.nav-tab[data-view="favorites"]').click();
+      document.querySelector('#fav-backup').click();
+      const summary = document.querySelector('#feedback-summary')?.textContent || '';
+      const hasJsonBtn = Boolean(document.querySelector('#stats-export-json'));
+      const hasCsvBtn = Boolean(document.querySelector('#stats-export-csv'));
+      return { summary, hasJsonBtn, hasCsvBtn };
+    })()`);
+    rec('14. Stats summary & export controls', statsRes.summary.includes('KB') && statsRes.hasJsonBtn && statsRes.hasCsvBtn, `summary="${statsRes.summary}"`);
+
+    // 15. Disable stats toggle stops recording
+    const disableRes = await client.eval(`(() => {
+      const toggle = document.querySelector('#stats-enabled');
+      toggle.checked = false;
+      toggle.dispatchEvent(new Event('change', { bubbles: true }));
+      const fbKey = Object.keys(localStorage).find(k => k.endsWith('-feedback-v1'));
+      const data = fbKey ? JSON.parse(localStorage.getItem(fbKey)) : null;
+      return { fbKey, enabled: data?.enabled };
+    })()`);
+    rec('15. Disable local stats', Boolean(disableRes.fbKey) && disableRes.enabled === false, `enabled=${disableRes.enabled}`);
+
+    // 16. Clear local stats resets to empty state
+    const clearStatsRes = await client.eval(`(() => {
+      document.querySelector('#stats-clear').click();
+      const fbKey = Object.keys(localStorage).find(k => k.endsWith('-feedback-v1'));
+      const data = fbKey ? JSON.parse(localStorage.getItem(fbKey)) : null;
+      return {
+        shownLen: data?.shownRecent?.length ?? -1,
+        phraseKeys: Object.keys(data?.byPhrase || {}).length
+      };
+    })()`);
+    rec('16. Clear local stats', clearStatsRes.shownLen === 0 && clearStatsRes.phraseKeys === 0, `shown=${clearStatsRes.shownLen}, phrases=${clearStatsRes.phraseKeys}`);
+
     return {
       edition: spec.name,
       passed: checks.filter(c => c.pass).length,

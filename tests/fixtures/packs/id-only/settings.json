@@ -160,7 +160,19 @@
     "ariaCategory": "Pilih kategori",
     "ariaStage": "Pilih tahap hubungan",
     "ariaPersonality": "Pilih karakter",
-    "ariaGoal": "Pilih tujuan"
+    "ariaGoal": "Pilih tujuan",
+    "voteLike": "Suka opsi ini",
+    "voteDislike": "Kurang pas",
+    "voteLikedToast": "Tersimpan: Suka",
+    "voteDislikedToast": "Prioritas opsi ini diturunkan",
+    "statsTitle": "Statistik Penggunaan Lokal",
+    "statsDesc": "Hanya menyimpan hitungan agregat lokal (tampil/salin/suka/kurang pas). Tidak pernah menyimpan teks chat, nama, atau clipboard, dan tidak mengunggah apa pun.",
+    "statsToggleLabel": "Aktifkan statistik lokal & rotasi saran",
+    "statsExportJson": "Ekspor Statistik JSON",
+    "statsExportCsv": "Ekspor Statistik CSV",
+    "statsClear": "Hapus Statistik",
+    "statsClearedToast": "Statistik lokal dibersihkan",
+    "statsEmpty": "Belum ada data penggunaan"
   },
   "stages": [
     {
