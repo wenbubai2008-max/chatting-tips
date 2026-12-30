@@ -253,7 +253,7 @@ function run() {
     // 7. weekend_plan
     ['周末打算去公园走走', 'weekend_plan'], ['周末有什么安排吗', 'weekend_plan'], ['这周末打算出去逛逛', 'weekend_plan'],
     // 8. laugh
-    ['刚刚笑到肚子疼', 'laugh'], ['哈哈笑死我了', 'laugh'], ['太好笑了笑喷了', 'laugh'],
+    ['刚刚笑到肚子疼', 'funny_moment_share'], ['哈哈笑死我了', 'laugh'], ['太好笑了笑喷了', 'laugh'],
     // 9. compliment_you
     ['你今天说话好温柔', 'compliment_you'], ['你的声音好温柔呀', 'compliment_you'], ['你真的好温柔', 'compliment_you'],
     // 10. missyou

@@ -722,7 +722,7 @@
     },
     {
       "id": "after_date_pat",
-      "pattern": "\\bseru\\s+banget\\s+ketemu\\b",
+      "pattern": "\\bseru\\s+banget\\s+ketemu\\b|\\bhabis\\s+ketemu(?:an)?\\b",
       "flags": "i",
       "targetTopicId": "after_first_date",
       "score": 40,
@@ -1444,17 +1444,17 @@
       "id": "invite_coffee_pat",
       "pattern": "\\b(?:ngopi|kopi)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+ngopi\\b|\\bayo\\s+ngopi\\b",
       "flags": "i",
-      "targetTopicId": "coffee_time",
-      "score": 62,
-      "priority": 105
+      "targetTopicId": "invite_coffee_tea",
+      "score": 66,
+      "priority": 107
     },
     {
       "id": "invite_movie_pat",
-      "pattern": "\\bnonton\\s+(?:film\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
+      "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
       "flags": "i",
-      "targetTopicId": "music_movie",
-      "score": 62,
-      "priority": 104
+      "targetTopicId": "invite_movie_show",
+      "score": 66,
+      "priority": 107
     },
     {
       "id": "invite_eat_pat",
@@ -1652,9 +1652,9 @@
       "id": "invite_movie_gen",
       "pattern": "\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
       "flags": "i",
-      "targetTopicId": "music_movie",
-      "score": 56,
-      "priority": 104
+      "targetTopicId": "invite_movie_show",
+      "score": 66,
+      "priority": 107
     },
     {
       "id": "stop_contact_gen",
@@ -1818,11 +1818,11 @@
     },
     {
       "id": "invite_walk_pat",
-      "priority": 103,
+      "priority": 107,
       "pattern": "\\b(?:jalan(?:-jalan)?|nongkrong)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong)\\b",
       "flags": "i",
-      "targetTopicId": "friends_hangout",
-      "score": 62
+      "targetTopicId": "invite_walk_stroll",
+      "score": 66
     },
     {
       "id": "invite_shop_pat",
@@ -1831,6 +1831,110 @@
       "targetTopicId": "shopping_spree",
       "score": 62,
       "priority": 105
+    },
+    {
+      "id": "before_first_meet_nervous_pat",
+      "pattern": "\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|pertama)\\b|\\b(?:mau\\s+ketemu|mau\\s+ketemuan|sebelum\\s+ketemu).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b",
+      "flags": "i",
+      "targetTopicId": "before_first_meet_nervous",
+      "score": 70,
+      "priority": 112
+    },
+    {
+      "id": "confirm_date_detail_pat",
+      "pattern": "\\bjam\\s+berapa\\s+(?:kita\\s+)?ketemu\\b|\\bketemu\\s+di\\s+mana\\b",
+      "flags": "i",
+      "targetTopicId": "confirm_date_detail",
+      "score": 68,
+      "priority": 108
+    },
+    {
+      "id": "ask_free_time_pat",
+      "pattern": "\\bkapan\\s+(?:kamu\\s+)?ada\\s+waktu\\b|\\bweekend\\s+(?:ini\\s+)?ada\\s+waktu\\b",
+      "flags": "i",
+      "targetTopicId": "ask_free_time",
+      "score": 68,
+      "priority": 108
+    },
+    {
+      "id": "why_no_text_first_pat",
+      "pattern": "\\bkenapa\\s+(?:kamu\\s+)?(?:jarang|baru)\\s+(?:chat|hubungi)(?:\\s+duluan)?\\b",
+      "flags": "i",
+      "targetTopicId": "why_no_text_first",
+      "score": 66,
+      "priority": 107
+    },
+    {
+      "id": "first_chat_awkward_pat",
+      "pattern": "\\bawal\\s+kenal\\s+agak\\s+canggung\\b",
+      "flags": "i",
+      "targetTopicId": "first_chat_awkward",
+      "score": 64,
+      "priority": 104
+    },
+    {
+      "id": "ask_your_job_pat",
+      "pattern": "\\bkerja\\s+apa\\b|\\bkerja\\s+di\\s+mana\\b",
+      "flags": "i",
+      "targetTopicId": "ask_your_job",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "ask_your_hometown_pat",
+      "pattern": "\\basal\\s+(?:kampung\\s+)?mana\\b",
+      "flags": "i",
+      "targetTopicId": "ask_your_hometown",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "on_way_to_meet_pat",
+      "pattern": "\\b(?:otw|lagi\\s+di\\s+jalan)\\s+(?:mau\\s+)?ketemu\\b",
+      "flags": "i",
+      "targetTopicId": "on_way_to_meet",
+      "score": 67,
+      "priority": 109
+    },
+    {
+      "id": "after_meet_miss_pat",
+      "pattern": "\\bbaru\\s+(?:pisah|berpisah).{0,12}kangen\\b",
+      "flags": "i",
+      "targetTopicId": "after_meet_miss",
+      "score": 66,
+      "priority": 108
+    },
+    {
+      "id": "plan_second_date_pat",
+      "pattern": "\\bmau\\s+jalan\\s+bareng\\s+lagi\\b",
+      "flags": "i",
+      "targetTopicId": "plan_second_date",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "define_relationship_hint_pat",
+      "pattern": "\\bkita\\s+ini\\s+apa\\s+sih\\b|\\bkita\\s+ini\\s+sebenarnya\\s+apa\\b",
+      "flags": "i",
+      "targetTopicId": "define_relationship_hint",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "funny_moment_share_pat",
+      "pattern": "\\bketawa\\s+sampai\\s+sakit\\s+perut\\b",
+      "flags": "i",
+      "targetTopicId": "funny_moment_share",
+      "score": 64,
+      "priority": 103
+    },
+    {
+      "id": "late_night_miss_talk_pat",
+      "pattern": "\\b(?:tengah\\s+malam|susah\\s+tidur|larut\\s+malam).{0,10}kangen\\s+kamu\\b",
+      "flags": "i",
+      "targetTopicId": "late_night_miss_talk",
+      "score": 66,
+      "priority": 108
     }
   ],
   "ambiguousShortInputs": {
@@ -2498,6 +2602,21 @@
       {
         "id": "invite_call",
         "pattern": "\\b(?:teleponan|telponan|telp|call)\\s+(?:yuk|bareng|nanti|malam\\s+ini)\\b|\\byuk\\s+(?:teleponan|telponan|call)\\b|\\bayo\\s+(?:teleponan|telponan)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meet_pre_nervous",
+        "pattern": "\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|date)\\b|\\b(?:mau\\s+ketemu|mau\\s+ketemuan|sebelum\\s+ketemu).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meet_en_route",
+        "pattern": "\\b(?:otw|on\\s+the\\s+way|lagi\\s+di\\s+jalan)\\s+(?:mau\\s+)?(?:ketemu|ketemuan)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meet_after",
+        "pattern": "\\b(?:habis|baru\\s+selesai|seru\\s+banget)\\s+(?:ketemu|ketemuan|pisah)\\b",
         "flags": "i"
       }
     ],

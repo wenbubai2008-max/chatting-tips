@@ -784,7 +784,7 @@
     },
     {
       "id": "after_date_pat",
-      "pattern": "\\bseru\\s+banget\\s+ketemu\\b|第一次见面",
+      "pattern": "第一次见面(?!.{0,8}(?:紧张|慌|忐忑))|见完面.{0,6}(?:开心|不错|挺好)|\\bseru\\s+banget\\s+ketemu\\b|\\bhabis\\s+ketemu(?:an)?\\b",
       "flags": "i",
       "targetTopicId": "after_first_date",
       "score": 40,
@@ -1770,17 +1770,17 @@
       "id": "invite_coffee_pat",
       "pattern": "(?:一起|要不要一起|要一起|陪我).{0,4}(?:喝[杯个点]?咖啡|喝[杯个点]?奶茶|喝一杯)|\\b(?:ngopi|kopi)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+ngopi\\b|\\bayo\\s+ngopi\\b",
       "flags": "i",
-      "targetTopicId": "coffee_time",
-      "score": 62,
-      "priority": 105
+      "targetTopicId": "invite_coffee_tea",
+      "score": 66,
+      "priority": 107
     },
     {
       "id": "invite_movie_pat",
-      "pattern": "(?:一起|要不要一起).{0,4}(?:看电影|追剧)|\\bnonton\\s+(?:film\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
+      "pattern": "(?:一起|要不要一起|要一起|陪我).{0,4}(?:看[场部个]?电影|追剧)|\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
       "flags": "i",
-      "targetTopicId": "music_movie",
-      "score": 62,
-      "priority": 104
+      "targetTopicId": "invite_movie_show",
+      "score": 66,
+      "priority": 107
     },
     {
       "id": "invite_eat_pat",
@@ -1976,11 +1976,11 @@
     },
     {
       "id": "invite_movie_gen",
-      "pattern": "(?:一起|要不要一起).{0,4}(?:看电影|追剧)|\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
+      "pattern": "(?:一起|要不要一起|要一起|陪我).{0,4}(?:看[场部个]?电影|追剧)|\\bnonton\\s+(?:film\\s+|bareng\\s+)?yuk\\b|\\byuk\\s+nonton\\b|\\bayo\\s+nonton\\b",
       "flags": "i",
-      "targetTopicId": "music_movie",
-      "score": 56,
-      "priority": 104
+      "targetTopicId": "invite_movie_show",
+      "score": 66,
+      "priority": 107
     },
     {
       "id": "stop_contact_gen",
@@ -2208,11 +2208,11 @@
     },
     {
       "id": "invite_walk_pat",
-      "priority": 103,
+      "priority": 107,
       "pattern": "(?:一起|要不要|要不|出去|出门).{0,4}(?:散[个]?步|走走|出去玩)|\\b(?:jalan(?:-jalan)?|nongkrong)\\s+(?:bareng\\s+)?yuk\\b|\\byuk\\s+(?:jalan(?:-jalan)?|nongkrong)\\b",
       "flags": "i",
-      "targetTopicId": "friends_hangout",
-      "score": 62
+      "targetTopicId": "invite_walk_stroll",
+      "score": 66
     },
     {
       "id": "invite_shop_pat",
@@ -2221,6 +2221,110 @@
       "targetTopicId": "shopping_spree",
       "score": 62,
       "priority": 105
+    },
+    {
+      "id": "before_first_meet_nervous_pat",
+      "pattern": "(?:见面前|见你之前|要见面了?|马上要见面|第一次见面).{0,8}(?:紧张|慌|忐忑|发抖)|\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|pertama)\\b|\\b(?:mau\\s+ketemu|mau\\s+ketemuan|sebelum\\s+ketemu).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b",
+      "flags": "i",
+      "targetTopicId": "before_first_meet_nervous",
+      "score": 70,
+      "priority": 112
+    },
+    {
+      "id": "confirm_date_detail_pat",
+      "pattern": "(?:几点|什么时候|哪儿|哪里|在哪).{0,4}(?:见面|集合|碰面)|\\bjam\\s+berapa\\s+(?:kita\\s+)?ketemu\\b|\\bketemu\\s+di\\s+mana\\b",
+      "flags": "i",
+      "targetTopicId": "confirm_date_detail",
+      "score": 68,
+      "priority": 108
+    },
+    {
+      "id": "ask_free_time_pat",
+      "pattern": "(?:你什么时候|什么时候|周末|这周|下周|明天).{0,4}(?:有空|有时间)(?:吗|呀|啊)?|\\bkapan\\s+(?:kamu\\s+)?ada\\s+waktu\\b|\\bweekend\\s+(?:ini\\s+)?ada\\s+waktu\\b",
+      "flags": "i",
+      "targetTopicId": "ask_free_time",
+      "score": 68,
+      "priority": 108
+    },
+    {
+      "id": "why_no_text_first_pat",
+      "pattern": "(?:为什么|怎么|为啥).{0,4}(?:从来?不先找我|不主动找我|才找我|这么久才找我)|\\bkenapa\\s+(?:kamu\\s+)?(?:jarang|baru)\\s+(?:chat|hubungi)(?:\\s+duluan)?\\b",
+      "flags": "i",
+      "targetTopicId": "why_no_text_first",
+      "score": 66,
+      "priority": 107
+    },
+    {
+      "id": "first_chat_awkward_pat",
+      "pattern": "初识.{0,4}冷场|\\bawal\\s+kenal\\s+agak\\s+canggung\\b",
+      "flags": "i",
+      "targetTopicId": "first_chat_awkward",
+      "score": 64,
+      "priority": 104
+    },
+    {
+      "id": "ask_your_job_pat",
+      "pattern": "在哪高就|做什么工作|什么职业|\\bkerja\\s+apa\\b|\\bkerja\\s+di\\s+mana\\b",
+      "flags": "i",
+      "targetTopicId": "ask_your_job",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "ask_your_hometown_pat",
+      "pattern": "(?:家乡|老家).{0,6}(?:在哪|有什么好吃的|什么地方)|\\basal\\s+(?:kampung\\s+)?mana\\b",
+      "flags": "i",
+      "targetTopicId": "ask_your_hometown",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "on_way_to_meet_pat",
+      "pattern": "(?:正在|马上).{0,4}去见你的路上|去见你的路上|\\b(?:otw|lagi\\s+di\\s+jalan)\\s+(?:mau\\s+)?ketemu\\b",
+      "flags": "i",
+      "targetTopicId": "on_way_to_meet",
+      "score": 67,
+      "priority": 109
+    },
+    {
+      "id": "after_meet_miss_pat",
+      "pattern": "(?:刚|才)分开.{0,6}想你|\\bbaru\\s+(?:pisah|berpisah).{0,12}kangen\\b",
+      "flags": "i",
+      "targetTopicId": "after_meet_miss",
+      "score": 66,
+      "priority": 108
+    },
+    {
+      "id": "plan_second_date_pat",
+      "pattern": "下次.{0,4}(?:还想|一起).{0,4}(?:出去|见面|约会)|\\bmau\\s+jalan\\s+bareng\\s+lagi\\b",
+      "flags": "i",
+      "targetTopicId": "plan_second_date",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "define_relationship_hint_pat",
+      "pattern": "我们算什么关系|我们现在算什么|\\bkita\\s+ini\\s+apa\\s+sih\\b|\\bkita\\s+ini\\s+sebenarnya\\s+apa\\b",
+      "flags": "i",
+      "targetTopicId": "define_relationship_hint",
+      "score": 65,
+      "priority": 106
+    },
+    {
+      "id": "funny_moment_share_pat",
+      "pattern": "笑到肚子疼|\\bketawa\\s+sampai\\s+sakit\\s+perut\\b",
+      "flags": "i",
+      "targetTopicId": "funny_moment_share",
+      "score": 64,
+      "priority": 103
+    },
+    {
+      "id": "late_night_miss_talk_pat",
+      "pattern": "(?:半夜|这么晚|凌晨).{0,4}(?:突然)?想你|\\b(?:tengah\\s+malam|susah\\s+tidur|larut\\s+malam).{0,10}kangen\\s+kamu\\b",
+      "flags": "i",
+      "targetTopicId": "late_night_miss_talk",
+      "score": 66,
+      "priority": 108
     }
   ],
   "ambiguousShortInputs": {
@@ -2959,6 +3063,21 @@
       {
         "id": "invite_call",
         "pattern": "(?:一起|要不要|方便|晚上|等会|一会).{0,5}(?:打[个通]?电话|打语音|语音聊|连麦|开语音)|(?:打[个通]?电话|打语音|语音聊)(?:吗|吧|不)|\\b(?:teleponan|telponan|telp|call)\\s+(?:yuk|bareng|nanti|malam\\s+ini)\\b|\\byuk\\s+(?:teleponan|telponan|call)\\b|\\bayo\\s+(?:teleponan|telponan)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meet_pre_nervous",
+        "pattern": "(?:见面|见你|约会|第一?次见面).{0,8}(?:紧张|慌|忐忑|发抖|心跳)|(?:见面前|见你之前|马上要见面|要见面了).{0,8}(?:紧张|慌|忐忑)|\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|date)\\b|\\b(?:mau\\s+ketemu|mau\\s+ketemuan|sebelum\\s+ketemu).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meet_en_route",
+        "pattern": "(?:正在|现在|刚出发).{0,6}(?:去见你|赴约|见你的路上)|\\b(?:otw|on\\s+the\\s+way|lagi\\s+di\\s+jalan)\\s+(?:mau\\s+)?(?:ketemu|ketemuan)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meet_after",
+        "pattern": "(?:刚分开|才分开|见完面|见面后|第一次见面.{0,4}(?:好开心|特别开心|很开心|挺开心))|\\b(?:habis|baru\\s+selesai|seru\\s+banget)\\s+(?:ketemu|ketemuan|pisah)\\b",
         "flags": "i"
       }
     ],

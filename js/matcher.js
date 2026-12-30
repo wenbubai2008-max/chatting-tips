@@ -303,6 +303,17 @@
       if (facts.has('cancelled_meet')) {
         eventState = 'cancelled';
       }
+      if (facts.has('meet_pre_nervous')) {
+        facts.delete('meet_after');
+        if (eventState === 'unknown') eventState = 'planned';
+      }
+      if (facts.has('meet_en_route')) {
+        facts.delete('meet_after');
+        if (eventState === 'unknown' || eventState === 'planned') eventState = 'ongoing';
+      }
+      if (facts.has('meet_after') && !facts.has('meet_pre_nervous')) {
+        eventState = 'completed';
+      }
       if (facts.has('not_offwork')) {
         facts.delete('offwork');
       }

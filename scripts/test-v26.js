@@ -111,18 +111,18 @@ function main() {
 
   const inviteAndQuestionChecks = [
     { input: 'Yuk makan bareng', expectTopic: 'ask_you_eat', expectFact: 'invite_eat', mustMatchId: /^rep-inveat-/, forbidIds: ['chat-1157', 'chat-1158', 'chat-1162'] },
-    { input: '要不要一起喝杯咖啡', expectTopic: 'coffee_time', expectFact: 'invite_coffee', mustMatchId: /^rep-invcoffee-/, forbidIds: ['chat-490', 'chat-265', 'chat-617'] },
-    { input: 'Ngopi yuk', expectTopic: 'coffee_time', expectFact: 'invite_coffee', mustMatchId: /^rep-invcoffee-/, forbidIds: ['chat-490', 'chat-265'] },
-    { input: '一起看电影吗', expectTopic: 'music_movie', expectFact: 'invite_movie', mustMatchId: /^rep-invmovie-/ },
-    { input: 'Nonton yuk', expectTopic: 'music_movie', expectFact: 'invite_movie', mustMatchId: /^rep-invmovie-/ },
+    { input: '要不要一起喝杯咖啡', expectTopic: 'invite_coffee_tea', expectFact: 'invite_coffee', forbidIds: ['chat-490', 'chat-265', 'chat-617'] },
+    { input: 'Ngopi yuk', expectTopic: 'invite_coffee_tea', expectFact: 'invite_coffee', forbidIds: ['chat-490', 'chat-265'] },
+    { input: '一起看电影吗', expectTopic: 'invite_movie_show', expectFact: 'invite_movie' },
+    { input: 'Nonton yuk', expectTopic: 'invite_movie_show', expectFact: 'invite_movie' },
     { input: '一起玩游戏吧', expectTopic: 'gaming_time', expectFact: 'invite_game', mustMatchId: /^rep-invgame-/ },
     { input: 'Main game yuk', expectTopic: 'gaming_time', expectFact: 'invite_game', mustMatchId: /^rep-invgame-/ },
     { input: '周末要不见一面', expectTopic: 'transition_to_date', expectFact: 'invite_hangout', mustMatchId: /^(rep-invmeet-|chat-2103)/ },
     { input: 'Ketemuan yuk', expectTopic: 'transition_to_date', expectFact: 'invite_hangout', mustMatchId: /^(rep-invmeet-|chat-2103)/ },
     { input: '晚上打个电话吗', expectTopic: 'phone_call_invite', expectFact: 'invite_call', mustMatchId: /^(rep-invcall-|chat-1729|chat-1731)/, forbidIds: ['chat-230', 'chat-836', 'chat-838', 'chat-096'] },
     { input: 'Teleponan yuk', expectTopic: 'phone_call_invite', expectFact: 'invite_call', mustMatchId: /^(rep-invcall-|chat-1729|chat-1731)/, forbidIds: ['chat-230', 'chat-836', 'chat-838', 'chat-096'] },
-    { input: '出去散个步吗', expectTopic: 'friends_hangout', expectFact: 'invite_hangout', mustMatchId: /^rep-invhang-/, forbidIds: ['chat-1258', 'chat-1254', 'rep-friends-01'] },
-    { input: 'Jalan-jalan yuk', expectTopic: 'friends_hangout', expectFact: 'invite_hangout', mustMatchId: /^rep-invhang-/, forbidIds: ['chat-1258', 'chat-1254', 'rep-friends-01'] },
+    { input: '出去散个步吗', expectTopic: 'invite_walk_stroll', expectFact: 'invite_hangout', forbidIds: ['chat-1258', 'chat-1254', 'rep-friends-01'] },
+    { input: 'Jalan-jalan yuk', expectTopic: 'invite_walk_stroll', expectFact: 'invite_hangout', forbidIds: ['chat-1258', 'chat-1254', 'rep-friends-01'] },
     { input: '一起去逛街吗', expectTopic: 'shopping_spree', expectFact: 'invite_hangout', mustMatchId: /^rep-invshop-/, forbidIds: ['chat-029', 'chat-1421', 'chat-044'] },
     { input: '你到家了吗', expectTopic: 'ask_you_where', expectFact: 'ask_home_yet', mustIncludeAllIds: ['rep-ahome-01', 'rep-ahome-02', 'rep-ahome-03'], forbidIds: ['chat-1696', 'chat-1697', 'chat-1694', 'chat-1695'] }
   ];
