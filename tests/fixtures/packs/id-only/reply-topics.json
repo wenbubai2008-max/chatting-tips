@@ -1157,7 +1157,7 @@
           "breakfast"
         ],
         "text": {
-          "id": "Pagi-pagi gini jangan dibiarin kosong perutnya. Lebih pengen roti, bubur, atau sarapan yang anget nih?"
+          "id": "Perut pagi jangan dibiarkan kosong kelamaan, cari yang hangat atau roti simpel aja udah aman."
         }
       },
       {
@@ -1226,7 +1226,7 @@
         ],
         "mealType": "dinner",
         "text": {
-          "id": "Malam gini perutnya pasti udah kasih kode nih. Lagi pengen makan berat atau yang simpel aja?"
+          "id": "Malam belum makan pasti mulai berasa lemas. Pilih yang paling gampang dijangkau aja dulu."
         }
       },
       {
@@ -1811,7 +1811,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Hitungan mundur jam pulang udah mulai nih! Hati-hati jangan sampai kebawa kerjaan pas udah beres."
+          "id": "Hitungan mundur udah bunyi nih! Tinggal beresin sisanya pelan-pelan."
         }
       },
       {
@@ -1910,7 +1910,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Matanya udah mode malam tapi kerjaannya masih ngotot lembur. Coba cuci muka dulu sebentar."
+          "id": "Matamu udah tanda tangan surat pulang, tapi kerjaan masih belum mau melepasmu."
         }
       },
       {
@@ -3697,7 +3697,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Izin resminya keluar nih: kamu bebas ganggu aku kapan aja kalau lagi kangen."
+          "id": "Izin resminya udah keluar: kapan pun kangen, aku selalu masuk daftar aman buat diganggu."
         }
       },
       {
@@ -4822,7 +4822,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Kayaknya baterai semangat kerjanya lagi mode hemat daya nih. Mulai dari yang paling gampang dulu aja."
+          "id": "Kayaknya semangat kerjanya lagi masuk mode hemat daya. Mulai dari yang paling enteng dulu aja."
         }
       },
       {
@@ -4890,7 +4890,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Sip, selera makannya lagi cuti sebentar ya. Minum air putih dulu aja biar tetap segar."
+          "id": "Sip, nafsu makannya lagi minta jeda sebentar. Nggak usah dipaksa dulu."
         }
       },
       {
@@ -5147,7 +5147,7 @@
           "validate"
         ],
         "text": {
-          "id": "Syukur deh kalau nggak capek! Berarti masih punya tenaga buat aktivitas hari ini."
+          "id": "Syukur deh kalau nggak capek. Berarti energimu masih aman hari ini."
         }
       },
       {
@@ -5213,7 +5213,7 @@
           "validate"
         ],
         "text": {
-          "id": "Oh syukur deh kalau nggak marah. Tadi aku cuma pengen mastiin aja."
+          "id": "Oke, lega deh kalau nggak marah. Tadi aku cuma pengen mastiin biar nggak salah paham."
         }
       },
       {
@@ -5997,7 +5997,7 @@
           "curiosity"
         ],
         "text": {
-          "id": "Lagi ngurusin urusan makan nih. Kamu sendiri gimana, hari ini makan enak apa?"
+          "id": "Aman kok, aku udah mikirin urusan makan. Kamu sendiri hari ini makan apa?"
         }
       },
       {
@@ -6417,7 +6417,7 @@
           "reversal"
         ],
         "text": {
-          "id": "Misi pulang ke rumah sukses! Sekarang waktunya masuk mode rebahan ya? 😄"
+          "id": "Sampai rumah juga akhirnya! Sekarang resmi boleh ganti ke mode santai."
         }
       },
       {
@@ -6587,7 +6587,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Hujannya kayak cuma nungguin kamu masuk rumah dulu baru resmi selesai tugas."
+          "id": "Begitu kamu masuk rumah, hujannya juga ikut pulang kerja."
         }
       },
       {
@@ -6784,7 +6784,7 @@
           "reversal"
         ],
         "text": {
-          "id": "Waduh, kantor kamu nggak mau kasih kasur sekalian nih? 😄 Semangat ya, semoga cepat kelar!"
+          "id": "Kayaknya kantormu lebih nggak rela kamu pulang dibanding aku."
         }
       },
       {
@@ -6881,7 +6881,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Revisi tujuh kali cuma buat ngasih perjalanan nostalgia ke versi pertama. Insting pertamamu emang juara."
+          "id": "Revisi tujuh kali cuma buat pulang kampung ke versi pertama. Insting awalmu juara sih."
         }
       },
       {
@@ -8830,7 +8830,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Rasio seleksi 1 dari 100 itu udah sekelas fotografer majalah nih! Penasaran sama yang terpilih."
+          "id": "Seleksi 1 dari 100 tuh udah sekelas kurator pameran. Yang lolos pasti spesial banget."
         }
       },
       {
@@ -10482,7 +10482,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Tiba-tiba semua drama kerjaan kelihatan kecil pas saldo baru masuk ya! Jangan lupa sisihin sedikit buat self-reward."
+          "id": "Begitu saldo masuk, semua drama kantor mendadak berubah jadi efek samping kecil."
         }
       },
       {
@@ -11059,6 +11059,24 @@
       },
       {
         "ref": "chat-1999"
+      },
+      {
+        "ref": "chat-2041",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2042",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2043",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
       }
     ]
   },
@@ -12261,6 +12279,42 @@
       },
       {
         "ref": "chat-1506"
+      },
+      {
+        "ref": "chat-2086",
+        "direction": "natural",
+        "stageMin": 3,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2087",
+        "direction": "fun",
+        "stageMin": 3,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2088",
+        "direction": "heartfelt",
+        "stageMin": 3,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2089",
+        "direction": "natural",
+        "stageMin": 3,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2090",
+        "direction": "fun",
+        "stageMin": 3,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2091",
+        "direction": "heartfelt",
+        "stageMin": 3,
+        "surprise": 44
       }
     ]
   },
@@ -13286,7 +13340,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Mode recharge penuh emang sering kelihatan kayak nggak ngapa-ngapain, padahal itu investasi biar besok nggak crash."
+          "id": "Nggak ngapa-ngapain itu sebenarnya lagi ngasih cuti buat otakmu biar besok nggak mogok."
         }
       },
       {
@@ -18052,7 +18106,7 @@
           "light_tease"
         ],
         "text": {
-          "id": "Boleh banget, tapi janji jangan marah kalau aku masih butuh digendong ya."
+          "id": "Boleh banget, tapi kalau mainku agak aneh nanti pura-pura nggak kenal aja ya."
         }
       },
       {
@@ -18332,7 +18386,7 @@
           "validate"
         ],
         "text": {
-          "id": "Wajar banget habis shift malam pengen diam dulu. Nggak usah dipaksa ngobrol, istirahat aja."
+          "id": "Oke, berarti tugas ngobrol hari ini juga aku kasih libur."
         }
       },
       {
@@ -18354,7 +18408,7 @@
           "validate"
         ],
         "text": {
-          "id": "Habis begadang satu malam pasti berat banget. Rebahin aja badanmu, aku nggak ganggu dulu."
+          "id": "Habis begadang semalaman pasti berat. Rebahin dulu aja, nanti pas udah seger baru kita ngobrol lagi."
         }
       },
       {
@@ -18827,6 +18881,568 @@
       },
       {
         "ref": "chat-1815"
+      }
+    ]
+  },
+  {
+    "id": "just_added_contact",
+    "name": "Baru bertukar kontak",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "baru add",
+      "baru save nomor",
+      "baru simpan kontak",
+      "baru berteman"
+    ],
+    "options": [
+      {
+        "ref": "chat-2044",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2045",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2046",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2047",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 44
+      },
+      {
+        "ref": "chat-2048",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2049",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 38
+      }
+    ]
+  },
+  {
+    "id": "dry_reply_short",
+    "name": "Balasan singkat",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "haha",
+      "wkwk",
+      "iya nih",
+      "sip",
+      "oke deh",
+      "hmm"
+    ],
+    "options": [
+      {
+        "ref": "chat-2050",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2051",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2052",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2053",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2054",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2055",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 38
+      }
+    ]
+  },
+  {
+    "id": "long_time_no_chat",
+    "name": "Lama tidak ngobrol",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "lama nggak chat",
+      "udah lama nggak ngobrol",
+      "kangen ngobrol lagi"
+    ],
+    "options": [
+      {
+        "ref": "chat-2056",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2057",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2058",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2059",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2060",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2061",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "tiny_daily_share",
+    "name": "Berbagi hal kecil",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "tadi lihat",
+      "hal kecil hari ini",
+      "iseng cerita"
+    ],
+    "options": [
+      {
+        "ref": "chat-2062",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2063",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2064",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2065",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2066",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2067",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "small_win_brag",
+    "name": "Pencapaian kecil",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "hebat kan aku",
+      "puji dong",
+      "akhirnya berhasil juga"
+    ],
+    "options": [
+      {
+        "ref": "chat-2068",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2069",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2070",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 44
+      },
+      {
+        "ref": "chat-2071",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2072",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2073",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      }
+    ]
+  },
+  {
+    "id": "minor_bad_luck",
+    "name": "Sial kecil sehari-hari",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "sial banget hari ini",
+      "apes banget",
+      "kenapa sih hari ini"
+    ],
+    "options": [
+      {
+        "ref": "chat-2074",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2075",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2076",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2077",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2078",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2079",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "why_no_text_first",
+    "name": "Jarang chat duluan",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "kok nggak pernah chat duluan",
+      "kenapa nggak nyapa duluan"
+    ],
+    "options": [
+      {
+        "ref": "chat-2080",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2081",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2082",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2083",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2084",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2085",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "first_date_after",
+    "name": "Setelah ketemu pertama kali",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "seneng banget ketemu hari ini",
+      "habis ketemu kamu"
+    ],
+    "options": [
+      {
+        "ref": "chat-2092",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2093",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2094",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2095",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2096",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2097",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "transition_to_date",
+    "name": "Ajak ketemu langsung",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "kapan ketemu",
+      "ketemuan yuk",
+      "pengen ketemu langsung"
+    ],
+    "options": [
+      {
+        "ref": "chat-2098",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2099",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2100",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2101",
+        "direction": "natural",
+        "stageMin": 2,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2102",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2103",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "outfit_selfie_share",
+    "name": "Selfie dan outfit",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "lihat outfitku",
+      "foto selfie baru",
+      "cek storyku"
+    ],
+    "options": [
+      {
+        "ref": "chat-2104",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2105",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2106",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2107",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2108",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2109",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
       }
     ]
   }

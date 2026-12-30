@@ -1601,6 +1601,608 @@
       "icon": "dice",
       "randomPool": true,
       "options": []
+    },
+    {
+      "id": "just_added",
+      "label": "Baru berteman",
+      "subtitle": "Sapaan santai tanpa canggung",
+      "icon": "spark",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-ja-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Halo, akhirnya resmi berteman juga di sini! Hari ini sibuk nggak?"
+          }
+        },
+        {
+          "optionId": "op-ja-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 54,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Biar nggak kaku: biasanya kamu tim balas cepat atau tim mikir dulu baru balas?"
+          }
+        },
+        {
+          "optionId": "op-ja-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "id": "Senang banget bisa kenalan. Semoga kita bisa jadi teman ngobrol yang nyaman ya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dry_revive",
+      "label": "Cairkan suasana",
+      "subtitle": "Ganti sudut obrolan saat sepi",
+      "icon": "refresh",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful"
+      ],
+      "options": [
+        {
+          "optionId": "op-dr-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 76,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Eh ganti topik ringan yuk—makanan terakhir yang bikin kamu puas banget apa?"
+          }
+        },
+        {
+          "optionId": "op-dr-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 56,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Resmi ya, aku tutup sesi hening barusan! Pilih angka 1 sampai 3 buat pertanyaan acak."
+          }
+        },
+        {
+          "optionId": "op-dr-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 42,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "validate"
+          ],
+          "text": {
+            "id": "Kalau lagi nggak banyak cerita juga nggak apa-apa, kita santai aja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "story_react",
+      "label": "Tanggapi story",
+      "subtitle": "Tanggapi status atau story dengan alami",
+      "icon": "image",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-sr-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Suka banget sama suasana foto barusan! Itu diambil di mana?"
+          }
+        },
+        {
+          "optionId": "op-sr-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 54,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Visualnya estetik banget nih, kayaknya bukan hasil jepretan asal pencet."
+          }
+        },
+        {
+          "optionId": "op-sr-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "validate"
+          ],
+          "text": {
+            "id": "Kelihatan jelas kamu lagi menikmati momen itu. Senang ikut lihatnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "rain_open",
+      "label": "Sapaan hujan",
+      "subtitle": "Mulai obrolan dari cuaca",
+      "icon": "cloud",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-ro-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 34,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Di sini tiba-tiba hujan nih. Tempatmu ikut hujan juga nggak?"
+          }
+        },
+        {
+          "optionId": "op-ro-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 52,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 78,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Hujan sore gini musuh terbesar niat produktif. Kamu masih aman kerja atau udah ngantuk?"
+          }
+        },
+        {
+          "optionId": "op-ro-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "id": "Kalau masih di luar, hati-hati di jalan ya. Semoga nggak kehujanan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food_open",
+      "label": "Obrolan makanan",
+      "subtitle": "Dekatkan suasana lewat makanan",
+      "icon": "utensils",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-fo-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Tiba-tiba kepikiran menu enak buat nanti. Kamu paling sering ngidam apa?"
+          }
+        },
+        {
+          "optionId": "op-fo-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 54,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Tes selera penting: makanan berkuah hangat atau yang renyah gurih?"
+          }
+        },
+        {
+          "optionId": "op-fo-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "id": "Jangan sampai kelewat jam makan gara-gara sibuk hari ini ya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "after_work",
+      "label": "Selesai kerja",
+      "subtitle": "Mulai obrolan santai malam hari",
+      "icon": "sun",
+      "sceneType": "daily",
+      "targetRewards": [
+        "relief",
+        "warmth"
+      ],
+      "options": [
+        {
+          "optionId": "op-aw-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 34,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Akhirnya masuk jam santai juga. Hari ini berat banget atau lumayan?"
+          }
+        },
+        {
+          "optionId": "op-aw-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 52,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 78,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Kalau energi hari ini diukur pakai persen, sekarang sisa berapa?"
+          }
+        },
+        {
+          "optionId": "op-aw-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "id": "Apa pun yang bikin pusing tadi, tinggalin dulu buat besok. Malam ini waktunya istirahat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "birthday_eve",
+      "label": "Ulang tahun & momen",
+      "subtitle": "Ucapan hangat yang tidak berlebihan",
+      "icon": "gift",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-be-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "validate"
+          ],
+          "text": {
+            "id": "Selamat di hari spesialmu! Semoga hal baik selalu gampang nemuin kamu tahun ini."
+          }
+        },
+        {
+          "optionId": "op-be-2",
+          "direction": "fun",
+          "stageMin": 2,
+          "surprise": 54,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Hari spesial artinya bebas makan yang paling disuka tanpa merasa bersalah!"
+          }
+        },
+        {
+          "optionId": "op-be-3",
+          "direction": "heartfelt",
+          "stageMin": 2,
+          "surprise": 42,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "id": "Senang banget bisa ikut nyaksiin satu lagi hari baikmu. Semoga selalu sehat dan tenang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "late_night_soft",
+      "label": "Obrolan malam tenang",
+      "subtitle": "Lembut dan tidak memaksa",
+      "icon": "moon",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-ln-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Masih melek jam segini—lagi santai atau masih ada yang kepikiran?"
+          }
+        },
+        {
+          "optionId": "op-ln-2",
+          "direction": "fun",
+          "stageMin": 2,
+          "surprise": 50,
+          "warmth": 78,
+          "clarity": 94,
+          "engagement": 76,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Klub begadang malam ini resmi dibuka. Ada cerita ringan buat temen ngobrol?"
+          }
+        },
+        {
+          "optionId": "op-ln-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 72,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "id": "Kalau udah ngantuk langsung tidur aja ya, pesanku bisa dibaca besok pagi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "post_date",
+      "label": "Setelah ketemuan",
+      "subtitle": "Lanjutkan kesan baik setelah ketemu",
+      "icon": "heart",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "playful"
+      ],
+      "options": [
+        {
+          "optionId": "op-pd-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "id": "Udah sampai rumah dengan aman kan? Makasih banget buat waktu hari ini ya."
+          }
+        },
+        {
+          "optionId": "op-pd-2",
+          "direction": "fun",
+          "stageMin": 2,
+          "surprise": 54,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "id": "Review jujur pertemuan hari ini: waktunya kurang panjang sedikit sih."
+          }
+        },
+        {
+          "optionId": "op-pd-3",
+          "direction": "heartfelt",
+          "stageMin": 2,
+          "surprise": 42,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "id": "Habis ketemu hari ini rasanya jauh lebih nyaman. Nggak sabar buat cerita berikutnya."
+          }
+        }
+      ]
     }
   ]
 }

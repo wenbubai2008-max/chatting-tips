@@ -1601,6 +1601,608 @@
       "icon": "dice",
       "randomPool": true,
       "options": []
+    },
+    {
+      "id": "just_added",
+      "label": "刚加好友",
+      "subtitle": "自然破冰不尴尬",
+      "icon": "spark",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-ja-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "你好呀，终于正式加上好友啦！今天忙不忙？"
+          }
+        },
+        {
+          "optionId": "op-ja-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 54,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "先来个轻松破冰题：你是秒回派，还是先看一眼想半天再回派？"
+          }
+        },
+        {
+          "optionId": "op-ja-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "zh": "很高兴认识你，希望以后能成为聊得轻松的朋友。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dry_revive",
+      "label": "冷场救场",
+      "subtitle": "聊不动时换个角度",
+      "icon": "refresh",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful"
+      ],
+      "options": [
+        {
+          "optionId": "op-dr-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 76,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "换个轻松点的话题吧：最近吃到过最满意的一顿饭是什么？"
+          }
+        },
+        {
+          "optionId": "op-dr-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 56,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "我宣布刚才的冷场正式结束了！1到3选一个数字，我随机抛个好玩的问题。"
+          }
+        },
+        {
+          "optionId": "op-dr-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 42,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "validate"
+          ],
+          "text": {
+            "zh": "要是这会儿没什么想说的也没关系，安静待着也挺舒服的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "story_react",
+      "label": "回应动态",
+      "subtitle": "自然接住朋友圈/Story",
+      "icon": "image",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-sr-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "你刚才那条动态氛围真不错，是在哪儿拍的呀？"
+          }
+        },
+        {
+          "optionId": "op-sr-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 54,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "这构图也太有质感了，一看就不是随便咔嚓一下拍出来的。"
+          }
+        },
+        {
+          "optionId": "op-sr-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "validate"
+          ],
+          "text": {
+            "zh": "能看得出来你当时挺开心挺放松的，看着心情也跟着变好。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rain_open",
+      "label": "下雨开场",
+      "subtitle": "借天气自然联系",
+      "icon": "cloud",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-ro-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 34,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "我这边突然下雨了，你那边天气怎么样？"
+          }
+        },
+        {
+          "optionId": "op-ro-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 52,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 78,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "这种下雨天简直是工作热情的最大天敌，你那边还清醒吗？"
+          }
+        },
+        {
+          "optionId": "op-ro-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "zh": "如果你这会儿还在外面记得注意安全，别淋着雨啦。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food_open",
+      "label": "美食分享",
+      "subtitle": "用吃的拉近距离",
+      "icon": "utensils",
+      "sceneType": "daily",
+      "targetRewards": [
+        "playful",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-fo-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "突然开始纠结今天吃什么了，你平时最常念叨的一道菜是什么？"
+          }
+        },
+        {
+          "optionId": "op-fo-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 54,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "来做个灵魂口味测试：热乎带汤派，还是酥脆重口派？"
+          }
+        },
+        {
+          "optionId": "op-fo-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "zh": "今天再忙也别忘了按时好好吃顿饭呀。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "after_work",
+      "label": "下班闲聊",
+      "subtitle": "晚上轻松接上话",
+      "icon": "sun",
+      "sceneType": "daily",
+      "targetRewards": [
+        "relief",
+        "warmth"
+      ],
+      "options": [
+        {
+          "optionId": "op-aw-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 34,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "终于到了可以放松的时间啦，今天过得累不累？"
+          }
+        },
+        {
+          "optionId": "op-aw-2",
+          "direction": "fun",
+          "stageMin": 1,
+          "surprise": 52,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 78,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "如果今天用手机电量来算，你现在还剩百分之几？"
+          }
+        },
+        {
+          "optionId": "op-aw-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "zh": "今天不管有什么烦心事都先留在白天，晚上好好喘口气。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "birthday_eve",
+      "label": "生日与节日",
+      "subtitle": "温暖但不油腻的祝福",
+      "icon": "gift",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-be-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "validate"
+          ],
+          "text": {
+            "zh": "祝你特别的日子开心呀，希望接下来好事都顺顺利利找到你。"
+          }
+        },
+        {
+          "optionId": "op-be-2",
+          "direction": "fun",
+          "stageMin": 2,
+          "surprise": 54,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "这种特别的日子，理应拥有毫无愧疚感地大吃一顿的特权。"
+          }
+        },
+        {
+          "optionId": "op-be-3",
+          "direction": "heartfelt",
+          "stageMin": 2,
+          "surprise": 42,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "zh": "很高兴能陪你一起跨过这个重要的日子，愿你一直平安顺遂。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "late_night_soft",
+      "label": "深夜轻聊",
+      "subtitle": "安静柔和不压迫",
+      "icon": "moon",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "understanding"
+      ],
+      "options": [
+        {
+          "optionId": "op-ln-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "这么晚还醒着呀，是在放松刷手机还是有什么事在想？"
+          }
+        },
+        {
+          "optionId": "op-ln-2",
+          "direction": "fun",
+          "stageMin": 2,
+          "surprise": 50,
+          "warmth": 78,
+          "clarity": 94,
+          "engagement": 76,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "今晚的深夜小茶馆正常营业中，要不要来坐会儿随便聊两句？"
+          }
+        },
+        {
+          "optionId": "op-ln-3",
+          "direction": "heartfelt",
+          "stageMin": 1,
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 72,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "zh": "困了就直接睡吧，不用硬撑着回我，明天醒了再看也一样。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "post_date",
+      "label": "见面之后",
+      "subtitle": "自然延续好感",
+      "icon": "heart",
+      "sceneType": "daily",
+      "targetRewards": [
+        "warmth",
+        "playful"
+      ],
+      "options": [
+        {
+          "optionId": "op-pd-1",
+          "direction": "natural",
+          "stageMin": 1,
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding"
+          ],
+          "technique": [
+            "detail"
+          ],
+          "text": {
+            "zh": "安全到家了吗？今天见面真的很开心，谢谢你抽出时间。"
+          }
+        },
+        {
+          "optionId": "op-pd-2",
+          "direction": "fun",
+          "stageMin": 2,
+          "surprise": 54,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "playful"
+          ],
+          "technique": [
+            "light_tease"
+          ],
+          "text": {
+            "zh": "今日见面真实评价：哪哪都挺好，唯一缺点就是时间过太快。"
+          }
+        },
+        {
+          "optionId": "op-pd-3",
+          "direction": "heartfelt",
+          "stageMin": 2,
+          "surprise": 42,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "warmth"
+          ],
+          "technique": [
+            "care"
+          ],
+          "text": {
+            "zh": "见完面之后感觉更踏实舒服了，挺期待咱们下一次再见面。"
+          }
+        }
+      ]
     }
   ]
 }

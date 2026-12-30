@@ -1172,7 +1172,7 @@
           "breakfast"
         ],
         "text": {
-          "zh": "早上可别空着肚子呀，想吃点热乎的粥面，还是随便来点面包垫垫？"
+          "zh": "早上先随便垫点热乎的，哪怕一片面包也比空着胃舒服。"
         }
       },
       {
@@ -1241,7 +1241,7 @@
         ],
         "mealType": "dinner",
         "text": {
-          "zh": "晚饭可不能省呀，今天想吃点丰盛的，还是随便来碗热汤面？"
+          "zh": "晚饭拖这么晚挺饿了吧，先找最顺手的那口热乎的垫上。"
         }
       },
       {
@@ -1829,7 +1829,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "下班倒计时启动！收拾东西的节奏可以慢慢开始了。"
+          "zh": "下班倒计时已经响起来啦，剩下的慢慢收个尾。"
         }
       },
       {
@@ -1928,7 +1928,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "眼睛已经申请下班了，手头的活还在加班，起来活动两分钟提提神吧。"
+          "zh": "眼皮都已经递交辞职信了，手头的活还在挽留你。"
         }
       },
       {
@@ -3722,7 +3722,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "正式批准你随时“打扰”我，这种消息多来一点才好。"
+          "zh": "以后想我就直接发消息，你这边永远有免打扰白名单。"
         }
       },
       {
@@ -4851,7 +4851,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "今天的工作电量明显处于省电模式了，挑件最轻松的先混过去吧。"
+          "zh": "今天的工作电量明显进省电模式了，先挑最轻松的那件应付过去吧。"
         }
       },
       {
@@ -4919,7 +4919,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "好呀，胃口今天临时休假了，先喝口水润润嗓子也挺好。"
+          "zh": "好呀，胃口今天临时放个假，等它回来再吃就行。"
         }
       },
       {
@@ -5176,7 +5176,7 @@
           "validate"
         ],
         "text": {
-          "zh": "不累就好呀，看来今天精力还挺足的。"
+          "zh": "不累就好呀，看来你今天状态挺稳的。"
         }
       },
       {
@@ -5242,7 +5242,7 @@
           "validate"
         ],
         "text": {
-          "zh": "没生气就好呀，我就是顺口确认一下。"
+          "zh": "没生气我就放心啦，刚才只是顺口确认一下。"
         }
       },
       {
@@ -6030,7 +6030,7 @@
           "curiosity"
         ],
         "text": {
-          "zh": "正顾着吃饭这件大事呢，你那边呢，今天吃什么好东西了？"
+          "zh": "放心我有好好管住肚子，你那边今天吃得怎么样？"
         }
       },
       {
@@ -6452,7 +6452,7 @@
           "reversal"
         ],
         "text": {
-          "zh": "回家任务顺利完成！现在是不是该切换成躺平模式了？"
+          "zh": "顺利进门啦，现在可以正式把开关切到放松模式了。"
         }
       },
       {
@@ -6622,7 +6622,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "感觉老天爷就是卡着你关门那一秒才按下暂停键的。"
+          "zh": "你一进门，它也下班了。"
         }
       },
       {
@@ -6821,7 +6821,7 @@
           "reversal"
         ],
         "text": {
-          "zh": "哎呀，你们公司干脆配张床算了。加油呀，祝你早点搞定！"
+          "zh": "我发现你们公司比我还舍不得你走。"
         }
       },
       {
@@ -6918,7 +6918,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "绕了七版只为了隆重请回第一版，说明你最初的直觉简直无敌。"
+          "zh": "改了七版只为了隆重请回第一版，你最初的直觉简直开挂。"
         }
       },
       {
@@ -8878,7 +8878,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "这淘汰率堪比杂志选片呀，那张唯一幸存的肯定很好看。"
+          "zh": "这百里挑一的淘汰率，那张唯一幸存的肯定能当封面了。"
         }
       },
       {
@@ -10538,7 +10538,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "到账那一刻看啥都顺眼了，记得拿一小部分好好犒劳自己一下。"
+          "zh": "工资一到账，之前那些烦恼瞬间像按了静音键。"
         }
       },
       {
@@ -11115,6 +11115,24 @@
       },
       {
         "ref": "chat-1999"
+      },
+      {
+        "ref": "chat-2041",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2042",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2043",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
       }
     ]
   },
@@ -12322,6 +12340,42 @@
       },
       {
         "ref": "chat-1506"
+      },
+      {
+        "ref": "chat-2086",
+        "direction": "natural",
+        "stageMin": 3,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2087",
+        "direction": "fun",
+        "stageMin": 3,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2088",
+        "direction": "heartfelt",
+        "stageMin": 3,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2089",
+        "direction": "natural",
+        "stageMin": 3,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2090",
+        "direction": "fun",
+        "stageMin": 3,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2091",
+        "direction": "heartfelt",
+        "stageMin": 3,
+        "surprise": 44
       }
     ]
   },
@@ -13350,7 +13404,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "其实你今天干了件大事——给大脑做了系统维护，不算虚度。"
+          "zh": "你今天其实干了件大事——给大脑批了一天年假。"
         }
       },
       {
@@ -18122,7 +18176,7 @@
           "light_tease"
         ],
         "text": {
-          "zh": "可以呀，不过先说好，待会儿如果我有点坑你可别嫌弃。"
+          "zh": "可以呀，不过待会儿如果我操作有点下饭，你假装不认识我。"
         }
       },
       {
@@ -18402,7 +18456,7 @@
           "validate"
         ],
         "text": {
-          "zh": "刚下夜班脑子肯定放空了，不想说话就安静歇着吧。"
+          "zh": "好，那今天聊天的工作也给你放假。"
         }
       },
       {
@@ -18424,7 +18478,7 @@
           "validate"
         ],
         "text": {
-          "zh": "熬完一整晚真的累坏了，什么都别管，先好好睡一觉。"
+          "zh": "熬了一整晚肯定掏空了，先安静歇着，等你睡醒了再慢慢聊。"
         }
       },
       {
@@ -18898,6 +18952,563 @@
       },
       {
         "ref": "chat-1815"
+      }
+    ]
+  },
+  {
+    "id": "just_added_contact",
+    "name": "刚加联系方式",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "刚加上",
+      "刚加好友",
+      "刚加微信"
+    ],
+    "options": [
+      {
+        "ref": "chat-2044",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2045",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2046",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2047",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 44
+      },
+      {
+        "ref": "chat-2048",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2049",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 38
+      }
+    ]
+  },
+  {
+    "id": "dry_reply_short",
+    "name": "简短回复救场",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "嗯",
+      "哦",
+      "好吧",
+      "haha"
+    ],
+    "options": [
+      {
+        "ref": "chat-2050",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2051",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2052",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2053",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2054",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2055",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 38
+      }
+    ]
+  },
+  {
+    "id": "long_time_no_chat",
+    "name": "久未联系重连",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "好久没聊",
+      "很久没联系"
+    ],
+    "options": [
+      {
+        "ref": "chat-2056",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2057",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2058",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2059",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2060",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2061",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "tiny_daily_share",
+    "name": "微小日常分享",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "跟你说件小事",
+      "刚才路过",
+      "今天看到"
+    ],
+    "options": [
+      {
+        "ref": "chat-2062",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2063",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2064",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2065",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2066",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2067",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "small_win_brag",
+    "name": "小成就小得意",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "我厉害吧",
+      "夸我",
+      "搞定了终于"
+    ],
+    "options": [
+      {
+        "ref": "chat-2068",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2069",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 58
+      },
+      {
+        "ref": "chat-2070",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 44
+      },
+      {
+        "ref": "chat-2071",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2072",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2073",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      }
+    ]
+  },
+  {
+    "id": "minor_bad_luck",
+    "name": "倒霉小事吐槽",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "今天好倒霉",
+      "怎么这么背",
+      "真倒霉"
+    ],
+    "options": [
+      {
+        "ref": "chat-2074",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2075",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2076",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2077",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2078",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2079",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "why_no_text_first",
+    "name": "质疑不主动联系",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "你怎么不主动找我",
+      "为什么不主动联系"
+    ],
+    "options": [
+      {
+        "ref": "chat-2080",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2081",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2082",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2083",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2084",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2085",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "first_date_after",
+    "name": "初次见面回味",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "今天见面好开心",
+      "回家路上一直想到你"
+    ],
+    "options": [
+      {
+        "ref": "chat-2092",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2093",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2094",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2095",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2096",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2097",
+        "direction": "heartfelt",
+        "stageMin": 2,
+        "surprise": 44
+      }
+    ]
+  },
+  {
+    "id": "transition_to_date",
+    "name": "自然邀约线下见面",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "什么时候见面",
+      "想见你了"
+    ],
+    "options": [
+      {
+        "ref": "chat-2098",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2099",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2100",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2101",
+        "direction": "natural",
+        "stageMin": 2,
+        "surprise": 40
+      },
+      {
+        "ref": "chat-2102",
+        "direction": "fun",
+        "stageMin": 2,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2103",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
+      }
+    ]
+  },
+  {
+    "id": "outfit_selfie_share",
+    "name": "自拍穿搭与动态",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "safety": false,
+    "targetRewards": [
+      "understanding",
+      "warmth",
+      "playful"
+    ],
+    "keys": [
+      "看我新衣服",
+      "刚拍的自拍",
+      "看我朋友圈"
+    ],
+    "options": [
+      {
+        "ref": "chat-2104",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 36
+      },
+      {
+        "ref": "chat-2105",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 56
+      },
+      {
+        "ref": "chat-2106",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 42
+      },
+      {
+        "ref": "chat-2107",
+        "direction": "natural",
+        "stageMin": 1,
+        "surprise": 38
+      },
+      {
+        "ref": "chat-2108",
+        "direction": "fun",
+        "stageMin": 1,
+        "surprise": 54
+      },
+      {
+        "ref": "chat-2109",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "surprise": 40
       }
     ]
   }
