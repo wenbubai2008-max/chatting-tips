@@ -1,0 +1,6 @@
+dist/
+node_modules/
+*.tmp
+.DS_Store
+translations/*/export-*.jsonl
+translations/*/export-*.csv

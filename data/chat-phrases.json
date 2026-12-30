@@ -2150,7 +2150,15 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "resultState": "pending",
+      "requires": [
+        "waiting_result"
+      ],
+      "excludes": [
+        "result_positive",
+        "result_negative"
+      ]
     },
     {
       "id": "chat-066",
@@ -2183,6 +2191,11 @@
       "intent": "share",
       "requires": [
         "checkup"
+      ],
+      "excludes": [
+        "cancelled",
+        "result_positive",
+        "result_negative"
       ]
     },
     {
@@ -4845,7 +4858,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -4912,7 +4927,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -5034,7 +5051,16 @@
       "subject": "family",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
+      ]
     },
     {
       "id": "chat-158",
@@ -7761,7 +7787,13 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "relativeTime": "tomorrow",
+      "excludes": [
+        "today",
+        "past",
+        "cancelled"
+      ]
     },
     {
       "id": "chat-239",
@@ -9029,7 +9061,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "busy_week"
+      ]
     },
     {
       "id": "chat-277",
@@ -12922,7 +12957,7 @@
       ],
       "direction": "natural",
       "qualityScore": 91,
-      "subject": "mother",
+      "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
       "intent": "share"
@@ -16751,7 +16786,16 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
+      ]
     },
     {
       "id": "chat-518",
@@ -16898,7 +16942,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -16935,7 +16981,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -17210,7 +17258,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -18027,7 +18077,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -18101,7 +18153,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -18534,7 +18588,16 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
+      ]
     },
     {
       "id": "chat-571",
@@ -18781,7 +18844,16 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
+      ]
     },
     {
       "id": "chat-579",
@@ -19162,7 +19234,9 @@
         "failed",
         "no_raise",
         "exam_fail",
-        "no_promotion"
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
       ]
     },
     {
@@ -21652,7 +21726,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "weekend_busy"
+      ]
     },
     {
       "id": "chat-667",
@@ -22170,7 +22247,7 @@
       "categoryId": "comfort_care",
       "category": "安慰和陪伴",
       "situation": "对方刚和家里通完电话，挂了之后觉得屋里更安静了",
-      "stageMin": 2,
+      "stageMin": 1,
       "relationship": "熟悉",
       "text": {
         "zh": "挂掉家里电话那一瞬间，房间确实会突然显得特别空。我这会儿有空，陪你随便聊会儿，把房间填热闹点。",
@@ -22236,7 +22313,7 @@
       "categoryId": "comfort_care",
       "category": "安慰和陪伴",
       "situation": "对方翻到以前在家拍的照片，感慨很久没回去了",
-      "stageMin": 2,
+      "stageMin": 1,
       "relationship": "熟悉",
       "text": {
         "zh": "旧照片最容易勾起回忆了，平时忙着往前赶，偶尔停下来想念家里也是很温暖的事。",
@@ -22360,7 +22437,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "presentation"
+      ]
     },
     {
       "id": "chat-689",
@@ -22426,6 +22506,12 @@
       "intent": "share",
       "requires": [
         "waiting_result"
+      ],
+      "eventState": "ongoing",
+      "resultState": "pending",
+      "excludes": [
+        "result_positive",
+        "result_negative"
       ]
     },
     {
@@ -23813,6 +23899,11 @@
       "intent": "share",
       "requires": [
         "hospitalized"
+      ],
+      "eventState": "ongoing",
+      "excludes": [
+        "cancelled",
+        "recovery"
       ]
     },
     {
@@ -23846,6 +23937,12 @@
       "intent": "share",
       "requires": [
         "waiting_result"
+      ],
+      "resultState": "pending",
+      "excludes": [
+        "result_positive",
+        "result_negative",
+        "cancelled"
       ]
     },
     {
@@ -23879,6 +23976,15 @@
       "intent": "share",
       "requires": [
         "checkup"
+      ],
+      "eventState": "planned",
+      "relativeTime": "tomorrow",
+      "excludes": [
+        "today",
+        "completed",
+        "cancelled",
+        "result_positive",
+        "result_negative"
       ]
     },
     {
@@ -23913,6 +24019,9 @@
       "requires": [
         "hospitalized",
         "night_watch"
+      ],
+      "excludes": [
+        "cancelled"
       ]
     },
     {
@@ -23945,7 +24054,19 @@
       "polarity": "affirmative",
       "intent": "share",
       "requires": [
-        "checkup"
+        "checkup",
+        "result_positive"
+      ],
+      "eventState": "completed",
+      "resultState": "positive",
+      "excludes": [
+        "waiting_result",
+        "result_negative",
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion"
       ]
     },
     {
@@ -23979,6 +24100,12 @@
       "intent": "share",
       "requires": [
         "pre_surgery"
+      ],
+      "eventState": "planned",
+      "excludes": [
+        "cancelled",
+        "post_surgery",
+        "result_negative"
       ]
     },
     {
@@ -24012,6 +24139,12 @@
       "intent": "share",
       "requires": [
         "recovery"
+      ],
+      "eventState": "completed",
+      "resultState": "positive",
+      "excludes": [
+        "cancelled",
+        "result_negative"
       ]
     },
     {
@@ -24176,7 +24309,10 @@
       "subject": "family",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "elder_stubborn"
+      ]
     },
     {
       "id": "chat-746",
@@ -25073,7 +25209,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "meeting"
+      ]
     },
     {
       "id": "chat-774",
@@ -25103,7 +25242,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "deadline"
+      ]
     },
     {
       "id": "chat-775",
@@ -26397,7 +26539,16 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "excludes": [
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion",
+        "result_negative",
+        "waiting_result"
+      ]
     },
     {
       "id": "chat-816",

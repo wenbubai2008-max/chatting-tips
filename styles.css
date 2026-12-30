@@ -1385,3 +1385,20 @@ dialog label > textarea {
     bottom: calc(76px + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* V2.2 System Advice / No-Reply Card Separation */
+.phrase-card.card-advice {
+  background: #f5f9f6;
+  border-color: #cfe4d6;
+}
+.card-advice-text {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink, #1f2430);
+  font-weight: 500;
+  margin: 6px 0 8px;
+}
+.advice-hint {
+  font-size: 0.82rem;
+  color: var(--muted, #6b7280);
+}

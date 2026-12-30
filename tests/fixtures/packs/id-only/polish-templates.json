@@ -3,14 +3,15 @@
   "intents": [
     {
       "id": "doing",
-      "label": "在干嘛",
-      "example": "你在干嘛？",
+      "label": "Lagi ngapain?",
+      "example": "Lagi ngapain?",
       "sceneType": "daily",
       "keys": [
         "lagi apa",
         "lagi ngapain",
         "ngapain",
-        "kamu lagi apa"
+        "kamu lagi apa",
+        "Lagi ngapain?"
       ],
       "options": [
         {
@@ -137,14 +138,16 @@
     },
     {
       "id": "eat",
-      "label": "吃了吗",
-      "example": "吃了吗？",
+      "label": "Sudah makan?",
+      "example": "Udah makan?",
       "sceneType": "daily",
       "keys": [
         "udah makan",
         "sudah makan",
         "makan apa",
-        "udah makan belum"
+        "udah makan belum",
+        "Sudah makan?",
+        "Udah makan?"
       ],
       "options": [
         {
@@ -270,15 +273,719 @@
       ]
     },
     {
+      "id": "sleep_check",
+      "label": "Sudah tidur?",
+      "example": "Udah tidur?",
+      "sceneType": "daily",
+      "keys": [
+        "udah tidur",
+        "belum tidur",
+        "masih bangun",
+        "udah tidur belum",
+        "Sudah tidur?",
+        "Udah tidur?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-sleep-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Masih melek atau udah siap-siap tidur? Kalau udah ngantuk, balas besok aja ya."
+          },
+          "surprise": 36,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Malam ini tim tidur cepat atau tim masih scroll HP? 😄"
+          },
+          "surprise": 60,
+          "warmth": 78,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Cuma mau nyapa pelan, kalau kamu udah tidur nggak apa-apa banget dibalas besok pagi ya."
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Cuma mau cek, jam segini biasanya kamu udah di alam mimpi atau baru mulai santai?"
+          },
+          "surprise": 46,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": [
+            "curiosity",
+            "participation"
+          ],
+          "technique": [
+            "curiosity",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kalau mata kamu udah mulai berat, langsung istirahat ya. Aku cuma pengen mastiin kamu nggak begadang sendirian."
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang masih bangun? Kalau udah di kasur dan ngantuk, langsung tidur aja ya, nggak usah dipaksa balas."
+          },
+          "surprise": 40,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "label": "Aku kangen kamu",
+      "example": "Kangen kamu",
+      "sceneType": "flirt",
+      "keys": [
+        "aku kangen",
+        "kangen kamu",
+        "rindu kamu",
+        "kangen",
+        "Aku kangen kamu",
+        "Kangen kamu"
+      ],
+      "options": [
+        {
+          "optionId": "pol-miss-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Tadi tiba-tiba kepikiran obrolan kita, jadi pengen nyapa kamu sebentar."
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "appreciation"
+          ],
+          "technique": [
+            "callback",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-miss-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Tiba-tiba keinget cerita lucu kamu waktu itu, jadi pengen ngobrol lagi nih. 😄"
+          },
+          "surprise": 56,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "callback",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-miss-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Udah beberapa hari nggak dengar cerita kamu, rasanya ada yang kurang seru nih."
+          },
+          "surprise": 48,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-miss-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Entah kenapa hari ini rasanya pengen banget ngobrol sama kamu."
+          },
+          "surprise": 52,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-miss-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Gawat nih, hari ini kamu muncul di pikiran aku tanpa izin lagi. 😄"
+          },
+          "surprise": 72,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "exaggeration",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-miss-06",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Jujur aja, aku lagi kangen ngobrol sama kamu. Kamu lagi apa sekarang?"
+          },
+          "surprise": 56,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-miss-07",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, aku kangen banget sama kamu hari ini. Pengen cepat-cepat ketemu."
+          },
+          "surprise": 54,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "flirting",
+            "imagination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how_are_you",
+      "label": "Apa kabar akhir-akhir ini?",
+      "example": "Gimana kabarmu akhir-akhir ini?",
+      "sceneType": "daily",
+      "keys": [
+        "apa kabar",
+        "gimana kabarnya",
+        "belakangan gimana",
+        "gimana minggu ini",
+        "Apa kabar akhir-akhir ini?",
+        "Gimana kabarmu akhir-akhir ini?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-how-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Minggu ini hari-hari kamu berjalan lancar, atau lagi banyak kerjaan?"
+          },
+          "surprise": 38,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-how-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Kalau minggu ini dirangkum dalam satu kata, kata apa yang paling pas buat kamu?"
+          },
+          "surprise": 62,
+          "warmth": 78,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "curiosity",
+            "expression",
+            "joy"
+          ],
+          "technique": [
+            "curiosity",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-how-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Belakangan ini ada hal kecil yang bikin kamu senang nggak?"
+          },
+          "surprise": 44,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "expression"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-how-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Semoga minggu ini ramah ya buat kamu. Lagi sibuk banget atau masih sempat istirahat?"
+          },
+          "surprise": 42,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-how-05",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Update dong: belakangan ini lagi sibuk produktif, atau lagi sibuk cari alasan buat santai? 😄"
+          },
+          "surprise": 64,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-how-06",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Belakangan ini kamu baik-baik aja kan? Kalau ada hal seru atau hal yang bikin capek, cerita aja ke aku."
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "security",
+            "understanding",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tired_check",
+      "label": "Hari ini capek nggak?",
+      "example": "Hari ini capek nggak?",
+      "sceneType": "tired",
+      "keys": [
+        "capek nggak",
+        "hari ini capek",
+        "capek gak",
+        "sibuk nggak hari ini",
+        "Hari ini capek nggak?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-tired-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hari ini kegiatan kamu padat banget ya? Semoga sekarang udah bisa sedikit bernapas."
+          },
+          "surprise": 34,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-tired-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Hari ini energi kamu masih sisa berapa persen? 😄"
+          },
+          "surprise": 52,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-tired-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Hari ini kerjaan kamu lancar, atau lumayan menguras tenaga?"
+          },
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "expression"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-tired-04",
+          "stageMin": 2,
+          "direction": "understanding",
+          "text": {
+            "id": "Hari ini lebih banyak capek badan atau capek pikiran?"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "understanding",
+            "expression"
+          ],
+          "technique": [
+            "empathy",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-tired-05",
+          "stageMin": 3,
+          "direction": "accompany",
+          "text": {
+            "id": "Kalau hari ini rasanya berat banget, nggak perlu sok kuat ya. Nanti pas udah santai, cerita aja pelan-pelan."
+          },
+          "surprise": 32,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-tired-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "id": "Sayang, hari ini pasti capek ya. Kalau lagi nggak ada tenaga buat ngetik panjang, cukup kirim satu emoji aja."
+          },
+          "surprise": 36,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offwork_check",
+      "label": "Sudah pulang kerja?",
+      "example": "Udah pulang kerja?",
+      "sceneType": "daily",
+      "keys": [
+        "udah pulang kerja",
+        "udah kelar kerja",
+        "udah selesai kerja",
+        "udah pulang",
+        "Sudah pulang kerja?",
+        "Udah pulang kerja?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-off-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Udah selesai kerja atau masih di jalan? Hati-hati pulangnya ya."
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-off-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Udah resmi bebas dari kerjaan hari ini belum? 😄"
+          },
+          "surprise": 58,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-off-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Jam segini udah waktunya pulang, atau hari ini masih harus lembur sebentar?"
+          },
+          "surprise": 38,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-off-04",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Begitu keluar kantor hari ini, hal pertama yang paling kamu pengen apa—makan enak atau langsung rebahan?"
+          },
+          "surprise": 56,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "expression"
+          ],
+          "technique": [
+            "choice",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-off-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Semoga hari ini nggak kena lembur ya. Begitu kelar kerja, jangan lupa manjain diri sendiri dikit."
+          },
+          "surprise": 42,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-off-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang udah kelar kerja? Kalau udah sampai rumah dan sempat, kabarin aku ya."
+          },
+          "surprise": 40,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
       "id": "goodnight",
-      "label": "晚安",
-      "example": "晚安",
+      "label": "Selamat tidur",
+      "example": "Selamat tidur",
       "sceneType": "daily",
       "keys": [
         "selamat tidur",
         "good night",
         "met tidur",
-        "selamat malam"
+        "selamat malam",
+        "Selamat tidur"
       ],
       "options": [
         {
@@ -405,14 +1112,15 @@
     },
     {
       "id": "weekend",
-      "label": "周末有空吗",
-      "example": "周末有空吗？",
+      "label": "Akhir pekan kosong nggak?",
+      "example": "Akhir pekan kosong nggak?",
       "sceneType": "daily",
       "keys": [
         "weekend kosong",
         "weekend ada acara",
         "akhir pekan",
-        "sabtu minggu"
+        "sabtu minggu",
+        "Akhir pekan kosong nggak?"
       ],
       "options": [
         {
@@ -538,15 +1246,150 @@
       ]
     },
     {
+      "id": "long_time",
+      "label": "Lama nggak ngobrol",
+      "example": "Lama nggak ngobrol",
+      "sceneType": "cooling",
+      "keys": [
+        "lama nggak ketemu",
+        "lama nggak ngobrol",
+        "udah lama banget",
+        "Lama nggak ngobrol"
+      ],
+      "options": [
+        {
+          "optionId": "pol-lt-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah lama banget nggak ngobrol! Belakangan ini kamu lagi sibuk apa aja?"
+          },
+          "surprise": 36,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-lt-02",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Lama nggak dengar kabar kamu. Semoga semuanya berjalan baik ya belakangan ini."
+          },
+          "surprise": 34,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-lt-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Halo! Tiba-tiba sadar kita udah lama nggak tukar kabar. Minggu ini kamu lagi sibuk apa?"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-lt-04",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kayaknya kita udah ketinggalan banyak cerita nih. Mau mulai update dari yang mana dulu? 😄"
+          },
+          "surprise": 56,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-lt-05",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Udah lama nggak ketemu, tadi tiba-tiba keinget kamu. Kapan-kapan kalau sempat, ngobrol lagi yuk."
+          },
+          "surprise": 42,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "callback",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-lt-06",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Udah lama nggak ngobrol, jujur agak kangen dengar cerita-cerita seru kamu."
+          },
+          "surprise": 48,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "callback",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
       "id": "morning",
-      "label": "早安",
-      "example": "早安",
+      "label": "Selamat pagi",
+      "example": "Selamat pagi",
       "sceneType": "daily",
       "keys": [
         "selamat pagi",
         "pagi",
         "good morning",
-        "met pagi"
+        "met pagi",
+        "Selamat pagi"
       ],
       "options": [
         {
@@ -672,16 +1515,153 @@
       ]
     },
     {
+      "id": "safe_trip",
+      "label": "Hati-hati di jalan",
+      "example": "Hati-hati di jalan, kabari kalau udah sampai",
+      "sceneType": "daily",
+      "keys": [
+        "hati-hati di jalan",
+        "hati hati",
+        "kabarin kalau udah sampai",
+        "safe flight",
+        "Hati-hati di jalan",
+        "Hati-hati di jalan, kabari kalau udah sampai"
+      ],
+      "options": [
+        {
+          "optionId": "pol-safe-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hati-hati di jalan ya! Fokus jalan dulu aja, HP-nya disimpan sampai kamu tiba dengan aman."
+          },
+          "surprise": 34,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-safe-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Semoga perjalanan pulangnya lancar dan nggak kena macet parah ya."
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-safe-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Pelan-pelan aja di jalan, nggak usah buru-buru. Nanti kalau udah sampai dan sempat, kabarin ya."
+          },
+          "surprise": 36,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-safe-04",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Hati-hati di jalan ya, semoga lampu merah hari ini lagi pada baik hati sama kamu. 😄"
+          },
+          "surprise": 56,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "joy",
+            "attention"
+          ],
+          "technique": [
+            "imagination",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-safe-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hati-hati ya! Kabarin aku kalau udah sampai rumah biar aku ikutan tenang."
+          },
+          "surprise": 42,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-safe-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hati-hati di jalan sayang, jangan ngebut ya. Begitu nyampe rumah langsung kabarin aku."
+          },
+          "surprise": 40,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
       "id": "take_care",
-      "label": "多喝热水 / 注意身体",
-      "example": "多喝热水，照顾好自己",
+      "label": "Banyak minum air / jaga kesehatan",
+      "example": "Banyak minum air putih, jaga kesehatan ya",
       "sceneType": "sick",
       "keys": [
         "jaga kesehatan",
         "jangan kecapekan",
         "minum air hangat",
         "cepat sembuh",
-        "gws"
+        "gws",
+        "Banyak minum air / jaga kesehatan",
+        "Banyak minum air putih, jaga kesehatan ya"
       ],
       "options": [
         {
@@ -798,6 +1778,3955 @@
             "security",
             "specialness",
             "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where_are_you",
+      "label": "Kamu di mana?",
+      "example": "Kamu di mana?",
+      "sceneType": "daily",
+      "keys": [
+        "kamu di mana",
+        "lagi di mana",
+        "posisi di mana",
+        "masih di luar",
+        "Kamu di mana?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-whr-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kamu sekarang masih di luar atau udah nyampe rumah?"
+          },
+          "surprise": 36,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-whr-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Lagi nyaman rebahan di rumah nih, atau hari ini lagi jalan-jalan ke luar?"
+          },
+          "surprise": 52,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-whr-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Perjalanan kamu udah sampai mana? Nggak usah buru-buru balas kalau masih di jalan ya."
+          },
+          "surprise": 36,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-whr-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Sekarang kamu lagi santai di rumah, atau masih ada agenda di luar?"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-whr-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Coba cek posisi nih—lagi di rumah atau lagi petualangan cari makan di luar? 😄"
+          },
+          "surprise": 58,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "attention"
+          ],
+          "technique": [
+            "teasing",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-whr-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang lagi di mana sekarang? Masih ramai nggak di situ?"
+          },
+          "surprise": 40,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praise_look",
+      "label": "Kamu cakep banget",
+      "example": "Kamu cakep banget",
+      "sceneType": "happy",
+      "keys": [
+        "kamu cantik",
+        "kamu ganteng",
+        "cakep banget",
+        "manis banget",
+        "Kamu cakep banget"
+      ],
+      "options": [
+        {
+          "optionId": "pol-prs-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hari ini aura kamu kelihatan segar dan tenang banget—senyumnya bikin yang lihat ikut adem."
+          },
+          "surprise": 48,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-prs-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Gaya sama warna baju kamu hari ini cocok banget, kelihatan rapi dan pas banget di kamu."
+          },
+          "surprise": 44,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-prs-03",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Serius nanya, kamu emang tiap hari serapi dan secakep ini atau hari ini lagi mode spesial? 😄"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "appreciation"
+          ],
+          "technique": [
+            "teasing",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-prs-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Jujur, tiap kali lihat kamu senyum kayak gitu, rasanya suasana langsung jadi lebih cerah."
+          },
+          "surprise": 54,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "specialness"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-prs-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Bahaya nih kalau kamu secakep ini terus, konsentrasi aku hari ini langsung buyar. 😄"
+          },
+          "surprise": 72,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "exaggeration",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-prs-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayangku cakep banget sih hari ini, jadi makin nggak sabar pengen ketemu langsung."
+          },
+          "surprise": 56,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheer_up",
+      "label": "Jangan sedih ya",
+      "example": "Jangan sedih lagi ya, semangat",
+      "sceneType": "sad",
+      "keys": [
+        "jangan sedih",
+        "semangat ya",
+        "jangan bete",
+        "jangan galau",
+        "Jangan sedih ya",
+        "Jangan sedih lagi ya, semangat"
+      ],
+      "options": [
+        {
+          "optionId": "pol-chr-01",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Nggak apa-apa kok kalau sekarang rasanya masih kesel atau sedih, nggak perlu maksa langsung ceria. Aku di sini kalau mau cerita."
+          },
+          "surprise": 20,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-chr-02",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "id": "Hari ini emang berat buat kamu. Malam ini lupain dulu hal yang bikin pusing, kasih waktu buat diri kamu istirahat ya."
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-chr-03",
+          "stageMin": 1,
+          "direction": "accompany",
+          "text": {
+            "id": "Mau ditemenin ngobrol hal lain biar agak lupa, atau mau aku dengerin kamu ngomel sampai lega?"
+          },
+          "surprise": 24,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "understanding",
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "empathy",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-chr-04",
+          "stageMin": 2,
+          "direction": "understanding",
+          "text": {
+            "id": "Wajar banget kalau kamu merasa capek dan down habis kejadian itu. Pelan-pelan aja ya, nggak harus beres semua malam ini."
+          },
+          "surprise": 20,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-chr-05",
+          "stageMin": 3,
+          "direction": "accompany",
+          "text": {
+            "id": "Kalau kamu lagi nggak pengen ngomong banyak, nggak apa-apa. Cukup tahu aja kamu nggak sendirian hadapin ini."
+          },
+          "surprise": 22,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-chr-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "id": "Sayang, urusan hari ini udah lewat. Nanti kita cari makanan kesukaan kamu yuk biar mood-nya balik pelan-pelan."
+          },
+          "surprise": 26,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "imagination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorry_late",
+      "label": "Maaf baru balas",
+      "example": "Maaf baru lihat chatnya",
+      "sceneType": "apology",
+      "keys": [
+        "maaf baru balas",
+        "sorry telat balas",
+        "tadi lagi sibuk",
+        "Maaf baru balas",
+        "Maaf baru lihat chatnya"
+      ],
+      "options": [
+        {
+          "optionId": "pol-sry-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Maaf ya baru sempat pegang HP, tadi lagi fokus beresin kerjaan dulu. Sekarang udah senggang nih, tadi kamu cerita apa?"
+          },
+          "surprise": 24,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-sry-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Sorry telat balas ya, baru aja kelar urusan mendadak tadi. Kamu sekarang masih santai atau lagi sibuk?"
+          },
+          "surprise": 22,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-sry-03",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Maaf bikin nunggu balasan ya! Akhirnya kerjaan hari ini beres juga. Hari kamu sendiri tadi gimana?"
+          },
+          "surprise": 24,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-sry-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Maaf banget baru balas sekarang, tadi beneran nggak sempat lihat layar. Makasih udah sabar nunggu ya."
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sry-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Maaf ya tadi ke-skip lumayan lama. Begitu kelar langsung aku buka chat kamu duluan nih."
+          },
+          "surprise": 30,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-sry-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "id": "Maaf ya sayang baru balas, tadi rapatnya molor terus. Sekarang aku udah full free buat kamu nih."
+          },
+          "surprise": 28,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thank_you",
+      "label": "Terima kasih",
+      "example": "Terima kasih ya",
+      "sceneType": "happy",
+      "keys": [
+        "makasih banyak",
+        "terima kasih",
+        "makasih udah bantu",
+        "Terima kasih",
+        "Terima kasih ya"
+      ],
+      "options": [
+        {
+          "optionId": "pol-thx-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Makasih banyak ya udah luangin waktu buat bantu aku hari ini, beneran sangat menolong!"
+          },
+          "surprise": 38,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-thx-02",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Makasih udah mau dengerin cerita aku tadi ya, rasanya jauh lebih lega habis ngobrol sama kamu."
+          },
+          "surprise": 42,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "appreciation",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-thx-03",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Untung ada kamu yang kasih tahu! Lain kali giliran aku traktir kopi buat tanda terima kasih ya. 😄"
+          },
+          "surprise": 58,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "appreciation",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-thx-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Serius, aku salut banget kamu masih sempat bantuin di tengah sibuknya kamu. Makasih banyak ya!"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-thx-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Makasih banyak ya! Utang budi satu ini kayaknya harus aku bayar pakai makan enak bareng nih. 😄"
+          },
+          "surprise": 64,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "flirting",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-thx-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Makasih ya sayang selalu sabar dan ada buat aku. Beruntung banget rasanya punya kamu."
+          },
+          "surprise": 46,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "good_morning_care",
+      "label": "Sudah bangun / sarapan?",
+      "example": "Udah bangun? Udah sarapan belum?",
+      "sceneType": "daily",
+      "keys": [
+        "udah bangun",
+        "udah bangun belum",
+        "udah sarapan",
+        "sarapan apa",
+        "Sudah bangun / sarapan?",
+        "Udah bangun? Udah sarapan belum?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-gmc-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah bangun atau masih ngumpulin nyawa di kasur? Jangan lupa sarapan dulu ya."
+          },
+          "surprise": 44,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Status pagi ini: udah rapi siap tempur, atau masih negosiasi lima menit lagi sama bantal? 😄"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Pagi! Sempat sarapan ringan dulu ya sebelum aktivitas, biar perut nggak kosong sampai siang."
+          },
+          "surprise": 36,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Udah sarapan belum? Pagi ini kamu tim kopi dulu atau tim langsung cari makan berat?"
+          },
+          "surprise": 48,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "curiosity",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Udah melek belum nih? Kalau semalam tidurnya kurang, hari ini pelan-pelan aja ya, yang penting jangan skip sarapan."
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang udah bangun? Ayo minum air putih dulu terus sarapan biar kuat sampai sore nanti."
+          },
+          "surprise": 42,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask_date_coffee",
+      "label": "Ajak ngopi / makan bareng",
+      "example": "Ada waktu ngopi atau makan bareng nggak?",
+      "sceneType": "daily",
+      "keys": [
+        "ngopi bareng",
+        "makan bareng",
+        "ajak ngopi",
+        "ajak makan",
+        "Ajak ngopi / makan bareng",
+        "Ada waktu ngopi atau makan bareng nggak?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-cof-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Aku nemu tempat kopi yang suasananya tenang banget. Kalau minggu ini kamu sempat, mau coba bareng?"
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "participation",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-cof-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Aku lagi butuh partner buat nguji apakah menu di kafe baru itu beneran enak atau cuma menang estetik. Mau ikut? 😄"
+          },
+          "surprise": 64,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-cof-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kalau jadwal kamu minggu ini lagi nggak terlalu padat, pengen banget ajak kamu makan bareng sekalian ngobrol santai."
+          },
+          "surprise": 44,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cof-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Minggu ini ada satu hari yang agak longgar nggak? Kita cari makan enak yuk, tempatnya boleh kamu yang pilih."
+          },
+          "surprise": 46,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "participation",
+            "recognition"
+          ],
+          "technique": [
+            "choice",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cof-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Kayaknya obrolan kita udah saatnya naik level dari layar HP ke meja kopi beneran. Kapan kamu kosong? 😄"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "contrast",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-cof-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, kangen makan bareng kamu nih. Malam ini atau weekend nanti kita ke tempat favorit kamu yuk?"
+          },
+          "surprise": 48,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask_movie",
+      "label": "Ajak nonton film",
+      "example": "Mau nonton film bareng nggak?",
+      "sceneType": "happy",
+      "keys": [
+        "nonton bareng",
+        "nonton film",
+        "ke bioskop",
+        "ajak nonton",
+        "Ajak nonton film",
+        "Mau nonton film bareng nggak?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-mov-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Minggu ini ada film baru yang review-nya bagus banget. Kamu ada rencana nonton? Kalau belum, bareng yuk."
+          },
+          "surprise": 44,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "participation",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-mov-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Aku lagi pengen nonton film baru minggu ini, tapi malas bahas ending-nya sendirian. Mau jadi partner diskusi aku nggak? 😄"
+          },
+          "surprise": 64,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-mov-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Lagi ada film yang kayaknya cocok sama selera kamu. Kalau akhir pekan ini kamu santai, kita nonton bareng yuk."
+          },
+          "surprise": 46,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-mov-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Kamu lagi pengen nonton genre apa belakangan ini? Kalau cocok, weekend ini kita ke bioskop sekalian cari makan habisnya."
+          },
+          "surprise": 48,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "participation",
+            "expression"
+          ],
+          "technique": [
+            "choice",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-mov-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Aku udah incar satu film seru nih—syaratnya cuma satu: popcorn-nya kita bagi dua. Gimana, deal? 😄"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-mov-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, weekend ini kita nonton bioskop yuk, udah lama nggak duduk sebelahan sambil makan popcorn."
+          },
+          "surprise": 50,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "joy"
+          ],
+          "technique": [
+            "imagination",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask_walk",
+      "label": "Ajak jalan santai",
+      "example": "Ada waktu jalan santai bareng nggak?",
+      "sceneType": "daily",
+      "keys": [
+        "jalan santai",
+        "jalan-jalan sore",
+        "cari angin",
+        "jalan bareng",
+        "Ajak jalan santai",
+        "Ada waktu jalan santai bareng nggak?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-wlk-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Cuaca sore ini kayaknya lagi adem banget. Kalau kamu senggang, mau jalan santai sebentar sambil cari angin?"
+          },
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "participation",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Daripada diam terus di depan layar, yuk jalan sore sebentar—hitung-hitung nambah target langkah harian. 😄"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kalau hari ini kepala lagi penuh sama kerjaan, jalan pelan-pelan sore ini sambil ngobrol santai kayaknya enak banget. Kamu mau?"
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "imagination"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Nanti sore habis aktivitas, mau jalan santai di taman sekalian beli minuman dingin nggak?"
+          },
+          "surprise": 46,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "participation",
+            "joy"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Angin sore gini biasanya paling pas buat jalan pelan tanpa tujuan jelas, asal jalannya bareng kamu."
+          },
+          "surprise": 58,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "imagination",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, habis makan malam nanti kita jalan santai bentar yuk biar makin nyenyak tidurnya."
+          },
+          "surprise": 44,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask_call",
+      "label": "Ajak teleponan",
+      "example": "Bisa teleponan sebentar nggak?",
+      "sceneType": "daily",
+      "keys": [
+        "teleponan",
+        "nelpon",
+        "telponan",
+        "call bentar",
+        "voice call",
+        "Ajak teleponan",
+        "Bisa teleponan sebentar nggak?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-cal-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau lagi nggak ribet, boleh nelpon sebentar nggak? Kayaknya lebih enak cerita langsung daripada ngetik panjang."
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cal-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Jari aku udah mulai pegal ngetik nih. Boleh naik pangkat ke voice call lima menit nggak? 😄"
+          },
+          "surprise": 62,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-cal-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kamu sekarang lagi di tempat yang nyaman buat nelpon nggak? Kalau nggak sempat juga nggak apa-apa banget kok."
+          },
+          "surprise": 34,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cal-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Malam ini kalau udah santai di kamar, mau ngobrol sebentar lewat telepon nggak? Biar lebih kerasa obrolannya."
+          },
+          "surprise": 46,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "imagination"
+          ]
+        },
+        {
+          "optionId": "pol-cal-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sebenarnya nggak ada hal penting banget sih, cuma lagi pengen ngobrol langsung dengar suara kamu aja. Boleh nelpon bentar?"
+          },
+          "surprise": 54,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cal-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, kangen nih. Kalau udah rebahan, aku telpon ya biar ditemenin sampai ngantuk."
+          },
+          "surprise": 48,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "busy_brb",
+      "label": "Aku sibuk sebentar ya",
+      "example": "Aku sibuk sebentar ya, nanti aku balas",
+      "sceneType": "daily",
+      "keys": [
+        "bentar ya lagi sibuk",
+        "aku kerja dulu",
+        "nanti aku balas",
+        "brb",
+        "Aku sibuk sebentar ya",
+        "Aku sibuk sebentar ya, nanti aku balas"
+      ],
+      "options": [
+        {
+          "optionId": "pol-brb-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Aku izin beresin kerjaan bentar ya, nanti begitu kelar langsung aku sambung lagi obrolan kita."
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-brb-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Bentar ya, aku dipanggil dunia nyata dulu sebentar. Nanti aku balik lagi jangan ke mana-mana! 😄"
+          },
+          "surprise": 58,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-brb-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Biar nggak keburu-buru balasnya, aku kelarin urusan ini dulu ya. Nanti aku kabarin lagi begitu udah santai."
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-brb-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Aku masuk rapat dulu sekitar sejam ya. Kalau kamu mau kirim cerita duluan, tulis aja nanti langsung aku baca semua."
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-brb-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku beresin kerjaan dulu bentar ya biar nanti malam bisa ngobrol sama kamu tanpa kepikiran apa-apa."
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-brb-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, aku fokus kerja dulu bentar ya. Begitu kelar langsung aku chat kamu lagi, jangan kangen dulu. 😄"
+          },
+          "surprise": 48,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reached_home",
+      "label": "Aku sudah sampai rumah",
+      "example": "Aku udah sampai rumah",
+      "sceneType": "daily",
+      "keys": [
+        "aku udah sampai rumah",
+        "udah nyampe rumah",
+        "baru nyampe",
+        "udah di rumah",
+        "Aku sudah sampai rumah",
+        "Aku udah sampai rumah"
+      ],
+      "options": [
+        {
+          "optionId": "pol-hom-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Lapor, aku udah sampai rumah dengan aman nih! Kamu sekarang lagi santai apa masih sibuk?"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-hom-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Misi pulang ke rumah sukses tanpa drama! Sekarang resmi masuk mode rebahan. 😄"
+          },
+          "surprise": 58,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "expression"
+          ],
+          "technique": [
+            "exaggeration",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-hom-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku udah sampai rumah dengan selamat ya. Makasih udah perhatian tadi, kamu juga jangan lupa istirahat."
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-hom-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Baru aja nutup pintu rumah nih. Lumayan lancar jalannya hari ini, di tempat kamu gimana?"
+          },
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-hom-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Udah sampai rumah nih, langsung kabarin kamu duluan biar kamu nggak kepikiran."
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-hom-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, aku udah nyampe rumah dengan aman. Mau mandi dulu bentar, habis itu lanjut ngobrol sama kamu ya."
+          },
+          "surprise": 42,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miss_voice",
+      "label": "Kangen dengar suaramu",
+      "example": "Pengen dengar suaramu",
+      "sceneType": "flirt",
+      "keys": [
+        "kangen suara kamu",
+        "pengen dengar suara kamu",
+        "kirim voice note",
+        "vn dong",
+        "Kangen dengar suaramu",
+        "Pengen dengar suaramu"
+      ],
+      "options": [
+        {
+          "optionId": "pol-voc-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau lagi nggak ribet, kirim voice note pendek aja juga boleh kok—kadang dengar cerita langsung lebih seru daripada baca teks."
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "curiosity",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-voc-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Boleh request satu voice note nggak? Biar aku nggak salah baca nada becanda kamu lewat teks. 😄"
+          },
+          "surprise": 62,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "teasing",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-voc-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Suara kamu kalau lagi cerita tuh enak banget didengar, bikin suasana langsung santai."
+          },
+          "surprise": 48,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-voc-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hari ini agak capek sih, kayaknya dengar suara kamu sebentar aja udah cukup bikin mood balik."
+          },
+          "surprise": 54,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-voc-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Teks doang udah mulai kurang mempan nih, kayaknya aku butuh asupan suara kamu beberapa menit. 😄"
+          },
+          "surprise": 68,
+          "warmth": 88,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "exaggeration",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-voc-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, aku kangen banget dengar suara kamu. Kirim satu voice note atau kita telponan bentar yuk."
+          },
+          "surprise": 52,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apologize_mistake",
+      "label": "Minta maaf salah bicara",
+      "example": "Maaf ya, tadi aku salah ngomong",
+      "sceneType": "apology",
+      "keys": [
+        "maaf aku salah ngomong",
+        "aku salah",
+        "maafin aku",
+        "maaf tadi keceplosan",
+        "Minta maaf salah bicara",
+        "Maaf ya, tadi aku salah ngomong"
+      ],
+      "options": [
+        {
+          "optionId": "pol-apm-01",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Maaf ya soal ucapanku tadi. Aku baru sadar cara nyampainnya kurang tepat dan bisa bikin kamu nggak nyaman."
+          },
+          "surprise": 18,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apm-02",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "id": "Aku nggak mau cari alasan—tadi memang salah aku yang kurang mikir sebelum ngomong. Maaf banget ya."
+          },
+          "surprise": 18,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-apm-03",
+          "stageMin": 1,
+          "direction": "respect",
+          "text": {
+            "id": "Maaf ya kalau omonganku tadi menyinggung kamu. Aku beneran nggak ada niat buruk, dan aku bakal lebih hati-hati ke depannya."
+          },
+          "surprise": 16,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-apm-04",
+          "stageMin": 2,
+          "direction": "understanding",
+          "text": {
+            "id": "Aku kepikiran terus soal tadi. Boleh kasih tahu bagian mana yang paling bikin kamu nggak enak, biar aku nggak ulangi lagi?"
+          },
+          "surprise": 20,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apm-05",
+          "stageMin": 3,
+          "direction": "accompany",
+          "text": {
+            "id": "Maaf banget ya, aku beneran nyesel bikin mood kamu turun. Ambil waktu kamu dulu, aku di sini kalau kamu udah siap ngobrol."
+          },
+          "surprise": 18,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "specialness",
+            "understanding"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-apm-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "id": "Sayang, aku minta maaf banget soal tadi. Aku salah dan aku nggak mau bikin kamu sedih. Boleh aku tebus sambil dengerin kamu?"
+          },
+          "surprise": 20,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apologize_cancel",
+      "label": "Minta maaf batal janji",
+      "example": "Maaf banget, mendadak ada urusan jadi nggak bisa datang",
+      "sceneType": "apology",
+      "keys": [
+        "maaf batal",
+        "cancel dulu",
+        "harus reschedule",
+        "nggak jadi ketemu",
+        "Minta maaf batal janji",
+        "Maaf banget, mendadak ada urusan jadi nggak bisa datang"
+      ],
+      "options": [
+        {
+          "optionId": "pol-apc-01",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "id": "Maaf banget ya, tiba-tiba ada urusan mendadak yang nggak bisa ditinggal. Aku nggak enak banget harus ubah jadwal mepet gini—boleh kita atur ulang minggu depan?"
+          },
+          "surprise": 20,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-apc-02",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Maaf banget bikin rencana kamu jadi berubah gara-gara aku. Aku hargai banget waktu yang udah kamu luangin, lain kali giliran aku yang atur semuanya."
+          },
+          "surprise": 18,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-apc-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Sorry banget ya, hari ini beneran di luar kendali dan aku terpaksa reschedule. Kamu biasanya lebih luang hari apa buat gantinya?"
+          },
+          "surprise": 20,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-apc-04",
+          "stageMin": 2,
+          "direction": "support",
+          "text": {
+            "id": "Aku ngerasa nggak enak banget harus batalin rencana kita. Sebagai gantinya, pertemuan berikutnya kopi dan makan biar aku yang traktir ya."
+          },
+          "surprise": 24,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-apc-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Padahal aku udah nunggu-nunggu banget ketemu kamu hari ini. Maaf banget ya harus ditunda, begitu urusan ini kelar langsung aku ganti harinya."
+          },
+          "surprise": 26,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apc-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "id": "Maaf banget ya sayang harus batal mendadak. Jangan kesel lama-lama ya, weekend nanti aku tebus full seharian buat kamu."
+          },
+          "surprise": 26,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coax_angry",
+      "label": "Bujuk biar nggak marah",
+      "example": "Jangan marah lagi dong",
+      "sceneType": "angry",
+      "keys": [
+        "jangan marah",
+        "jangan ngambek",
+        "maafin aku dong",
+        "udah dong marahnya",
+        "Bujuk biar nggak marah",
+        "Jangan marah lagi dong"
+      ],
+      "options": [
+        {
+          "optionId": "pol-cox-01",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Aku ngerti kenapa kamu kesel, dan wajar banget kamu ngerasa gitu. Aku nggak mau debat, aku pengen dengerin sisi kamu dulu."
+          },
+          "surprise": 16,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cox-02",
+          "stageMin": 1,
+          "direction": "respect",
+          "text": {
+            "id": "Kalau sekarang kamu masih butuh waktu buat tenang dulu, nggak apa-apa banget. Aku di sini, nggak ke mana-mana."
+          },
+          "surprise": 14,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cox-03",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "id": "Maaf ya udah bikin kamu kesel. Kasih tahu aja apa yang bisa aku lakuin sekarang biar kamu merasa lebih dihargai."
+          },
+          "surprise": 18,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "recognition"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cox-04",
+          "stageMin": 2,
+          "direction": "accompany",
+          "text": {
+            "id": "Aku tahu kalimat maaf doang kadang belum cukup. Aku pengen benerin bareng kamu, bukan cuma nyuruh kamu lupa gitu aja."
+          },
+          "surprise": 18,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-cox-05",
+          "stageMin": 3,
+          "direction": "accompany",
+          "text": {
+            "id": "Aku lebih milih kita baikan daripada aku menang argumen. Pelan-pelan ya, aku dengerin semua yang bikin kamu nggak nyaman."
+          },
+          "surprise": 20,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "specialness",
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cox-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "id": "Sayang, maafin aku ya udah bikin kamu bete. Sini aku temenin sampai adem lagi, nanti aku bawain makanan kesukaan kamu juga."
+          },
+          "surprise": 22,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "congrats",
+      "label": "Selamat ya!",
+      "example": "Selamat ya! Keren banget",
+      "sceneType": "achievement",
+      "keys": [
+        "selamat ya",
+        "keren banget",
+        "congrats",
+        "turut senang",
+        "Selamat ya!",
+        "Selamat ya! Keren banget"
+      ],
+      "options": [
+        {
+          "optionId": "pol-cng-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Selamat ya! Keren banget, usaha keras kamu selama ini akhirnya terbayar juga."
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cng-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Wih, selamat banget! Ini wajib masuk daftar pencapaian terbaik tahun ini nih—mau dirayain pakai apa? 😄"
+          },
+          "surprise": 66,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-cng-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Selamat ya! Aku ikut senang banget dengar kabar bagus ini. Gimana rasanya sekarang setelah tercapai?"
+          },
+          "surprise": 42,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "recognition",
+            "expression"
+          ],
+          "technique": [
+            "recognition",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-cng-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Dari awal aku udah yakin kamu pasti bisa ngelewatin ini. Selamat ya, kamu layak banget dapat hasil ini!"
+          },
+          "surprise": 50,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "specialness"
+          ],
+          "technique": [
+            "recognition",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-cng-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Selamat ya jagoan! Kapan nih aku boleh ikut traktiran kecil-kecilan buat ngerayain kabar keren ini? 😄"
+          },
+          "surprise": 68,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-cng-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Selamat ya sayang! Aku bangga banget sama kamu, malam ini kita rayain bareng yuk!"
+          },
+          "surprise": 52,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "recognition",
+            "specialness",
+            "joy"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "good_luck",
+      "label": "Semangat / semoga lancar",
+      "example": "Semoga lancar ya, semangat!",
+      "sceneType": "daily",
+      "keys": [
+        "semangat ya",
+        "semoga lancar",
+        "good luck",
+        "sukses ya",
+        "Semangat / semoga lancar",
+        "Semoga lancar ya, semangat!"
+      ],
+      "options": [
+        {
+          "optionId": "pol-glk-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Semangat ya buat hari ini! Kamu udah nyiapin semuanya dengan baik, semoga hasilnya lancar dan memuaskan."
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "recognition",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-glk-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Semangat ya! Anggap aja ini panggung kamu hari ini—tenang aja, aku udah siap jadi tim hore dari jauh. 😄"
+          },
+          "surprise": 62,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "imagination",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-glk-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Semoga semua urusannya dilancarkan hari ini ya. Jangan lupa tarik napas dulu sebelum mulai."
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-glk-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak perlu terlalu tegang ya, yang penting kamu udah kasih yang terbaik. Nanti kalau udah selesai, kabarin aku gimana rasanya."
+          },
+          "surprise": 40,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-glk-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Semangat ya! Nanti begitu kelar, apa pun hasilnya, kamu berhak dapat satu minuman enak dari aku. 😄"
+          },
+          "surprise": 60,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-glk-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Semangat sayangku! Aku percaya banget sama kamu. Fokus aja ya, aku tunggu kabar baiknya nanti."
+          },
+          "surprise": 44,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "recognition",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jealous_cute",
+      "label": "Sedikit cemburu",
+      "example": "Aku agak cemburu nih",
+      "sceneType": "flirt",
+      "keys": [
+        "cemburu",
+        "agak cemburu",
+        "aku cemburu",
+        "iri nih",
+        "Sedikit cemburu",
+        "Aku agak cemburu nih"
+      ],
+      "options": [
+        {
+          "optionId": "pol-jel-01",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Waduh, kok aku mendadak agak iri ya? Lain kali giliran aku juga dong diajak seru-seruan. 😄"
+          },
+          "surprise": 60,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-jel-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kedengarannya seru banget sih, jujur aku agak iri—pengen juga punya waktu sesantai itu."
+          },
+          "surprise": 44,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "expression",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-jel-03",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Wah, saingan perhatian aku nambah satu lagi nih kayaknya. 😂"
+          },
+          "surprise": 66,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "teasing",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-jel-04",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Hmm, aku nggak cemburu kok… cuma pengen tahu aja kenapa dia bisa dapat jatah cerita duluan. 😄"
+          },
+          "surprise": 70,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-jel-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Jujur sedikit aja ya, kadang aku agak cemburu kecil kalau lihat kamu lagi asyik banget sama yang lain—soalnya aku suka waktu kita ngobrol berdua."
+          },
+          "surprise": 56,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "expression"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-jel-06",
+          "stageMin": 4,
+          "direction": "fun",
+          "text": {
+            "id": "Sayang, alarm cemburu aku bunyi tipis-tipis nih. Kayaknya perlu ditenangin pakai perhatian ekstra malam ini. 😄"
+          },
+          "surprise": 68,
+          "warmth": 94,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "confess_soft",
+      "label": "Ungkapkan rasa suka halus",
+      "example": "Aku nyaman banget ngobrol sama kamu",
+      "sceneType": "flirt",
+      "keys": [
+        "suka sama kamu",
+        "nyaman sama kamu",
+        "aku suka kamu",
+        "punya rasa",
+        "Ungkapkan rasa suka halus",
+        "Aku nyaman banget ngobrol sama kamu"
+      ],
+      "options": [
+        {
+          "optionId": "pol-cnf-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Jujur, ngobrol sama kamu rasanya selalu ringan dan nyaman—nggak banyak orang yang bikin aku se-santai ini."
+          },
+          "surprise": 48,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "specialness"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Makin sering kita ngobrol, aku makin merasa kita nyambung banget. Senang deh bisa kenal kamu."
+          },
+          "surprise": 44,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-03",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Bahaya sih, kayaknya standar teman ngobrol aku udah keburu naik gara-gara sering chat sama kamu. 😄"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "appreciation"
+          ],
+          "technique": [
+            "teasing",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Entah kenapa, hari yang biasa aja rasanya langsung jadi lebih seru tiap kali ada notif dari kamu."
+          },
+          "surprise": 56,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku nggak mau buru-buru juga, cuma pengen kamu tahu kalau keberadaan kamu di hari-hari aku sekarang makin berarti."
+          },
+          "surprise": 58,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "flirting",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Tiap hari aku selalu bersyukur bisa bareng kamu—makin lama malah makin suka sama hal-hal kecil dari kamu."
+          },
+          "surprise": 52,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask_hobby",
+      "label": "Tanya hobi / kesibukan santai",
+      "example": "Kalau lagi santai biasanya suka ngapain?",
+      "sceneType": "daily",
+      "keys": [
+        "hobi kamu apa",
+        "suka ngapain",
+        "waktu luang ngapain",
+        "Tanya hobi / kesibukan santai",
+        "Kalau lagi santai biasanya suka ngapain?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-hby-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau lagi dapat waktu kosong seharian tanpa kerjaan, hal apa yang paling kamu nikmati buat dilakukan?"
+          },
+          "surprise": 44,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "curiosity",
+            "expression"
+          ],
+          "technique": [
+            "curiosity",
+            "imagination"
+          ]
+        },
+        {
+          "optionId": "pol-hby-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Biar aku nebak ya: kalau lagi libur, kamu lebih sering tenggelam di musik/film, kulineran, atau malah petualangan ke luar? 😄"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-hby-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Ada nggak satu kegiatan kecil yang kalau kamu lakuin, rasanya langsung lupa waktu dan pikiran jadi adem?"
+          },
+          "surprise": 48,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "expression",
+            "understanding"
+          ],
+          "technique": [
+            "curiosity",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-hby-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Belakangan ini ada hobi baru atau hal seru yang lagi bikin kamu penasaran banget nggak?"
+          },
+          "surprise": 46,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "curiosity",
+            "expression"
+          ],
+          "technique": [
+            "curiosity",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-hby-05",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kalau aku pengen kenalan sama versi paling santai dari kamu, aku harus ikutin hobi kamu yang mana nih? 😄"
+          },
+          "surprise": 64,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "teasing",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-hby-06",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Ceritain dong hal yang paling kamu suka lakuin—siapa tahu lain kali aku bisa ikut nemenin kamu nyobain bareng."
+          },
+          "surprise": 52,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "attention",
+            "specialness",
+            "participation"
+          ],
+          "technique": [
+            "imagination",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask_weekend_done",
+      "label": "Tanya akhir pekannya gimana",
+      "example": "Akhir pekan kemarin ngapain aja?",
+      "sceneType": "daily",
+      "keys": [
+        "weekend kemarin gimana",
+        "akhir pekan gimana",
+        "seru nggak weekendnya",
+        "Tanya akhir pekannya gimana",
+        "Akhir pekan kemarin ngapain aja?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-wkd-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Weekend kemarin sempat istirahat cukup nggak, atau malah sibuk jalan-jalan?"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Laporan weekend dong: baterai kamu berhasil ke-charge 100%, atau malah butuh weekend tambahan? 😄"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Dari dua hari kemarin, momen mana yang paling bikin kamu senang atau merasa rileks?"
+          },
+          "surprise": 44,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "expression",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Weekend kemarin ada nemu tempat makan enak atau tontonan seru yang bisa direkomendasiin nggak?"
+          },
+          "surprise": 46,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "curiosity",
+            "participation"
+          ],
+          "technique": [
+            "curiosity",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Weekend kemarin seru nggak? Kalau seru, bagi ceritanya dong; kalau bosen, berarti minggu depan harus bareng aku. 😄"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "contrast",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Habis weekend bareng kemarin, jujur Senin ini rasanya jadi lebih ringan. Kamu hari ini semangat kan sayang?"
+          },
+          "surprise": 48,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "callback",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reply_photo_praise",
+      "label": "Puji foto / selfie dia",
+      "example": "Fotomu bagus banget",
+      "sceneType": "happy",
+      "keys": [
+        "fotonya bagus",
+        "fotonya keren",
+        "selfie bagus",
+        "cakep fotonya",
+        "Puji foto / selfie dia",
+        "Fotomu bagus banget"
+      ],
+      "options": [
+        {
+          "optionId": "pol-pho-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Foto ini natural banget, pencahayaan sama ekspresi kamu pas—kelihatan banget lagi dalam mood bagus."
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-pho-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Ini difotoin secara candid atau emang sekali jepret langsung sebagus ini? Nggak adil banget fotogeniknya! 😄"
+          },
+          "surprise": 64,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "appreciation"
+          ],
+          "technique": [
+            "teasing",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-pho-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Angle sama warnanya keren banget! Itu diambil di mana, suasananya kelihatan nyaman sekali?"
+          },
+          "surprise": 42,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "appreciation",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-pho-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku suka banget foto kamu yang ini, senyumnya tulus banget sampai bikin yang lihat ikutan senyum."
+          },
+          "surprise": 52,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-pho-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Tolong kasih peringatan dulu ya kalau mau kirim foto sebagus ini, biar jantung aku sempat siap-siap. 😄"
+          },
+          "surprise": 70,
+          "warmth": 88,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "exaggeration",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-pho-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, foto ini wajib banget aku simpan. Makin dilihat makin pengen cepat ketemu langsung."
+          },
+          "surprise": 54,
+          "warmth": 95,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ask_help_lang",
+      "label": "Minta diajari bahasa",
+      "example": "Boleh ajarin aku bahasa Indonesia nggak?",
+      "sceneType": "daily",
+      "keys": [
+        "ajarin bahasa indonesia",
+        "bahasa indonesianya apa",
+        "koreksi bahasa",
+        "Minta diajari bahasa",
+        "Boleh ajarin aku bahasa Indonesia nggak?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-lng-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Boleh tanya sebentar nggak? Kalau kalimat ini diucapkan secara santai sehari-hari dalam bahasa Indonesia, paling naturalnya gimana ya?"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "recognition",
+            "participation"
+          ],
+          "technique": [
+            "curiosity",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-lng-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Permisi guru bahasa Indonesia, aku lagi bingung satu frasa nih—kalau aku ngomong begini kedengarannya aneh nggak? 😄"
+          },
+          "surprise": 62,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "teasing",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-lng-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku lagi belajar biar bahasa Indonesia aku makin luwes. Kalau sempat, boleh bantu koreksi sedikit nggak? Makasih sebelumnya ya!"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-lng-04",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kata gaul apa sih yang lagi sering dipakai orang sini? Ajarin satu dong biar aku nggak kedengaran kayak buku teks terus. 😄"
+          },
+          "surprise": 60,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "contrast",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-lng-05",
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Sepertinya aku butuh les privat bahasa Indonesia sama kamu nih—bayarannya pakai kopi dan makan enak, mau nggak? 😄"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-lng-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, ajarin aku cara ngomong ini yang paling manis dong, biar makin lancar ngobrol sama kamu tiap hari."
+          },
+          "surprise": 50,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "recognition"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "end_chat_nice",
+      "label": "Tutup obrolan dengan sopan",
+      "example": "Oke, kamu istirahat dulu ya, nanti lanjut lagi",
+      "sceneType": "daily",
+      "keys": [
+        "udah dulu ya",
+        "lanjut besok ya",
+        "aku off dulu",
+        "sambung nanti ya",
+        "Tutup obrolan dengan sopan",
+        "Oke, kamu istirahat dulu ya, nanti lanjut lagi"
+      ],
+      "options": [
+        {
+          "optionId": "pol-end-01",
+          "stageMin": 1,
+          "direction": "gentle_close",
+          "text": {
+            "id": "Seru banget obrolan hari ini! Aku izin lanjut aktivitas dulu ya, nanti kita sambung lagi pas sama-sama santai."
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-end-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Oke, kamu juga lanjutin urusan kamu dulu ya biar nggak keganggu. Nanti kita ngobrol lagi!"
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-end-03",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Biar kita masih punya bahan cerita buat besok, obrolan hari ini kita simpan dulu di sini ya! 😄"
+          },
+          "surprise": 56,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "teasing",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-end-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Makasih ya udah bikin hari ini lebih ringan lewat obrolan kita. Istirahat yang cukup, sampai ngobrol lagi nanti!"
+          },
+          "surprise": 40,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "appreciation",
+            "attention"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-end-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sebenarnya masih betah ngobrol sama kamu, tapi aku nggak mau kamu kemalaman juga. Kita lanjut lagi besok ya."
+          },
+          "surprise": 48,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-end-06",
+          "stageMin": 4,
+          "direction": "gentle_close",
+          "text": {
+            "id": "Aku beres-beres dulu ya sayang, nanti habis ini aku kabarin lagi. Jangan lupa minum air dan istirahat."
+          },
+          "surprise": 38,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_date_msg",
+      "label": "Pesan pertama setelah ketemuan",
+      "example": "Hari ini seru banget ketemu kamu",
+      "sceneType": "happy",
+      "keys": [
+        "senang banget hari ini",
+        "makasih buat hari ini",
+        "habis ketemu",
+        "Pesan pertama setelah ketemuan",
+        "Hari ini seru banget ketemu kamu"
+      ],
+      "options": [
+        {
+          "optionId": "pol-aft-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Aku udah sampai rumah dengan aman nih, kamu juga udah sampai? Hari ini beneran seru dan santai banget ngobrol langsung sama kamu."
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 86,
+          "reward": [
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-aft-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Lapor udah sampai rumah! Evaluasi hari ini: ngobrol lancar tanpa canggung sedikit pun, skornya di atas ekspektasi. 😄"
+          },
+          "surprise": 64,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-aft-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Makasih banyak ya udah luangin waktu buat ketemu hari ini. Jujur rasanya jauh lebih nyaman dari yang aku bayangkan."
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-aft-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Baru nyampe rumah langsung keinget tempat yang tadi kita bahas. Next time kita wajib coba yang itu ya!"
+          },
+          "surprise": 48,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "participation",
+            "attention"
+          ],
+          "technique": [
+            "callback",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-aft-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Baru sebentar pisah, tapi rasanya hari ini lewat cepat banget. Lain kali kita kasih waktu lebih panjang ya."
+          },
+          "surprise": 56,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "flirting",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-aft-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, aku udah sampai rumah. Makasih buat hari ini ya, ketemu kamu selalu jadi obat capek paling ampuh."
+          },
+          "surprise": 50,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "flirting",
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rain_care",
+      "label": "Ingatkan payung saat hujan",
+      "example": "Lagi hujan, jangan lupa bawa payung ya",
+      "sceneType": "daily",
+      "keys": [
+        "lagi hujan",
+        "bawa payung",
+        "jangan kehujanan",
+        "mendung",
+        "Ingatkan payung saat hujan",
+        "Lagi hujan, jangan lupa bawa payung ya"
+      ],
+      "options": [
+        {
+          "optionId": "pol-rai-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Di luar mulai hujan nih. Kalau kamu masih harus keluar, jangan lupa bawa payung ya biar nggak kehujanan."
+          },
+          "surprise": 34,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-rai-02",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Langit lagi mendung dan hujan nih, di area kamu ikut turun hujan juga nggak? Hati-hati jalanan licin ya."
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-rai-03",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Cuaca hujan begini paling cocok dua hal: bawa payung kalau keluar, atau pesan makanan hangat kalau di rumah. Kamu posisi yang mana? 😄"
+          },
+          "surprise": 58,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-rai-04",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kalau lagi kejebak hujan, mending neduh dulu sebentar ya daripada maksa jalan terus malah masuk angin."
+          },
+          "surprise": 36,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rai-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Tiap kali hujan turun gini, entah kenapa hal pertama yang kepikiran malah kamu udah bawa payung atau belum."
+          },
+          "surprise": 52,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rai-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, di luar hujan deras. Jangan nekad nerobos hujan ya—kalau kehujanan dikit pun, sampai rumah langsung mandi air hangat."
+          },
+          "surprise": 40,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night_shift_care",
+      "label": "Perhatian saat dia shift malam",
+      "example": "Semangat shift malamnya, jangan lupa minum air",
+      "sceneType": "tired",
+      "keys": [
+        "shift malam",
+        "kerja malam",
+        "jaga malam",
+        "lembur malam",
+        "Perhatian saat dia shift malam",
+        "Semangat shift malamnya, jangan lupa minum air"
+      ],
+      "options": [
+        {
+          "optionId": "pol-nsh-01",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Kerja shift malam pasti lumayan berat buat badan. Semoga malam ini suasananya tenang dan nggak terlalu ribet ya."
+          },
+          "surprise": 28,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-02",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "id": "Jangan lupa sedia air hangat sama camilan ringan buat nemenin shift malam ya, biar perut nggak kosong sampai pagi."
+          },
+          "surprise": 30,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-03",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Malam ini shift-nya sampai jam berapa? Kalau lagi ada jeda santai dan pengen ngobrol bentar, chat aja ya."
+          },
+          "surprise": 34,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-04",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Semangat pejuang shift malam! Semoga jam di dinding malam ini jalannya nggak pura-pura lambat. 😄"
+          },
+          "surprise": 50,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-05",
+          "stageMin": 3,
+          "direction": "accompany",
+          "text": {
+            "id": "Nanti begitu selesai shift dan sampai rumah, langsung tidur yang nyenyak ya—balas chat aku bisa nanti banget pas kamu udah bangun segar."
+          },
+          "surprise": 32,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-06",
+          "stageMin": 4,
+          "direction": "accompany",
+          "text": {
+            "id": "Sayang, semangat ya shift malamnya. Aku mungkin ketiduran duluan nanti, tapi pas kamu pulang pagi udah ada pesan semangat dari aku nungguin."
+          },
+          "surprise": 36,
+          "warmth": 96,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "imagination"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restart_cold",
+      "label": "Sapa lagi setelah agak dingin",
+      "example": "Hai, udah lama nggak ngobrol, gimana kabarmu?",
+      "sceneType": "cooling",
+      "keys": [
+        "chat lagi setelah dingin",
+        "udah jarang chat",
+        "mulai chat lagi",
+        "Sapa lagi setelah agak dingin",
+        "Hai, udah lama nggak ngobrol, gimana kabarmu?"
+      ],
+      "options": [
+        {
+          "optionId": "pol-rst-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Hai! Tadi aku lewat tempat yang mengingatkanku sama obrolan kita dulu, jadi kepikiran nyapa sebentar. Minggu ini lancar?"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "callback",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rst-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Halo, numpang lewat sebentar—cuma mau cek apakah sinyal chat kita masih nyambung di planet yang sama. 😄"
+          },
+          "surprise": 54,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-rst-03",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Belakangan kayaknya kita sama-sama lagi padat ya. Nggak ada maksud ganggu kok, cuma pengen bilang semoga hari-hari kamu baik-baik aja."
+          },
+          "surprise": 32,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rst-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Tiba-tiba nemu sesuatu yang kelihatannya cocok banget sama selera kamu. Walau belakangan jarang ngobrol, tetap kepikiran buat share ke kamu."
+          },
+          "surprise": 42,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-rst-05",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Jujur, belakangan pas agak sepi aku baru sadar ternyata cukup kangen ngobrol santai sama kamu. Kalau kamu lagi senggang, yuk cerita lagi."
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rst-06",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, beberapa hari ini kita kayak agak sibuk sendiri-sendiri ya. Yuk luangin waktu sebentar malam ini buat ngobrol dari hati ke hati."
+          },
+          "surprise": 40,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security",
+            "understanding"
           ],
           "technique": [
             "empathy",

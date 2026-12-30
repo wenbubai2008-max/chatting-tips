@@ -1,0 +1,1244 @@
+{
+  "schemaVersion": 2,
+  "tokenizer": "whitespace",
+  "normalizations": [
+    {
+      "pattern": "\\bultahku\\b",
+      "flags": "g",
+      "replace": "ultah aku"
+    },
+    {
+      "pattern": "\\bulang\\s+tahunku\\b",
+      "flags": "g",
+      "replace": "ulang tahun aku"
+    },
+    {
+      "pattern": "\\bbadanku\\b",
+      "flags": "g",
+      "replace": "badan aku"
+    },
+    {
+      "pattern": "\\bkepalaku\\b",
+      "flags": "g",
+      "replace": "kepala aku"
+    },
+    {
+      "pattern": "\\btemanku\\b",
+      "flags": "g",
+      "replace": "teman aku"
+    },
+    {
+      "pattern": "\\bbarangku\\b",
+      "flags": "g",
+      "replace": "barang aku"
+    },
+    {
+      "pattern": "\\bmataku\\b",
+      "flags": "g",
+      "replace": "mata aku"
+    },
+    {
+      "pattern": "\\bkucingku\\b",
+      "flags": "g",
+      "replace": "kucing aku"
+    },
+    {
+      "pattern": "\\bdompetku\\b",
+      "flags": "g",
+      "replace": "dompet aku"
+    },
+    {
+      "pattern": "\\bgajiku\\b",
+      "flags": "g",
+      "replace": "gaji aku"
+    },
+    {
+      "pattern": "\\bmotorku\\b",
+      "flags": "g",
+      "replace": "motor aku"
+    },
+    {
+      "pattern": "\\bmobilku\\b",
+      "flags": "g",
+      "replace": "mobil aku"
+    },
+    {
+      "pattern": "\\bkakakku\\b",
+      "flags": "g",
+      "replace": "kakak aku"
+    },
+    {
+      "pattern": "\\badikku\\b",
+      "flags": "g",
+      "replace": "adik aku"
+    },
+    {
+      "pattern": "\\bkeluargaku\\b",
+      "flags": "g",
+      "replace": "keluarga aku"
+    },
+    {
+      "pattern": "\\bmamaku\\b",
+      "flags": "g",
+      "replace": "mama aku"
+    },
+    {
+      "pattern": "\\bibuku\\b",
+      "flags": "g",
+      "replace": "ibu aku"
+    },
+    {
+      "pattern": "\\bbapakku\\b",
+      "flags": "g",
+      "replace": "bapak aku"
+    },
+    {
+      "pattern": "\\bpapaku\\b",
+      "flags": "g",
+      "replace": "papa aku"
+    },
+    {
+      "pattern": "\\bayahku\\b",
+      "flags": "g",
+      "replace": "ayah aku"
+    },
+    {
+      "pattern": "\\b(?:gabisa|ga\\s+bisa|gak\\s+bisa|gk\\s+bisa|g\\s+bisa|tdk\\s+bisa|tidak\\s+bisa)\\b",
+      "flags": "g",
+      "replace": "nggak bisa"
+    },
+    {
+      "pattern": "\\b(?:gamau|ga\\s+mau|gak\\s+mau|gk\\s+mau|tdk\\s+mau|tidak\\s+mau)\\b",
+      "flags": "g",
+      "replace": "nggak mau"
+    },
+    {
+      "pattern": "\\b(?:gaenak|ga\\s+enak|gak\\s+enak|gk\\s+enak|tidak\\s+enak)\\b",
+      "flags": "g",
+      "replace": "nggak enak"
+    },
+    {
+      "pattern": "\\b(?:gatau|ga\\s+tau|gak\\s+tau|gk\\s+tau|nggak\\s+tau|tidak\\s+tahu|nggak\\s+tahu)\\b",
+      "flags": "g",
+      "replace": "nggak tahu"
+    },
+    {
+      "pattern": "\\b(?:gak|ga|ngga|gk|nggak|enggak|ndak|tdk|tidak|tak)\\b",
+      "flags": "g",
+      "replace": "nggak"
+    },
+    {
+      "pattern": "\\b(?:uda|udh|dah|sdh|sudah)\\b",
+      "flags": "g",
+      "replace": "udah"
+    },
+    {
+      "pattern": "\\b(?:cape+|capek+|capee+k*)\\b",
+      "flags": "g",
+      "replace": "capek"
+    },
+    {
+      "pattern": "\\b(?:iy+a+|iyaa+)\\b",
+      "flags": "g",
+      "replace": "iya"
+    },
+    {
+      "pattern": "\\b(?:wk){1,}w?\\b",
+      "flags": "g",
+      "replace": "wkwk"
+    },
+    {
+      "pattern": "\\b(?:h[ai]){2,}h?\\b",
+      "flags": "g",
+      "replace": "haha"
+    },
+    {
+      "pattern": "\\b(?:pengin|ingin|pgn|pingin|pengen+)\\b",
+      "flags": "g",
+      "replace": "pengen"
+    },
+    {
+      "pattern": "\\b(?:lg|lgi)\\b",
+      "flags": "g",
+      "replace": "lagi"
+    },
+    {
+      "pattern": "\\b(?:bgt|banget+|bngt)\\b",
+      "flags": "g",
+      "replace": "banget"
+    },
+    {
+      "pattern": "\\b(?:aq|aku+|gw|gue|sy|saya)\\b",
+      "flags": "g",
+      "replace": "aku"
+    },
+    {
+      "pattern": "\\b(?:km|kmu|lu|lo|kamu+)\\b",
+      "flags": "g",
+      "replace": "kamu"
+    },
+    {
+      "pattern": "\\b(?:ngantuk+|ngantukk+)\\b",
+      "flags": "g",
+      "replace": "ngantuk"
+    },
+    {
+      "pattern": "\\b(?:blm|blom|belom)\\b",
+      "flags": "g",
+      "replace": "belum"
+    },
+    {
+      "pattern": "\\b(?:gpp|gapapa|gapa2|nggak\\s+apa\\s+apa|nggak\\s+papa)\\b",
+      "flags": "g",
+      "replace": "gapapa"
+    },
+    {
+      "pattern": "\\b(?:klo|kl|kalo|klu)\\b",
+      "flags": "g",
+      "replace": "kalau"
+    },
+    {
+      "pattern": "\\b(?:skrg|skg|sekrg)\\b",
+      "flags": "g",
+      "replace": "sekarang"
+    },
+    {
+      "pattern": "\\b(?:knp|knapa)\\b",
+      "flags": "g",
+      "replace": "kenapa"
+    },
+    {
+      "pattern": "\\b(?:sm|dgn|dg)\\b",
+      "flags": "g",
+      "replace": "sama"
+    },
+    {
+      "pattern": "\\b(?:tpi|tp)\\b",
+      "flags": "g",
+      "replace": "tapi"
+    },
+    {
+      "pattern": "\\b(?:mksh|makasi+|maaci+|trims|thx|tq|tengkyu)\\b",
+      "flags": "g",
+      "replace": "makasih"
+    },
+    {
+      "pattern": "\\b(?:sry|sori|maap+|sory)\\b",
+      "flags": "g",
+      "replace": "maaf"
+    },
+    {
+      "pattern": "\\b(?:ujan+|huja+n)\\b",
+      "flags": "g",
+      "replace": "hujan"
+    },
+    {
+      "pattern": "\\b(?:sholat|solat)\\b",
+      "flags": "g",
+      "replace": "salat"
+    },
+    {
+      "pattern": "\\b(?:nyampe|sampe|nyampek|sampek)\\b",
+      "flags": "g",
+      "replace": "sampai"
+    },
+    {
+      "pattern": "\\b(?:males|malez)\\b",
+      "flags": "g",
+      "replace": "malas"
+    },
+    {
+      "pattern": "\\b(?:tgl)\\b",
+      "flags": "g",
+      "replace": "tanggal"
+    },
+    {
+      "pattern": "\\b(?:bls|bales|balesin|respon)\\b",
+      "flags": "g",
+      "replace": "balas"
+    },
+    {
+      "pattern": "\\b(?:dmn|dimana)\\b",
+      "flags": "g",
+      "replace": "di mana"
+    },
+    {
+      "pattern": "\\b(?:gmn|bgmn|gimana+)\\b",
+      "flags": "g",
+      "replace": "gimana"
+    },
+    {
+      "pattern": "\\b(?:smgt|semangat+)\\b",
+      "flags": "g",
+      "replace": "semangat"
+    },
+    {
+      "pattern": "\\b(?:krn|karna)\\b",
+      "flags": "g",
+      "replace": "karena"
+    },
+    {
+      "pattern": "\\b(?:yg)\\b",
+      "flags": "g",
+      "replace": "yang"
+    },
+    {
+      "pattern": "\\b(?:jg|jga)\\b",
+      "flags": "g",
+      "replace": "juga"
+    },
+    {
+      "pattern": "\\b(?:mlm)\\b",
+      "flags": "g",
+      "replace": "malam"
+    },
+    {
+      "pattern": "\\b(?:bsk)\\b",
+      "flags": "g",
+      "replace": "besok"
+    },
+    {
+      "pattern": "\\b(?:bgtu|gitu+)\\b",
+      "flags": "g",
+      "replace": "gitu"
+    },
+    {
+      "pattern": "\\b(?:kgn|kangen+)\\b",
+      "flags": "g",
+      "replace": "kangen"
+    },
+    {
+      "pattern": "\\b(?:bosen|bosan+)\\b",
+      "flags": "g",
+      "replace": "bosan"
+    },
+    {
+      "pattern": "\\b(?:laper|lapar+)\\b",
+      "flags": "g",
+      "replace": "lapar"
+    },
+    {
+      "pattern": "\\b(?:kesel|kesal+)\\b",
+      "flags": "g",
+      "replace": "kesal"
+    },
+    {
+      "pattern": "\\b(?:bobo+|tidur+)\\b",
+      "flags": "g",
+      "replace": "tidur"
+    },
+    {
+      "pattern": "\\b(?:mkn)\\b",
+      "flags": "g",
+      "replace": "makan"
+    },
+    {
+      "pattern": "\\b(?:rmh)\\b",
+      "flags": "g",
+      "replace": "rumah"
+    },
+    {
+      "pattern": "\\b(?:krj|kerjaan)\\b",
+      "flags": "g",
+      "replace": "kerja"
+    },
+    {
+      "pattern": "\\b(?:td|tadi+)\\b",
+      "flags": "g",
+      "replace": "tadi"
+    },
+    {
+      "pattern": "\\b(?:org)\\b",
+      "flags": "g",
+      "replace": "orang"
+    },
+    {
+      "pattern": "\\b(?:bnyk)\\b",
+      "flags": "g",
+      "replace": "banyak"
+    },
+    {
+      "pattern": "\\b(?:dkt)\\b",
+      "flags": "g",
+      "replace": "dekat"
+    },
+    {
+      "pattern": "\\b(?:bs)\\b",
+      "flags": "g",
+      "replace": "bisa"
+    },
+    {
+      "pattern": "\\b(?:gt)\\b",
+      "flags": "g",
+      "replace": "gitu"
+    },
+    {
+      "pattern": "\\b(?:w)\\b",
+      "flags": "g",
+      "replace": "aku"
+    },
+    {
+      "pattern": "\\b(?:syng|syg)\\b",
+      "flags": "g",
+      "replace": "sayang"
+    }
+  ],
+  "negations": {
+    "wordTokens": [
+      "nggak",
+      "bukan",
+      "belum",
+      "jangan"
+    ],
+    "prefixRegex": "",
+    "keyStartsNegRegex": "^(?:nggak|bukan|belum|jangan)\\b",
+    "keyHasNegZhRegex": "",
+    "skipInterveningWords": [
+      "terlalu",
+      "begitu",
+      "banget",
+      "lagi",
+      "seberapa",
+      "terlampau",
+      "segitu",
+      "kok"
+    ]
+  },
+  "questionSignals": {
+    "punctuation": [
+      "?"
+    ],
+    "secondPersonTokens": [
+      "kamu"
+    ],
+    "secondPersonChars": [],
+    "firstPersonTokens": [
+      "aku"
+    ],
+    "firstPersonChars": [],
+    "questionEndTokens": [
+      "belum",
+      "nggak",
+      "kan",
+      "kah"
+    ],
+    "questionEndChars": [],
+    "statementToQuestionMap": {
+      "ate": "ask_you_eat",
+      "home": "ask_you_where",
+      "offwork": "ask_you_where",
+      "tired": "ask_you_tired"
+    }
+  },
+  "compoundRules": [
+    {
+      "id": "tired_and_insomnia",
+      "requireTopics": [
+        "tired",
+        "insomnia"
+      ],
+      "targetTopicId": "tired_insomnia"
+    },
+    {
+      "id": "sick_and_family",
+      "requireTopics": [
+        "sick",
+        "family_sick"
+      ],
+      "targetTopicId": "family_sick"
+    },
+    {
+      "id": "rain_and_otw",
+      "requireTopics": [
+        "rain",
+        "otw"
+      ],
+      "targetTopicId": "rain_commute"
+    }
+  ],
+  "patternRules": [
+    {
+      "id": "bargain_amount_id",
+      "pattern": "(?:tawar\\w*\\s+(?:harga|jadi|dapat|dapet)|dapet\\s+murah|dapat\\s+murah|diskon\\s+(?:gede|besar|setengah|50%)|potongan\\s+harga)",
+      "flags": "i",
+      "targetTopicId": "bargain_success",
+      "score": 38,
+      "priority": 82
+    },
+    {
+      "id": "family_sick_id",
+      "pattern": "\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b.{0,28}\\b(?:sakit|dirawat|rumah\\s+sakit|rs|demam|kontrol\\w*|operasi|periksa|pemeriksaan|check\\s*up|terapi|sembuh|berobat|klinik|kurang\\s+sehat|hasil\\s+(?:lab|cek|periksa|pemeriksaan|kontrol))\\b",
+      "flags": "i",
+      "targetTopicId": "family_sick",
+      "score": 42,
+      "priority": 98
+    },
+    {
+      "id": "sick_body_id",
+      "pattern": "\\bbadan\\b.{0,14}\\bnggak\\s+enak\\b",
+      "flags": "i",
+      "targetTopicId": "sick",
+      "score": 42,
+      "priority": 92
+    },
+    {
+      "id": "salary_raise_id",
+      "pattern": "\\bgaji\\b.{0,18}\\bnaik\\b",
+      "flags": "i",
+      "targetTopicId": "salary_raise",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "task_done_id",
+      "pattern": "\\b(?:proyek|tugas|kerja)\\b.{0,28}\\b(?:kelar|selesai|beres)\\b",
+      "flags": "i",
+      "targetTopicId": "task_done",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "low_battery",
+      "pattern": "\\bbaterai\\b.{0,15}\\b(?:tinggal|habis|low)\\b",
+      "flags": "i",
+      "targetTopicId": "phone_low_battery",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "reject_date_pat",
+      "pattern": "(?:akhir\\s+pekan|weekend|minggu\\s+ini).{0,18}nggak\\s+bisa\\s+ketemu",
+      "flags": "i",
+      "targetTopicId": "reject_date",
+      "score": 42,
+      "priority": 88
+    },
+    {
+      "id": "read_no_reply_id",
+      "pattern": "\\b(?:cuma\\s+read|read\\s+chat|di\\s*read\\s+doang)\\b",
+      "flags": "i",
+      "targetTopicId": "read_no_reply",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "cooling_down_pat",
+      "pattern": "\\bjarang\\s+chat\\b",
+      "flags": "i",
+      "targetTopicId": "cooling_down",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "testing_feelings_pat",
+      "pattern": "\\bkita\\s+ini\\b.{0,18}\\bapa\\b",
+      "flags": "i",
+      "targetTopicId": "testing_feelings",
+      "score": 42,
+      "priority": 84
+    },
+    {
+      "id": "did_nothing_pat",
+      "pattern": "\\bnggak\\s+ngapa\\s*ngapain\\b",
+      "flags": "i",
+      "targetTopicId": "did_nothing",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "music_movie_pat",
+      "pattern": "\\bnonton\\s+film\\b",
+      "flags": "i",
+      "targetTopicId": "music_movie",
+      "score": 38,
+      "priority": 76
+    },
+    {
+      "id": "reading_book_pat",
+      "pattern": "\\bbaca\\s+buku\\b",
+      "flags": "i",
+      "targetTopicId": "reading_book",
+      "score": 36,
+      "priority": 76
+    },
+    {
+      "id": "voice_note_pat",
+      "pattern": "\\b(?:voice\\s+note|kirim\\s+vn)\\b",
+      "flags": "i",
+      "targetTopicId": "voice_note",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "missed_call_pat",
+      "pattern": "\\bmissed\\s+call\\b",
+      "flags": "i",
+      "targetTopicId": "missed_call",
+      "score": 40,
+      "priority": 86
+    },
+    {
+      "id": "phone_call_pat",
+      "pattern": "\\bteleponan\\b",
+      "flags": "i",
+      "targetTopicId": "phone_call_invite",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "concert_pat",
+      "pattern": "\\bnonton\\s+konser\\b",
+      "flags": "i",
+      "targetTopicId": "concert_event",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "gaming_pat",
+      "pattern": "\\b(?:main\\s+game|push\\s+rank)\\b",
+      "flags": "i",
+      "targetTopicId": "gaming_time",
+      "score": 38,
+      "priority": 78
+    },
+    {
+      "id": "late_snack_pat",
+      "pattern": "\\btengah\\s+malam\\b.{0,18}\\b(?:martabak|makan|lapar|ngemil)\\b",
+      "flags": "i",
+      "targetTopicId": "late_night_snack",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "moving_pat",
+      "pattern": "\\bpindahan\\b",
+      "flags": "i",
+      "targetTopicId": "moving_house",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "car_trouble_pat",
+      "pattern": "\\b(?:motor|mobil)\\b.{0,18}\\bmogok\\b|\\bban\\s+(?:motor|mobil)\\s+bocor\\b",
+      "flags": "i",
+      "targetTopicId": "car_trouble",
+      "score": 42,
+      "priority": 92
+    },
+    {
+      "id": "family_dinner_pat",
+      "pattern": "\\bbareng\\s+keluarga\\b",
+      "flags": "i",
+      "targetTopicId": "family_dinner",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "friends_hangout_pat",
+      "pattern": "\\bkumpul\\s+sama\\s+teman\\b",
+      "flags": "i",
+      "targetTopicId": "friends_hangout",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "study_stress_pat",
+      "pattern": "\\bbelajar\\s+buat\\s+ujian\\b",
+      "flags": "i",
+      "targetTopicId": "study_stress",
+      "score": 42,
+      "priority": 92
+    },
+    {
+      "id": "gym_pat",
+      "pattern": "\\b(?:nge\\s*gym|workout)\\b",
+      "flags": "i",
+      "targetTopicId": "gym_workout",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "job_offer_pat",
+      "pattern": "\\btawaran\\s+kerja\\b",
+      "flags": "i",
+      "targetTopicId": "new_job_offer",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "awkward_pat",
+      "pattern": "\\bsepi\\b.{0,12}\\bobrolan\\b",
+      "flags": "i",
+      "targetTopicId": "awkward_silence",
+      "score": 38,
+      "priority": 78
+    },
+    {
+      "id": "lost_pat",
+      "pattern": "\\b(?:barang|dompet|hp|kunci)\\b.{0,12}\\bhilang\\b",
+      "flags": "i",
+      "targetTopicId": "lost_something",
+      "score": 40,
+      "priority": 93
+    },
+    {
+      "id": "jealous_pat",
+      "pattern": "\\bchat\\s+orang\\s+lain\\b",
+      "flags": "i",
+      "targetTopicId": "jealous",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "food_photo_pat",
+      "pattern": "\\bmakanan\\b.{0,14}\\bfoto\\b",
+      "flags": "i",
+      "targetTopicId": "food_photo",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "after_date_pat",
+      "pattern": "\\bseru\\s+banget\\s+ketemu\\b",
+      "flags": "i",
+      "targetTopicId": "after_first_date",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "why_single_pat",
+      "pattern": "\\bmasih\\s+jomblo\\b",
+      "flags": "i",
+      "targetTopicId": "why_single",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "why_like_me_pat",
+      "pattern": "\\bsuka\\s+ngobrol\\s+sama\\s+aku\\b",
+      "flags": "i",
+      "targetTopicId": "why_like_me",
+      "score": 42,
+      "priority": 84
+    },
+    {
+      "id": "cant_focus_pat",
+      "pattern": "\\bnggak\\s+(?:bisa\\s+)?fokus\\b",
+      "flags": "i",
+      "targetTopicId": "cant_focus",
+      "score": 40,
+      "priority": 78
+    },
+    {
+      "id": "stop_contact_pat",
+      "pattern": "\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b",
+      "flags": "i",
+      "targetTopicId": "stop_contact",
+      "score": 50,
+      "priority": 100
+    },
+    {
+      "id": "reject_meet_pat",
+      "pattern": "\\bnggak\\s+mau\\s+ketemu\\b",
+      "flags": "i",
+      "targetTopicId": "reject_date",
+      "score": 50,
+      "priority": 98
+    },
+    {
+      "id": "no_raise_pat",
+      "pattern": "\\b(?:nggak\\s+jadi|batal|nggak|belum)\\s+naik\\s+gaji\\b|\\bgaji\\b.{0,14}\\b(?:nggak\\s+jadi|batal|nggak|belum)\\s+naik\\b",
+      "flags": "i",
+      "targetTopicId": "no_raise",
+      "score": 50,
+      "priority": 96
+    },
+    {
+      "id": "exam_fail_pat",
+      "pattern": "\\bgagal\\s+ujian\\b|\\bnggak\\s+lulus\\b|\\bgagal\\s+tes\\b",
+      "flags": "i",
+      "targetTopicId": "exam_fail",
+      "score": 48,
+      "priority": 96
+    },
+    {
+      "id": "no_promotion_pat",
+      "pattern": "\\bgagal\\s+promosi\\b|\\bnggak\\s+jadi\\s+naik\\s+jabatan\\b",
+      "flags": "i",
+      "targetTopicId": "no_promotion",
+      "score": 46,
+      "priority": 95
+    },
+    {
+      "id": "unemployed_pat",
+      "pattern": "\\b(?:di\\s*phk|kena\\s+phk|kehilangan\\s+kerja)\\b",
+      "flags": "i",
+      "targetTopicId": "unemployed",
+      "score": 46,
+      "priority": 95
+    },
+    {
+      "id": "night_shift_done_pat",
+      "pattern": "\\b(?:baru\\s+selesai|habis|kelar|pulang)\\s+shift\\s+malam\\b",
+      "flags": "i",
+      "targetTopicId": "night_shift_done",
+      "score": 48,
+      "priority": 92
+    },
+    {
+      "id": "ask_you_tired_pat",
+      "pattern": "\\bkamu\\s+capek\\s+nggak\\b",
+      "flags": "i",
+      "targetTopicId": "ask_you_tired",
+      "score": 44,
+      "priority": 88
+    },
+    {
+      "id": "space_extra",
+      "pattern": "\\bruang\\s+sendiri\\b",
+      "flags": "i",
+      "targetTopicId": "space",
+      "score": 42,
+      "priority": 98
+    },
+    {
+      "id": "overtime_numpuk_guard",
+      "pattern": "\\blelah\\s+pol\\b",
+      "flags": "i",
+      "targetTopicId": "tired",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "family_sick_id_rev",
+      "pattern": "\\b(?:operasi|kontrol\\w*|dirawat|sakit|check\\s*up|hasil\\s+(?:lab|cek|periksa|pemeriksaan|kontrol))\\b.{0,22}\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b",
+      "flags": "i",
+      "targetTopicId": "family_sick",
+      "score": 44,
+      "priority": 98
+    },
+    {
+      "id": "delivery_pat",
+      "pattern": "\\b(?:grabfood|gofood|shopeefood)\\b",
+      "flags": "i",
+      "targetTopicId": "delivery_ojol",
+      "score": 42,
+      "priority": 90
+    },
+    {
+      "id": "compliment_id2",
+      "pattern": "bahasa\\s+indonesia\\s+kamu.{0,12}(?:bagus|lancar)",
+      "flags": "i",
+      "targetTopicId": "compliment_you",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "woke_groggy_id",
+      "pattern": "\\bbaru\\s+bangun\\s+tidur\\b",
+      "flags": "i",
+      "targetTopicId": "woke",
+      "score": 44,
+      "priority": 92
+    },
+    {
+      "id": "cold_after_rain_id",
+      "pattern": "\\bdingin\\s+banget\\b.{0,14}\\bhujan\\b",
+      "flags": "i",
+      "targetTopicId": "cold_weather",
+      "score": 40,
+      "priority": 78
+    },
+    {
+      "id": "ask_eat_zh_id",
+      "pattern": "(?:sarapan|makan)\\s+belum\\s+(?:kamu|kak)?|belum\\s+(?:sarapan|makan)\\s+kamu\\?",
+      "flags": "i",
+      "targetTopicId": "ask_you_eat",
+      "score": 44,
+      "priority": 84
+    },
+    {
+      "id": "ask_where_id_extra",
+      "pattern": "\\bposisi\\s+di\\s+mana\\b|\\bdi\\s+mana\\s+sekarang\\b",
+      "flags": "i",
+      "targetTopicId": "ask_you_where",
+      "score": 42,
+      "priority": 82
+    },
+    {
+      "id": "busy_working_id_zh",
+      "pattern": "\\blagi\\s+kerja\\b",
+      "flags": "i",
+      "targetTopicId": "busy",
+      "score": 40,
+      "priority": 76
+    },
+    {
+      "id": "pet_subject_guard",
+      "pattern": "\\b(?:kucing|anjing|anabul)\\b.{0,18}\\b(?:manja|lucu|gemes|tidur|makan)\\b",
+      "flags": "i",
+      "targetTopicId": "pet_share",
+      "score": 44,
+      "priority": 88
+    },
+    {
+      "id": "friday_vibes_id_extra",
+      "pattern": "\\bjumat\\b.{0,16}\\b(?:akhirnya|datang|asik|senang|libur)\\b",
+      "flags": "i",
+      "targetTopicId": "friday_vibes",
+      "score": 40,
+      "priority": 78
+    },
+    {
+      "id": "monday_blues_id_extra",
+      "pattern": "\\bsenin\\b.{0,16}\\b(?:malas|mager|capek|berat)\\b",
+      "flags": "i",
+      "targetTopicId": "monday_blues",
+      "score": 42,
+      "priority": 78
+    },
+    {
+      "id": "shopping_id_extra",
+      "pattern": "\\bbelanja\\s+banyak\\b",
+      "flags": "i",
+      "targetTopicId": "shopping_spree",
+      "score": 40,
+      "priority": 76
+    }
+  ],
+  "ambiguousShortInputs": {
+    "udah": {
+      "reason": "Hanya menjawab \"Udah\" belum jelas konteksnya. Pilih topik yang paling dekat:",
+      "suggestions": [
+        "ate",
+        "home",
+        "offwork",
+        "bedtime"
+      ]
+    },
+    "belum": {
+      "reason": "Hanya menjawab \"Belum\" perlu konteks sebelumnya. Dia belum melakukan apa?",
+      "suggestions": [
+        "hungry",
+        "overtime",
+        "insomnia",
+        "otw"
+      ]
+    },
+    "iya": {
+      "reason": "Dia hanya membalas \"Iya\". Pilih konteks obrolan sebelumnya:",
+      "suggestions": [
+        "agree",
+        "short_hmm",
+        "fine",
+        "doing"
+      ]
+    },
+    "ok": {
+      "reason": "Dia hanya membalas \"OK\". Pilih arah obrolan tadi:",
+      "suggestions": [
+        "agree",
+        "short_hmm",
+        "busy"
+      ]
+    },
+    "oke": {
+      "reason": "Dia hanya membalas \"Oke\". Pilih arah obrolan tadi:",
+      "suggestions": [
+        "agree",
+        "short_hmm",
+        "busy"
+      ]
+    },
+    "siap": {
+      "reason": "Dia membalas \"Siap\". Pilih situasi yang paling sesuai:",
+      "suggestions": [
+        "agree",
+        "busy",
+        "otw"
+      ]
+    },
+    "nggak tahu": {
+      "reason": "Dia bilang \"Nggak tahu\". Jika sedang bingung memilih, pilih topik di bawah:",
+      "suggestions": [
+        "indecisive",
+        "fine",
+        "bored"
+      ]
+    }
+  },
+  "genericLowPriorityTopics": [
+    "laugh",
+    "agree",
+    "short_hmm",
+    "fine"
+  ],
+  "lowConfidenceThreshold": 6,
+  "factExtractors": {
+    "subjects": [
+      {
+        "id": "father",
+        "pattern": "\\bayah\\b|\\bpapa\\b|\\bbapak\\b",
+        "flags": "i"
+      },
+      {
+        "id": "mother",
+        "pattern": "\\bibu\\b|\\bmama\\b",
+        "flags": "i"
+      },
+      {
+        "id": "family",
+        "pattern": "\\bkeluarga\\b|\\borang\\s+tua\\b|\\bortu\\b|\\badik\\b|\\bkakak\\b",
+        "flags": "i"
+      },
+      {
+        "id": "friend",
+        "pattern": "\\bteman\\w*\\b|\\bsahabat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "partner",
+        "pattern": "\\bkamu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "self",
+        "pattern": "\\baku\\b",
+        "flags": "i"
+      }
+    ],
+    "facts": [
+      {
+        "id": "post_surgery",
+        "pattern": "\\bselesai\\s+operasi\\b|\\bhabis\\s+operasi\\b|\\boperasi\\s+lancar\\b",
+        "flags": "i"
+      },
+      {
+        "id": "pre_surgery",
+        "pattern": "\\bmau\\s+operasi\\b|\\bakan\\s+operasi\\b|\\bjadwal\\s+operasi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "hospitalized",
+        "pattern": "\\bdirawat\\b|\\brawat\\s+inap\\b|\\bopname\\b",
+        "flags": "i"
+      },
+      {
+        "id": "night_watch",
+        "pattern": "\\bjaga\\s+malam\\b|\\bbegadang\\s+di\\s+rs\\b",
+        "flags": "i"
+      },
+      {
+        "id": "waiting_result",
+        "pattern": "\\btunggu\\s+hasil\\b|\\bmenunggu\\s+hasil\\b|\\bbelum\\s+keluar\\b",
+        "flags": "i"
+      },
+      {
+        "id": "checkup",
+        "pattern": "\\bkontrol\\b|\\bcheck\\s*up\\b|\\bperiksa\\b",
+        "flags": "i"
+      },
+      {
+        "id": "treatment",
+        "pattern": "\\bterapi\\b|\\binfus\\b|\\bberobat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "caregiving",
+        "pattern": "\\bnemenin\\s+di\\s+rs\\b|\\bjaga\\s+di\\s+rs\\b",
+        "flags": "i"
+      },
+      {
+        "id": "recovery",
+        "pattern": "\\bpulang\\s+dari\\s+rs\\b|\\bsembuh\\b|\\bmembaik\\b",
+        "flags": "i"
+      },
+      {
+        "id": "hospital",
+        "pattern": "\\brumah\\s+sakit\\b|\\brs\\b",
+        "flags": "i"
+      },
+      {
+        "id": "long_distance",
+        "pattern": "\\bjauh\\s+dari\\s+rumah\\b|\\bnggak\\s+bisa\\s+pulang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "sick",
+        "pattern": "\\bsakit\\b|\\bdemam\\b",
+        "flags": "i"
+      },
+      {
+        "id": "night_shift_done",
+        "pattern": "\\bbaru\\s+selesai\\s+shift\\s+malam\\b|\\bhabis\\s+shift\\s+malam\\b|\\bkelar\\s+shift\\s+malam\\b|\\bpulang\\s+shift\\s+malam\\b",
+        "flags": "i"
+      },
+      {
+        "id": "night_shift_ongoing",
+        "pattern": "\\blagi\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b",
+        "flags": "i"
+      },
+      {
+        "id": "no_raise",
+        "pattern": "\\b(?:nggak\\s+jadi|batal|nggak|belum)\\s+naik\\s+gaji\\b",
+        "flags": "i"
+      },
+      {
+        "id": "exam_fail",
+        "pattern": "\\bgagal\\s+ujian\\b|\\bnggak\\s+lulus\\b|\\bgagal\\s+tes\\b",
+        "flags": "i"
+      },
+      {
+        "id": "no_promotion",
+        "pattern": "\\bgagal\\s+promosi\\b|\\bnggak\\s+jadi\\s+naik\\s+jabatan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "unemployed",
+        "pattern": "\\bdi\\s*phk\\b|\\bkena\\s+phk\\b|\\bkehilangan\\s+kerja\\b",
+        "flags": "i"
+      },
+      {
+        "id": "old_photo",
+        "pattern": "\\bfoto\\s+lama\\b",
+        "flags": "i"
+      },
+      {
+        "id": "holiday",
+        "pattern": "\\blebaran\\b|\\bhari\\s+raya\\b",
+        "flags": "i"
+      },
+      {
+        "id": "after_family_call",
+        "pattern": "\\bhabis\\s+telepon\\s+orang\\s+tua\\b",
+        "flags": "i"
+      },
+      {
+        "id": "hometown_accent",
+        "pattern": "\\blogat\\b",
+        "flags": "i"
+      },
+      {
+        "id": "stop_contact",
+        "pattern": "\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+chat\\s+aku\\b",
+        "flags": "i"
+      },
+      {
+        "id": "reject_meet",
+        "pattern": "\\b(?:nggak|belum)\\s+mau\\s+ketemu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "overtime",
+        "pattern": "\\blembur\\b",
+        "flags": "i"
+      },
+      {
+        "id": "meeting",
+        "pattern": "\\brapat\\b|\\bmeeting\\b",
+        "flags": "i"
+      },
+      {
+        "id": "deadline",
+        "pattern": "\\bdeadline\\b",
+        "flags": "i"
+      },
+      {
+        "id": "presentation",
+        "pattern": "\\bpresentasi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "busy_week",
+        "pattern": "\\bminggu\\s+ini\\s+(?:sibuk|padat|capek)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "weekend_busy",
+        "pattern": "\\bweekend\\s+(?:sibuk|kerja|capek)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "surgery",
+        "pattern": "\\boperasi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "exam",
+        "pattern": "\\bujian\\b|\\btes\\b",
+        "flags": "i"
+      },
+      {
+        "id": "interview",
+        "pattern": "\\binterview\\b|\\bwawancara\\b",
+        "flags": "i"
+      },
+      {
+        "id": "pet",
+        "pattern": "\\bkucing\\b|\\banjing\\b|\\banabul\\b",
+        "flags": "i"
+      }
+    ],
+    "eventStates": [
+      {
+        "id": "cancelled",
+        "pattern": "\\bbatal\\b|\\bdibatalkan\\b|\\bnggak\\s+jadi\\b",
+        "flags": "i"
+      },
+      {
+        "id": "completed",
+        "pattern": "\\bbaru\\s+selesai\\b|\\budah\\s+selesai\\b|\\bbarusan\\s+kelar\\b|\\bhabis\\s+shift\\b|\\bpulang\\s+shift\\b|\\bselesai\\s+operasi\\b|\\bhabis\\s+operasi\\b|\\budah\\s+kontrol\\b|\\bhabis\\s+kontrol\\b",
+        "flags": "i"
+      },
+      {
+        "id": "planned",
+        "pattern": "\\bmau\\s+operasi\\b|\\bakan\\s+operasi\\b|\\bbesok\\s+(?:kontrol|operasi|ujian|interview|periksa)\\b|\\bmau\\s+shift\\b|\\bsebentar\\s+lagi\\b|\\bencana\\b|\\bjadwal\\b",
+        "flags": "i"
+      },
+      {
+        "id": "ongoing",
+        "pattern": "\\blagi\\s+(?:kerja|shift|sakit|dirawat|kontrol|periksa|meeting|rapat)\\b|\\bsedang\\b",
+        "flags": "i"
+      }
+    ],
+    "resultStates": [
+      {
+        "id": "pending",
+        "pattern": "\\bbelum\\s+keluar\\b|\\btunggu\\s+hasil\\b|\\bmenunggu\\s+hasil\\b|\\bhasilnya\\s+belum\\b",
+        "flags": "i"
+      },
+      {
+        "id": "negative",
+        "pattern": "\\bhasil\\w*\\s+(?:kurang\\s+bagus|kurang\\s+baik|buruk|jelek|nggak\\s+bagus)\\b|\\bgagal\\b|\\bnggak\\s+lulus\\b|\\bnggak\\s+lolos\\b|\\bbelum\\s+naik\\b|\\bnggak\\s+naik\\b|\\bditolak\\b",
+        "flags": "i"
+      },
+      {
+        "id": "positive",
+        "pattern": "\\bhasil\\w*\\s+(?:bagus|baik|normal|aman|lancar)\\b|\\bkontrol\\s+lancar\\b|\\boperasi\\s+lancar\\b|\\blulus\\s+(?:ujian|tes)\\b|\\bditerima\\s+kerja\\b|\\bgaji\\s+(?:udah\\s+)?naik\\b",
+        "flags": "i"
+      }
+    ],
+    "relativeTimes": [
+      {
+        "id": "tomorrow",
+        "pattern": "\\bbesok\\b",
+        "flags": "i"
+      },
+      {
+        "id": "today",
+        "pattern": "\\bhari\\s+ini\\b|\\bmalam\\s+ini\\b|\\bpagi\\s+ini\\b",
+        "flags": "i"
+      },
+      {
+        "id": "past",
+        "pattern": "\\bkemarin\\b|\\btadi\\s+malam\\b|\\bminggu\\s+lalu\\b",
+        "flags": "i"
+      },
+      {
+        "id": "future",
+        "pattern": "\\blusa\\b|\\bminggu\\s+depan\\b|\\bbulan\\s+depan\\b",
+        "flags": "i"
+      }
+    ]
+  }
+}

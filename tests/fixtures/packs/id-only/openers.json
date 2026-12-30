@@ -3,8 +3,8 @@
   "scenarios": [
     {
       "id": "new",
-      "label": "刚刚认识",
-      "subtitle": "自然开场，不尴尬、不冒犯",
+      "label": "Baru Kenal",
+      "subtitle": "Sapaan natural tanpa canggung dan tetap sopan",
       "icon": "wave",
       "sceneType": "daily",
       "options": [
@@ -112,8 +112,8 @@
     },
     {
       "id": "reconnect",
-      "label": "久未联系",
-      "subtitle": "轻松重新搭话，不责备、不尴尬",
+      "label": "Lama Tidak Chat",
+      "subtitle": "Mulai obrolan lagi dengan santai tanpa menyalahkan",
       "icon": "clock",
       "sceneType": "cooling",
       "options": [
@@ -209,8 +209,8 @@
     },
     {
       "id": "daily",
-      "label": "日常聊天",
-      "subtitle": "找个轻松好玩的话题延续感情",
+      "label": "Obrolan Harian",
+      "subtitle": "Topik ringan dan menyenangkan untuk jaga suasana",
       "icon": "sun",
       "sceneType": "daily",
       "options": [
@@ -305,8 +305,8 @@
     },
     {
       "id": "story",
-      "label": "回复动态",
-      "subtitle": "顺着照片、朋友圈自然接话",
+      "label": "Balas Story",
+      "subtitle": "Menyambung obrolan secara natural dari foto atau story",
       "icon": "spark",
       "sceneType": "happy",
       "options": [
@@ -385,8 +385,8 @@
     },
     {
       "id": "date",
-      "label": "想约见面",
-      "subtitle": "自然提出邀约，给对方留余地",
+      "label": "Ajak Ketemuan",
+      "subtitle": "Ajakan santai yang memberi ruang nyaman untuk menjawab",
       "icon": "cup",
       "sceneType": "daily",
       "options": [
@@ -465,9 +465,788 @@
       ]
     },
     {
+      "id": "read_restart",
+      "label": "Mulai Lagi Setelah Read",
+      "subtitle": "Tanpa mengungkit dan tanpa tekanan, cairkan lagi obrolan",
+      "icon": "chat",
+      "sceneType": "cooling",
+      "options": [
+        {
+          "ref": "chat-408"
+        },
+        {
+          "ref": "chat-409"
+        },
+        {
+          "ref": "chat-410"
+        },
+        {
+          "ref": "chat-411"
+        },
+        {
+          "ref": "chat-412"
+        },
+        {
+          "ref": "chat-414"
+        },
+        {
+          "ref": "chat-415"
+        },
+        {
+          "ref": "chat-417"
+        },
+        {
+          "ref": "chat-418"
+        },
+        {
+          "ref": "chat-419"
+        },
+        {
+          "ref": "chat-420"
+        },
+        {
+          "ref": "chat-421"
+        },
+        {
+          "ref": "chat-423"
+        },
+        {
+          "ref": "chat-425"
+        },
+        {
+          "optionId": "open-read-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Barusan lewat depan tempat yang kelihatannya bakal cocok sama selera kamu, jadi kepikiran nyapa sebentar. Minggu ini lancar?"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "open-read-02",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak ada maksud nagih balasan kok, cuma lagi kepikiran kamu aja. Kalau kerjaan udah agak santai, kabarin ya."
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "understanding",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "awkward_save",
+      "label": "Cairkan Suasana",
+      "subtitle": "Saat topik mulai kering, ganti sudut pandang yang seru",
+      "icon": "refresh",
+      "sceneType": "bored",
+      "options": [
+        {
+          "ref": "chat-431"
+        },
+        {
+          "ref": "chat-432"
+        },
+        {
+          "ref": "chat-433"
+        },
+        {
+          "ref": "chat-434"
+        },
+        {
+          "ref": "chat-435"
+        },
+        {
+          "ref": "chat-436"
+        },
+        {
+          "ref": "chat-437"
+        },
+        {
+          "ref": "chat-438"
+        },
+        {
+          "ref": "chat-439"
+        },
+        {
+          "ref": "chat-442"
+        },
+        {
+          "ref": "chat-443"
+        },
+        {
+          "ref": "chat-445"
+        },
+        {
+          "ref": "chat-446"
+        },
+        {
+          "ref": "chat-447"
+        },
+        {
+          "ref": "chat-449"
+        },
+        {
+          "ref": "chat-450"
+        }
+      ]
+    },
+    {
+      "id": "weekend_open",
+      "label": "Sapaan Akhir Pekan",
+      "subtitle": "Masuk santai memanfaatkan suasana santai Jumat atau akhir pekan",
+      "icon": "sun",
+      "sceneType": "happy",
+      "options": [
+        {
+          "ref": "chat-163"
+        },
+        {
+          "ref": "chat-333"
+        },
+        {
+          "ref": "chat-339"
+        },
+        {
+          "ref": "chat-346"
+        },
+        {
+          "ref": "chat-364"
+        },
+        {
+          "ref": "chat-417"
+        },
+        {
+          "ref": "chat-895"
+        },
+        {
+          "ref": "chat-963"
+        },
+        {
+          "ref": "chat-966"
+        },
+        {
+          "ref": "chat-970"
+        },
+        {
+          "ref": "chat-972"
+        },
+        {
+          "ref": "chat-973"
+        },
+        {
+          "ref": "chat-975"
+        },
+        {
+          "ref": "chat-979"
+        },
+        {
+          "ref": "chat-980"
+        },
+        {
+          "optionId": "open-wknd-01",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Mode weekend udah resmi aktif! Hari ini kamu tim rebahan total atau tim cari angin ke luar? 😄"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "open-wknd-02",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Akhir pekan gini enaknya nggak usah mikirin kerjaan dulu. Kamu ada rencana kecil yang bikin semangat minggu ini?"
+          },
+          "surprise": 44,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "understanding",
+            "expression"
+          ],
+          "technique": [
+            "empathy",
+            "curiosity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night_chat",
+      "label": "Obrolan Sebelum Tidur",
+      "subtitle": "Suasana malam yang tenang, hangat, dan mudah akrab",
+      "icon": "clock",
+      "sceneType": "flirt",
+      "options": [
+        {
+          "ref": "chat-003"
+        },
+        {
+          "ref": "chat-200"
+        },
+        {
+          "ref": "chat-229"
+        },
+        {
+          "ref": "chat-285"
+        },
+        {
+          "ref": "chat-298"
+        },
+        {
+          "ref": "chat-313"
+        },
+        {
+          "ref": "chat-340"
+        },
+        {
+          "ref": "chat-349"
+        },
+        {
+          "ref": "chat-352"
+        },
+        {
+          "ref": "chat-442"
+        },
+        {
+          "ref": "chat-615"
+        },
+        {
+          "ref": "chat-881"
+        },
+        {
+          "ref": "chat-885"
+        },
+        {
+          "ref": "chat-904"
+        },
+        {
+          "optionId": "open-night-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Malam-malam gini udah santai di rumah? Kalau belum ngantuk, boleh nemenin ngobrol sebentar?"
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "open-night-02",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Jam rawan scroll HP tanpa sadar udah tiba nih. Kamu lagi nonton sesuatu atau cuma bengong nunggu ngantuk? 😄"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "choice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morning_open",
+      "label": "Sapaan Pagi",
+      "subtitle": "Ucapan pagi yang segar dan tidak berlebihan",
+      "icon": "sun",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "chat-337"
+        },
+        {
+          "ref": "chat-339"
+        },
+        {
+          "ref": "chat-353"
+        },
+        {
+          "ref": "chat-799"
+        },
+        {
+          "ref": "chat-902"
+        },
+        {
+          "ref": "chat-219"
+        },
+        {
+          "ref": "chat-191"
+        },
+        {
+          "optionId": "open-mrn-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Selamat pagi! Udah sempat sarapan atau ngopi dulu belum sebelum mulai aktivitas?"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "open-mrn-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Pagi! Hari ini bangun dengan nyawa penuh, atau masih mode setengah loading? 😄"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "open-mrn-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Pagi! Semoga hari ini ramah buat kamu dan nggak ada hal ribet yang bikin pusing ya."
+          },
+          "surprise": 40,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "open-mrn-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Pagi! Cuaca di tempat kamu hari ini cerah nggak? Semoga jalan berangkatnya lancar ya."
+          },
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "open-mrn-05",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Laporan pagi: aku udah berhasil menang lawan kasur hari ini. Kamu skornya berapa sama alarm? 😂"
+          },
+          "surprise": 64,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "open-mrn-06",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Selamat pagi! Entah kenapa hari rasanya lebih semangat kalau dibuka dengan nyapa kamu dulu."
+          },
+          "surprise": 56,
+          "warmth": 90,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "open-mrn-07",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Pagi sayangku, semalam tidurnya nyenyak? Jangan lupa sarapan ya, semangat buat hari ini!"
+          },
+          "surprise": 46,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food_weather",
+      "label": "Makanan & Cuaca",
+      "subtitle": "Ngobrol soal makan, kopi, atau hujan yang mudah disambung",
+      "icon": "cup",
+      "sceneType": "daily",
+      "options": [
+        {
+          "ref": "chat-002"
+        },
+        {
+          "ref": "chat-006"
+        },
+        {
+          "ref": "chat-079"
+        },
+        {
+          "ref": "chat-219"
+        },
+        {
+          "ref": "chat-298"
+        },
+        {
+          "ref": "chat-334"
+        },
+        {
+          "ref": "chat-335"
+        },
+        {
+          "ref": "chat-336"
+        },
+        {
+          "ref": "chat-342"
+        },
+        {
+          "ref": "chat-348"
+        },
+        {
+          "ref": "chat-408"
+        },
+        {
+          "ref": "chat-442"
+        },
+        {
+          "ref": "chat-449"
+        },
+        {
+          "ref": "chat-882"
+        },
+        {
+          "ref": "chat-886"
+        },
+        {
+          "ref": "chat-899"
+        }
+      ]
+    },
+    {
+      "id": "fun_game",
+      "label": "Pilih Salah Satu",
+      "subtitle": "Permainan ringan untuk langsung menghidupkan obrolan",
+      "icon": "dice",
+      "sceneType": "bored",
+      "options": [
+        {
+          "ref": "chat-211"
+        },
+        {
+          "ref": "chat-213"
+        },
+        {
+          "ref": "chat-214"
+        },
+        {
+          "ref": "chat-215"
+        },
+        {
+          "ref": "chat-216"
+        },
+        {
+          "ref": "chat-217"
+        },
+        {
+          "ref": "chat-218"
+        },
+        {
+          "ref": "chat-219"
+        },
+        {
+          "ref": "chat-220"
+        },
+        {
+          "ref": "chat-996"
+        },
+        {
+          "ref": "chat-997"
+        },
+        {
+          "ref": "chat-998"
+        },
+        {
+          "ref": "chat-999"
+        },
+        {
+          "ref": "chat-1000"
+        },
+        {
+          "ref": "chat-1001"
+        },
+        {
+          "ref": "chat-1002"
+        },
+        {
+          "ref": "chat-1003"
+        },
+        {
+          "ref": "chat-1004"
+        }
+      ]
+    },
+    {
+      "id": "flirt_open",
+      "label": "Hangatkan Suasana",
+      "subtitle": "Sedikit manis dan penuh perhatian dengan porsi pas",
+      "icon": "star",
+      "sceneType": "flirt",
+      "options": [
+        {
+          "ref": "chat-008"
+        },
+        {
+          "ref": "chat-079"
+        },
+        {
+          "ref": "chat-080"
+        },
+        {
+          "ref": "chat-200"
+        },
+        {
+          "ref": "chat-220"
+        },
+        {
+          "ref": "chat-350"
+        },
+        {
+          "ref": "chat-351"
+        },
+        {
+          "ref": "chat-352"
+        },
+        {
+          "ref": "chat-354"
+        },
+        {
+          "ref": "chat-377"
+        },
+        {
+          "ref": "chat-882"
+        },
+        {
+          "ref": "chat-886"
+        },
+        {
+          "ref": "chat-897"
+        },
+        {
+          "ref": "chat-899"
+        },
+        {
+          "optionId": "open-flirt-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Entah kenapa tiap kali ada hal seru hari ini, kamu jadi salah satu orang pertama yang kepikiran buat aku ceritain."
+          },
+          "surprise": 54,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "open-flirt-02",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Tadi sempat cari alasan keren buat ngechat kamu, tapi akhirnya nyerah—emang lagi pengen ngobrol aja sih. 😄"
+          },
+          "surprise": 68,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after_meet",
+      "label": "Setelah Ketemuan",
+      "subtitle": "Tanya sudah sampai rumah, puji detail kecil, jaga kesan baik",
+      "icon": "spark",
+      "sceneType": "happy",
+      "options": [
+        {
+          "ref": "chat-251"
+        },
+        {
+          "ref": "chat-252"
+        },
+        {
+          "ref": "chat-253"
+        },
+        {
+          "ref": "chat-254"
+        },
+        {
+          "ref": "chat-255"
+        },
+        {
+          "ref": "chat-259"
+        },
+        {
+          "ref": "chat-981"
+        },
+        {
+          "ref": "chat-982"
+        },
+        {
+          "ref": "chat-983"
+        },
+        {
+          "ref": "chat-984"
+        },
+        {
+          "ref": "chat-985"
+        },
+        {
+          "ref": "chat-986"
+        },
+        {
+          "ref": "chat-987"
+        },
+        {
+          "ref": "chat-989"
+        },
+        {
+          "ref": "chat-990"
+        },
+        {
+          "ref": "chat-992"
+        },
+        {
+          "ref": "chat-993"
+        },
+        {
+          "ref": "chat-994"
+        }
+      ]
+    },
+    {
       "id": "random",
-      "label": "随便来一句",
-      "subtitle": "随机挑几句有趣又好接的开场",
+      "label": "Acak Saja",
+      "subtitle": "Ambil beberapa kalimat pembuka seru secara acak",
       "icon": "dice",
       "randomPool": true,
       "options": []

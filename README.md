@@ -1,43 +1,60 @@
-# 聊两句 · Web V2.0
+# 聊两句 · Web V2.2
 
-一个轻量、零构建、纯静态的聊天辅助网页工具（HTML + CSS + JS + JSON）。当前个人版为中印尼双语对照，底层已升级为**单语言可替换数据架构**：整体替换 `data/` 目录即可生成其他国家/地区的单语言独立版本，无需修改核心代码。
+一个轻量、零构建、纯静态的聊天辅助网页工具（HTML + CSS + JS + JSON）。当前个人版为中印尼双语对照，底层支持**四维事实/时间/结果判断**、**系统建议与可发送话术分离**以及**统一翻译工具链与单语言独立网页构建**。
 
-- 线上网页：`https://wenbubai2008-max.github.io/chatting-tips/`
+- 线上网页（个人双语版）：`https://wenbubai2008-max.github.io/chatting-tips/`
 - 隐私原则：本地匹配、无后端服务器、无在线 AI 调用、无用户追踪、不保存或上传原始聊天消息。
 
-## V2.0 核心能力
+## V2.2 核心能力
 
-1. **精准本地匹配（`js/matcher.js` + `data/rules.json`）**
-   - 完整语义短语与具体场景优先、否定词/疑问句/复合句识别、口语缩写与金额/砍价模式识别、超短模糊回复（`iya / udah / 嗯 / 哦`）上文消歧。
-2. **聊天甜区推荐算法（`data/scoring.json`）**
-   - 结合关系阶段、性格、本次目的与当前场景甜区范围，优先执行安全与分寸硬过滤，再按 5 维权重（场景 30% / 心理需求 25% / 甜区匹配 20% / 关系性格目的 15% / 互动潜力 10%）选出 3 种不同思路的回复（普通场景：`自然一点 / 有趣一点 / 走心一点`；敏感场景自动切换为安抚或尊重边界方向）。
-3. **千条级高质量双语话术库（`data/`）**
-   - **1,020 条**独立双语话术（28 分类）、**118 个**回复情境、**15 个**主动开场场景、**42 类**润色意图，正式数据总容量 **1.30 MB**。
-4. **单语言可替换架构（`data/settings.json`）**
-   - 界面文案、分类、方向标签、规则与评分参数全部数据化；单语模式自动隐藏翻译区并复制主语言。
+1. **四维事实、时间与结果判断（`js/matcher.js` + `data/rules.json`）**
+   - 独立判断主体（`subject`）、事件状态（`eventState`）、结果状态（`resultState`）与相对时间（`relativeTime`），严禁从检查/考试/面试/去医院/疲惫等事件推断未知结果或捏造原因。
+2. **系统建议与可发送话术分离（`contentType`: `reply` / `advice` / `noReply`）**
+   - `advice` 与 `noReply` 卡片仅以当前界面语言展示给用户阅读，自动隐藏复制按钮且禁止进入可复制正文。
+3. **聊天甜区推荐算法（`data/scoring.json`）**
+   - 结合关系阶段、性格、本次目的与场景甜区范围，先执行安全与事实硬过滤，再按 5 维权重输出 3 种不同思路的回复。
+4. **统一翻译辅助工具与单语言独立构建（`scripts/language.js`）**
+   - 一套公共前端 + 单一源数据库（`data/`）+ 独立语言翻译资料（`translations/<lang>/`），支持 JSONL / CSV 增量导出导入、指纹校验、语言纯净度扫描及单语言独立网页 ZIP 构建（`zh-CN`、`id-ID`、`en-US` 及未来 `th-TH` 等）。
 
 ## 本地运行与测试
 
 ```bash
-# 本地启动静态网页
+# 本地启动个人双语版静态网页
 python3 -m http.server 8080
 
-# 运行数据校验（结构、ID唯一性、引用完整性、评分范围、重复/近似重复、容量）
+# 数据结构与完整性校验
 node scripts/validate-data.js
 
-# 自动生成可查阅的话术目录（docs/PHRASE-CATALOG.md）
-node scripts/generate-catalog.js
-
-# 运行 342 条自动化匹配回归测试、4 种语言配置测试与 1k/10k 性能基准
+# 运行 V2.0 / V2.1 / V2.2 匹配与事实一致性自动化测试
 node scripts/test-matcher.js
+node scripts/test-v21.js
+node scripts/test-v22.js
+
+# 运行翻译增量模拟（+100/改30/删10）与 7 类错误导入阻断测试
+node scripts/test-localization.js
+
+# 构建单语言独立网页与 ZIP（输出至 dist/，已加入 .gitignore）
+node scripts/language.js build --lang zh-CN
+node scripts/language.js build --lang id-ID
+node scripts/language.js build --lang en-US
+
+# 运行 4 版本 × 12 项 = 48 项真实 Chrome 浏览器自动化测试
+node scripts/test-browser.js
 ```
+
+## 单语言独立网页下载
+
+每次构建通过后，可在 GitHub 仓库的 **Actions → V2.2 Test & Standalone Language Builds → Artifacts** 下载对应单语言独立发行包：
+- `chatting-tips-zh-CN-v2.2.zip`（完整纯中文版）
+- `chatting-tips-id-ID-v2.2.zip`（完整纯印尼语版）
+- `chatting-tips-en-US-v2.2.zip`（独立英语测试版 `[TEST PACK]`）
 
 ## 维护文档索引
 
+- [多语言翻译与单语言构建操作手册（AI & 人工通用）](docs/TRANSLATION-GUIDE.md)
+- [V2.2 审核与升级说明](docs/V2.2-AUDIT.md)
+- [V2.2 自动化测试与验收报告](docs/V2.2-TEST-REPORT.md)
 - [数据库维护指南](docs/DATA-GUIDE.md)
 - [聊天甜区与评分说明](docs/SCORING-GUIDE.md)
-- [单语言独立发行与本地化指南](docs/LOCALIZATION.md)
 - [给 AI 的扩充协作规范](docs/AI-CONTRIBUTING.md)
 - [自动生成话术目录](docs/PHRASE-CATALOG.md)
-- [V2.0 审计报告](docs/V2-AUDIT.md)
-- [V2.0 回归测试报告](docs/V2-TEST-REPORT.md)

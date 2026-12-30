@@ -339,13 +339,22 @@
     const addInline = (list, prefixLabel) => {
       for (const item of list) {
         if (!item.ref && item.optionId) {
-          const tf = M.resolveTextFields(item, settings);
+          const contentType = item.contentType || 'reply';
+          const tf = contentType === 'reply' ? M.resolveTextFields(item, settings) : { primary: '', secondary: '' };
           const fu = item.followUp ? M.resolveTextFields(item.followUp, settings) : { primary: '', secondary: '' };
+          let adviceText = item.adviceText || '';
+          if (!adviceText && item.advice && typeof item.advice === 'object') {
+            const uiLang = settings?.uiLang || 'zh-CN';
+            const shortLang = uiLang.split('-')[0];
+            adviceText = item.advice[uiLang] || item.advice[shortLang] || item.advice.default || '';
+          }
           catalogMap.set(item.optionId, {
             id: item.optionId,
             sourceType: 'recommend',
             sourceLabel: prefixLabel,
             direction: item.direction || 'natural',
+            contentType,
+            adviceText,
             title: prefixLabel,
             primary: tf.primary,
             secondary: tf.secondary,
@@ -372,13 +381,36 @@
   }
 
   function renderRecommendationCard(item) {
+    const isAdvice = item.contentType === 'advice' || item.contentType === 'noReply';
+    const isNoReply = item.contentType === 'noReply';
+    if (isAdvice) {
+      const badgeLabel = isNoReply
+        ? t('noReplyBadge', '建议停止回复')
+        : t('adviceBadge', '系统建议 · 仅供阅读');
+      const hint = t('noReplyHint', '此条为处理建议，不作为发送内容。');
+      return `
+      <article class="phrase-card card-advice ${isNoReply ? 'card-noreply' : ''}" data-id="${esc(item.id)}" data-content-type="${esc(item.contentType)}">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="tone-tag tone-green">${esc(badgeLabel)}</span>
+          </div>
+        </div>
+        <div class="card-advice-text">${esc(item.adviceText || '')}</div>
+        <div class="card-foot">
+          <div class="card-foot-left">
+            <span class="advice-hint">${esc(hint)}</span>
+          </div>
+        </div>
+      </article>`;
+    }
+
     const liked = stars.has(item.id);
     const dir = getDirectionBadge(item.displayDirection || item.direction);
     const langAttr = settings.primaryLangTag ? ` lang="${esc(settings.primaryLangTag)}"` : '';
     const showSecondary = Boolean(item.secondary) && settings.displayMode !== 'monolingual';
 
     return `
-      <article class="phrase-card" data-id="${esc(item.id)}">
+      <article class="phrase-card" data-id="${esc(item.id)}" data-content-type="reply">
         <div class="card-top">
           <div class="card-meta">
             <span class="tone-tag ${dir.cls}">${esc(dir.label)}</span>
@@ -935,6 +967,7 @@
     if (!item) return;
 
     if (doAct === 'copy') {
+      if (item.contentType === 'advice' || item.contentType === 'noReply' || !item.primary) return;
       copyText(item.primary);
     } else if (doAct === 'copy2') {
       copyText(item.nextPrimary);

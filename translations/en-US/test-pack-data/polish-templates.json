@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 2,
+  "intents": [
+    {
+      "id": "doing",
+      "label": "What are you doing?",
+      "sceneType": "daily",
+      "keys": [
+        "what are you doing",
+        "wyd",
+        "whatcha doing"
+      ],
+      "options": [
+        {
+          "optionId": "en-pol-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "en": "Are you still swamped right now, or finally getting a breather?"
+          },
+          "surprise": 40,
+          "warmth": 78,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "en-pol-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "en": "Let me guess — pretending to look busy right now?"
+          },
+          "surprise": 64,
+          "warmth": 75,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "teasing",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "en-pol-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "en": "Thought about finding an excuse to text you, then decided to skip the excuse."
+          },
+          "surprise": 54,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "reversal",
+            "flirting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weekend",
+      "label": "Free this weekend?",
+      "sceneType": "daily",
+      "keys": [
+        "free this weekend",
+        "weekend plans",
+        "this weekend"
+      ],
+      "options": [
+        {
+          "optionId": "en-pol-04",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "en": "Do you already have plans this weekend, or is it still open?"
+          },
+          "surprise": 36,
+          "warmth": 78,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "choice"
+          ]
+        },
+        {
+          "optionId": "en-pol-05",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "en": "Is there still one open slot on your weekend calendar for coffee?"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "imagination"
+          ]
+        },
+        {
+          "optionId": "en-pol-06",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "en": "If you're resting at home this weekend, totally fair — otherwise I'd love to grab a quick coffee."
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goodnight",
+      "label": "Goodnight",
+      "sceneType": "daily",
+      "keys": [
+        "goodnight",
+        "good night",
+        "sleep well"
+      ],
+      "options": [
+        {
+          "optionId": "en-pol-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "en": "Sleep well tonight — hope you wake up refreshed tomorrow."
+          },
+          "surprise": 24,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 70,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "en-pol-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "en": "Pausing our episode here for tonight — next scene tomorrow."
+          },
+          "surprise": 58,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 80,
+          "reward": [
+            "joy",
+            "attention"
+          ],
+          "technique": [
+            "imagination"
+          ]
+        },
+        {
+          "optionId": "en-pol-09",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "en": "Thanks for making today lighter. Rest well tonight."
+          },
+          "surprise": 34,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 74,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "recognition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "label": "Have you eaten?",
+      "sceneType": "daily",
+      "keys": [
+        "have you eaten",
+        "did you eat",
+        "eaten yet"
+      ],
+      "options": [
+        {
+          "optionId": "en-pol-10",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "en": "Have you had a proper meal yet today, or still deciding?"
+          },
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "choice"
+          ]
+        },
+        {
+          "optionId": "en-pol-11",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "en": "Did today lunch win the day, or was it purely for survival?"
+          },
+          "surprise": 62,
+          "warmth": 78,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "contrast",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "en-pol-12",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "en": "Hope your day was not too hectic to grab something good to eat."
+          },
+          "surprise": 32,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "understanding"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "label": "Good morning",
+      "sceneType": "daily",
+      "keys": [
+        "good morning",
+        "morning"
+      ],
+      "options": [
+        {
+          "optionId": "en-pol-13",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "en": "Good morning! Hope today goes smoothly for you."
+          },
+          "surprise": 28,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "en-pol-14",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "en": "Morning! Are you up and ready, or still negotiating five more minutes with your pillow?"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "en-pol-15",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "en": "Good morning! Remember to grab coffee or breakfast before the rush starts."
+          },
+          "surprise": 30,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail"
+          ]
+        }
+      ]
+    }
+  ]
+}

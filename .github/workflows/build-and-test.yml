@@ -1,0 +1,57 @@
+name: V2.2 Test & Standalone Language Builds
+
+on:
+  push:
+    branches: [ main, "antigravity/**" ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate canonical database
+        run: node scripts/validate-data.js
+
+      - name: Run V2.0, V2.1, V2.2 and localization automated tests
+        run: |
+          node scripts/test-matcher.js
+          node scripts/test-v21.js
+          node scripts/test-v22.js
+          node scripts/test-localization.js
+
+      - name: Build standalone single-language web packages
+        run: |
+          node scripts/language.js build --lang zh-CN
+          node scripts/language.js build --lang id-ID
+          node scripts/language.js build --lang en-US
+          node scripts/language.js validate --lang zh-CN
+          node scripts/language.js validate --lang id-ID
+          node scripts/language.js validate --lang en-US
+
+      - name: Upload standalone zh-CN build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: chatting-tips-zh-CN-v2.2
+          path: dist/chatting-tips-zh-CN-v2.2.zip
+
+      - name: Upload standalone id-ID build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: chatting-tips-id-ID-v2.2
+          path: dist/chatting-tips-id-ID-v2.2.zip
+
+      - name: Upload standalone en-US test-pack build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: chatting-tips-en-US-v2.2
+          path: dist/chatting-tips-en-US-v2.2.zip

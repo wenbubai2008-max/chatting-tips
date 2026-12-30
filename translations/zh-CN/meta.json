@@ -1,0 +1,12 @@
+{
+  "lang": "zh-CN",
+  "primaryField": "zh",
+  "primaryLangTag": "zh-CN",
+  "uiLang": "zh-CN",
+  "displayMode": "monolingual",
+  "packId": "zh-CN-standalone",
+  "storageKey": "liaoliangju-zh-v2",
+  "prefsKey": "liaoliangju-zh-prefs-v2",
+  "isTestPack": false,
+  "allowCjkInTranslation": true
+}
