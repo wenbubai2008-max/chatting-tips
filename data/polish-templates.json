@@ -145,6 +145,69 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-doing-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Lagi sibuk nggak? Aku cuma mampir bentar, nggak usah buru-buru balas kok.",
+            "zh": "这会儿手头忙吗？我就是顺路晃过来打个招呼，不急着回。"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-doing-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Lagi fokus kerja keras atau lagi pura-pura sibuk sambil nyemil nih?",
+            "zh": "这会儿是在认真搞大事，还是表面忙得要命其实在偷吃零食？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "teasing",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-doing-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Barusan lagi istirahat bentar, eh yang kepikiran duluan malah kamu lagi ngapain.",
+            "zh": "刚停下来歇了口气，脑子里第一个冒出来的就是你在干嘛。"
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
         }
       ]
     },
@@ -286,6 +349,69 @@
           "reward": [
             "specialness",
             "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-eat-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah sempat isi perut belum? Semoga hari ini dapat makanan yang cocok di lidah.",
+            "zh": "垫上肚子了没？希望你今天这顿刚好合胃口。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-eat-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Makan kali ini menang di rasa, atau menang di porsi gara-gara kelaperan nih?",
+            "zh": "你这顿是味道赢了，还是纯靠饿极了所以吃啥都香？"
+          },
+          "surprise": 66,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "reversal",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-eat-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sesibuk apa pun hari ini, makan tetap jangan diskip ya—tenaga kamu penting lho.",
+            "zh": "今天再忙也别把饭省了，认真吃一顿才有力气应付剩下的事。"
+          },
+          "surprise": 38,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
           ],
           "technique": [
             "empathy",
@@ -435,6 +561,69 @@
           "technique": [
             "empathy",
             "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah rebahan ya? Aku taruh pesan di sini aja, besok pagi baru dibaca juga santai.",
+            "zh": "已经躺下了吧？消息先放这儿，明天睡醒再看也完全不晚。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Jujur deh, ini udah beneran merem atau masih bilang lima menit lagi buat scroll?",
+            "zh": "说实话，你是真睡着了，还是又在跟手机约定再看五分钟？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "teasing",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-sleep-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak niat bikin kamu melek kok, cuma senang aja tahu hari kamu ditutup dengan tenang.",
+            "zh": "不是故意吵你睡觉，只是想确认你今晚能安安静静歇下来。"
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
           ]
         }
       ]
@@ -602,6 +791,69 @@
             "flirting",
             "imagination"
           ]
+        },
+        {
+          "optionId": "pol-miss-08",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Tadi pas lagi santai, tiba-tiba kepikiran aja udah lumayan lama nggak ngobrol sama kamu.",
+            "zh": "刚才难得闲下来一会儿，突然发现还挺久没跟你聊两句了。"
+          },
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "callback"
+          ]
+        },
+        {
+          "optionId": "pol-miss-09",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kayaknya hari ini kurang satu hal deh: belum ada notifikasi dari kamu sama sekali.",
+            "zh": "今天总觉得缺了点什么，想半天发现是还没刷到你的消息。"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-miss-10",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak ada kejadian heboh sih, cuma lagi kangen aja sama suasana kalau lagi ngobrol bareng kamu.",
+            "zh": "其实也没什么大事，就是突然很想念跟你聊天时那种舒服劲儿。"
+          },
+          "surprise": 46,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
         }
       ]
     },
@@ -745,6 +997,69 @@
             "security",
             "understanding",
             "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-how-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Akhir-akhir ini ritme hari kamu lagi santai atau lumayan dikejar kerjaan nih?",
+            "zh": "最近这段时间节奏还算从容，还是被事情推着跑？"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "understanding"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-how-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kalau minggu ini dikasih rating dari satu sampai sepuluh, kira-kira lolos KKM nggak?",
+            "zh": "要是给这周打个分，勉强算及格线以上，还是得申请重开一局？"
+          },
+          "surprise": 70,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "expression"
+          ],
+          "technique": [
+            "exaggeration",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-how-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Semoga beberapa hari ini kamu cukup istirahat ya, nggak cuma sibuk mikirin hal-hal yang bikin capek.",
+            "zh": "希望你这几天睡得踏实点，别光顾着忙那些耗神的事。"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
           ],
           "technique": [
             "empathy",
@@ -898,6 +1213,69 @@
             "empathy",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-tired-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Hari ini kelihatannya padat banget ya. Kalau udah selesai, kasih waktu buat leha-leha bentar.",
+            "zh": "听着今天排得挺满的，忙完记得给自己留点发呆的时间。"
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-tired-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Hari ini capeknya masih bisa disembuhin kopi, atau udah level butuh liburan dadakan nih?",
+            "zh": "今天的累还能靠一杯奶茶救回来，还是已经需要立刻放假三天？"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "understanding"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-tired-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kamu udah bertahan seharian penuh, itu aja udah keren kok. Malam ini nggak usah mikirin apa-apa dulu.",
+            "zh": "能把今天这一整天扛下来已经很厉害了，今晚先什么都别管。"
+          },
+          "surprise": 42,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": [
+            "recognition",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "empathy"
+          ]
         }
       ]
     },
@@ -1043,6 +1421,69 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-off-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah kelar kerjaannya ya? Semoga pulangnya lancar dan nggak kena macet parah.",
+            "zh": "今天收工了吧？希望你回去一路顺顺当当的，别碰上堵车。"
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-off-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Selamat ya, mode karyawan hari ini akhirnya resmi di-logout juga!",
+            "zh": "恭喜，今天的打工人皮肤终于可以正式下线了。"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "reversal",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-off-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Begitu keluar kantor, urusan kerjaan tinggalin aja di sana. Sisa hari ini sepenuhnya punya kamu.",
+            "zh": "出了门就把工作全留在公司吧，剩下的时间都归你自己。"
+          },
+          "surprise": 42,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "contrast"
+          ]
         }
       ]
     },
@@ -1187,6 +1628,69 @@
           "technique": [
             "detail",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-gn-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Selamat istirahat ya, semoga tidur kamu nyenyak sampai pagi.",
+            "zh": "早点休息呀，希望你今晚一觉安稳睡到天亮。"
+          },
+          "surprise": 32,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-gn-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Selamat tidur ya! Semua hal ribet hari ini kita serahin ke kamu versi besok aja.",
+            "zh": "晚安啦，今天没想通的事统统甩给明天的自己去操心。"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "reversal",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-gn-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hari ini tenang banget rasanya bisa nutup malam habis ngobrol sama kamu. Tidur yang pulas ya.",
+            "zh": "临睡前能跟你聊上几句，整晚都觉得踏实了不少。晚安。"
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
           ]
         }
       ]
@@ -1334,6 +1838,69 @@
             "detail",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-wknd-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Weekend nanti rencana kamu udah penuh, atau masih fleksibel nih?",
+            "zh": "这周末安排已经排满了吗，还是暂时留着空档？"
+          },
+          "surprise": 36,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Weekend ini kamu tim balas dendam tidur seharian, atau tim jalan cari angin nih?",
+            "zh": "这周末你是准备睡到天荒地老，还是打算出门透透气？"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-wknd-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kalau weekend ini kamu belum capek-capek banget, ketemu bentar buat santai bareng kayaknya enak deh.",
+            "zh": "要是这周末你不太累，咱们约个不赶时间的地方随便坐坐也挺好。"
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "imagination"
+          ]
         }
       ]
     },
@@ -1478,6 +2045,69 @@
             "callback",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-lt-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Eh, udah lumayan lama nggak saling sapa ya. Semoga hari-hari kamu belakangan aman dan lancar.",
+            "zh": "好久没互相问候了，希望你这阵子过得还挺顺心的。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-lt-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Lama nggak muncul, aku kira kamu udah pindah planet deh. Lagi sibuk apa sekarang?",
+            "zh": "好久没动静，我都快以为你悄悄换了个星球生活。最近忙啥呢？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-lt-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Walau sempat lama nggak chat, tiap keinget kamu rasanya tetap hangat aja. Kabar kamu gimana?",
+            "zh": "虽然隔了一阵没联系，想起你的时候还是觉得挺亲切的。最近还好吗？"
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "empathy",
+            "callback"
+          ]
         }
       ]
     },
@@ -1616,6 +2246,69 @@
           "engagement": 84,
           "reward": [
             "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Pagi! Semoga hari ini urusan kamu lancar semua dan nggak ada drama dadakan.",
+            "zh": "早呀，希望你今天一路顺风顺水，别碰上突发状况。"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Pagi! Nyawa udah kekumpul seratus persen, atau masih separuh ketinggalan di kasur?",
+            "zh": "早安，魂儿已经全部归位了，还是还有一半黏在被窝里？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "exaggeration",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-mrn-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Selamat pagi ya. Pelan-pelan aja mulainya, nggak perlu langsung ngebut dari pagi.",
+            "zh": "早上好呀，今天慢慢来就行，不用一睁眼就绷那么紧。"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
             "security"
           ],
           "technique": [
@@ -1767,6 +2460,69 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-safe-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Hati-hati di jalan ya, nggak usah sambil pegang HP. Nanti udah sampai baru santai.",
+            "zh": "路上看路别看手机，安稳到了再说，不用急着回我。"
+          },
+          "surprise": 34,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-safe-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Semoga jalanan hari ini lagi baik hati, nggak macet dan nggak ada yang nyetir aneh-aneh.",
+            "zh": "祝你今天一路绿灯，路上碰到的全是脾气最好的司机。"
+          },
+          "surprise": 62,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "imagination",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-safe-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Pelan-pelan aja di jalan ya. Kalau udah sampai dengan selamat, kasih tanda kecil aja biar aku lega.",
+            "zh": "路上别赶时间，平安到了给我发个小信号我就放心了。"
+          },
+          "surprise": 40,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -1910,6 +2666,69 @@
             "security",
             "specialness",
             "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-care-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Kalau badan lagi nggak enak, wajar banget kalau maunya cuma rebahan. Jangan dipaksain ya.",
+            "zh": "身体不舒服的时候只想躺着太正常了，千万别硬撑着干活。"
+          },
+          "surprise": 24,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-care-08",
+          "stageMin": 1,
+          "direction": "support",
+          "text": {
+            "id": "Yang penting sekarang kamu hangat, cukup makan ringan, dan banyak tidur. Sisanya urusan nanti.",
+            "zh": "现在最重要的就是盖暖和、吃点清淡的、多睡会儿，别的先放一边。"
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-care-09",
+          "stageMin": 2,
+          "direction": "accompany",
+          "text": {
+            "id": "Nggak usah repot balas panjang-panjang ya. Istirahat aja dulu, aku tetap ada di sini kalau kamu butuh teman ngobrol.",
+            "zh": "不用勉强回我，安心养着就行，你想说话的时候我都在。"
+          },
+          "surprise": 26,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "specialness"
           ],
           "technique": [
             "empathy",
@@ -2060,6 +2879,69 @@
             "detail",
             "curiosity"
           ]
+        },
+        {
+          "optionId": "pol-whr-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah sampai rumah, atau masih ada urusan di luar nih?",
+            "zh": "已经回到家了，还是还在外面办事情呢？"
+          },
+          "surprise": 34,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-whr-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Lagi di markas besar rumah sendiri, atau lagi petualangan di luar nih?",
+            "zh": "这会儿是在家里的安全区窝着，还是在外面四处探险呢？"
+          },
+          "surprise": 64,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "imagination",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-whr-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Cuma pengen mastiin kamu lagi di tempat yang nyaman aja. Kalau lagi di jalan, balas nanti aja ya.",
+            "zh": "就是想确认你待在舒服的地方，要是在路上就等停下来再回。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -2204,6 +3086,69 @@
           "technique": [
             "flirting",
             "detail"
+          ]
+        },
+        {
+          "optionId": "pol-prs-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Aura kamu hari ini kelihatan segar banget, kelihatan lagi happy ya.",
+            "zh": "你今天整个人的气色特别好，一看就很有精气神。"
+          },
+          "surprise": 38,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-prs-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Ini beneran nggak pakai filter tambahan? Kok bisa kelihatan rapi banget kayak habis dari pemotretan.",
+            "zh": "确定没偷偷开什么氛围滤镜吗？随手一拍都像刚拍完杂志。"
+          },
+          "surprise": 68,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-prs-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak cuma enak dilihat, ekspresi santai kamu itu yang paling bikin betah lihatnya.",
+            "zh": "不只是好看，你这种松弛又自在的神态才是最耐看的。"
+          },
+          "surprise": 48,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
           ]
         }
       ]
@@ -2351,6 +3296,69 @@
             "empathy",
             "imagination"
           ]
+        },
+        {
+          "optionId": "pol-chr-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Nggak apa-apa kok kalau hari ini rasanya berat banget. Kamu nggak harus pura-pura kuat terus.",
+            "zh": "今天觉得撑不住也没关系，你不用一直强装没事。"
+          },
+          "surprise": 24,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-chr-08",
+          "stageMin": 2,
+          "direction": "support",
+          "text": {
+            "id": "Kalau aku di posisi kamu juga pasti kesel dan sedih sih. Pelan-pelan aja, nggak usah buru-buru baikan mood-nya.",
+            "zh": "换作是我碰到这事也会难受很久，慢慢来，不用急着好起来。"
+          },
+          "surprise": 26,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "recognition"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-chr-09",
+          "stageMin": 2,
+          "direction": "accompany",
+          "text": {
+            "id": "Mau cerita semuanya atau cuma mau diam bareng lewat chat juga boleh, aku ikut ritme kamu aja.",
+            "zh": "想倒苦水或者只想安静待着都行，我跟着你的节奏来。"
+          },
+          "surprise": 24,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "choice"
+          ]
         }
       ]
     },
@@ -2495,6 +3503,69 @@
           "technique": [
             "detail",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-sry-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Maaf banget baru sempat buka HP sekarang, tadi beneran kepotong kerjaan. Semoga kamu nggak kelamaan nunggu ya.",
+            "zh": "不好意思现在才腾出手回你，刚才一直脱不开身，久等了。"
+          },
+          "surprise": 20,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-sry-08",
+          "stageMin": 2,
+          "direction": "understanding",
+          "text": {
+            "id": "Maaf ya balasnya telat banget, pasti nggak enak nunggu tanpa kabar. Sekarang aku udah senggang buat baca pesan kamu.",
+            "zh": "抱歉让你干等了这么久，没及时说一声是我的问题，现在有空好好聊了。"
+          },
+          "surprise": 24,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-sry-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Maaf ya baru nongol sekarang. Tadi nggak mau balas asal-asalan sambil buru-buru, makanya nunggu beneran fokus dulu.",
+            "zh": "不好意思回晚了，刚才太乱不想敷衍你，特意等空下来才认真回。"
+          },
+          "surprise": 28,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -2642,6 +3713,69 @@
             "recognition",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-thx-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Makasih banyak ya udah sempatin waktu, beneran kerasa banget bantuannya hari ini.",
+            "zh": "太谢谢你特意抽空帮忙，今天真是帮了我一个大忙。"
+          },
+          "surprise": 34,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "appreciation",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-thx-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Makasih ya penyelamat hari ini! Kalau nggak ada kamu, kayaknya aku masih muter-muter di tempat.",
+            "zh": "谢啦今天的救星，没你搭把手我估计现在还在原地打转。"
+          },
+          "surprise": 64,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-thx-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "谢谢你连这种小细节都放在心上，真的让我觉得很暖。",
+            "id": "Makasih ya selalu inget hal-hal kecil gini, beneran bikin hati adem deh."
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "specialness"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
         }
       ]
     },
@@ -2783,6 +3917,69 @@
           "reward": [
             "specialness",
             "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah bangun ya? Sempatin sarapan dikit dulu biar nggak lemes pas mulai aktivitas.",
+            "zh": "起来了吧？随便垫两口早饭再出门，不然一上午容易没劲。"
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Alarm pagi ini menang di ronde pertama, atau sempat kalah dulu sama tombol snooze?",
+            "zh": "今早的闹钟是一回合把你叫醒的，还是被你按掉了好几次？"
+          },
+          "surprise": 68,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-gmc-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Semoga tidur kamu semalam cukup ya. Jangan lupa isi perut dulu sebelum mulai sibuk.",
+            "zh": "希望你昨晚睡得够沉，趁还没开始忙先好好吃口热的。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
           ],
           "technique": [
             "empathy",
@@ -2935,6 +4132,69 @@
             "detail",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-cof-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau minggu ini ada sore yang kosong, mau ngopi santai sebentar nggak? Nggak usah lama-lama juga nggak apa-apa.",
+            "zh": "这周要是有哪个傍晚空着，要不要约杯咖啡随便坐会儿？"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cof-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "zh": "我收藏了两家看着很不错的咖啡店，正好缺一位靠谱评委，要不要一起去尝尝？",
+            "id": "Aku punya simpanan dua kafe yang kelihatannya enak, tapi butuh juri kedua nih. Mau ikut nyobain?"
+          },
+          "surprise": 68,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "imagination",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-cof-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Ngobrol lewat chat aja udah seru, jadi makin penasaran enaknya ngobrol langsung sambil ngopi bareng kamu.",
+            "zh": "光发消息就聊得这么顺，越来越想约你面对面喝杯咖啡慢慢聊了。"
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
         }
       ]
     },
@@ -3075,6 +4335,69 @@
           "reward": [
             "specialness",
             "joy"
+          ],
+          "technique": [
+            "imagination",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-mov-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Akhir-akhir ini ada film yang lagi pengen kamu tonton di bioskop nggak? Kalau cocok, kita nonton bareng yuk.",
+            "zh": "最近院线有没有你想看的片子？要是刚好撞口味，咱们一起去看呗。"
+          },
+          "surprise": 38,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "participation",
+            "curiosity"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-mov-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Mau nonton bareng nggak? Tugas kamu pilih filmnya, tugas aku pastiin popcorn nggak habis duluan.",
+            "zh": "要不要一起看场电影？你负责挑片子，我负责保证爆米花管够。"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "teasing",
+            "choice"
+          ]
+        },
+        {
+          "optionId": "pol-mov-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Rasanya film sebagus apa pun bakal lebih seru kalau keluar bioskop ada kamu buat diajak bahas bareng.",
+            "zh": "总觉得再好看的电影，散场后能跟你一边走一边聊才算完整。"
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
           ],
           "technique": [
             "imagination",
@@ -3226,6 +4549,69 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-wlk-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Sore nanti cuacanya adem kayaknya. Kalau kamu lagi senggang, jalan santai bentar yuk.",
+            "zh": "看今天傍晚风挺舒服的，你要是有空，咱们出来随便走走？"
+          },
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Bantu aku pura-pura hidup sehat dong—jalan sore setengah jam aja, habis itu bebas jajan.",
+            "zh": "陪我装一下自律达人吧，傍晚散步半小时，走完想吃啥都行。"
+          },
+          "surprise": 70,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "participation"
+          ],
+          "technique": [
+            "reversal",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-wlk-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak perlu tujuan jelas juga nggak apa-apa, yang penting jalan pelan sambil ngobrol santai sama kamu.",
+            "zh": "其实去哪儿都不重要，就是想跟你沿着街慢慢走、随便聊聊天。"
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
         }
       ]
     },
@@ -3373,6 +4759,69 @@
             "empathy",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-cal-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau kamu lagi di tempat tenang dan nggak keberatan, teleponan sepuluh menit yuk biar lebih santai ceritanya.",
+            "zh": "要是你现在周围安静也方便，要不要打十分钟语音，聊起来省劲儿。"
+          },
+          "surprise": 36,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-cal-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Cerita ini kalau diketik bakal jadi esai deh. Boleh pindah ke telepon bentar nggak?",
+            "zh": "这事打字讲得写出一篇长文，能不能申请切语音直接给你汇报？"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "exaggeration",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-cal-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kalau udah selesai semua kerjaan malam ini, aku pengen dengar cerita kamu langsung lewat telepon.",
+            "zh": "今晚忙完要是还不困，想直接听你声音，把今天的事讲给我听。"
+          },
+          "surprise": 46,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "attention"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
         }
       ]
     },
@@ -3517,6 +4966,69 @@
           "technique": [
             "teasing",
             "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-brb-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Aku beresin satu urusan sebentar ya, habis kelar langsung aku lanjutin obrolan kita.",
+            "zh": "我先去处理点急事，弄完第一时间回来接着跟你聊。"
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-brb-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Aku izin menghilang sebentar buat pura-pura jadi orang dewasa produktif, nanti balik lagi ya.",
+            "zh": "先暂离一会儿去当个靠谱成年人，把活干完立马回来报到。"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "reversal",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-brb-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku kelarin kerjaan dulu ya biar nanti bisa balas kamu dengan tenang, nggak sambil kepikiran yang lain.",
+            "zh": "我先把眼下这摊事收个尾，回头就能安安心心专心回你消息。"
+          },
+          "surprise": 40,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -3663,6 +5175,68 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-hom-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Udah sampai rumah dengan aman nih. Kamu sekarang lagi santai juga?",
+            "zh": "我到家啦，一路挺顺的。你这会儿也歇下来了吧？"
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-hom-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Lapor, udah mendarat mulus di kasur. Hari ini resmi selesai tanpa drama.",
+            "zh": "汇报一下，人已精准降落到家里沙发，今天顺利通关。"
+          },
+          "surprise": 64,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "exaggeration",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-hom-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Baru banget masuk pintu, langsung kepikiran buat kabarin kamu dulu biar nggak kepikiran.",
+            "zh": "刚推开家门换完鞋，第一个念头就是先跟你说一声我到了。"
+          },
+          "surprise": 44,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "flirting"
+          ]
         }
       ]
     },
@@ -3803,6 +5377,69 @@
           "reward": [
             "specialness",
             "security"
+          ],
+          "technique": [
+            "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-voc-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau lagi malas ngetik, kirim voice note aja santai—aku malah senang dengerinnya.",
+            "zh": "要是懒得打字直接发语音就行，我还挺喜欢听你说话的。"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-voc-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Teks kamu selalu seru, tapi kayaknya versi suara bakal naik dua level deh. Boleh minta satu VN?",
+            "zh": "看你打字已经够有意思了，总觉得语音版效果能直接翻倍，能点播一条吗？"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "appreciation"
+          ],
+          "technique": [
+            "exaggeration",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-voc-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Suara kamu itu punya efek bikin tenang yang susah dijelasin. Hari ini kangen banget dengerinnya.",
+            "zh": "你的声音有种让人瞬间静下来的魔力，今天特别想听一听。"
+          },
+          "surprise": 48,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
           ],
           "technique": [
             "flirting",
@@ -3955,6 +5592,69 @@
             "empathy",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-apm-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "zh": "这事确实是我处理得太草率，没顾及到你的感受，真心跟你说声对不起。",
+            "id": "Ini beneran salahku karena tadi kurang mikir panjang dan nggak jaga perasaan kamu. Maaf banget ya."
+          },
+          "surprise": 20,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apm-08",
+          "stageMin": 2,
+          "direction": "support",
+          "text": {
+            "id": "Itu murni salahku karena kurang peka. Kamu berhak kesel, dan aku mau perbaiki supaya nggak keulang lagi.",
+            "zh": "这事纯粹是我不够细心，你生气完全应该，我以后一定记牢不再犯。"
+          },
+          "surprise": 22,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-apm-09",
+          "stageMin": 3,
+          "direction": "respect",
+          "text": {
+            "zh": "对不起把你心情弄糟了，你要是还需要缓一缓，我等你愿意聊的时候。",
+            "id": "Maaf ya udah bikin mood kamu jadi berantakan. Kalau masih butuh waktu sendiri, aku hargai dan tunggu sampai kamu siap ngobrol."
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -4091,6 +5791,69 @@
           },
           "surprise": 26,
           "warmth": 95,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apc-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Maaf banget harus batalin mendadak, aku tahu rasanya nggak enak kalau jadwal udah disiapin. Lain kali aku sesuaikan sepenuhnya sama waktu kamu ya.",
+            "zh": "真抱歉临时放你鸽子，知道你特意空了时间，下次全按你方便的日子来。"
+          },
+          "surprise": 22,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-apc-08",
+          "stageMin": 2,
+          "direction": "support",
+          "text": {
+            "id": "Beneran nggak enak hati harus reschedule hari ini karena urusan darurat. Biar aku yang urus rencana penggantinya ya.",
+            "zh": "突然冒出急事实在走不开，心里挺过意不去的，下次安排都交给我来定。"
+          },
+          "surprise": 24,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-apc-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Padahal aku udah nunggu-nunggu ketemu hari ini, maaf banget ya jadi kepotong. Begitu beres, aku langsung kabarin buat ganti harinya.",
+            "zh": "其实今天我比你还期待见面，只能改期真的抱歉，忙完立刻补上。"
+          },
+          "surprise": 26,
+          "warmth": 92,
           "clarity": 96,
           "engagement": 82,
           "reward": [
@@ -4247,6 +6010,69 @@
             "empathy",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-cox-07",
+          "stageMin": 1,
+          "direction": "understanding",
+          "text": {
+            "id": "Aku ngerti banget kenapa kamu kesel, bukan hal sepele kok. Aku nggak mau bela diri, aku dengerin kamu dulu ya.",
+            "zh": "我懂你为什么气，这事确实不小。我不找借口，先认真听你说。"
+          },
+          "surprise": 20,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cox-08",
+          "stageMin": 2,
+          "direction": "respect",
+          "text": {
+            "id": "Kalau sekarang masih emosi dan belum pengen bahas panjang, nggak apa-apa. Aku tetap di sini, nggak ke mana-mana.",
+            "zh": "如果这会儿还在气头上不想多聊也没关系，我就在这儿等你。"
+          },
+          "surprise": 22,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cox-09",
+          "stageMin": 3,
+          "direction": "accompany",
+          "text": {
+            "id": "Aku nggak mau kamu nyimpan kesel sendirian. Ceritain aja bagian mana yang paling bikin kamu nggak nyaman, kita beresin pelan-pelan.",
+            "zh": "不想看你一个人憋着气，哪里让你最委屈都告诉我，咱们慢慢理顺。"
+          },
+          "surprise": 24,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -4396,6 +6222,69 @@
             "recognition",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-cng-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Selamat ya! Keren banget akhirnya tembus juga, semua usaha kamu nggak sia-sia.",
+            "zh": "太棒了恭喜你，折腾这么久总算拿下了，这波实至名归。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "joy"
+          ],
+          "technique": [
+            "recognition",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-cng-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Wah resmi naik level nih! Hari ini kamu bebas sombong dikit, aku dukung seratus persen.",
+            "zh": "恭喜正式升级，今天允许你适度凡尔赛一下，我全程鼓掌。"
+          },
+          "surprise": 70,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "reversal",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-cng-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Ikut lega dan bangga banget dengar kabar ini. Kamu udah berjuang pelan-pelan dari kemarin, layak banget dirayain.",
+            "zh": "听见这个消息真替你松了口气又开心，你一路熬过来太不容易了。"
+          },
+          "surprise": 42,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
         }
       ]
     },
@@ -4544,6 +6433,69 @@
             "recognition",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-glk-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Semoga semuanya berjalan mulus ya hari ini, kamu udah siapin sebaik mungkin kok.",
+            "zh": "祝你今天一切顺顺利利的，按你平时的节奏发挥就稳了。"
+          },
+          "surprise": 36,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "recognition",
+            "security"
+          ],
+          "technique": [
+            "recognition",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-glk-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "zh": "放轻松就当日常热身，反正结束之后不管怎样都值得犒劳一顿。",
+            "id": "Santai aja, anggap pemanasan biasa—nanti begitu beres, apa pun hasilnya tetap wajib traktir diri sendiri makan enak ya."
+          },
+          "surprise": 62,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "security"
+          ],
+          "technique": [
+            "reversal",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-glk-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak usah bebanin diri harus sempurna, yang penting kamu udah maksimal. Aku di sini selalu dukung kamu.",
+            "zh": "别给自己加太大压力，尽力就好，不管什么结果我都站你这边。"
+          },
+          "surprise": 40,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "recognition"
+          ]
         }
       ]
     },
@@ -4689,6 +6641,70 @@
             "teasing",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-jel-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Wah kedengarannya seru banget ya, aku jadi ikut iri sedikit nih pengen kebagian serunya.",
+            "zh": "听你讲得这么开心，我都有点眼红了，下次也带我凑个热闹呗。"
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "detail",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-jel-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Ini aku nggak cemburu ya, cuma lagi ngecek aja posisi aku masih di daftar teratas nggak.",
+            "zh": "我可没吃醋，只是例行核对一下自己在你这儿的排名掉没掉。"
+          },
+          "surprise": 72,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "reversal",
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-jel-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "老实讲我还是会有点小介意，大概是因为太喜欢咱俩单独待着了。",
+            "id": "Jujur aja, aku masih suka agak cemburu dikit sih—soalnya paling betah kalau lagi berduaan aja sama kamu."
+          },
+          "surprise": 48,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "security"
+          ],
+          "technique": [
+            "flirting",
+            "empathy"
+          ]
         }
       ]
     },
@@ -4833,6 +6849,69 @@
           "technique": [
             "detail",
             "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Entah kenapa tiap ngobrol sama kamu tuh nggak pernah terasa canggung, mengalir aja gitu.",
+            "zh": "跟你聊天有种很难得的自然感，怎么接话都不会觉得别扭。"
+          },
+          "surprise": 42,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kayaknya kamu diam-diam punya bakat bikin orang betah deh, buktinya aku jadi sering nungguin chat kamu.",
+            "zh": "你是不是偷偷练过什么让人上头的本事，我现在老惦记着看你消息。"
+          },
+          "surprise": 68,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "specialness"
+          ],
+          "technique": [
+            "teasing",
+            "flirting"
+          ]
+        },
+        {
+          "optionId": "pol-cnf-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku nggak buru-buru ke mana-mana, cuma pengen bilang makin kenal kamu, aku makin yakin suka sama cara kamu bersikap.",
+            "zh": "我不急着赶进度，只是越了解你，越喜欢你对待生活的那份认真。"
+          },
+          "surprise": 48,
+          "warmth": 94,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "recognition"
+          ],
+          "technique": [
+            "recognition",
+            "flirting"
           ]
         }
       ]
@@ -4980,6 +7059,70 @@
             "imagination",
             "flirting"
           ]
+        },
+        {
+          "optionId": "pol-hby-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau lagi libur tanpa agenda apa pun, biasanya hal pertama yang kamu lakuin apa sih?",
+            "zh": "难得一整天什么安排都没有的时候，你通常最先想干嘛？"
+          },
+          "surprise": 38,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "curiosity",
+            "expression"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-hby-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Ada nggak hobi yang kedengarannya receh tapi bikin kamu bahagia banget tiap dilakuin?",
+            "zh": "你有没有那种听起来很小众、但一做就特别解压的小癖好？"
+          },
+          "surprise": 66,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity",
+            "expression"
+          ],
+          "technique": [
+            "curiosity",
+            "contrast"
+          ]
+        },
+        {
+          "optionId": "pol-hby-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Aku suka dengar orang cerita tentang hal yang dia sukai. Kalau kamu, apa yang paling bikin kamu lupa capek?",
+            "zh": "听别人聊自己真心喜欢的事特别有意思，什么事能让你一做就忘掉累？"
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "appreciation",
+            "expression"
+          ],
+          "technique": [
+            "empathy",
+            "curiosity"
+          ]
         }
       ]
     },
@@ -5122,6 +7265,69 @@
           "technique": [
             "callback",
             "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Weekend kemarin akhirnya sesuai rencana, atau malah berubah jadi rebahan total?",
+            "zh": "刚过去的周末按计划玩了吗，还是临时改成了在家躺平？"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "attention",
+            "participation"
+          ],
+          "technique": [
+            "choice",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Perasaan weekend kemarin cuma lewat lima menit deh. Kamu sempat ngapain aja sebelum tahu-tahu udah Senin?",
+            "zh": "总觉得这周末眨个眼就没了，你赶在周一杀回来之前都干啥了？"
+          },
+          "surprise": 66,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "understanding"
+          ],
+          "technique": [
+            "exaggeration",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-wkd-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Semoga weekend kemarin cukup bikin kepala kamu adem buat mulai minggu ini ya.",
+            "zh": "希望刚过去这两天让你好好充了次电，新的一周能轻松一点。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
           ]
         }
       ]
@@ -5269,6 +7475,69 @@
             "flirting",
             "detail"
           ]
+        },
+        {
+          "optionId": "pol-pho-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Suka banget vibe fotonya, warnanya adem dan kamu kelihatan santai banget di situ.",
+            "zh": "这张的氛围感太舒服了，色调柔和，你整个人也看着很松弛。"
+          },
+          "surprise": 40,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "recognition"
+          ]
+        },
+        {
+          "optionId": "pol-pho-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Ini kamera HP biasa atau kamera kamu memang pilih kasih kalau yang difoto kamu?",
+            "zh": "你这手机镜头是不是偏心呀，怎么一拍到你就自带大片效果。"
+          },
+          "surprise": 70,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "reversal",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-pho-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Lihat foto ini entah kenapa langsung bikin mood aku naik. Makasih udah mau bagi momen ini ya.",
+            "zh": "刷到你这张照片心情一下子就亮了，谢谢你把这么好的瞬间分给我看。"
+          },
+          "surprise": 46,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "empathy",
+            "flirting"
+          ]
         }
       ]
     },
@@ -5412,6 +7681,69 @@
           ],
           "technique": [
             "flirting",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-lng-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Kalau di obrolan santai sehari-hari, kalimat ini biasanya orang sini bilangnya gimana ya?",
+            "zh": "这句话要是平时跟朋友随口聊，你们一般怎么说更地道呀？"
+          },
+          "surprise": 36,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "curiosity",
+            "recognition"
+          ],
+          "technique": [
+            "detail",
+            "curiosity"
+          ]
+        },
+        {
+          "optionId": "pol-lng-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Tolong selamatkan aku dari bahasa buku teks dong—versi anak tongkrongannya kalimat ini apa?",
+            "zh": "救救我这口教科书腔吧，这句话用你们平时最顺嘴的说法该咋讲？"
+          },
+          "surprise": 68,
+          "warmth": 82,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-lng-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Belajar bahasa paling cepat memang dari kamu sih, soalnya penjelasannya selalu gampang diinget. Boleh tanya satu kalimat ini?",
+            "zh": "跟你学最容易记住，因为你讲得特别接地气，再请教一句呗？"
+          },
+          "surprise": 44,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "recognition",
+            "appreciation"
+          ],
+          "technique": [
+            "recognition",
             "detail"
           ]
         }
@@ -5559,6 +7891,68 @@
             "detail",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-end-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "zh": "我先去把眼前这点活清掉，你忙你的，咱们回头接着唠。",
+            "id": "Aku beresin satu hal dulu ya biar nggak numpuk, kamu lanjut aktivitas santai aja, nanti kita sambung lagi."
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": [
+            "security",
+            "attention"
+          ],
+          "technique": [
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-end-08",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Kita jeda dulu di episode ini ya, biar besok masih ada lanjutannya yang seru.",
+            "zh": "今天这一集先播到这儿，留个悬念咱们下回接着更新。"
+          },
+          "surprise": 64,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "imagination",
+            "reversal"
+          ]
+        },
+        {
+          "optionId": "pol-end-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "今天聊这会儿特别开心，你也注意歇着，咱们下次再聊。",
+            "id": "Senang banget bisa ngobrol bentar hari ini. Jangan lupa istirahat ya, nanti kita sambung lagi."
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "appreciation",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -5704,6 +8098,69 @@
             "flirting",
             "empathy"
           ]
+        },
+        {
+          "optionId": "pol-aft-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Aku udah sampai rumah dengan aman. Semoga kamu juga udah santai di rumah, makasih ya buat hari ini.",
+            "zh": "我平安到家啦，希望你也顺顺利利到了，谢谢你今天抽空出来。"
+          },
+          "surprise": 34,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "security",
+            "appreciation"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-aft-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Udah sampai rumah nih, dan jujur nggak kerasa banget tadi tahu-tahu udah sore. Lain kali harus ada ronde dua sih.",
+            "zh": "刚进家门还在回味，今天时间过得也太快了，下次必须安排第二回合。"
+          },
+          "surprise": 62,
+          "warmth": 86,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "appreciation"
+          ],
+          "technique": [
+            "callback",
+            "exaggeration"
+          ]
+        },
+        {
+          "optionId": "pol-aft-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Hari ini rasanya ringan banget dari awal sampai pulang. Senang banget akhirnya bisa ngobrol langsung sama kamu.",
+            "zh": "今天从见面到分别一直觉得特别轻松，真高兴能面对面跟你待一会儿。"
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": [
+            "specialness",
+            "appreciation"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -5845,6 +8302,69 @@
           "reward": [
             "specialness",
             "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rai-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Di sini mulai turun hujan lumayan deras. Kalau di tempat kamu juga hujan, hati-hati jalanan licin ya.",
+            "zh": "我这边下得挺急的，你那边要是也下雨，出门走路小心滑。"
+          },
+          "surprise": 34,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "detail",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-rai-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Cuaca hujan begini tuh konspirasi alam biar orang pengen makan mi kuah sambil selimutan. Semoga kamu udah aman di dalam ya.",
+            "zh": "这种下雨天简直是老天爷催人煮热汤面窝在家的信号，希望你已在室内。"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 86,
+          "reward": [
+            "joy",
+            "attention"
+          ],
+          "technique": [
+            "exaggeration",
+            "imagination"
+          ]
+        },
+        {
+          "optionId": "pol-rai-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Kalau masih di luar dan belum bawa payung, mending berteduh dulu aja sampai agak reda. Jangan sampai masuk angin ya.",
+            "zh": "要是没带伞就先找个屋檐避避雨，等小点再走，别为了赶路着凉。"
+          },
+          "surprise": 38,
+          "warmth": 90,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "understanding"
           ],
           "technique": [
             "empathy",
@@ -5994,6 +8514,69 @@
             "empathy",
             "imagination"
           ]
+        },
+        {
+          "optionId": "pol-nsh-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Shift malam pasti lumayan nguras tenaga ya. Semoga malam ini lancar terus dan nggak ada kerjaan mendadak.",
+            "zh": "熬夜班挺费神的，希望你今晚顺顺当当的，别冒出突发活儿。"
+          },
+          "surprise": 34,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "understanding",
+            "security"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Pejuang shift malam, semoga kopi kamu manjur sampai subuh dan jam dinding nggak mogok jalan.",
+            "zh": "夜班选手撑住，祝你今晚咖啡管用到天亮，时间偷偷走快两倍。"
+          },
+          "surprise": 62,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": [
+            "joy",
+            "recognition"
+          ],
+          "technique": [
+            "exaggeration",
+            "empathy"
+          ]
+        },
+        {
+          "optionId": "pol-nsh-09",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "zh": "明早下班一到家就把消息全静音踏实补觉，别的什么都没睡好重要。",
+            "id": "Nanti pagi pas udah pulang, langsung silent HP terus tidur puas ya. Nggak ada yang lebih penting dari istirahat cukup."
+          },
+          "surprise": 38,
+          "warmth": 92,
+          "clarity": 96,
+          "engagement": 78,
+          "reward": [
+            "security",
+            "specialness"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
         }
       ]
     },
@@ -6135,6 +8718,69 @@
             "specialness",
             "security",
             "understanding"
+          ],
+          "technique": [
+            "empathy",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rst-07",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Hai, barusan lihat sesuatu yang langsung ngingetin sama obrolan kita dulu. Semoga minggu kamu lancar ya.",
+            "zh": "嗨，刚看到个东西突然想起以前跟你聊过的话题，希望你最近都顺利。"
+          },
+          "surprise": 40,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 80,
+          "reward": [
+            "attention",
+            "security"
+          ],
+          "technique": [
+            "callback",
+            "detail"
+          ]
+        },
+        {
+          "optionId": "pol-rst-08",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Permisi, cuma mau mampir bersihin debu di ruang chat kita sambil numpang lewat.",
+            "zh": "打扰一下，过来给咱俩落灰的对话框扫扫地，顺便露个脸。"
+          },
+          "surprise": 70,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": [
+            "joy",
+            "curiosity"
+          ],
+          "technique": [
+            "imagination",
+            "teasing"
+          ]
+        },
+        {
+          "optionId": "pol-rst-09",
+          "stageMin": 2,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak ada maksud bikin canggung kok, cuma kangen aja ngobrol santai kayak dulu kalau kamu lagi senggang.",
+            "zh": "没什么别的压力，就是你要是有空的时候，还挺想跟以前那样随便聊聊。"
+          },
+          "surprise": 42,
+          "warmth": 90,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": [
+            "security",
+            "specialness"
           ],
           "technique": [
             "empathy",
