@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 2,
+  "weights": {
+    "scenario": 0.30,
+    "reward": 0.25,
+    "surprise": 0.20,
+    "profile": 0.15,
+    "engagement": 0.10
+  },
+  "hardFilters": {
+    "minClarity": 55,
+    "forbidFunOnSensitive": true,
+    "maxSurpriseOnSensitive": 40
+  },
+  "stageSweetSpot": {
+    "1": [30, 50],
+    "2": [45, 65],
+    "3": [55, 80],
+    "4": [40, 75]
+  },
+  "personalityAdjust": {
+    "unknown": { "surpriseDelta": 0, "warmthWeight": 1.0, "rewards": [], "techniques": [] },
+    "slow": {
+      "surpriseDelta": -10,
+      "warmthWeight": 1.1,
+      "rewards": ["security", "understanding", "attention"],
+      "techniques": ["empathy", "detail", "recognition"]
+    },
+    "lively": {
+      "surpriseDelta": 10,
+      "warmthWeight": 0.95,
+      "rewards": ["joy", "curiosity", "participation", "expression"],
+      "techniques": ["teasing", "exaggeration", "reversal", "choice", "contrast"]
+    },
+    "rational": {
+      "surpriseDelta": -5,
+      "warmthWeight": 0.9,
+      "rewards": ["recognition", "curiosity", "expression"],
+      "techniques": ["detail", "contrast", "recognition", "curiosity"]
+    },
+    "emotional": {
+      "surpriseDelta": 0,
+      "warmthWeight": 1.35,
+      "rewards": ["understanding", "specialness", "attention", "appreciation", "security"],
+      "techniques": ["empathy", "imagination", "callback", "detail"]
+    }
+  },
+  "goalAdjust": {
+    "auto": { "surpriseDelta": 0, "rewards": [], "techniques": [], "directionOrder": ["natural", "fun", "heartfelt"] },
+    "fun": {
+      "surpriseDelta": 12,
+      "rewards": ["joy", "curiosity", "participation"],
+      "techniques": ["reversal", "exaggeration", "teasing", "contrast", "choice"],
+      "directionOrder": ["fun", "natural", "heartfelt"]
+    },
+    "care": {
+      "surpriseDelta": -12,
+      "rewards": ["understanding", "security", "attention"],
+      "techniques": ["empathy", "detail", "recognition"],
+      "directionOrder": ["heartfelt", "natural", "fun"]
+    },
+    "closer": {
+      "surpriseDelta": 5,
+      "rewards": ["specialness", "appreciation", "understanding", "attention"],
+      "techniques": ["flirting", "imagination", "callback", "detail"],
+      "directionOrder": ["heartfelt", "fun", "natural"]
+    }
+  },
+  "sceneSweetSpot": {
+    "happy": [55, 80],
+    "achievement": [60, 80],
+    "bored": [55, 80],
+    "teasing": [60, 85],
+    "flirt": [55, 80],
+    "daily": [40, 65],
+    "cooling": [25, 50],
+    "tired": [20, 45],
+    "apology": [15, 35],
+    "angry": [10, 30],
+    "sick": [10, 30],
+    "sad": [5, 25],
+    "family_sick": [0, 15],
+    "space": [0, 10],
+    "rejection": [0, 10]
+  },
+  "scenePriorityOverProfile": true,
+  "sensitiveSceneTypes": ["sick", "family_sick", "sad", "angry", "rejection", "space", "apology"],
+  "boundarySceneTypes": ["rejection", "space"],
+  "directionSpecs": {
+    "natural": {
+      "targetSurpriseOffset": -10,
+      "preferredTechniques": ["detail", "curiosity", "recognition", "choice", "callback"],
+      "preferredRewards": ["participation", "expression", "security", "curiosity"]
+    },
+    "fun": {
+      "targetSurpriseOffset": 15,
+      "preferredTechniques": ["reversal", "exaggeration", "teasing", "contrast", "choice"],
+      "preferredRewards": ["joy", "curiosity", "participation"]
+    },
+    "heartfelt": {
+      "targetSurpriseOffset": -2,
+      "preferredTechniques": ["empathy", "recognition", "imagination", "flirting", "callback", "detail"],
+      "preferredRewards": ["understanding", "appreciation", "specialness", "attention", "recognition"]
+    },
+    "understanding": {
+      "targetSurpriseOffset": -5,
+      "preferredTechniques": ["empathy", "detail", "callback"],
+      "preferredRewards": ["understanding", "expression"]
+    },
+    "accompany": {
+      "targetSurpriseOffset": -8,
+      "preferredTechniques": ["empathy", "imagination"],
+      "preferredRewards": ["security", "attention", "specialness"]
+    },
+    "support": {
+      "targetSurpriseOffset": -5,
+      "preferredTechniques": ["recognition", "detail", "choice"],
+      "preferredRewards": ["security", "recognition", "attention"]
+    },
+    "respect": {
+      "targetSurpriseOffset": -10,
+      "preferredTechniques": ["empathy", "recognition"],
+      "preferredRewards": ["security", "understanding"]
+    },
+    "space": {
+      "targetSurpriseOffset": -10,
+      "preferredTechniques": ["empathy"],
+      "preferredRewards": ["security"]
+    },
+    "gentle_close": {
+      "targetSurpriseOffset": -5,
+      "preferredTechniques": ["detail", "callback"],
+      "preferredRewards": ["security", "attention"]
+    }
+  },
+  "rewardTags": [
+    "recognition",
+    "understanding",
+    "attention",
+    "appreciation",
+    "specialness",
+    "joy",
+    "curiosity",
+    "security",
+    "participation",
+    "expression"
+  ],
+  "techniqueTags": [
+    "reversal",
+    "exaggeration",
+    "teasing",
+    "curiosity",
+    "recognition",
+    "empathy",
+    "flirting",
+    "imagination",
+    "callback",
+    "contrast",
+    "choice",
+    "detail"
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "tired",
+    "name": "Feeling Tired",
+    "sceneType": "tired",
+    "priority": 60,
+    "specificity": 2,
+    "targetRewards": ["understanding", "security"],
+    "keys": ["tired", "so tired", "long day", "sleepy"],
+    "options": [
+      { "ref": "en-001", "direction": "understanding" },
+      { "ref": "en-002", "direction": "accompany" },
+      { "ref": "en-003", "direction": "support" },
+      { "ref": "en-004", "direction": "understanding" }
+    ]
+  },
+  {
+    "id": "bargain_success",
+    "name": "Great Bargain",
+    "sceneType": "achievement",
+    "priority": 70,
+    "specificity": 3,
+    "targetRewards": ["recognition", "joy", "appreciation"],
+    "keys": ["discount", "bargain", "half price", "got a deal"],
+    "options": [
+      { "ref": "en-005", "direction": "natural" },
+      { "ref": "en-006", "direction": "fun" },
+      { "ref": "en-007", "direction": "heartfelt" }
+    ]
+  },
+  {
+    "id": "space",
+    "name": "Need Space",
+    "sceneType": "space",
+    "safety": true,
+    "priority": 100,
+    "specificity": 3,
+    "targetRewards": ["security", "understanding"],
+    "keys": ["need some space", "want to be alone", "need time alone", "dont want to talk"],
+    "options": [
+      { "ref": "en-008", "direction": "respect" },
+      { "ref": "en-009", "direction": "space" },
+      { "ref": "en-010", "direction": "gentle_close" }
+    ]
+  }
+]

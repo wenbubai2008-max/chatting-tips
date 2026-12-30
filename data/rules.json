@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 2,
+  "tokenizer": "auto",
+  "normalizations": [
+    {
+      "pattern": "\\b(?:gabisa|ga\\s+bisa|gak\\s+bisa|gk\\s+bisa|g\\s+bisa|tdk\\s+bisa|tidak\\s+bisa)\\b",
+      "flags": "g",
+      "replace": "nggak bisa"
+    },
+    {
+      "pattern": "\\b(?:gamau|ga\\s+mau|gak\\s+mau|gk\\s+mau|tdk\\s+mau|tidak\\s+mau)\\b",
+      "flags": "g",
+      "replace": "nggak mau"
+    },
+    {
+      "pattern": "\\b(?:gaenak|ga\\s+enak|gak\\s+enak|gk\\s+enak|tidak\\s+enak)\\b",
+      "flags": "g",
+      "replace": "nggak enak"
+    },
+    {
+      "pattern": "\\b(?:gatau|ga\\s+tau|gak\\s+tau|gk\\s+tau|nggak\\s+tau|tidak\\s+tahu|nggak\\s+tahu)\\b",
+      "flags": "g",
+      "replace": "nggak tahu"
+    },
+    {
+      "pattern": "\\b(?:gak|ga|ngga|gk|nggak|enggak|ndak|tdk|tidak|tak)\\b",
+      "flags": "g",
+      "replace": "nggak"
+    },
+    {
+      "pattern": "\\b(?:uda|udh|dah|sdh|sudah)\\b",
+      "flags": "g",
+      "replace": "udah"
+    },
+    {
+      "pattern": "\\b(?:cape+|capek+|capee+k*)\\b",
+      "flags": "g",
+      "replace": "capek"
+    },
+    {
+      "pattern": "\\b(?:iy+a+|iyaa+)\\b",
+      "flags": "g",
+      "replace": "iya"
+    },
+    {
+      "pattern": "\\b(?:wk){1,}w?\\b",
+      "flags": "g",
+      "replace": "wkwk"
+    },
+    {
+      "pattern": "\\b(?:h[ai]){2,}h?\\b",
+      "flags": "g",
+      "replace": "haha"
+    },
+    {
+      "pattern": "\\b(?:pengin|ingin|pgn|pingin|pengen+)\\b",
+      "flags": "g",
+      "replace": "pengen"
+    },
+    {
+      "pattern": "\\b(?:lg|lgi)\\b",
+      "flags": "g",
+      "replace": "lagi"
+    },
+    {
+      "pattern": "\\b(?:bgt|banget+|bngt)\\b",
+      "flags": "g",
+      "replace": "banget"
+    },
+    {
+      "pattern": "\\b(?:aq|aku+|gw|gue|sy|saya)\\b",
+      "flags": "g",
+      "replace": "aku"
+    },
+    {
+      "pattern": "\\b(?:km|kmu|lu|lo|kamu+)\\b",
+      "flags": "g",
+      "replace": "kamu"
+    },
+    {
+      "pattern": "\\b(?:ngantuk+|ngantukk+)\\b",
+      "flags": "g",
+      "replace": "ngantuk"
+    },
+    {
+      "pattern": "\\b(?:blm|blom|belom)\\b",
+      "flags": "g",
+      "replace": "belum"
+    },
+    {
+      "pattern": "\\b(?:gpp|gapapa|gapa2|nggak\\s+apa\\s+apa|nggak\\s+papa)\\b",
+      "flags": "g",
+      "replace": "gapapa"
+    },
+    {
+      "pattern": "\\b(?:klo|kl|kalo|klu)\\b",
+      "flags": "g",
+      "replace": "kalau"
+    },
+    {
+      "pattern": "\\b(?:skrg|skg|sekrg)\\b",
+      "flags": "g",
+      "replace": "sekarang"
+    },
+    {
+      "pattern": "\\b(?:knp|knapa)\\b",
+      "flags": "g",
+      "replace": "kenapa"
+    },
+    {
+      "pattern": "\\b(?:sm|dgn|dg)\\b",
+      "flags": "g",
+      "replace": "sama"
+    },
+    {
+      "pattern": "\\b(?:tpi|tp)\\b",
+      "flags": "g",
+      "replace": "tapi"
+    },
+    {
+      "pattern": "\\b(?:mksh|makasi+|maaci+|trims|thx|tq|tengkyu)\\b",
+      "flags": "g",
+      "replace": "makasih"
+    },
+    {
+      "pattern": "\\b(?:sry|sori|maap+|sory)\\b",
+      "flags": "g",
+      "replace": "maaf"
+    },
+    {
+      "pattern": "\\b(?:ujan+|huja+n)\\b",
+      "flags": "g",
+      "replace": "hujan"
+    },
+    {
+      "pattern": "\\b(?:sholat|solat)\\b",
+      "flags": "g",
+      "replace": "salat"
+    },
+    {
+      "pattern": "\\b(?:nyampe|sampe|nyampek|sampek)\\b",
+      "flags": "g",
+      "replace": "sampai"
+    },
+    {
+      "pattern": "\\b(?:males|malez)\\b",
+      "flags": "g",
+      "replace": "malas"
+    },
+    {
+      "pattern": "\\b(?:tgl)\\b",
+      "flags": "g",
+      "replace": "tanggal"
+    },
+    {
+      "pattern": "\\b(?:bls|bales|balesin|respon)\\b",
+      "flags": "g",
+      "replace": "balas"
+    },
+    {
+      "pattern": "\\b(?:dmn|dimana)\\b",
+      "flags": "g",
+      "replace": "di mana"
+    },
+    {
+      "pattern": "\\b(?:gmn|bgmn|gimana+)\\b",
+      "flags": "g",
+      "replace": "gimana"
+    },
+    {
+      "pattern": "\\b(?:smgt|semangat+)\\b",
+      "flags": "g",
+      "replace": "semangat"
+    },
+    {
+      "pattern": "\\b(?:krn|karna)\\b",
+      "flags": "g",
+      "replace": "karena"
+    },
+    {
+      "pattern": "\\b(?:yg)\\b",
+      "flags": "g",
+      "replace": "yang"
+    },
+    {
+      "pattern": "\\b(?:jg|jga)\\b",
+      "flags": "g",
+      "replace": "juga"
+    },
+    {
+      "pattern": "\\b(?:mlm)\\b",
+      "flags": "g",
+      "replace": "malam"
+    },
+    {
+      "pattern": "\\b(?:bsk)\\b",
+      "flags": "g",
+      "replace": "besok"
+    },
+    {
+      "pattern": "\\b(?:bgtu|gitu+)\\b",
+      "flags": "g",
+      "replace": "gitu"
+    },
+    {
+      "pattern": "\\b(?:kgn|kangen+)\\b",
+      "flags": "g",
+      "replace": "kangen"
+    },
+    {
+      "pattern": "\\b(?:bosen|bosan+)\\b",
+      "flags": "g",
+      "replace": "bosan"
+    },
+    {
+      "pattern": "\\b(?:laper|lapar+)\\b",
+      "flags": "g",
+      "replace": "lapar"
+    },
+    {
+      "pattern": "\\b(?:kesel|kesal+)\\b",
+      "flags": "g",
+      "replace": "kesal"
+    },
+    {
+      "pattern": "\\b(?:bobo+|tidur+)\\b",
+      "flags": "g",
+      "replace": "tidur"
+    },
+    {
+      "pattern": "\\b(?:mkn)\\b",
+      "flags": "g",
+      "replace": "makan"
+    },
+    {
+      "pattern": "\\b(?:rmh)\\b",
+      "flags": "g",
+      "replace": "rumah"
+    },
+    {
+      "pattern": "\\b(?:krj|kerjaan)\\b",
+      "flags": "g",
+      "replace": "kerja"
+    },
+    {
+      "pattern": "\\b(?:td|tadi+)\\b",
+      "flags": "g",
+      "replace": "tadi"
+    },
+    {
+      "pattern": "\\b(?:org)\\b",
+      "flags": "g",
+      "replace": "orang"
+    },
+    {
+      "pattern": "\\b(?:bnyk)\\b",
+      "flags": "g",
+      "replace": "banyak"
+    },
+    {
+      "pattern": "\\b(?:dkt)\\b",
+      "flags": "g",
+      "replace": "dekat"
+    },
+    {
+      "pattern": "\\b(?:bs)\\b",
+      "flags": "g",
+      "replace": "bisa"
+    },
+    {
+      "pattern": "\\b(?:gt)\\b",
+      "flags": "g",
+      "replace": "gitu"
+    },
+    {
+      "pattern": "\\b(?:w)\\b",
+      "flags": "g",
+      "replace": "aku"
+    },
+    {
+      "pattern": "\\b(?:syng|syg)\\b",
+      "flags": "g",
+      "replace": "sayang"
+    }
+  ],
+  "negations": {
+    "wordTokens": [
+      "nggak",
+      "bukan",
+      "belum",
+      "jangan"
+    ],
+    "prefixRegex": "(?:不|没|没有|(?<!特)别|并非|不是|不算|不太|并不|没怎么|谈不上|一点也不)$",
+    "keyStartsNegRegex": "^(?:nggak|bukan|belum|jangan)\\b",
+    "keyHasNegZhRegex": "^[不没别]|睡不着|不想|没吃|不舒服|没事|没关系|不方便|没空|回不来|不想聊|不想见",
+    "skipInterveningWords": [
+      "terlalu",
+      "begitu",
+      "banget",
+      "lagi",
+      "seberapa",
+      "terlampau",
+      "segitu",
+      "kok"
+    ]
+  },
+  "questionSignals": {
+    "punctuation": [
+      "?",
+      "？"
+    ],
+    "secondPersonTokens": [
+      "kamu"
+    ],
+    "secondPersonChars": [
+      "你"
+    ],
+    "firstPersonTokens": [
+      "aku"
+    ],
+    "firstPersonChars": [
+      "我"
+    ],
+    "questionEndTokens": [
+      "belum",
+      "nggak",
+      "kan",
+      "kah"
+    ],
+    "questionEndChars": [
+      "吗",
+      "么",
+      "没"
+    ],
+    "statementToQuestionMap": {
+      "ate": "ask_you_eat",
+      "home": "ask_you_where",
+      "offwork": "ask_you_where",
+      "tired": "ask_you_tired"
+    }
+  },
+  "compoundRules": [
+    {
+      "id": "tired_and_insomnia",
+      "requireTopics": [
+        "tired",
+        "insomnia"
+      ],
+      "targetTopicId": "tired_insomnia"
+    },
+    {
+      "id": "sick_and_family",
+      "requireTopics": [
+        "sick",
+        "family_sick"
+      ],
+      "targetTopicId": "family_sick"
+    },
+    {
+      "id": "rain_and_otw",
+      "requireTopics": [
+        "rain",
+        "otw"
+      ],
+      "targetTopicId": "rain_commute"
+    }
+  ],
+  "patternRules": [
+    {
+      "id": "bargain_amount_zh",
+      "pattern": "(?:[一二两三四五六七八九十百千万\\d]+\\s*(?:万|千|百|块|元|k)?\\s*(?:砍到|砍了|讲价到|杀价到|还价到)|砍价|砍到了|讲价成功|砍掉了一半)",
+      "flags": "i",
+      "targetTopicId": "bargain_success",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "bargain_amount_id",
+      "pattern": "(?:tawar\\w*\\s+(?:harga|jadi|dapat|dapet)|dapet\\s+murah|dapat\\s+murah|diskon\\s+(?:gede|besar|setengah|50%)|potongan\\s+harga)",
+      "flags": "i",
+      "targetTopicId": "bargain_success",
+      "score": 38,
+      "priority": 82
+    },
+    {
+      "id": "family_sick_zh",
+      "pattern": "(?:爸爸|妈妈|爸妈|家人|外婆|奶奶|爷爷|弟弟|妹妹|哥哥|姐姐).{0,6}(?:生病|住院|发烧|不舒服|复查|医院|手术)",
+      "flags": "",
+      "targetTopicId": "family_sick",
+      "score": 42,
+      "priority": 96
+    },
+    {
+      "id": "family_sick_id",
+      "pattern": "\\b(?:ibu|mama|ayah|papa|bapak|orang\\s+tua|ortu|adik|kakak|keluarga)\\b.{0,20}\\b(?:sakit|dirawat|rumah\\s+sakit|rs|demam|kontrol|operasi)\\b",
+      "flags": "i",
+      "targetTopicId": "family_sick",
+      "score": 42,
+      "priority": 96
+    },
+    {
+      "id": "read_no_reply_zh",
+      "pattern": "(?:已读不回|看了不回|读了没回|蓝勾不回)",
+      "flags": "",
+      "targetTopicId": "read_no_reply",
+      "score": 35,
+      "priority": 75
+    },
+    {
+      "id": "sick_body_id",
+      "pattern": "\\bbadan\\b.{0,14}\\bnggak\\s+enak\\b",
+      "flags": "i",
+      "targetTopicId": "sick",
+      "score": 42,
+      "priority": 92
+    },
+    {
+      "id": "salary_raise_id",
+      "pattern": "\\bgaji\\b.{0,18}\\bnaik\\b",
+      "flags": "i",
+      "targetTopicId": "salary_raise",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "task_done_id",
+      "pattern": "\\b(?:proyek|tugas|kerja)\\b.{0,22}\\b(?:kelar|selesai|beres)\\b",
+      "flags": "i",
+      "targetTopicId": "task_done",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "task_done_zh",
+      "pattern": "(?:项目|任务).{0,8}(?:完成|搞定|上线)",
+      "flags": "",
+      "targetTopicId": "task_done",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "won_contest_zh",
+      "pattern": "(?:比赛|竞赛).{0,8}(?:赢|第一|拿奖|夺冠)",
+      "flags": "",
+      "targetTopicId": "won_contest",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "low_battery",
+      "pattern": "\\bbaterai\\b.{0,15}\\b(?:tinggal|habis|low)\\b|手机.{0,6}(?:没电|电量)",
+      "flags": "i",
+      "targetTopicId": "phone_low_battery",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "reject_date_pat",
+      "pattern": "(?:akhir\\s+pekan|weekend|minggu\\s+ini).{0,18}nggak\\s+bisa\\s+ketemu|(?:周末|这周).{0,6}没空|改天再约",
+      "flags": "i",
+      "targetTopicId": "reject_date",
+      "score": 42,
+      "priority": 88
+    },
+    {
+      "id": "read_no_reply_id",
+      "pattern": "\\b(?:cuma\\s+read|read\\s+chat|di\\s*read\\s+doang)\\b",
+      "flags": "i",
+      "targetTopicId": "read_no_reply",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "cooling_down_pat",
+      "pattern": "\\bjarang\\s+chat\\b|聊得变少|变冷淡",
+      "flags": "i",
+      "targetTopicId": "cooling_down",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "testing_feelings_pat",
+      "pattern": "\\bkita\\s+ini\\s+apa\\b|算什么关系",
+      "flags": "i",
+      "targetTopicId": "testing_feelings",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "did_nothing_pat",
+      "pattern": "\\bnggak\\s+ngapa\\s*ngapain\\b|什么都没干",
+      "flags": "i",
+      "targetTopicId": "did_nothing",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "rain_zh_pat",
+      "pattern": "下.{0,3}大雨|下大雨",
+      "flags": "",
+      "targetTopicId": "rain",
+      "score": 36,
+      "priority": 74
+    },
+    {
+      "id": "music_movie_pat",
+      "pattern": "追.{0,5}剧|看.{0,5}电影|\\bnonton\\s+film\\b",
+      "flags": "i",
+      "targetTopicId": "music_movie",
+      "score": 36,
+      "priority": 76
+    },
+    {
+      "id": "reading_book_pat",
+      "pattern": "\\bbaca\\s+buku\\b|看.{0,6}书",
+      "flags": "i",
+      "targetTopicId": "reading_book",
+      "score": 36,
+      "priority": 76
+    },
+    {
+      "id": "voice_note_pat",
+      "pattern": "\\b(?:voice\\s+note|kirim\\s+vn)\\b|发.{0,4}语音",
+      "flags": "i",
+      "targetTopicId": "voice_note",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "missed_call_pat",
+      "pattern": "\\bmissed\\s+call\\b|没接到.{0,4}电话",
+      "flags": "i",
+      "targetTopicId": "missed_call",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "phone_call_pat",
+      "pattern": "\\bteleponan\\b|打.{0,4}(?:语音|电话)",
+      "flags": "i",
+      "targetTopicId": "phone_call_invite",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "concert_pat",
+      "pattern": "\\bnonton\\s+konser\\b|看.{0,3}演唱会",
+      "flags": "i",
+      "targetTopicId": "concert_event",
+      "score": 40,
+      "priority": 80
+    },
+    {
+      "id": "gaming_pat",
+      "pattern": "\\b(?:main\\s+game|push\\s+rank)\\b|打游戏",
+      "flags": "i",
+      "targetTopicId": "gaming_time",
+      "score": 38,
+      "priority": 78
+    },
+    {
+      "id": "late_snack_pat",
+      "pattern": "\\btengah\\s+malam\\b.{0,18}\\b(?:martabak|makan|lapar|ngemil)\\b|半夜.{0,6}(?:夜宵|宵夜|饿)",
+      "flags": "i",
+      "targetTopicId": "late_night_snack",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "moving_pat",
+      "pattern": "\\bpindahan\\b|搬家",
+      "flags": "i",
+      "targetTopicId": "moving_house",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "car_trouble_pat",
+      "pattern": "\\b(?:motor|mobil)\\b.{0,12}\\bmogok\\b|车.{0,6}(?:抛锚|坏了)",
+      "flags": "i",
+      "targetTopicId": "car_trouble",
+      "score": 42,
+      "priority": 84
+    },
+    {
+      "id": "family_dinner_pat",
+      "pattern": "\\b(?:bareng\\s+keluarga)\\b.{0,15}|陪家人.{0,4}吃",
+      "flags": "i",
+      "targetTopicId": "family_dinner",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "friends_hangout_pat",
+      "pattern": "\\bkumpul\\s+sama\\s+teman\\b|和朋友.{0,5}聚",
+      "flags": "i",
+      "targetTopicId": "friends_hangout",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "study_stress_pat",
+      "pattern": "\\bbelajar\\s+buat\\s+ujian\\b|复习考试",
+      "flags": "i",
+      "targetTopicId": "study_stress",
+      "score": 40,
+      "priority": 92
+    },
+    {
+      "id": "gym_pat",
+      "pattern": "\\b(?:nge\\s*gym|workout)\\b|健身房|运动完",
+      "flags": "i",
+      "targetTopicId": "gym_workout",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "job_offer_pat",
+      "pattern": "\\btawaran\\s+kerja\\b|新公司.{0,4}offer|拿到.{0,4}offer",
+      "flags": "i",
+      "targetTopicId": "new_job_offer",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "awkward_pat",
+      "pattern": "\\bsepi\\b.{0,12}\\bobrolan\\b|冷场",
+      "flags": "i",
+      "targetTopicId": "awkward_silence",
+      "score": 38,
+      "priority": 78
+    },
+    {
+      "id": "lost_pat",
+      "pattern": "\\bbarang\\b.{0,10}\\bhilang\\b|弄丢了",
+      "flags": "i",
+      "targetTopicId": "lost_something",
+      "score": 40,
+      "priority": 93
+    },
+    {
+      "id": "jealous_pat",
+      "pattern": "\\bchat\\s+orang\\s+lain\\b|对别的.{0,4}也这么|吃醋",
+      "flags": "i",
+      "targetTopicId": "jealous",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "food_photo_pat",
+      "pattern": "\\bmakanan\\b.{0,14}\\bfoto\\b|美食照片",
+      "flags": "i",
+      "targetTopicId": "food_photo",
+      "score": 38,
+      "priority": 80
+    },
+    {
+      "id": "after_date_pat",
+      "pattern": "\\bseru\\s+banget\\s+ketemu\\b|第一次见面",
+      "flags": "i",
+      "targetTopicId": "after_first_date",
+      "score": 40,
+      "priority": 84
+    },
+    {
+      "id": "why_single_pat",
+      "pattern": "\\bmasih\\s+jomblo\\b|怎么还单身|为什么单身",
+      "flags": "i",
+      "targetTopicId": "why_single",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "why_like_me_pat",
+      "pattern": "\\bsuka\\s+ngobrol\\s+sama\\s+aku\\b|喜欢我哪里|为什么喜欢我",
+      "flags": "i",
+      "targetTopicId": "why_like_me",
+      "score": 40,
+      "priority": 82
+    },
+    {
+      "id": "cant_focus_pat",
+      "pattern": "\\bnggak\\s+fokus\\b|集中不了注意力",
+      "flags": "i",
+      "targetTopicId": "cant_focus",
+      "score": 38,
+      "priority": 78
+    }
+  ],
+  "ambiguousShortInputs": {
+    "udah": {
+      "reason": "只说「Udah（已经…）」看不出对方刚完成了什么，选一个最贴近的上文：",
+      "suggestions": [
+        "ate",
+        "home",
+        "offwork",
+        "bedtime"
+      ]
+    },
+    "belum": {
+      "reason": "只说「Belum（还没有）」要结合上文接话，对方是指还没做什么？",
+      "suggestions": [
+        "hungry",
+        "overtime",
+        "insomnia",
+        "otw"
+      ]
+    },
+    "iya": {
+      "reason": "对方只回了「Iya（嗯/是的）」，不同上文接法不同，请选一下：",
+      "suggestions": [
+        "agree",
+        "short_hmm",
+        "fine",
+        "doing"
+      ]
+    },
+    "嗯": {
+      "reason": "对方只回了「嗯」，先确认一下上文情境：",
+      "suggestions": [
+        "short_hmm",
+        "agree",
+        "fine",
+        "doing"
+      ]
+    },
+    "嗯嗯": {
+      "reason": "对方回了「嗯嗯」，请选一下贴近的上文：",
+      "suggestions": [
+        "short_hmm",
+        "agree",
+        "fine"
+      ]
+    },
+    "哦": {
+      "reason": "对方只回了「哦」，先选一个最符合当前氛围的方向：",
+      "suggestions": [
+        "short_hmm",
+        "cooling_down",
+        "awkward_silence"
+      ]
+    },
+    "哦哦": {
+      "reason": "对方回了「哦哦」，请选一下当前氛围：",
+      "suggestions": [
+        "short_hmm",
+        "agree",
+        "awkward_silence"
+      ]
+    },
+    "是啊": {
+      "reason": "对方回了「是啊」，请选一下贴近的情境：",
+      "suggestions": [
+        "agree",
+        "laugh",
+        "doing"
+      ]
+    },
+    "ok": {
+      "reason": "对方只回了「OK」，请选一下刚才聊的方向：",
+      "suggestions": [
+        "agree",
+        "short_hmm",
+        "busy"
+      ]
+    },
+    "oke": {
+      "reason": "对方只回了「Oke」，请选一下刚才聊的方向：",
+      "suggestions": [
+        "agree",
+        "short_hmm",
+        "busy"
+      ]
+    },
+    "siap": {
+      "reason": "对方回了「Siap（收到/好嘞）」，请选一下贴近的情境：",
+      "suggestions": [
+        "agree",
+        "busy",
+        "otw"
+      ]
+    },
+    "nggak tahu": {
+      "reason": "对方说「不知道（Gatau）」，如果是在纠结选什么可以点下面情境：",
+      "suggestions": [
+        "indecisive",
+        "fine",
+        "bored"
+      ]
+    },
+    "不知道": {
+      "reason": "对方回了「不知道」，如果是在纠结选什么可以点下面情境：",
+      "suggestions": [
+        "indecisive",
+        "fine",
+        "bored"
+      ]
+    }
+  },
+  "genericLowPriorityTopics": [
+    "laugh",
+    "agree",
+    "short_hmm",
+    "fine"
+  ],
+  "lowConfidenceThreshold": 6
+}

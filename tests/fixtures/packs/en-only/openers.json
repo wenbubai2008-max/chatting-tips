@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "scenarios": [
+    {
+      "id": "new",
+      "label": "Just Met",
+      "subtitle": "Natural, low-pressure conversation starters",
+      "icon": "wave",
+      "sceneType": "daily",
+      "targetRewards": ["curiosity", "participation"],
+      "options": [
+        { "ref": "en-011", "direction": "natural" },
+        { "ref": "en-012", "direction": "fun" },
+        { "ref": "en-013", "direction": "heartfelt" }
+      ]
+    }
+  ]
+}

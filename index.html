@@ -26,20 +26,20 @@
 
       <nav class="desktop-nav" aria-label="主导航">
         <button type="button" class="nav-tab active" data-view="chat" aria-current="page">
-          <span class="nav-icon" data-icon="chat"></span>聊天
+          <span class="nav-icon" data-icon="chat"></span><span data-i18n="navChat">聊天</span>
         </button>
         <button type="button" class="nav-tab" data-view="library">
-          <span class="nav-icon" data-icon="book"></span>话术库
+          <span class="nav-icon" data-icon="book"></span><span data-i18n="navLibrary">话术库</span>
         </button>
         <button type="button" class="nav-tab" data-view="favorites">
-          <span class="nav-icon" data-icon="star"></span>收藏
+          <span class="nav-icon" data-icon="star"></span><span data-i18n="navFavorites">收藏</span>
         </button>
       </nav>
 
       <div class="header-right">
-        <button type="button" id="open-prefs" class="pref-btn" aria-label="聊天偏好设置">
+        <button type="button" id="open-prefs" class="pref-btn" aria-label="偏好设置">
           <span class="nav-icon" data-icon="gear"></span>
-          <span class="pref-btn-label">偏好设置</span>
+          <span class="pref-btn-label" data-i18n="prefsButton">偏好设置</span>
         </button>
       </div>
     </div>
@@ -51,48 +51,41 @@
       <div class="chat-shell">
         <button type="button" id="pref-summary-bar" class="pref-bar" aria-label="调整聊天偏好">
           <div class="pref-summary" id="pref-summary-pills"></div>
-          <span class="pref-edit-hint">调整 ›</span>
+          <span class="pref-edit-hint" data-i18n="prefsAdjust">调整 ›</span>
         </button>
 
         <div class="mode-switch" role="tablist" aria-label="聊天模式">
-          <button type="button" role="tab" class="mode-btn active" data-mode="reply" aria-selected="true">帮我回复</button>
-          <button type="button" role="tab" class="mode-btn" data-mode="opener" aria-selected="false">帮我开场</button>
-          <button type="button" role="tab" class="mode-btn" data-mode="polish" aria-selected="false">帮我润色</button>
+          <button type="button" role="tab" class="mode-btn active" data-mode="reply" aria-selected="true" data-i18n="modeReply">帮我回复</button>
+          <button type="button" role="tab" class="mode-btn" data-mode="opener" aria-selected="false" data-i18n="modeOpener">帮我开场</button>
+          <button type="button" role="tab" class="mode-btn" data-mode="polish" aria-selected="false" data-i18n="modePolish">帮我润色</button>
         </div>
 
         <!-- Mode: Reply -->
         <div id="panel-reply" class="mode-panel">
           <div class="chat-hero" id="reply-hero">
-            <h1>对方发消息了，看看怎么回</h1>
-            <p>粘贴或输入对方说的话，马上给你 3 条自然好接的印尼语回复。</p>
+            <h1 data-i18n="replyHeroTitle">对方发消息了，看看怎么回</h1>
+            <p data-i18n="replyHeroSub">粘贴或输入对方说的话，马上给出 3 种不同思路的回复。</p>
           </div>
 
           <div class="composer-card">
             <label class="composer-label" for="reply-input">
-              <span>对方发来的消息</span>
-              <span id="reply-char-hint">支持印尼语或中文</span>
+              <span data-i18n="replyInputLabel">对方发来的消息</span>
+              <span id="reply-char-hint" data-i18n="replyInputHint">支持印尼语或中文</span>
             </label>
-            <textarea id="reply-input" class="composer-textarea" rows="2" maxlength="500" placeholder="粘贴对方发来的话，例如：Aku capek banget"></textarea>
+            <textarea id="reply-input" class="composer-textarea" rows="2" maxlength="500" data-i18n-placeholder="replyPlaceholder" placeholder="粘贴对方发来的话，例如：Aku capek banget"></textarea>
             <div class="composer-actions">
               <div class="composer-left">
-                <button type="button" id="reply-paste" class="btn-action"><span class="nav-icon" data-icon="paste"></span>粘贴</button>
-                <button type="button" id="reply-clear" class="btn-action ghost">清空</button>
+                <button type="button" id="reply-paste" class="btn-action"><span class="nav-icon" data-icon="paste"></span><span data-i18n="replyPaste">粘贴</span></button>
+                <button type="button" id="reply-clear" class="btn-action ghost" data-i18n="replyClear">清空</button>
               </div>
-              <button type="button" id="reply-submit" class="primary btn-submit">看看怎么回</button>
+              <button type="button" id="reply-submit" class="primary btn-submit" data-i18n="replySubmit">看看怎么回</button>
             </div>
 
             <div class="sample-box" id="reply-samples-box">
-              <div class="sample-title">点一下试试效果</div>
-              <div class="chip-list" id="reply-samples">
-                <button type="button" class="chip">Aku capek banget</button>
-                <button type="button" class="chip">Udah makan belum?</button>
-                <button type="button" class="chip">Masih lembur nih</button>
-                <button type="button" class="chip">Maaf ya baru balas</button>
-                <button type="button" class="chip">Aku pengen sendiri dulu</button>
-                <button type="button" class="chip">今天买衣服五十万砍到二十五万</button>
-              </div>
+              <div class="sample-title" data-i18n="replySampleTitle">点一下试试效果</div>
+              <div class="chip-list" id="reply-samples"></div>
             </div>
-            <p class="privacy-note">本地匹配，不上传、不写入网址，刷新后自动清空消息。</p>
+            <p class="privacy-note" data-i18n="privacyNote">本地匹配，不上传、不写入网址，刷新后自动清空消息。</p>
           </div>
 
           <div id="reply-results" class="results-section" hidden></div>
@@ -101,8 +94,8 @@
         <!-- Mode: Opener -->
         <div id="panel-opener" class="mode-panel" hidden>
           <div class="chat-hero" id="opener-hero">
-            <h1>不用打字，选个场景直接开聊</h1>
-            <p>按你们现在的关系阶段，挑几句自然不尴尬的开场白。</p>
+            <h1 data-i18n="openerHeroTitle">不用打字，选个场景直接开聊</h1>
+            <p data-i18n="openerHeroSub">按你们现在的关系阶段，挑几句自然不尴尬的开场白。</p>
           </div>
           <div id="opener-grid" class="opener-grid"></div>
           <div id="opener-results" class="results-section" hidden></div>
@@ -111,34 +104,26 @@
         <!-- Mode: Polish -->
         <div id="panel-polish" class="mode-panel" hidden>
           <div class="chat-hero" id="polish-hero">
-            <h1>知道想说什么，换个更好听的说法</h1>
-            <p>输入你原本想发的短句，保留原意，给出自然、轻松或走心的表达。</p>
+            <h1 data-i18n="polishHeroTitle">知道想说什么，换个更好听的说法</h1>
+            <p data-i18n="polishHeroSub">输入你原本想发的短句，保留原意，给出自然、有趣或走心的表达。</p>
           </div>
 
           <div class="composer-card">
             <label class="composer-label" for="polish-input">
-              <span>你本来想说的话</span>
-              <span>保留原意与时间</span>
+              <span data-i18n="polishInputLabel">你本来想说的话</span>
+              <span data-i18n="polishInputHint">保留原意与时间</span>
             </label>
-            <textarea id="polish-input" class="composer-textarea" rows="2" maxlength="300" placeholder="例如：你在干嘛？ / 多喝热水 / 周末有空吗？"></textarea>
+            <textarea id="polish-input" class="composer-textarea" rows="2" maxlength="300" data-i18n-placeholder="polishPlaceholder" placeholder="例如：你在干嘛？ / 多喝热水 / 周末有空吗？"></textarea>
             <div class="composer-actions">
               <div class="composer-left">
-                <button type="button" id="polish-clear" class="btn-action ghost">清空</button>
+                <button type="button" id="polish-clear" class="btn-action ghost" data-i18n="replyClear">清空</button>
               </div>
-              <button type="button" id="polish-submit" class="primary btn-submit">换个说法</button>
+              <button type="button" id="polish-submit" class="primary btn-submit" data-i18n="polishSubmit">换个说法</button>
             </div>
 
             <div class="sample-box" id="polish-samples-box">
-              <div class="sample-title">常见短句一键试</div>
-              <div class="chip-list" id="polish-samples">
-                <button type="button" class="chip">你在干嘛？</button>
-                <button type="button" class="chip">多喝热水，照顾好自己</button>
-                <button type="button" class="chip">周末有空吗？</button>
-                <button type="button" class="chip">你真好看</button>
-                <button type="button" class="chip">不好意思刚看到</button>
-                <button type="button" class="chip">早安</button>
-                <button type="button" class="chip">晚安</button>
-              </div>
+              <div class="sample-title" data-i18n="polishSampleTitle">常见短句一键试</div>
+              <div class="chip-list" id="polish-samples"></div>
             </div>
           </div>
 
@@ -154,37 +139,32 @@
         <div class="lib-main">
           <div class="lib-header">
             <div>
-              <h1 id="lib-heading">全部话术</h1>
+              <h1 id="lib-heading" data-i18n="libraryAll">全部话术</h1>
               <div class="lib-sub" id="lib-desc"></div>
             </div>
             <div class="lib-header-actions">
-              <button type="button" id="lib-shuffle"><span class="nav-icon" data-icon="dice"></span>随机一句</button>
-              <button type="button" id="lib-backup"><span class="nav-icon" data-icon="save"></span>备份</button>
-              <button type="button" id="lib-add" class="primary"><span class="nav-icon" data-icon="plus"></span>新增话术</button>
+              <button type="button" id="lib-shuffle"><span class="nav-icon" data-icon="dice"></span><span data-i18n="libraryShuffle">随机一句</span></button>
+              <button type="button" id="lib-backup"><span class="nav-icon" data-icon="save"></span><span data-i18n="libraryBackup">备份</span></button>
+              <button type="button" id="lib-add" class="primary"><span class="nav-icon" data-icon="plus"></span><span data-i18n="libraryAdd">新增话术</span></button>
             </div>
           </div>
 
           <label class="search-box">
             <span class="nav-icon" data-icon="search"></span>
-            <input id="lib-q" aria-label="搜索话术" type="search" placeholder="搜场景、中文或对方发来的印尼语">
+            <input id="lib-q" aria-label="搜索话术" type="search" data-i18n-placeholder="librarySearchPlaceholder" placeholder="搜场景、中文或对方发来的印尼语">
           </label>
-          <div class="hot-bar" id="lib-hot"><span>常用</span></div>
+          <div class="hot-bar" id="lib-hot"><span data-i18n="libraryHotLabel">常用</span></div>
 
           <div class="lib-tools">
             <select id="lib-mobile-cat" aria-label="场景"></select>
-            <select id="lib-level" aria-label="熟悉程度">
-              <option value="">全部关系</option>
-              <option>初识</option>
-              <option>熟悉</option>
-              <option>暧昧</option>
-            </select>
-            <button type="button" id="lib-nextonly" aria-pressed="false">有后续</button>
-            <button type="button" id="lib-favonly" aria-pressed="false"><span class="nav-icon" data-icon="star"></span>收藏</button>
+            <select id="lib-level" aria-label="关系阶段"></select>
+            <button type="button" id="lib-nextonly" aria-pressed="false" data-i18n="libraryNextOnly">有后续</button>
+            <button type="button" id="lib-favonly" aria-pressed="false"><span class="nav-icon" data-icon="star"></span><span data-i18n="libraryFavOnly">收藏</span></button>
             <span id="lib-count" class="count-label" aria-live="polite"></span>
           </div>
 
           <div id="lib-cards" class="cards-grid"></div>
-          <p class="lib-note">初识、熟悉、暧昧是建议使用的关系阶段。发送前，把时间、数字和细节换成你们的真实情况。</p>
+          <p class="lib-note" data-i18n="libraryNote">关系阶段是建议使用的分寸范围。发送前，把时间、数字和细节换成你们的真实情况。</p>
         </div>
       </div>
     </section>
@@ -194,20 +174,20 @@
       <div class="fav-shell">
         <div class="lib-header">
           <div>
-            <h1>我的收藏</h1>
-            <div class="lib-sub" id="fav-desc">收藏的推荐回复、开场白、话术库内容与自建话术都保存在本机浏览器。</div>
+            <h1 data-i18n="favoritesTitle">我的收藏</h1>
+            <div class="lib-sub" id="fav-desc"></div>
           </div>
           <div class="lib-header-actions">
-            <button type="button" id="fav-backup"><span class="nav-icon" data-icon="save"></span>备份</button>
-            <button type="button" id="fav-add" class="primary"><span class="nav-icon" data-icon="plus"></span>新增话术</button>
+            <button type="button" id="fav-backup"><span class="nav-icon" data-icon="save"></span><span data-i18n="libraryBackup">备份</span></button>
+            <button type="button" id="fav-add" class="primary"><span class="nav-icon" data-icon="plus"></span><span data-i18n="libraryAdd">新增话术</span></button>
           </div>
         </div>
 
         <div class="fav-filters" role="tablist" aria-label="收藏筛选">
-          <button type="button" class="filter-pill active" data-fav-tab="all">全部</button>
-          <button type="button" class="filter-pill" data-fav-tab="recommend">推荐收藏</button>
-          <button type="button" class="filter-pill" data-fav-tab="library">话术库收藏</button>
-          <button type="button" class="filter-pill" data-fav-tab="custom">我的自建</button>
+          <button type="button" class="filter-pill active" data-fav-tab="all" data-i18n="favTabAll">全部</button>
+          <button type="button" class="filter-pill" data-fav-tab="recommend" data-i18n="favTabRecommend">推荐收藏</button>
+          <button type="button" class="filter-pill" data-fav-tab="library" data-i18n="favTabLibrary">话术库收藏</button>
+          <button type="button" class="filter-pill" data-fav-tab="custom" data-i18n="favTabCustom">我的自建</button>
         </div>
 
         <div id="fav-cards" class="cards-grid"></div>
@@ -219,52 +199,52 @@
   <nav class="mobile-nav" aria-label="底部导航">
     <button type="button" class="mobile-tab active" data-view="chat" aria-current="page">
       <span class="nav-icon" data-icon="chat"></span>
-      <span>聊天</span>
+      <span data-i18n="navChat">聊天</span>
     </button>
     <button type="button" class="mobile-tab" data-view="library">
       <span class="nav-icon" data-icon="book"></span>
-      <span>话术库</span>
+      <span data-i18n="navLibrary">话术库</span>
     </button>
     <button type="button" class="mobile-tab" data-view="favorites">
       <span class="nav-icon" data-icon="star"></span>
-      <span>收藏</span>
+      <span data-i18n="navFavorites">收藏</span>
     </button>
   </nav>
 
-  <!-- Preference Dialog (Centered Modal on Desktop, Bottom Sheet on Mobile) -->
+  <!-- Preference Dialog -->
   <dialog id="pref-dialog" aria-labelledby="pref-title">
     <div class="dialog-head">
-      <h2 id="pref-title">聊天偏好设置</h2>
+      <h2 id="pref-title" data-i18n="prefsTitle">聊天偏好设置</h2>
       <button type="button" class="icon-btn" aria-label="关闭" data-close>✕</button>
     </div>
-    <p class="dialog-desc">关系阶段决定可选分寸，性格和本次目的只微调推荐顺序。</p>
+    <p class="dialog-desc" data-i18n="prefsDesc">关系阶段决定分寸边界，性格与本次目的只微调推荐方向。</p>
 
     <div class="pref-group">
       <div class="pref-group-title">
-        <span>关系阶段</span>
-        <small>本机长期记忆</small>
+        <span data-i18n="prefsStageTitle">关系阶段</span>
+        <small data-i18n="prefsStageHint">本机长期记忆</small>
       </div>
       <div class="pref-grid-2" id="pref-stage-group"></div>
     </div>
 
     <div class="pref-group">
       <div class="pref-group-title">
-        <span>对方性格</span>
-        <small>选填 · 本机长期记忆</small>
+        <span data-i18n="prefsPersonalityTitle">对方性格</span>
+        <small data-i18n="prefsPersonalityHint">选填 · 本机长期记忆</small>
       </div>
       <div class="pref-grid-5" id="pref-personality-group"></div>
     </div>
 
     <div class="pref-group">
       <div class="pref-group-title">
-        <span>这次想怎么聊</span>
-        <small>临时切换 · 清空或换任务后恢复自动</small>
+        <span data-i18n="prefsGoalTitle">这次想怎么聊</span>
+        <small data-i18n="prefsGoalHint">临时切换 · 清空或换任务后恢复自动</small>
       </div>
       <div class="pref-grid-2" id="pref-goal-group"></div>
     </div>
 
     <div class="dialog-footer">
-      <button type="button" class="primary" data-close style="width:100%;min-height:44px;">完成</button>
+      <button type="button" class="primary" data-close style="width:100%;min-height:44px;" data-i18n="prefsDone">完成</button>
     </div>
   </dialog>
 
@@ -277,16 +257,16 @@
     <form id="edit">
       <div class="form-row">
         <label>场景<select name="cat"></select></label>
-        <label>关系<select name="level"><option>初识</option><option>熟悉</option><option>暧昧</option></select></label>
+        <label>关系<select name="level"></select></label>
       </div>
       <label>情境或关键词<input name="title" required maxlength="120" placeholder="比如对方说 capek"></label>
-      <label>印尼语<textarea name="indo" required rows="2" maxlength="2000"></textarea></label>
-      <label>中文<textarea name="zh" rows="2" required maxlength="2000"></textarea></label>
+      <label>主句正文<textarea name="indo" required rows="2" maxlength="2000"></textarea></label>
+      <label id="edit-zh-wrap">辅助释义<textarea name="zh" rows="2" required maxlength="2000"></textarea></label>
       <details>
         <summary>添加下一句（选填）</summary>
         <label>对方可能的回应<input name="when" maxlength="300"></label>
-        <label>接话 · 印尼语<textarea name="nextid" rows="2" maxlength="2000"></textarea></label>
-        <label>接话 · 中文<textarea name="nextzh" rows="2" maxlength="2000"></textarea></label>
+        <label>接话主句<textarea name="nextid" rows="2" maxlength="2000"></textarea></label>
+        <label id="edit-nextzh-wrap">接话释义<textarea name="nextzh" rows="2" maxlength="2000"></textarea></label>
       </details>
       <p id="error" class="danger-text"></p>
       <div class="dialog-footer">
@@ -299,7 +279,7 @@
   <!-- Backup & Import Dialog -->
   <dialog id="manager">
     <div class="dialog-head">
-      <h2>个人数据备份</h2>
+      <h2 data-i18n="backupTitle">个人数据备份</h2>
       <button type="button" data-close class="icon-btn" aria-label="关闭">✕</button>
     </div>
     <p id="stats" class="dialog-desc"></p>
@@ -311,7 +291,7 @@
     </div>
     <p id="status" class="dialog-desc"></p>
     <hr class="divider">
-    <p class="dialog-desc">需要整理或复用全部双语话术时，可以导出完整数据。</p>
+    <p class="dialog-desc">需要整理或复用全部内容时，可以导出完整数据。</p>
     <button type="button" id="all">导出全部话术 JSON</button>
   </dialog>
 
@@ -321,7 +301,7 @@
       <h2>手动复制</h2>
       <button type="button" class="icon-btn" aria-label="关闭" data-close>✕</button>
     </div>
-    <p class="dialog-desc">当前浏览器限制自动复制，请长按或按 Ctrl / ⌘ + C 复制下面印尼语：</p>
+    <p class="dialog-desc">当前浏览器限制自动复制，请长按或按 Ctrl / ⌘ + C 复制：</p>
     <label><textarea rows="4" readonly></textarea></label>
     <div class="dialog-footer">
       <button type="button" class="primary" data-close>完成</button>

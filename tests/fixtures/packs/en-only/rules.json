@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "tokenizer": "whitespace",
+  "normalizations": [
+    { "pattern": "\\bi'm\\b|\\bim\\b", "flags": "g", "replace": "i am" },
+    { "pattern": "\\bdon't\\b|\\bdont\\b", "flags": "g", "replace": "not" },
+    { "pattern": "\\bcan't\\b|\\bcant\\b", "flags": "g", "replace": "cannot" },
+    { "pattern": "\\bu\\b", "flags": "g", "replace": "you" },
+    { "pattern": "\\brn\\b", "flags": "g", "replace": "right now" },
+    { "pattern": "\\bexhausted\\b|\\bdrained\\b", "flags": "g", "replace": "tired" }
+  ],
+  "negations": {
+    "wordTokens": ["not", "no", "never", "cannot"],
+    "prefixRegex": null,
+    "keyStartsNegRegex": "^(?:not|no|cannot)\\b",
+    "keyHasNegZhRegex": null,
+    "skipInterveningWords": ["really", "very", "too", "that", "so", "even"]
+  },
+  "questionSignals": {
+    "punctuation": ["?"],
+    "secondPersonTokens": ["you"],
+    "secondPersonChars": [],
+    "firstPersonTokens": ["i", "me"],
+    "firstPersonChars": [],
+    "questionEndTokens": ["yet"],
+    "questionEndChars": [],
+    "statementToQuestionMap": {}
+  },
+  "compoundRules": [],
+  "patternRules": [],
+  "ambiguousShortInputs": {
+    "ok": {
+      "reason": "Short reply — pick the context that fits best:",
+      "suggestions": ["tired", "bargain_success"]
+    }
+  },
+  "genericLowPriorityTopics": [],
+  "lowConfidenceThreshold": 6
+}
