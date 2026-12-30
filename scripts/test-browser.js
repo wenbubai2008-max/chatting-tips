@@ -172,7 +172,7 @@ async function launchChrome() {
     cleanup() {
       client.close();
       try { proc.kill('SIGKILL'); } catch {}
-      fs.rmSync(userDataDir, { recursive: true, force: true });
+      try { fs.rmSync(userDataDir, { recursive: true, force: true }); } catch {}
     }
   };
 }

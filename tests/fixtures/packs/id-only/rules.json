@@ -971,7 +971,7 @@
     },
     {
       "id": "day_off_rest_id_zh",
-      "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bhari\\s+ini\\s+libur\\b|\\blagi\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+      "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor|shift\\s+malam)\\b|\\bnggak\\s+kerja\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
       "flags": "i",
       "targetTopicId": "did_nothing",
       "score": 48,
@@ -1031,6 +1031,54 @@
       "flags": "i",
       "targetTopicId": "indecisive",
       "score": 42,
+      "priority": 86
+    },
+    {
+      "id": "not_home_otw_zh_id",
+      "pattern": "\\bbelum\\s+sampai\\s+rumah\\b",
+      "flags": "i",
+      "targetTopicId": "otw",
+      "score": 48,
+      "priority": 98
+    },
+    {
+      "id": "not_overtime_offwork_zh_id",
+      "pattern": "\\bnggak\\s+jadi\\s+lembur\\b|\\bbatal\\s+lembur\\b",
+      "flags": "i",
+      "targetTopicId": "offwork",
+      "score": 48,
+      "priority": 98
+    },
+    {
+      "id": "full_eating_kenyang",
+      "pattern": "\\bkenyang\\s+banget\\b|\\bkenyang\\s+pol\\b",
+      "flags": "i",
+      "targetTopicId": "full_eating",
+      "score": 46,
+      "priority": 92
+    },
+    {
+      "id": "missyou_rindu_id",
+      "pattern": "\\brindu\\s+(?:banget\\s+)?(?:sama\\s+)?kamu\\b|\\baku\\s+rindu\\b|\\brindu\\s+banget\\b",
+      "flags": "i",
+      "targetTopicId": "missyou",
+      "score": 44,
+      "priority": 84
+    },
+    {
+      "id": "traffic_jam_macet",
+      "pattern": "(?<!masih\\s+di\\s+jalan\\s+)\\bmacet\\s+parah\\b|\\bkejebak\\s+macet\\b",
+      "flags": "i",
+      "targetTopicId": "traffic_jam",
+      "score": 46,
+      "priority": 90
+    },
+    {
+      "id": "bedtime_mau_tidur_id",
+      "pattern": "\\bmau\\s+tidur\\b|\\btidur\\s+duluan\\b",
+      "flags": "i",
+      "targetTopicId": "bedtime",
+      "score": 46,
       "priority": 86
     }
   ],
@@ -1383,7 +1431,7 @@
       },
       {
         "id": "day_off",
-        "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bliburan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+        "pattern": "\\bnggak\\s+masuk\\s+(?:kerja|kantor|shift\\s+malam)\\b|\\bnggak\\s+kerja\\b|\\bnggak\\s+ada\\s+shift\\s+malam\\b|\\bbebas\\s+shift\\s+malam\\b|\\bshift\\s+malam\\b.{0,18}\\bdibatalkan\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
         "flags": "i"
       },
       {
@@ -1418,12 +1466,22 @@
       },
       {
         "id": "partner_missed_call",
-        "pattern": "baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call|sorry\\s+baru\\s+lihat\\s+missed\\s+call",
+        "pattern": "(?:maaf|sorry|sry)\\s+(?:baru\\s+lihat|telat\\s+balas|baru\\s+liat|baru\\s+pegang\\s+hp).{0,22}missed\\s+call|baru\\s+lihat\\s+(?:ada\\s+)?missed\\s+call",
         "flags": "i"
       },
       {
         "id": "double_neg_like",
         "pattern": "\\bbukan\\s+nggak\\s+suka\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_home",
+        "pattern": "\\bbelum\\s+sampai\\s+rumah\\b|\\bbelum\\s+nyampe\\s+rumah\\b",
+        "flags": "i"
+      },
+      {
+        "id": "not_overtime",
+        "pattern": "\\bnggak\\s+jadi\\s+lembur\\b|\\bnggak\\s+lembur\\b|\\bbatal\\s+lembur\\b",
         "flags": "i"
       }
     ],

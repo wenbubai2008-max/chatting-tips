@@ -190,7 +190,7 @@
     try {
       await navigator.clipboard.writeText(text);
       toast(t('copiedToast', '已复制'));
-      return;
+      return true;
     } catch {}
     const ta = document.createElement('textarea');
     ta.value = text;
@@ -202,11 +202,12 @@
     ta.remove();
     if (ok) {
       toast(t('copiedToast', '已复制'));
-      return;
+      return true;
     }
     $('#manual textarea').value = text;
     $('#manual').showModal();
     $('#manual textarea').select();
+    return false;
   }
 
   function resolveCategoryId(catOrId) {
@@ -576,8 +577,10 @@
       isSensitive: res.safety,
       isBoundary: res.isBoundary,
       target: res.targetSweetSpot,
-      sceneType: res.scenario?.sceneType || 'daily'
+      sceneType: res.scenario?.sceneType || 'daily',
+      rotation: feedbackStore ? feedbackStore.getRotationState() : null
     });
+    if (feedbackStore) feedbackStore.recordShown(batch, scenarioId, 'opener');
     ui.opener.batch = batch;
     renderOpenerBatch(res, batch, remaining);
   }
@@ -641,8 +644,10 @@
       isSensitive: res.safety,
       isBoundary: res.isBoundary,
       target: res.targetSweetSpot,
-      sceneType: res.intent?.sceneType || 'daily'
+      sceneType: res.intent?.sceneType || 'daily',
+      rotation: feedbackStore ? feedbackStore.getRotationState() : null
     });
+    if (feedbackStore) feedbackStore.recordShown(batch, res.intent?.id, 'polish');
     ui.polish.batch = batch;
     renderPolishBatch(res, batch, remaining);
   }
@@ -978,23 +983,32 @@
     const item = lookupItemById(card.dataset.id);
     if (!item) return;
 
+    const activeSource = ui.view === 'library' || ui.view === 'favorites'
+      ? 'library'
+      : (ui.mode === 'opener' ? 'opener' : (ui.mode === 'polish' ? 'polish' : 'reply'));
+    const activeTopic = activeSource === 'library'
+      ? (item.categoryId || 'library')
+      : (activeSource === 'opener' ? ui.opener.scenarioId : (activeSource === 'polish' ? ui.polish.result?.intent?.id : ui.reply.result?.topic?.id));
+
     if (doAct === 'copy') {
       if (item.contentType === 'advice' || item.contentType === 'noReply' || !item.primary) return;
-      if (feedbackStore) {
-        const cards = [...(card.parentElement?.querySelectorAll('article.phrase-card') || [])];
-        const pos = cards.indexOf(card) + 1;
-        const activeTopic = ui.mode === 'reply' ? ui.reply.result?.topic?.id : (ui.mode === 'opener' ? ui.opener.scenarioId : ui.polish.result?.intent?.id);
-        feedbackStore.recordCopy(item, activeTopic, pos || 1);
-      }
-      copyText(item.primary);
+      const cards = [...(card.parentElement?.querySelectorAll('article.phrase-card') || [])];
+      const pos = cards.indexOf(card) + 1;
+      copyText(item.primary).then(ok => {
+        if (ok && feedbackStore) {
+          feedbackStore.recordCopy(item, activeTopic, pos || 1, activeSource, true);
+        }
+      });
     } else if (doAct === 'like' || doAct === 'dislike') {
-      if (feedbackStore) {
-        const activeTopic = ui.mode === 'reply' ? ui.reply.result?.topic?.id : (ui.mode === 'opener' ? ui.opener.scenarioId : ui.polish.result?.intent?.id);
-        feedbackStore.recordVote(item, doAct, activeTopic);
+      if (!feedbackStore || !feedbackStore.isEnabled()) {
+        return;
       }
+      const res = feedbackStore.recordVote(item, doAct, activeTopic, activeSource);
       card.querySelectorAll('.vote-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      toast(doAct === 'like' ? t('voteLikedToast', '已记录：喜欢') : t('voteDislikedToast', '已降低这条的推荐优先级'));
+      if (res.activeVote === doAct) {
+        btn.classList.add('active');
+        toast(doAct === 'like' ? t('voteLikedToast', '已记录：喜欢') : t('voteDislikedToast', '已降低这条的推荐优先级'));
+      }
     } else if (doAct === 'copy2') {
       copyText(item.nextPrimary);
     } else if (doAct === 'next') {

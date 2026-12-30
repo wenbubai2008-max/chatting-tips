@@ -3512,7 +3512,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "applicableDirections": [
+        "user_self_state"
+      ]
     },
     {
       "id": "chat-109",
@@ -6527,6 +6530,9 @@
       "intent": "share",
       "excludes": [
         "night_shift_done"
+      ],
+      "applicableDirections": [
+        "user_self_state"
       ]
     },
     {
@@ -6976,7 +6982,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "dinner",
+      "timeOfDay": "evening"
     },
     {
       "id": "chat-214",
@@ -7163,7 +7171,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "breakfast",
+      "timeOfDay": "morning"
     },
     {
       "id": "chat-220",
@@ -9596,7 +9606,9 @@
         "no_raise",
         "exam_fail",
         "no_promotion"
-      ]
+      ],
+      "mealType": "dinner",
+      "timeOfDay": "evening"
     },
     {
       "id": "chat-294",
@@ -10823,7 +10835,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "lunch",
+      "timeOfDay": "afternoon"
     },
     {
       "id": "chat-332",
@@ -11181,7 +11195,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "dinner",
+      "timeOfDay": "evening"
     },
     {
       "id": "chat-343",
@@ -11594,7 +11610,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "dinner",
+      "timeOfDay": "evening"
     },
     {
       "id": "chat-356",
@@ -14363,7 +14381,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "supper",
+      "timeOfDay": "night"
     },
     {
       "id": "chat-443",
@@ -14841,7 +14861,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "applicableDirections": [
+        "user_self_state"
+      ]
     },
     {
       "id": "chat-458",
@@ -14908,7 +14931,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "applicableDirections": [
+        "user_self_state"
+      ]
     },
     {
       "id": "chat-460",
@@ -15038,7 +15064,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "dinner",
+      "timeOfDay": "evening"
     },
     {
       "id": "chat-464",
@@ -15099,7 +15127,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "applicableDirections": [
+        "user_self_state"
+      ]
     },
     {
       "id": "chat-466",
@@ -15129,7 +15160,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "applicableDirections": [
+        "user_self_state"
+      ]
     },
     {
       "id": "chat-467",
@@ -15354,7 +15388,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "applicableDirections": [
+        "user_self_state"
+      ]
     },
     {
       "id": "chat-474",
@@ -15513,7 +15550,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "applicableDirections": [
+        "user_self_state"
+      ]
     },
     {
       "id": "chat-479",
@@ -20600,7 +20640,9 @@
       ],
       "excludes": [
         "night_shift_ongoing"
-      ]
+      ],
+      "mealType": "breakfast",
+      "timeOfDay": "morning"
     },
     {
       "id": "chat-633",
@@ -22551,7 +22593,9 @@
       "intent": "share",
       "requires": [
         "after_hours_msg"
-      ]
+      ],
+      "mealType": "dinner",
+      "timeOfDay": "evening"
     },
     {
       "id": "chat-692",
@@ -23288,7 +23332,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "dinner",
+      "timeOfDay": "evening"
     },
     {
       "id": "chat-715",
@@ -32383,7 +32429,9 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "mealType": "supper",
+      "timeOfDay": "night"
     },
     {
       "id": "chat-997",
