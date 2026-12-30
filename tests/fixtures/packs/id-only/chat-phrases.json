@@ -1,0 +1,6456 @@
+{
+  "schemaVersion": 2,
+  "languages": [
+    "id"
+  ],
+  "phrases": [
+    {
+      "id": "chat-001",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "请对方教一句口语",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kata apa sih yang sering kamu pakai tapi nggak ada di buku pelajaran? 😄"
+      },
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方教了一个词",
+        "text": {
+          "id": "Ini boleh aku pakai ke kamu atau nanti aku malah dimarahin? 😂"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-002",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "雨天聊吃的",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau hujan, aku bawaannya pengen makan pisang goreng. Kamu biasanya ngidam apa kalau hujan?"
+      },
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 bakso 肉丸汤",
+        "text": {
+          "id": "Pakai sambal yang banyak atau kuah bening aja?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-003",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "今晚突然放假",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau tiba-tiba malam ini libur, kamu langsung ngajak teman jalan atau balik selimutan? 😂"
+      },
+      "surprise": 64,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 tidur 睡觉",
+        "text": {
+          "id": "Kalau gitu aku bisik-bisik aja ya, bangun nanti mau makan apa? 😄"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-004",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "第一次见面后",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Jujur deh, pas pertama ketemu, kamu kira aku orangnya banyak omong nggak?"
+      },
+      "surprise": 50,
+      "warmth": 85,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说以为你很安静",
+        "text": {
+          "id": "Berarti waktu itu aku berhasil pura-pura kalem. 😂"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-005",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "互换一天工作",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau kita tukeran kerjaan sehari, kira-kira siapa yang duluan nyerah? 😂"
+      },
+      "surprise": 66,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说肯定是你",
+        "text": {
+          "id": "Yakin banget? Bagian paling berat dari kerjaan kamu apa, sih?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-006",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "本地人带路",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau ada teman yang baru pertama kali datang ke kota asalmu, kamu bakal ajak dia makan apa dulu?"
+      },
+      "surprise": 50,
+      "warmth": 85,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方推荐了菜",
+        "text": {
+          "id": "Paling enak di mana? Aku mau catat nama tempatnya."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-007",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "聊最近单曲循环",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Belakangan ini ada lagu yang kamu putar terus tapi nggak bosan-bosan nggak?"
+      },
+      "surprise": 48,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-008",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "主动找对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Tadi aku mikir, cari alasan apa ya buat ngechat kamu? Eh, ngapain juga pakai alasan. 😂"
+      },
+      "surprise": 69,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方问 emangnya kenapa 怎么啦",
+        "text": {
+          "id": "Pengen dengar cerita kamu aja. Yang receh juga boleh."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-009",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "从动态里的风景聊起",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Tempat di story kamu tadi kelihatannya adem banget. Aslinya juga setenang itu?"
+      },
+      "surprise": 50,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-010",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "一句印尼语情话",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Gimana caranya bilang kangen tanpa bilang “kangen”? Aku lagi butuh nih. 😂"
+      },
+      "surprise": 71,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方问 buat siapa 给谁",
+        "text": {
+          "id": "Buat yang lagi ngajarin aku. 😄"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-011",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "好久没聊了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Udah lama kita nggak ngobrol. Belakangan ini ada hal kecil yang bikin kamu senang nggak?"
+      },
+      "surprise": 42,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 nggak ada 没有",
+        "text": {
+          "id": "Kalau gitu yang gampang aja, akhir-akhir ini makan apa yang enak?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-012",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "想念对方讲故事",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Tiba-tiba kangen dengar kamu cerita. Hal sepele aja bisa jadi lucu kalau kamu yang cerita. 😄"
+      },
+      "surprise": 73,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-013",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "隔了一阵想问候",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Udah lama nggak dengar kabar kamu. Gimana kabarmu belakangan ini?"
+      },
+      "surprise": 42,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 baik 好",
+        "text": {
+          "id": "Syukurlah. Aku di sini masih berjuang belajar bahasa Indonesia. 😄"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-014",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "我上次忘了回",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Maaf ya, waktu itu aku belum balas, padahal kita lagi asyik ngobrol. Terus gimana kelanjutan ceritanya?"
+      },
+      "surprise": 54,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-015",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "路过一起去过的地方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Tadi aku lewat tempat kita makan waktu itu, terus langsung keinget kamu."
+      },
+      "surprise": 42,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方问还记得啊",
+        "text": {
+          "id": "Ingat dong. Kamu pernah ke sana lagi nggak?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-016",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "上次对方说想独处",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Cuma mau nyapa. Semoga beberapa hari ini kamu udah bisa sedikit lebih santai ya. Nggak usah buru-buru balas."
+      },
+      "surprise": 42,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-017",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "惦记对方之前的难事",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Aku masih ingat yang kamu ceritain waktu itu. Sekarang udah agak lancar belum?"
+      },
+      "surprise": 42,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说还在等消息",
+        "text": {
+          "id": "Nunggu kabar terus juga bikin capek ya. Semoga segera ada kepastian."
+        }
+      },
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-018",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "隔很久才敢联系",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Beberapa kali mau ngechat kamu, tapi makin lama malah makin bingung mau mulai dari mana. Jadi… hai. 😄"
+      },
+      "surprise": 67,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-019",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟人之间开玩笑",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau ada lomba siapa yang tahan paling lama nggak ngechat duluan, aku nyerah deh. 😂"
+      },
+      "surprise": 68,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 aku menang 我赢了",
+        "text": {
+          "id": "Sang juara mau hadiah apa nih, es teh atau kopi?"
+        }
+      },
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-020",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "直说有点想对方",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Jujur, aku agak kangen ngobrol sama kamu. Kamu gimana akhir-akhir ini?"
+      },
+      "surprise": 54,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-021",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "刚睡醒 baru bangun",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Matanya udah melek, nyawanya udah kumpul belum? 😂"
+      },
+      "surprise": 70,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 belum 还没",
+        "text": {
+          "id": "Oke, aku ngobrol sama selimut kamu dulu deh."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-022",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "好饿 lapar laper",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau sekarang satu makanan bisa langsung muncul di depan kamu, kamu pilih apa?"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-023",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "吃饱了 kenyang",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kenyang banget atau masih ada ruang buat yang manis-manis? 😄"
+      },
+      "surprise": 72,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-024",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "堵车 macet",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Jakarta jadi tempat parkir lagi ya. Fokus nyetir dulu, nanti kalau udah sampai baru kita ngobrol."
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-025",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "淋雨 kehujanan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Aduh, basah banget nggak? Sekarang udah dapat tempat buat neduh?"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-026",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "失眠 susah tidur",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Pikirannya masih ke mana-mana atau emang belum ngantuk?"
+      },
+      "surprise": 58,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说想太多",
+        "text": {
+          "id": "Kalau mau cerita, cerita aja. Nggak harus urut kok."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-027",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "准备上夜班 shift malam",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Malam ini satu shift sama siapa? Semoga sama yang bisa diajak ketawa ya."
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "excludes": [
+        "night_shift_done"
+      ]
+    },
+    {
+      "id": "chat-028",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "刚下班 pulang kerja",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Akhirnya selesai juga! Sekarang lebih kangen kasur atau semangkuk mi panas? 😄"
+      },
+      "surprise": 65,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-029",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "在逛街 belanja",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Hari ini udah tahu mau beli apa atau jalan-jalan dulu sampai ada yang manggil “beli aku”? 😂"
+      },
+      "surprise": 66,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-030",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方发美食照片",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Lihat fotonya aja aku udah lapar. Kalau ke sana lagi, kamu bakal pesan ini lagi nggak?"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-031",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "iya 嗯 是啊",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Berarti kita sepikiran, dong. 😄"
+      },
+      "surprise": 68,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-032",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "udah 已经吃了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Coba aku tebak, tadi makan yang pedas lagi ya? 😄"
+      },
+      "surprise": 69,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-033",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "belum 还没吃",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Belum sempat makan atau masih bingung mau makan apa?"
+      },
+      "surprise": 54,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-034",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "wkwk 哈哈哈",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kamu ketawa gitu, aku jadi penasaran tadi kamu ngebayangin apa. 😂"
+      },
+      "surprise": 71,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-035",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "gatau nggak tahu 不知道",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau gitu kita balik aja, yang paling nggak kamu mau yang mana?"
+      },
+      "surprise": 66,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-036",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "terserah 随便你选",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Aku pilih dua tempat, kamu tinggal coret satu. Gimana?"
+      },
+      "surprise": 54,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 boleh 好啊",
+        "text": {
+          "id": "Mulai dari sini dulu deh, mau mi atau nasi?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-037",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "biasa aja 一般般",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Hari yang biasa-biasa aja juga enak kok. Aku ada cerita kecil nih."
+      },
+      "surprise": 48,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-038",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "lagi sibuk 正忙",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Oke, lanjut dulu aja. Kita ngobrol lagi kalau udah senggang ya."
+      },
+      "surprise": 66,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "mother",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-039",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "ngantuk 困了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Udah dulu ya, sisa ceritanya aku simpan buat nanti pas kamu bangun. 😄"
+      },
+      "surprise": 64,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-040",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "mager 懒得动",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Paham. Hari ini maunya semua barang ada dalam jangkauan tangan ya. 😂"
+      },
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-041",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "无聊 gabut bosan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Main yuk. Kirim tiga emoji, nanti aku tebak hari ini kamu ngapain aja. 😄"
+      },
+      "surprise": 66,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方猜完或你猜完",
+        "text": {
+          "id": "Sekarang giliranku. Kamu boleh tanya satu hal buat petunjuk."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-042",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "躺了一天 rebahan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Jadi olahraga paling berat hari ini ganti posisi tidur ya? 😂"
+      },
+      "surprise": 67,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-043",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说自己很凶 galak",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Aku tanya dulu deh, kalau dikasih camilan bisa kalem berapa menit? 😂"
+      },
+      "surprise": 68,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-044",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说又买东西了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kali ini karena emang butuh atau karena kalau nggak dibeli rasanya rugi? 😂"
+      },
+      "surprise": 69,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说打折 diskon",
+        "text": {
+          "id": "Alasan ini aku hafal banget. Tiap ada diskon, dompetku yang paling deg-degan."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-045",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "睡过头 kesiangan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Alarmnya nggak bunyi atau kalian janjian libur bareng? 😂"
+      },
+      "surprise": 70,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-046",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说不擅长拍照",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau gitu kita kerja sama aja. Kamu yang gaya, aku yang jepret seratus kali buat dapat satu foto bagus. 😄"
+      },
+      "surprise": 71,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-047",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说你印尼语不错",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Makasih! Ujiannya kita sudahi sekarang aja ya, sebelum aku salah ngomong. 😂"
+      },
+      "surprise": 72,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-048",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说自己能吃辣",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kita samain standar dulu. Kalau kamu bilang “pedas dikit”, itu berapa biji cabai? 😂"
+      },
+      "surprise": 73,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-053",
+      "categoryId": "praise_detail",
+      "category": "夸人和欣赏",
+      "situation": "对方分享砍价成功",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Dari lima ratus ribu jadi dua ratus lima puluh ribu? Ajarin dong, kalimat terakhir kamu tadi apa? 😂"
+      },
+      "surprise": 66,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方分享诀窍",
+        "text": {
+          "id": "Ini harus aku catat. Besok kalau ke pasar mau aku coba."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-061",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "好累 capek capek banget",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Capek badannya atau capek ngadepin orang hari ini?"
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 dua-duanya 两个都累",
+        "text": {
+          "id": "Kalau gitu nggak usah mikirin topik. Mau curhat, aku dengerin. Mau diam dulu juga boleh."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-062",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "累得不想说话 capek",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Capek banget ya hari ini. Istirahat dulu, nggak perlu balas pesan ini."
+      },
+      "surprise": 8,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-065",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "等医院的消息",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Nunggu kabar kayak gini bikin hati nggak tenang ya. Berat juga buat kamu beberapa hari ini."
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-066",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "陪爸爸复查 kontrol",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Harus bolak-balik lagi nemenin Bapak kontrol ya. Di jalan aja udah capek. Semoga kali ini semuanya lancar."
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 90,
+      "subject": "father",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "checkup"
+      ]
+    },
+    {
+      "id": "chat-067",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方想独处 pengen sendiri dulu",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Oke, aku nggak ganggu dulu ya. Kalau nanti pengen ngobrol, kabarin aku aja."
+      },
+      "surprise": 8,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-084",
+      "categoryId": "deep_talk",
+      "category": "聊得更深",
+      "situation": "聊理想的一天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau sehari aja kamu nggak perlu mikirin siapa-siapa, kamu pengen ngapain?"
+      },
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-087",
+      "categoryId": "deep_talk",
+      "category": "聊得更深",
+      "situation": "聊表达关心",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau lagi capek, hal kecil apa yang bikin kamu merasa diperhatiin?"
+      },
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说只想有人听",
+        "text": {
+          "id": "Oke, aku ingat. Lain kali aku dengerin kamu sampai selesai dulu."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-088",
+      "categoryId": "deep_talk",
+      "category": "聊得更深",
+      "situation": "聊小幸福",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Ada kebiasaan kecil yang bikin kamu mikir, “Hari ini lumayan juga, ya”?"
+      },
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "empathy"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-091",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "约咖啡",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Sabtu sore ini aku mau ngopi. Kalau kamu senggang, mau ikut?"
+      },
+      "surprise": 45,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 boleh 可以",
+        "text": {
+          "id": "Jam tiga cocok nggak? Kita cari tempat yang gampang kamu datangi ya."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-092",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "约对方推荐的店",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Aku masih penasaran sama tempat makan yang kamu rekomendasiin. Pas kamu libur nanti, mau ke sana bareng?"
+      },
+      "surprise": 57,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-095",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "两种选择",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Nanti kalau ketemu, kamu lebih pengen duduk ngobrol di tempat yang tenang atau jalan-jalan sambil cari jajanan?"
+      },
+      "surprise": 57,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-136",
+      "categoryId": "lang_culture",
+      "category": "学语言和文化",
+      "situation": "请对方推荐印尼菜",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Aku pengen coba masakan Indonesia yang asli. Kalau baru pertama kali, sebaiknya pesan apa?"
+      },
+      "surprise": 50,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-140",
+      "categoryId": "lang_culture",
+      "category": "学语言和文化",
+      "situation": "约饭前问饮食习惯",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Nanti kalau makan bareng, ada makanan yang nggak kamu makan? Perlu cari tempat yang halal?"
+      },
+      "surprise": 62,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-145",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方说自己回消息慢",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Balas sesuai waktumu aja, aku nggak bakal nagih kok."
+      },
+      "surprise": 8,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 64,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "respect",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-171",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发海边照片 pantai",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Foto ini cuma kurang suara ombaknya. Di sana anginnya kencang nggak?"
+      },
+      "surprise": 52,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说风很大 kencang banget",
+        "text": {
+          "id": "Terus kok rambut kamu bisa rapi gitu di foto? 😂"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-172",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方晒咖啡馆 ngopi",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Di situ kopinya yang enak atau tempatnya yang bikin betah?"
+      },
+      "surprise": 48,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 tempatnya 环境",
+        "text": {
+          "id": "Aku catat deh. Lagi cari tempat yang enak buat baca buku."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-174",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发猫咪 kucing",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kucingnya emang semanja itu atau tadi dengar bunyi bungkus camilan? 😄"
+      },
+      "surprise": 67,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说平时很高冷",
+        "text": {
+          "id": "Wah, suatu kehormatan hari ini dipilih sama dia. 😄"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-176",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发车窗雨景 hujan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Ini kayak adegan pembuka film. Kalau kamu yang pilih lagunya, mau pakai lagu apa?"
+      },
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-214",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "猜真实经历",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kita masing-masing cerita dua hal tentang diri sendiri, satu benar satu bohong. Mau nebak dulu atau cerita dulu?"
+      },
+      "surprise": 71,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方让你先讲",
+        "text": {
+          "id": "Aku pikirin dulu cerita bohong yang lebih meyakinkan dari cerita aslinya. 😂"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-215",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "用电影名总结今天",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau hari ini dijadiin film, judulnya apa?"
+      },
+      "surprise": 76,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-216",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "表情猜食物",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Tebak jajanan Indonesia ini dong. 🍌🍫🧀"
+      },
+      "surprise": 73,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-219",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "只能留一种早餐",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau sebulan penuh sarapannya harus sama tiap hari, kamu pilih apa biar nggak bosan?"
+      },
+      "surprise": 68,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-237",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说想家 kangen rumah",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Hari ini tiba-tiba kangen rumah atau ada sesuatu yang ngingetin kamu sama rumah?"
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-266",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方问吃了吗 udah makan belum",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Baru aja selesai makan nih, hari ini lumayan niat makannya. Kamu gimana, udah makan atau masih pilih-pilih menu?"
+      },
+      "surprise": 58,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说还没吃 belum",
+        "text": {
+          "id": "Yuk makan dulu biar nggak masuk angin. Hari ini lagi pengen nasi atau mi?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-276",
+      "categoryId": "praise_detail",
+      "category": "夸人和欣赏",
+      "situation": "对方熬过忙碌的一周",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Minggu ini urusan numpuk barengan gitu, tapi kamu bisa beresin satu-satu sampai tuntas. Keren banget sih kamu."
+      },
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "appreciation",
+        "recognition"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-294",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发夜景或下班路上的照片",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Lampu malam di foto kamu barusan cakep banget suasananya. Ini baru kelar urusan terus lagi jalan pulang?"
+      },
+      "surprise": 52,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-316",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "线下刚见完面，觉得对方本人比照片或文字里更随和",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Jujur ya, pas ketemu tadi ternyata kamu lebih santai dari yang aku bayangin, ngobrolnya jadi nggak kaku sama sekali."
+      },
+      "surprise": 42,
+      "warmth": 85,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-318",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "在共同兴趣活动（运动/读书/看展等）中刚认识对方",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Gimana acara hari ini menurut kamu? Emang sering ikut kegiatan kayak gini ya?"
+      },
+      "surprise": 32,
+      "warmth": 74,
+      "clarity": 95,
+      "engagement": 83,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "callback",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 89,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-319",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识不久，想用轻松的二选一快速拉近距离",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Cek ombak dulu nih: kalau tiba-tiba dikasih waktu luang dua jam sekarang, kamu milih makan enak atau langsung tidur?"
+      },
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑着选了其中一项",
+        "text": {
+          "id": "Oke kebaca nih, kamu tipe yang paham banget cara manjain diri sendiri."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-321",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚加好友，不想查户口，想从当下轻松切入",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Biar nggak berasa kayak wawancara kerja, hari ini ada hal kecil yang bikin kamu senyum nggak?"
+      },
+      "surprise": 59,
+      "warmth": 82,
+      "clarity": 93,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "expression"
+      ],
+      "technique": [
+        "reversal",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-324",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚加好友，对方头像是一张很安静的风景或海边照",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Foto laut di profil kamu kelihatan adem banget, itu hasil jepretan sendiri pas lagi liburan ya?"
+      },
+      "surprise": 34,
+      "warmth": 77,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "attention",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-325",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识对方，发现对方说话很有条理、不敷衍",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Jarang-jarang lho baru kenalan tapi obrolannya langsung ngalir gini, kamu enak banget diajak ngobrol."
+      },
+      "surprise": 40,
+      "warmth": 87,
+      "clarity": 93,
+      "engagement": 83,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-326",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚加好友，对方资料里几乎空白，没有太多切入点",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Profil kamu misterius banget nih, berarti harus kenalan pelan-pelan lewat chat buat nebak karakter kamu."
+      },
+      "surprise": 68,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑说自己只是懒得发动态",
+        "text": {
+          "id": "Paham, berarti tipe yang aslinya seru di dunia nyata cuma mager aja update medsos."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-327",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识对方，想自然聊到彼此的作息或日常状态",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Keseharian kamu biasanya sibuk banget nggak? Takutnya aku nge-chat pas kamu lagi repot."
+      },
+      "surprise": 30,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 81,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-329",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识对方，想表达第一印象不错但不显得刻意奉承",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Meski baru ngobrol sebentar, kerasa banget kamu orangnya tulus dan nggak ribet kalau ngomong."
+      },
+      "surprise": 38,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "recognition",
+        "specialness"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-331",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "中午刚吃完饭，想自然找刚认识不久的对方聊两句，不想问‘吃了吗’",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Abis makan siang mulai ngantuk nih, kamu di sana masih seger atau udah mulai berat matanya?"
+      },
+      "surprise": 41,
+      "warmth": 76,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "participation",
+        "understanding"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-332",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "路上看到一个很有意思的画面或小店，想顺手分享给对方开启聊天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Barusan lewat warung yang tulisannya kocak banget, entah kenapa langsung kepikiran pengen cerita ke kamu."
+      },
+      "surprise": 58,
+      "warmth": 81,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方好奇问写了什么",
+        "text": {
+          "id": "Tulisannya 'kalau nggak enak gratis, tapi biasanya enak sih'. Pemiliknya pede banget sampai aku penasaran pengen nyoba."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-335",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "刚泡好一杯茶或买了杯饮料，想随口找对方聊聊天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Baru nyoba pesan menu minuman yang belum pernah aku coba, rasanya kayak buka kotak misteri. Kamu kalau pesan biasanya main aman atau suka coba-coba?"
+      },
+      "surprise": 44,
+      "warmth": 75,
+      "clarity": 93,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-336",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "傍晚下班路上看到好看的晚霞，想自然分享给对方",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Langit sore ini warnanya adem banget, rasanya capek seharian jadi agak kebayar."
+      },
+      "surprise": 36,
+      "warmth": 83,
+      "clarity": 92,
+      "engagement": 80,
+      "reward": [
+        "expression",
+        "joy"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-338",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "想起对方前两天提过的一件小事，拿来作为今天的开场白",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Eh iya, tempat yang kemarin kamu bilang pengen dicoba udah jadi ke sana belum? Enak beneran nggak?"
+      },
+      "surprise": 38,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "attention",
+        "specialness"
+      ],
+      "technique": [
+        "callback",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方分享去那家店的体验",
+        "text": {
+          "id": "Denger cerita kamu jadi makin penasaran, lain kali kalau lewat aku mau mampir juga ah."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-341",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "听见一首很舒服的歌，想顺手安利给刚认识不久的对方",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Lagi muter satu lagu yang enak banget buat nemenin pulang kerja, entah kenapa ngerasa kamu bakal cocok sama vibes-nya."
+      },
+      "surprise": 42,
+      "warmth": 84,
+      "clarity": 92,
+      "engagement": 85,
+      "reward": [
+        "specialness",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方问是什么歌",
+        "text": {
+          "id": "Nih coba dengerin ya, kalau ternyata pas sama selera kamu, aku boleh bangga dikit nih malam ini."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-342",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "在纠结晚饭吃什么，借这个日常小事找对方互动",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Butuh konsultan dadakan nih: malam ini enaknya makan yang berkuah hangat atau yang pedes-pedes sekalian?"
+      },
+      "surprise": 60,
+      "warmth": 76,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "participation",
+        "joy"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-343",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "和对方已经比较熟了，下午茶时间想逗一下对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Lapor, aku resmi masuk jam santai bentar nih. Di sana lagi sibuk atau udah bisa curi-curi istirahat?"
+      },
+      "surprise": 62,
+      "warmth": 79,
+      "clarity": 93,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-345",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "已经熟悉，看到一个好笑的段子或日常趣事想分享",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Barusan nemu kejadian yang aneh banget sampai nggak tahan pengen cerita, ada waktu 30 detik buat dengerin curhat singkat nggak?"
+      },
+      "surprise": 57,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑说快讲听着呢",
+        "text": {
+          "id": "Tadi aku pesan makan pakai catatan tanpa seledri, eh malah dikasih satu plastik penuh seledri bonus. Bengong langsung aku."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-349",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "熟悉阶段，晚上刷手机无聊，想轻松找对方搭个话",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "HP-ku udah hampir panas cuma buat scroll nggak jelas, kamu malam ini lagi ngapain? Bagi ide dong biar nggak gabut."
+      },
+      "surprise": 63,
+      "warmth": 77,
+      "clarity": 92,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-350",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "暧昧阶段，白天突然想到对方，想发一条带点小偏爱的开场",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Baru kelar sibuk, chat lain numpuk sih, tapi yang paling pengen aku buka duluan tetap chat kamu."
+      },
+      "surprise": 48,
+      "warmth": 90,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "对方有点害羞或笑着回应",
+        "text": {
+          "id": "Cuma jujur aja kok, hari ini capek nggak?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-354",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "恋爱阶段，白天工作间隙想给对方发一句轻松的想念",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Interupsi bentar ya: cuma mau bilang hari ini kangen lagi, nanti pulang kerja kita makan enak yuk."
+      },
+      "surprise": 46,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-355",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "恋爱阶段，想用一点小俏皮开启下班前的聊天",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Sejam lagi pulang nih, kamu lagi anteng nungguin aku atau udah mulai nyari-nyari menu makan malam?"
+      },
+      "surprise": 55,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-361",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "之前约过但没成行，过了一段时间想轻松重新捡起话题",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Pas scroll chat baru sadar kemarin obrolan kita kepotong gara-gara sama-sama sibuk. Sekarang jadwal kamu udah agak longgar belum?"
+      },
+      "surprise": 36,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "callback",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-362",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "很久没联系，借问一个小建议自然切入（不显得有求于人）",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Lama nggak ngobrol! Tiba-tiba inget selera kamu soal tempat nongkrong selalu oke, ada rekomendasi baru yang wajib dicoba nggak?"
+      },
+      "surprise": 42,
+      "warmth": 79,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "recognition",
+        "participation"
+      ],
+      "technique": [
+        "recognition",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-363",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "很久没联系，用一点玩笑口吻活跃气氛",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Halo, ini dari layanan cek kabar temen lama. Buat minggu ini, kondisi kamu dikasih nilai berapa dari sepuluh?"
+      },
+      "surprise": 70,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方打了个分数",
+        "text": {
+          "id": "Berarti masih bisa naik lagi dong, emang sisanya kepotong gara-gara apa nih?"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-365",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "看到一张旧照片或路过两人初识的地点，顺势发消息",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Barusan lewat daerah tempat kita ketemu dulu, jadi langsung inget udah lama banget nggak ngobrol sama kamu."
+      },
+      "surprise": 38,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 83,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "old_photo"
+      ]
+    },
+    {
+      "id": "chat-367",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "很久没联系，想先给对方台阶，不让对方觉得不联系很尴尬",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Sebenarnya aku juga jarang jago jaga komunikasi, tapi entah kenapa tetep kepikiran pengen nanyain kabar kamu."
+      },
+      "surprise": 35,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 81,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-368",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "和已经熟悉的朋友一阵子没聊，想用熟人间的轻松调侃重启",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Lama banget nggak kelihatan, lagi diam-diam nyiapin kejutan besar ya?"
+      },
+      "surprise": 60,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方说最近确实在忙一件新事",
+        "text": {
+          "id": "Tuh kan bener, kalau kamu lagi tenang pasti ada yang lagi dikerjain diam-diam. Cerita dong!"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-369",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟悉的朋友，各忙各的过了一两个月，想真诚聊聊近况",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Belakangan kita sama-sama sibuk banget ya. Sekarang mumpung udah agak lega, tuker cerita kabar terbaru yuk?"
+      },
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-370",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟悉的朋友，曾经一起聊过某部剧或爱好，出新作时想起对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Serial yang dulu pernah kita ikutin bareng ternyata keluar season baru lho, kamu orang pertama yang langsung kepikiran buat aku kasih tahu."
+      },
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "callback",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "对方惊喜说还不知道",
+        "text": {
+          "id": "Buruan cek deh, nanti abis nonton kita bahas bareng lagi."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-374",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟悉阶段，纯粹隔了很久想自然打个招呼，不找借口",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Nggak ada perlu apa-apa sih, cuma pas lihat kontak kamu jadi pengen nanya aja, belakangan ini kamu baik-baik aja kan?"
+      },
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-376",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "暧昧对象有一周多没怎么联系，想不带埋怨地重新升温",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Beberapa hari ini sama-sama sibuk, pas sepi gini ternyata agak nggak biasa juga ya. Kamu gimana kabarnya?"
+      },
+      "surprise": 42,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "对方说自己也挺忙的但有想到你",
+        "text": {
+          "id": "Denger kamu bilang gitu, rasa sepi beberapa hari kemarin langsung kebayar deh."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-377",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "暧昧阶段隔了几天没聊，用轻松撒娇式的玩笑自然接回",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Lapor, stok kangenku udah penuh nih. Boleh daftar buat mulai ngobrol lagi sama kamu bentar nggak?"
+      },
+      "surprise": 66,
+      "warmth": 89,
+      "clarity": 93,
+      "engagement": 90,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "flirting",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-379",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "恋爱中因为各自出差或忙碌一两天没好好聊天，重新连线",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Dua hari ini sibuknya nggak karuan, akhirnya ada waktu tenang juga. Sini cerita dong, dua hari kemarin kamu ngapain aja?"
+      },
+      "surprise": 38,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-386",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "对方回‘udah’或‘吃了/做了’，想顺势延展成轻松小话题",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Cepet banget udah beres! Kalau disuruh kasih nilai buat hari ini, puas nggak?"
+      },
+      "surprise": 42,
+      "warmth": 77,
+      "clarity": 94,
+      "engagement": 85,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-387",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "对方连续两次只回表情包或一两个字，体面给空间不强聊",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kelihatannya kamu lagi kurang sempat ngetik panjang ya, lanjutin dulu aja urusannya, nanti kalau udah santai baru ngobrol lagi."
+      },
+      "surprise": 28,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-396",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "熟悉阶段，对方只回‘好吧’或‘ya udah’，体谅对方不想多聊",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kedengarannya kamu lagi capek ya, nggak usah dipaksain balas dulu. Istirahat aja, nanti kita sambung lagi."
+      },
+      "surprise": 30,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 76,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "respect",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-415",
+      "categoryId": "slow_ghost",
+      "category": "慢回与重启",
+      "situation": "对方明显变冷淡、回复越来越稀疏，想体面留白不死缠烂打",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kelihatannya jadwal kamu lagi padat banget belakangan, jadi aku nggak sering-sering ganggu dulu ya. Kapan pun pengen ngobrol santai, kabarin aja."
+      },
+      "surprise": 28,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 72,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "direction": "respect",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-462",
+      "categoryId": "natural_close",
+      "category": "自然收尾",
+      "situation": "初识阶段，感觉到对方有点困或累了，顺手把收尾递过去",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kelihatannya hari ini kamu udah cukup capek ya. Mending langsung istirahat aja, sisanya bisa kita obrolin lain kali."
+      },
+      "surprise": 30,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 77,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-471",
+      "categoryId": "natural_close",
+      "category": "自然收尾",
+      "situation": "熟悉阶段，自己要专注看书、追剧或独处，大方告知对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Aku mau taruh HP dulu buat baca buku bentar, nanti aku cek chat lagi ya. Selamat menikmati malam kamu juga."
+      },
+      "surprise": 30,
+      "warmth": 81,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "space",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-483",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方说刚吃完饭，现在很饱",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau udah kenyang santai dulu aja, biasanya habis makan otak langsung mode bengong. Jangan buru-buru kerja lagi."
+      },
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 93,
+      "engagement": 76,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 89,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-502",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方说正在纠结晚饭吃什么",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Sebutin aja kandidat menunya, biar aku yang jadi juri penentu makan malam kamu hari ini."
+      },
+      "surprise": 66,
+      "warmth": 74,
+      "clarity": 92,
+      "engagement": 91,
+      "reward": [
+        "participation",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方报了两个选项",
+        "text": {
+          "id": "Pilih yang pertama! Tapi kalau baca itu kamu malah ragu, berarti sebenernya hati kamu milih yang kedua."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-514",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方说吃完饭突然又想吃点小零食",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Makan berat sama ngemil kan memang beda ruang di perut. Kalau lagi pengen ya makan aja, aku selalu di pihakmu kok."
+      },
+      "surprise": 64,
+      "warmth": 88,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "reversal",
+        "flirting"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-551",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说去市场或网购砍价成功，便宜了好多",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Sensasi pas berhasil nawar harga tuh lebih puas daripada nemu duit di jalan, ajarin dong cara mulainya gimana?"
+      },
+      "surprise": 64,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 90,
+      "reward": [
+        "recognition",
+        "curiosity"
+      ],
+      "technique": [
+        "exaggeration",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方分享了自己的砍价技巧",
+        "text": {
+          "id": "Catat! Lain kali kalau penjualnya nggak mau turun harga, aku langsung kirim kamu aja buat negosiasi."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-552",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说跟老板软磨硬泡终于把价格砍下来了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Skill negosiasimu udah setara tim bisnis nih, uang yang berhasil dihemat tuh ibarat profit bersih hari ini."
+      },
+      "surprise": 68,
+      "warmth": 74,
+      "clarity": 92,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "reversal"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-553",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说叠加优惠券购物省了一大笔钱",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Bisa ngitung voucher sama diskon sampai serapi itu, kamu udah bikin hemat jadi keahlian khusus nih."
+      },
+      "surprise": 42,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-554",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说趁打折囤了日用品，省了不少预算",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Salut banget sama orang yang pintar atur pengeluaran, beli kebutuhan rutin tapi tetap bisa hemat tuh bikin tenang."
+      },
+      "surprise": 32,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 76,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-555",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说公司通知涨工资了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Selamat ya naik gaji! Kerja keras yang diapresiasi langsung lewat angka tuh jauh lebih nyata daripada sekadar janji manis."
+      },
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "recognition"
+      ],
+      "direction": "natural",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方说涨幅还挺满意的",
+        "text": {
+          "id": "Kalau gitu hari ini wajib manjain diri sedikit, buat ngerayain nilai dirimu yang makin naik level."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "excludes": [
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion"
+      ]
+    },
+    {
+      "id": "chat-556",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说今年调薪幅度超出预期",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Wah, akhirnya bosmu melek juga! Berarti selama ini kamu emang udah jadi andalan utama di kantor ya."
+      },
+      "surprise": 64,
+      "warmth": 82,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "teasing",
+        "recognition"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方谦虚说运气好",
+        "text": {
+          "id": "Keberuntungan nggak bakal bikin gaji naik sendiri kok, itu murni hasil kerja kerasmu."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-565",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说花小钱买到了超级好用的宝藏好物",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Nemu barang bagus banget tuh! Spill dong barangnya apa, biar aku sekalian ikut nyontek."
+      },
+      "surprise": 40,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "curiosity",
+        "recognition"
+      ],
+      "technique": [
+        "curiosity",
+        "recognition"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方发来了好物名称或链接",
+        "text": {
+          "id": "Baca ceritamu aja aku langsung kepengen beli, cara kamu ngerekomendasiin lebih meyakinkan daripada review online."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-566",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说淘到一件质量超好又便宜的东西",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Matamu jeli banget sih kalau milih barang, dapat kualitas bagus dengan harga miring tuh rasanya puas banget."
+      },
+      "surprise": 44,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-567",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说在二手市场或清仓区砍价淘到心头好",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Udah nemu barang incaran, dapet harga miring pula. Kebahagiaannya langsung double nih!"
+      },
+      "surprise": 62,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "recognition"
+      ],
+      "technique": [
+        "exaggeration",
+        "recognition"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-568",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说今天忍住没冲动消费，成功省下一笔",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Bisa nahan jari buat nggak klik checkout tuh butuh mental baja, dompetmu malam ini pasti berterima kasih banget."
+      },
+      "surprise": 68,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-570",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说刚收到一笔项目奖金或绩效",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Bonus udah cair nih! Uang hasil kerja ekstra kayak gini rasanya pasti beda, mau dipakai buat wujudin wishlist yang mana dulu?"
+      },
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方说想买件心仪很久的东西",
+        "text": {
+          "id": "Gas beli aja! Beli pakai uang bonus hasil kerja keras sendiri tuh rasanya jauh lebih puas."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-576",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说在超市临期折扣区买到很划算的零食或牛奶",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Serunya berburu rak diskon tuh nggak ada lawannya! Selama masih aman dikonsumsi, harga setengah tuh bikin rasanya makin enak."
+      },
+      "surprise": 60,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-579",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说自己比价三家，最后用最低价拿下了同款",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Bandingin harga dulu biar nggak rugi, gaya belanjamu pinter dan nggak impulsif. Aku harus banyak belajar dari kamu nih."
+      },
+      "surprise": 36,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 89,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-580",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说升职加薪后感觉责任更重，有点小紧张",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Agak deg-degan justru tanda kamu peduli sama hasilnya. Jalanin pelan-pelan aja, kamu lebih mampu dari yang kamu kira kok."
+      },
+      "surprise": 36,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-581",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说今天跟同事拼单免了运费还满减",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Dapat gratis ongkir sama diskon ramean tuh walaupun nominalnya nggak gede, tapi rasa senengnya tetap maksimal!"
+      },
+      "surprise": 58,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-585",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说涨工资了，但还没想好怎么规划多出来的收入",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Sisihin sedikit dulu buat beli barang yang kamu suka sebagai kenang-kenangan, sisanya baru ditabung. Biar dapet senengnya sekaligus amannya."
+      },
+      "surprise": 38,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-586",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说自己砍价时差点笑场，但还是硬着头皮砍下来了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Haha, kebayang banget kamu nahan ketawa sambil sok serius nawar. Yang penting menang, aktingnya berhasil!"
+      },
+      "surprise": 68,
+      "warmth": 80,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-606",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了健身房打卡或跑步轨迹的动态",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Lihat story olahraga kamu, cemilan yang baru kupegang langsung berasa bersalah. Disiplin banget sih!"
+      },
+      "surprise": 68,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-609",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张逛夜市或街头小吃的照片",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Suasana jajan malamnya kerasa banget sampai sini! Yang kamu pegang itu kelihatannya paling menggoda, beneran enak nggak?"
+      },
+      "surprise": 42,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方说巨好吃强烈推荐",
+        "text": {
+          "id": "Denger kamu bilang gitu aku makin ngiler, nanti kalau ke pasar malam aku langsung pesan menu yang sama deh."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-610",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张笑得很自然的抓拍自拍",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Senyum di foto ini nular banget, lihat sebentar aja rasanya capek kerja hari ini langsung berkurang setengah."
+      },
+      "surprise": 46,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-612",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张雨天窗外和热饮的动态",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Hujan ditemani minuman hangat, suasananya tenang banget kayak film santai. Hari ini mood lagi bagus ya?"
+      },
+      "surprise": 36,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-613",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了和朋友聚餐的合照或大桌菜",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kelihatannya seru dan rame banget! Dari semeja makanan itu, menu mana yang paling juara hari ini?"
+      },
+      "surprise": 38,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-617",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张喝冰美式配甜点的咖啡厅动态",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kopi pahit ketemu kue manis, itu namanya keseimbangan hidup biar tetep nikmat tanpa rasa bersalah kan?"
+      },
+      "surprise": 64,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-618",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了分享一首歌的动态",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Tadi langsung aku puter, baru intro aja udah enak banget. Playlist kamu emang selalu sebagus ini ya?"
+      },
+      "surprise": 40,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "recognition",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-619",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张旅行中的小众街景或复古咖啡馆",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Kamu selalu jago nemuin tempat tersembunyi yang estetik begini. Lain kali ajak aku dong, biar aku jadi fotografer pribadimu."
+      },
+      "surprise": 54,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 92,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-620",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了自拍，配文开玩笑说今天随便拍的",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Foto asal aja udah secakep ini, kalau lagi niat banget nanti layar HP-ku bisa nggak kuat nampung nih."
+      },
+      "surprise": 68,
+      "warmth": 88,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "flirting"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-623",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了在海边看日落的视频或照片",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Sunset-nya emang cantik, tapi kalau ada kamu berdiri di sebelahku, baru itu pemandangan paling sempurna buatku."
+      },
+      "surprise": 46,
+      "warmth": 96,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-638",
+      "categoryId": "night_shift",
+      "category": "夜班前后",
+      "situation": "对方上夜班前说怕今晚太无聊",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kalau bosen tinggal chat aja kapan pun. Sebelum tidur pasti kubalas, kalau aku udah ketiduran besok pagi langsung kusambung."
+      },
+      "surprise": 36,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "excludes": [
+        "night_shift_done"
+      ]
+    },
+    {
+      "id": "chat-661",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说今天累得连话都不想说了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau gitu hari ini nggak usah dipaksain ngobrol dulu ya, rebahan santai aja dulu, nanti kalau udah ada tenaga baru balas."
+      },
+      "surprise": 12,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 68,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "谢谢理解，今天真的太耗电了",
+        "text": {
+          "id": "Kalau baterai udah tipis emang waktunya mode hemat, malam ini isi tenaga yang cukup ya."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-662",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方忙了一整天终于下班回家",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Hebat banget udah ngelewatin hari yang panjang ini, sampai rumah mandi air hangat dulu biar capeknya luntur."
+      },
+      "surprise": 14,
+      "warmth": 90,
+      "clarity": 94,
+      "engagement": 70,
+      "reward": [
+        "recognition",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-663",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方连续加班几天，表示整个人快散架了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Dengernya aja berasa banget pundakmu pasti lagi pegal, malam ini semua urusan serius taruh dulu, izinin dirimu buat benar-benar santai."
+      },
+      "surprise": 16,
+      "warmth": 93,
+      "clarity": 93,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "accompany",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-664",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说自己最近总觉得莫名很累，提不起劲",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kadang bukan cuma badan yang capek, tapi pikiran yang kelamaan tegang. Hari ini kalau nggak ngapa-ngapain juga nggak apa-apa banget kok."
+      },
+      "surprise": 18,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 72,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-665",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方出差奔波了一天刚到酒店",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Akhirnya bisa istirahat juga setelah seharian di jalan, pesan makanan hangat dulu ya, urusan lain biar dipikir besok aja."
+      },
+      "surprise": 12,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 68,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "support",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-666",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方周末也得处理杂事，觉得根本没休息到",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Akhir pekan masih dikejar urusan kecil-kecil itu nguras energi banget, nanti kalau udah kelar, wajib sisain setengah hari khusus buat dirimu sendiri."
+      },
+      "surprise": 15,
+      "warmth": 91,
+      "clarity": 92,
+      "engagement": 75,
+      "reward": [
+        "understanding",
+        "recognition"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-667",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方晚上发消息说累到只想找个角落躲起来",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Kalau gitu anggap aja aku tempat singgah sementara buatmu, nggak perlu pura-pura semangat, mau bengong atau cerita aku temenin."
+      },
+      "surprise": 22,
+      "warmth": 95,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "你这么说我一下子松了口气",
+        "text": {
+          "id": "Syukur deh kalau bisa bikin sedikit lega, tarik napas pelan-pelan ya, aku nggak buru-buru."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-668",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "恋爱中对方说今天累坏了，想被抱一下",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Peluk erat dulu dari jauh ya, malam ini nggak usah mikirin apa-apa dulu, sandaran aja di sini sebentar."
+      },
+      "surprise": 15,
+      "warmth": 97,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-669",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方深夜发消息说翻来覆去睡不着",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau lagi susah tidur, makin dipaksa malah makin melek. Gimana kalau minum air hangat dulu, atau ngobrol santai aja biar pikiran agak teralihkan?"
+      },
+      "surprise": 14,
+      "warmth": 91,
+      "clarity": 95,
+      "engagement": 78,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "direction": "accompany",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-670",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方凌晨两点还在醒着，觉得很孤单",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Sepinya dini hari emang gampang bikin pikiran ke mana-mana, nggak apa-apa, aku juga belum tidur kok, aku temenin sebentar ya."
+      },
+      "surprise": 12,
+      "warmth": 93,
+      "clarity": 94,
+      "engagement": 76,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-671",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说脑子里像放电影一样停不下来，怎么都睡不着",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Pikiran emang hobi banget lembur pas malam. Kalau kamu mau, tumpahin aja sedikit isi kepalamu ke aku, siapa tahu jadi lebih ringan."
+      },
+      "surprise": 20,
+      "warmth": 93,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "accompany",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "其实也没什么大事，就是杂七杂八的",
+        "text": {
+          "id": "Hal-hal kecil yang numpuk itu justru paling bikin capek, cerita aja satu yang paling ganggu dulu."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-672",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方失眠，担心明天上班没精神",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Jangan keburu ngitung sisa jam tidur dulu, makin dihitung makin cemas. Merem aja dulu, walaupun belum pulas, badan tetap ikut istirahat kok."
+      },
+      "surprise": 15,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 70,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-673",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方半夜醒了就再也睡不着，发消息打招呼",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Kebangun tengah malam terus nggak bisa tidur lagi itu nggak enak banget, nggak usah bengong liatin langit-langit, mau aku ceritain hal-hal receh biar ngantuk?"
+      },
+      "surprise": 24,
+      "warmth": 91,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "attention",
+        "joy"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-674",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "暧昧期对方说睡不着，觉得夜太长了",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Malam ini biar aku temenin separuhnya ya, kalau nanti udah ngantuk langsung tidur aja nggak usah pamit, aku nggak apa-apa."
+      },
+      "surprise": 20,
+      "warmth": 96,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-675",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说明明累得不行，躺在床上却怎么都睡不着",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Rasanya badan udah berat banget tapi pikiran masih nyala terang itu nyiksa banget ya. Redupin dulu layar HP-nya, pelan-pelan rileks aja, aku nggak ganggu kok."
+      },
+      "surprise": 15,
+      "warmth": 94,
+      "clarity": 94,
+      "engagement": 70,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-676",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方连续几天累又失眠，情绪有点崩溃",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Capek tapi nggak bisa tidur memang paling bikin kesal. Malam ini nggak usah maksa langsung lelap, bisa rebahan nyaman dulu udah bagus."
+      },
+      "surprise": 12,
+      "warmth": 95,
+      "clarity": 95,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "感觉自己像一台关不了机的电脑",
+        "text": {
+          "id": "Kalau gitu tutup layarnya dulu biar masuk mode sleep, nggak usah dipaksa mati total, pelan-pelan aja."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-677",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方加班到很晚回家，累过头反而睡不着",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau kecapekan emang sering malah susah tidur, soalnya otak belum sadar udah jam pulang kerja. Mau coba dengerin suara hujan atau white noise biar lebih tenang?"
+      },
+      "surprise": 18,
+      "warmth": 91,
+      "clarity": 94,
+      "engagement": 76,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-678",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方眼皮打架但脑子还在转，发消息叹气",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Dengernya jadi ikutan kasihan, badan udah minta istirahat padahal. Tarik napas pelan, lemesin bahumu, nggak usah dilawan terus ya."
+      },
+      "surprise": 10,
+      "warmth": 93,
+      "clarity": 94,
+      "engagement": 68,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-679",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "暧昧期对方累且失眠，觉得很无力",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Pengen banget rasanya bisa bantuin matiin saklar pikiranmu sebentar. Nggak perlu dibalas juga nggak apa-apa, yang penting kamu tahu ada yang peduli biar kamu bisa istirahat."
+      },
+      "surprise": 18,
+      "warmth": 96,
+      "clarity": 94,
+      "engagement": 76,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-680",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "恋爱中对方累极了却失眠，发语音听起来很虚弱",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Suaramu udah kedengeran capek banget, jadi nggak tega. Taruh aja HP di samping bantal, mau aku temenin ngobrol pelan atau diem aja nemenin, aku ikut kamu."
+      },
+      "surprise": 12,
+      "warmth": 98,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "direction": "accompany",
+      "qualityScore": 96,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-681",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方独自在外地生活，突然说有点想家",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Merantau sendirian kelamaan, pas tiba-tiba kangen rumah itu emang kerasa banget ya. Lagi paling kangen masakan rumah yang mana, atau kangen siapa?"
+      },
+      "surprise": 14,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "empathy",
+        "curiosity"
+      ],
+      "direction": "understanding",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "突然特别想吃家里做的热汤面",
+        "text": {
+          "id": "Rasa masakan rumah emang nggak ada gantinya, denger kamu cerita aku juga jadi kepengen. Kapan-kapan ceritain dong rasanya kayak gimana."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-682",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "过节的时候对方没能回家，情绪有点低落",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Pas hari raya nggak bisa pulang, rasa sepinya emang susah ditutupin ya. Gimana kalau video call sebentar sama keluarga, biar hati agak tenang?"
+      },
+      "surprise": 10,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "chat-683",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方刚和家里通完电话，挂了之后觉得屋里更安静了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Momen habis nutup telepon dari rumah itu kamar emang suka langsung kerasa sepi banget. Aku lagi luang nih, yuk ngobrol santai biar suasananya rame lagi."
+      },
+      "surprise": 16,
+      "warmth": 94,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "after_family_call"
+      ]
+    },
+    {
+      "id": "chat-684",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方在异国他乡打拼，说听到家乡话突然想哭",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Di negeri orang tiba-tiba dengar logat yang akrab itu emang bikin pertahanan langsung runtuh. Kalau mau nangis nggak apa-apa, kamu udah hebat banget bertahan sejauh ini."
+      },
+      "surprise": 12,
+      "warmth": 95,
+      "clarity": 95,
+      "engagement": 72,
+      "reward": [
+        "recognition",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hometown_accent"
+      ]
+    },
+    {
+      "id": "chat-685",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方翻到以前在家拍的照片，感慨很久没回去了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Foto lama emang paling gampang bikin kangen. Sehari-hari sibuk ngejar ini itu, sesekali berhenti buat kangen rumah juga hal yang hangat kok."
+      },
+      "surprise": 14,
+      "warmth": 91,
+      "clarity": 93,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "appreciation"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "old_photo"
+      ]
+    },
+    {
+      "id": "chat-710",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "恋爱中对方半夜焦虑得睡不着，胡思乱想",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Jangan dipendem sendiri sampai makin berat ya, cerita aja sekarang ke aku. Sekecil apa pun masalahnya, kita urai bareng-bareng, kamu nggak sendirian."
+      },
+      "surprise": 12,
+      "warmth": 97,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 96,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-734",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方说家里长辈突然生病住院了，正在赶去医院",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Denger kabarnya jadi ikut kepikiran, hati-hati di jalan ya jangan terlalu ngebut. Fokus nemenin keluarga dulu, nggak usah mikirin balas chat, kalau butuh bantuan apa pun langsung bilang."
+      },
+      "surprise": 4,
+      "warmth": 96,
+      "clarity": 97,
+      "engagement": 66,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "刚办完住院手续，谢谢关心",
+        "text": {
+          "id": "Syukur administrasinya udah beres, sekarang tarik napas dulu ya. Nungguin di rumah sakit juga capek, sempatin makan yang hangat buat jaga tenaga."
+        }
+      },
+      "subject": "family",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hospitalized"
+      ]
+    },
+    {
+      "id": "chat-735",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方陪家人在医院等检查结果，心里七上八下",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Nunggu hasil pemeriksaan di rumah sakit itu emang paling bikin deg-degan, semoga hasilnya baik dan semuanya lancar ya. Kalau lagi cemas dan pengen ada teman ngobrol, aku selalu ada."
+      },
+      "surprise": 5,
+      "warmth": 96,
+      "clarity": 96,
+      "engagement": 72,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 95,
+      "subject": "family",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "waiting_result"
+      ]
+    },
+    {
+      "id": "chat-736",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方明天要带家人去医院复查，很紧张",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Wajar banget kalau deg-degan sebelum kontrol, semoga besok semua hasilnya bagus dan lancar ya. Malam ini istirahat cukup biar besok kuat nemenin keluarga."
+      },
+      "surprise": 5,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 94,
+      "subject": "family",
+      "timeState": "preparing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "checkup"
+      ]
+    },
+    {
+      "id": "chat-737",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方在医院通宵陪护生病的家人，非常疲惫",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Begadang jagain di rumah sakit pasti capek banget, ada anggota keluarga lain yang bisa gantian siang ini? Kamu juga harus jaga kondisi biar tetap kuat nemenin."
+      },
+      "surprise": 5,
+      "warmth": 96,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 95,
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hospitalized",
+        "night_watch"
+      ]
+    },
+    {
+      "id": "chat-738",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方家人复查结果不错，对方长舒一口气",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Alhamdulillah, ikut lega dan senang banget denger hasil kontrolnya bagus! Akhirnya hati yang kemarin deg-degan bisa tenang juga."
+      },
+      "surprise": 8,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 76,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "support",
+      "qualityScore": 94,
+      "subject": "family",
+      "timeState": "completed",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "checkup"
+      ]
+    },
+    {
+      "id": "chat-739",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方家人准备做手术，对方在手术室外等待",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Pasti lagi tegang banget sekarang, semoga operasinya berjalan lancar dan semuanya selamat ya. Nggak perlu dibalas, aku di sini ikut nemenin dan doain dari jauh."
+      },
+      "surprise": 3,
+      "warmth": 97,
+      "clarity": 97,
+      "engagement": 66,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 96,
+      "subject": "family",
+      "timeState": "preparing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "pre_surgery"
+      ]
+    },
+    {
+      "id": "chat-740",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方家人刚出院回家休养，对方忙着照料",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Syukur udah boleh pulang dan rawat jalan di rumah, semoga cepat pulih total ya. Kamu yang lagi sibuk ngurusin juga jangan lupa istirahat sebentar."
+      },
+      "surprise": 5,
+      "warmth": 94,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 93,
+      "subject": "family",
+      "timeState": "completed",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "recovery"
+      ]
+    },
+    {
+      "id": "chat-741",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方说外地家人身体不舒服，自己又赶不回去，很自责",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Lagi jauh terus dengar keluarga kurang sehat itu rasanya gelisah banget ya. Jangan terlalu nyalahin diri sendiri, perhatianmu dari jauh pasti kerasa kok sama keluarga."
+      },
+      "surprise": 6,
+      "warmth": 95,
+      "clarity": 95,
+      "engagement": 72,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "总觉得自己离家太远了",
+        "text": {
+          "id": "Perasaan kayak gitu wajar banget buat yang merantau. Pastikan dulu kabar dari rumah ya, kalau ada info atau apa pun yang bisa aku bantu cariin, bilang aja."
+        }
+      },
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "long_distance"
+      ]
+    },
+    {
+      "id": "chat-742",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "暧昧期对方家人生病，对方说最近可能没法顾上聊天",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Keluarga jauh lebih penting, jangan sampai kepikiran aku ya. Fokus aja ngurusin di rumah, kapan pun kamu capek atau pengen cerita, aku selalu ada."
+      },
+      "surprise": 5,
+      "warmth": 97,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 96,
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-743",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "恋爱中对方家人生病住院，对方强撑着怕家人担心",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Pasti berat terus kelihatan kuat di depan keluarga. Di depanku nggak usah ditahan ya, kalau takut atau capek cerita aja."
+      },
+      "surprise": 6,
+      "warmth": 98,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "accompany",
+      "qualityScore": 96,
+      "subject": "family",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hospitalized"
+      ]
+    },
+    {
+      "id": "chat-745",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方担心父母年纪大了不肯去体检，心里发愁",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Orang tua emang sering gitu ya, nggak mau ngerepotin anak jadi suka nolak periksa. Kamu udah perhatian banget kok, pelan-pelan aja bujuknya ya."
+      },
+      "surprise": 10,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 76,
+      "reward": [
+        "understanding",
+        "recognition"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 92,
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-751",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方说今晚想一个人静一静，不想聊天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Oke, paham banget kok. Nikmatin waktu sendirimu dengan tenang ya, nggak usah kepikiran balas chat, nanti kabarin lagi aja pas udah pengen ngobrol."
+      },
+      "surprise": 4,
+      "warmth": 90,
+      "clarity": 97,
+      "engagement": 62,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-752",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方说最近社交电量耗尽，需要几天独处恢复",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau baterai sosial lagi habis emang butuh waktu tenang banget, beberapa hari ini aku nggak chat dulu biar nggak ganggu ya. Selamat recharge!"
+      },
+      "surprise": 5,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 62,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-753",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方心情复杂，表示想先自己消化一会儿",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Nggak masalah, proses dulu pelan-pelan sesuai ritmemu sendiri ya. Aku nggak bakal nanya-nanya atau buru-buru, kapan pun butuh teman aku ada."
+      },
+      "surprise": 4,
+      "warmth": 93,
+      "clarity": 96,
+      "engagement": 64,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "谢谢你没一直问我怎么了",
+        "text": {
+          "id": "Semua orang pasti butuh waktu sendiri kok, menghargai ruangmu itu udah semestinya."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-754",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "周末对方想自己窝在家里看书听歌，不打算社交",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Akhir pekan santai sambil baca buku dan dengerin musik kedengerannya nyaman banget. Aku nggak ganggu me-time kamu ya, selamat menikmati akhir pekan."
+      },
+      "surprise": 6,
+      "warmth": 89,
+      "clarity": 96,
+      "engagement": 64,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "gentle_close",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-755",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "暧昧期对方说今天状态不太好，想早点关机独处",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Oke, matiin aja HP-nya dan istirahat yang tenang malam ini, nggak usah khawatir aku mikir aneh-aneh. Semoga tidurmu nyenyak ya."
+      },
+      "surprise": 5,
+      "warmth": 94,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-756",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "恋爱中对方说想自己待一两个小时理清思绪",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Iya, aku kasih ruang buat kamu tenang dulu ya, aku nggak bakal spam chat. Nanti kalau udah lega atau pengen ngobrol, tinggal panggil aku."
+      },
+      "surprise": 4,
+      "warmth": 95,
+      "clarity": 97,
+      "engagement": 65,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-844",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说今天无聊到发呆，问你有什么解闷的办法",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Aku punya dua layanan nih: nemenin kamu ngobrol ngalor-ngidul, atau dengerin kamu curhat kenapa hari ini gabut banget. Pilih yang mana?"
+      },
+      "surprise": 42,
+      "warmth": 81,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-963",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "周末天气很好，想约对方去公园或江边轻松散步",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Katanya sore ini anginnya enak banget, mau jalan santai sambil beli es kopi nggak? Tapi kalau lagi mager di rumah juga nggak apa-apa kok."
+      },
+      "surprise": 38,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "participation",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-964",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "看到一个有趣的展览或市集，想约对方一起逛",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Minggu ini ada pameran ilustrasi kecil yang kayaknya cocok sama seleramu, aku lagi butuh teman buat lihat-lihat bareng nih, kamu luang nggak?"
+      },
+      "surprise": 58,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "recognition",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-965",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方之前帮你推荐了好东西，借机请对方喝一杯表达感谢",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Rekomendasi kamu kemarin beneran mantap, minggu ini biar aku traktir kopi buat terima kasih ya, lokasinya pilih yang paling searah buat kamu aja."
+      },
+      "surprise": 35,
+      "warmth": 86,
+      "clarity": 96,
+      "engagement": 89,
+      "reward": [
+        "appreciation",
+        "participation"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-966",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "用二选一的方式降低邀约压力，让对方轻松做决定",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Akhir pekan ini ada tiga opsi santai: cari dessert di tempat tenang, jalan cari jajanan, atau istirahat dulu lain kali aja. Kamu pilih mana?"
+      },
+      "surprise": 62,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 93,
+      "reward": [
+        "participation",
+        "security"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-968",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "想真诚表达期待见面，但又不想给对方造成压迫感",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Ngobrol di chat aja udah seseru ini, jujur jadi penasaran kalau ngobrol langsung gimana rasanya. Kapan kamu luang, kita ketemu minum teh santai yuk."
+      },
+      "surprise": 44,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "specialness",
+        "curiosity"
+      ],
+      "technique": [
+        "recognition",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-969",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "聊到一家刚开的甜品店或面包房，轻松发出试吃邀约",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Katanya toko roti yang baru buka itu wangi banget, tapi kalau beli sendirian kayak mau kulakan. Mau jadi partner patungan cobain nggak?"
+      },
+      "surprise": 66,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 91,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑着说合伙人有试吃优先权吗",
+        "text": {
+          "id": "Wajib dong, gigitan pertama yang masih hangat buat kamu, aku bagian antre sama bawain nampannya."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-971",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "已经比较熟了，想约对方看一场口碑不错的新电影",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Film baru minggu ini rating-nya bagus banget, males ah kalau nonton sendiri terus nggak ada teman bahas habisnya. Mau nonton bareng nggak, sekalian makan yang hangat-hangat setelahnya?"
+      },
+      "surprise": 42,
+      "warmth": 87,
+      "clarity": 96,
+      "engagement": 91,
+      "reward": [
+        "participation",
+        "specialness"
+      ],
+      "technique": [
+        "detail",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-972",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方最近工作很累，想约对方出来放松一下",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Lihat kamu minggu ini sibuk banget pasti capek, weekend nanti lupain kerjaan dulu yuk. Aku ajak ke tempat tenang yang makanannya enak, kalau mau bangun siang dulu juga aku tungguin."
+      },
+      "surprise": 42,
+      "warmth": 91,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-973",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "想约对方去逛逛夜市或创意市集，氛围轻松好玩",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Sabtu malam ada pasar malam yang jajanannya lengkap dari ujung ke ujung, berani nggak satu tim sama aku buat uji kapasitas perut?"
+      },
+      "surprise": 64,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方笑着说怕自己吃两口就饱了",
+        "text": {
+          "id": "Aman, kamu bagian nyicip gigitan pertama tiap jajanan, sisanya biar aku yang beresin. Pembagian tugas yang sempurna."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-975",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "用轻松的理由约对方周末一起看日落",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "id": "Sunset beberapa hari ini bagus banget kayak pakai filter, lihat sendirian rasanya ada yang kurang. Sabtu sore mau berburu sunset bareng nggak?"
+      },
+      "surprise": 48,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "imagination",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-977",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧期，直接又温柔地表达想见面",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Sebenernya nggak ada alasan khusus sih, cuma beberapa hari ini lagi pengen banget ketemu kamu. Weekend ini pilih satu hari buat makan bareng yuk?"
+      },
+      "surprise": 46,
+      "warmth": 93,
+      "clarity": 97,
+      "engagement": 91,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "对方笑着说怎么突然这么直接",
+        "text": {
+          "id": "Soal pengen ketemu kamu, kalau muter-muter malah kesannya kurang tulus."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-979",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧期，用半撒娇半幽默的方式约周末",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "id": "Aku ajukan formulir izin kencan weekend dari sekarang ya: pemohonnya aku, agendanya makan enak sama jalan santai bareng kamu. Disetujui nggak nih?"
+      },
+      "surprise": 64,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 93,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "teasing",
+        "flirting"
+      ],
+      "direction": "fun",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-980",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱中，工作周太忙想预约一个专属的慢约会",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "id": "Minggu ini kita berdua sama-sama sibuk banget, hari Sabtu HP-nya kita silent dulu yuk, cari tempat tenang buat makan enak dan fokus quality time berdua aja."
+      },
+      "surprise": 42,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 91,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 96,
+      "followUp": {
+        "expectedReply": "对方立刻答应说正需要这样放松一天",
+        "text": {
+          "id": "Sip, urusan tempat dan reservasi biar aku yang atur, kamu tinggal datang bawa mood santai aja."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-996",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "聊天有点平淡，发起一个轻松的二选一小游戏热场",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Main pilih satu yuk, jawab cepat dalam sepuluh detik: pilih 'makan tengah malam sepuasnya tanpa takut gemuk', atau 'bangun pagi selalu langsung segar bugar'?"
+      },
+      "surprise": 64,
+      "warmth": 81,
+      "clarity": 96,
+      "engagement": 94,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方纠结半天选了其中一个并反问你",
+        "text": {
+          "id": "Aku pilih makan malam tanpa gemuk dong, kalau ngantuk masih ada kopi, tapi sate atau jajanan malam nggak ada gantinya."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-997",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "用超能力脑洞打开话匣子，轻松了解对方性格",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau dikasih kekuatan super yang simpel tapi berguna banget: A bisa ngerti bahasa kucing dan anjing, atau B seumur hidup nggak pernah kena antre. Pilih mana?"
+      },
+      "surprise": 66,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 93,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-998",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "玩一个三个词形容今天的小游戏，自然分享日常",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Coba rangkum harimu hari ini pakai tiga kata atau frasa singkat! Aku duluan: diselamatkan kopi, sedikit santai, sekarang udah lega."
+      },
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 92,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-1000",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "玩互猜小游戏，增加互动趣味",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Main tebak-tebakan yuk: aku tebak kalau pesan kopi atau minuman manis, kamu tipe yang suka less sugar dan es sedikit. Kalau bener, dapet hadiah apa nih?"
+      },
+      "surprise": 60,
+      "warmth": 83,
+      "clarity": 95,
+      "engagement": 93,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方惊讶说居然猜中了，问你想要什么奖励",
+        "text": {
+          "id": "Hadiahnya gampang, giliran kamu tebak satu kebiasaanku, kita lihat seberapa nyambung feeling kita."
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-1001",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "玩‘如果今天是一首歌’的轻松联想游戏",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "id": "Kalau hari ini dikasih lagu latar, harimu lebih cocok pakai pop santai, jazz sore yang kalem, atau rock yang ngebut?"
+      },
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "expression",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    }
+  ]
+}

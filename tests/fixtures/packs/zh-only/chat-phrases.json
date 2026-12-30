@@ -1,0 +1,6456 @@
+{
+  "schemaVersion": 2,
+  "languages": [
+    "zh"
+  ],
+  "phrases": [
+    {
+      "id": "chat-001",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "请对方教一句口语",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "有没有哪个词你常挂在嘴边，课本上却学不到？"
+      },
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方教了一个词",
+        "text": {
+          "zh": "这词我能直接跟你用吗？还是说了会挨骂？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-002",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "雨天聊吃的",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "一下雨我就想吃炸香蕉。你呢，雨天最馋什么？"
+      },
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 bakso 肉丸汤",
+        "text": {
+          "zh": "配好多辣椒，还是清汤派？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-003",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "今晚突然放假",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "假如今晚突然不用上班了，你会马上约人出去，还是直接钻回被窝？"
+      },
+      "surprise": 64,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 tidur 睡觉",
+        "text": {
+          "zh": "那我小声问最后一句，睡醒想吃什么？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-004",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "第一次见面后",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "说实话，第一次见到我，你觉得我像个话多的人吗？"
+      },
+      "surprise": 50,
+      "warmth": 85,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说以为你很安静",
+        "text": {
+          "zh": "看来我那天装得挺像的。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-005",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "互换一天工作",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "咱俩要是互换一天工作，你猜谁先说不干了？"
+      },
+      "surprise": 66,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说肯定是你",
+        "text": {
+          "zh": "这么肯定？你那儿最难熬的是哪一关？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-006",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "本地人带路",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "有朋友第一次来你的家乡，你会先带他去吃什么？"
+      },
+      "surprise": 50,
+      "warmth": 85,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方推荐了菜",
+        "text": {
+          "zh": "哪一家最对味？我想把店名记下来。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-007",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "聊最近单曲循环",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "最近有没有哪首歌，你听多少遍都不腻？"
+      },
+      "surprise": 48,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-008",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "主动找对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "刚才还在想找个什么借口跟你聊天。想了想，干嘛非得找借口呀。"
+      },
+      "surprise": 69,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方问 emangnya kenapa 怎么啦",
+        "text": {
+          "zh": "就是想听听你最近的故事，鸡毛蒜皮的小事也行。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-009",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "从动态里的风景聊起",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "你刚发的那个地方看着好舒服。现场也这么安静吗？"
+      },
+      "surprise": 50,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-010",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "一句印尼语情话",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "怎么才能不说“想你”，又让人知道我在想某个人？我现在急用。"
+      },
+      "surprise": 71,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方问 buat siapa 给谁",
+        "text": {
+          "zh": "给正在教我怎么说的那个人。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-011",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "好久没聊了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "好久没聊天了。最近有什么让你开心的小事吗？"
+      },
+      "surprise": 42,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 nggak ada 没有",
+        "text": {
+          "zh": "那我换个简单的，最近吃到什么好吃的了吗？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-012",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "想念对方讲故事",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "突然有点怀念你讲故事的样子，小事都能被你讲得很好笑。"
+      },
+      "surprise": 73,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-013",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "隔了一阵想问候",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "好久没听到你的消息了。你这阵子过得还好吗？"
+      },
+      "surprise": 42,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 baik 好",
+        "text": {
+          "zh": "那就好。我这边还在跟印尼语较劲呢。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-014",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "我上次忘了回",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "上次聊到一半我就没回了，对不起。后来那件事怎么样了？"
+      },
+      "surprise": 54,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-015",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "路过一起去过的地方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "今天经过咱俩上次吃饭的地方，突然就想起你了。"
+      },
+      "surprise": 42,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方问还记得啊",
+        "text": {
+          "zh": "当然记得。你后来又去过吗？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-016",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "上次对方说想独处",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "路过来打个招呼。希望这几天你过得轻松了点，不用急着回。"
+      },
+      "surprise": 42,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-017",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "惦记对方之前的难事",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "上次你说的事我还记得。最近有没有顺利一点？"
+      },
+      "surprise": 42,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说还在等消息",
+        "text": {
+          "zh": "一直等消息也挺磨人的。希望你很快能有个准信。"
+        }
+      },
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-018",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "隔很久才敢联系",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "好几次想给你发消息，结果拖得越久越不知道怎么开口。干脆先说一声，嗨。"
+      },
+      "surprise": 67,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-019",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟人之间开玩笑",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "咱俩这场“谁先发消息”的比赛，我认输啦。😂"
+      },
+      "surprise": 68,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 aku menang 我赢了",
+        "text": {
+          "zh": "冠军要什么奖品，冰茶还是咖啡？"
+        }
+      },
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-020",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "直说有点想对方",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "老实说，有点想跟你聊聊天了。你最近怎么样？"
+      },
+      "surprise": 54,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-021",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "刚睡醒 baru bangun",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "眼睛已经睁开了，灵魂回来了吗？"
+      },
+      "surprise": 70,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 belum 还没",
+        "text": {
+          "zh": "好，那我先跟被子聊一会儿。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-022",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "好饿 lapar laper",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "要是现在能让一道菜立刻出现在你面前，你想吃什么？"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-023",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "吃饱了 kenyang",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "是彻底吃饱了，还是甜点还能塞得下？"
+      },
+      "surprise": 72,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-024",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "堵车 macet",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "雅加达又变成停车场了啊。你先专心开车，到了再聊。"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-025",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "淋雨 kehujanan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "哎呀，淋得厉害吗？现在找到地方躲雨了吗？"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-026",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "失眠 susah tidur",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "是脑子停不下来，还是压根就不困？"
+      },
+      "surprise": 58,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说想太多",
+        "text": {
+          "zh": "想讲就讲吧，想到哪儿说到哪儿。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-027",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "准备上夜班 shift malam",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "今晚跟谁搭班？希望是那个能跟你一起笑的人。"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "excludes": [
+        "night_shift_done"
+      ]
+    },
+    {
+      "id": "chat-028",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "刚下班 pulang kerja",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "终于收工啦！现在最想见到的是床，还是一碗热腾腾的面？"
+      },
+      "surprise": 65,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-029",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "在逛街 belanja",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "今天是有东西要买，还是先逛着，等东西自己找上你？"
+      },
+      "surprise": 66,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-030",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方发美食照片",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "光看照片我就饿了。要是下次再去，你还会点这道吗？"
+      },
+      "surprise": 46,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-031",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "iya 嗯 是啊",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "那看来咱俩想到一块儿去了。😄"
+      },
+      "surprise": 68,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-032",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "udah 已经吃了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "那我来猜猜，今天又吃辣了吧？"
+      },
+      "surprise": 69,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-033",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "belum 还没吃",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "是还没空吃，还是还在纠结吃什么？"
+      },
+      "surprise": 54,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-034",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "wkwk 哈哈哈",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "你一笑，我更想知道你刚才脑补了什么。"
+      },
+      "surprise": 71,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-035",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "gatau nggak tahu 不知道",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "那咱们反过来，你最不想选哪个？"
+      },
+      "surprise": 66,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-036",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "terserah 随便你选",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "那我挑两家，你负责淘汰一家，怎么样？"
+      },
+      "surprise": 54,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 boleh 好啊",
+        "text": {
+          "zh": "先选方向吧，吃面还是吃饭？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-037",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "biasa aja 一般般",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "挺平常的一天也不错。我今天倒有件小事想跟你讲。"
+      },
+      "surprise": 48,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-038",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "lagi sibuk 正忙",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "好，你先忙。咱们有空再聊。"
+      },
+      "surprise": 66,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "mother",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-039",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "ngantuk 困了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "那今天就聊到这儿，剩下的故事留给睡醒的你。"
+      },
+      "surprise": 64,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-040",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "mager 懒得动",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "懂了，今天是“所有东西最好都在伸手可及的地方”模式。"
+      },
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-041",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "无聊 gabut bosan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "来玩个小游戏。你发三个表情，我猜你今天干了什么。"
+      },
+      "surprise": 66,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方猜完或你猜完",
+        "text": {
+          "zh": "现在轮到我了。你可以问一个问题当提示。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-042",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "躺了一天 rebahan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "所以今天运动量最大的项目是翻身吗？"
+      },
+      "surprise": 67,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-043",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说自己很凶 galak",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "我先问清楚，有吃的能让你温柔几分钟？"
+      },
+      "surprise": 68,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-044",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说又买东西了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "这次是因为真的需要，还是因为不买就亏了？"
+      },
+      "surprise": 69,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说打折 diskon",
+        "text": {
+          "zh": "这理由我太熟了，每次打折我的钱包都最紧张。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-045",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "睡过头 kesiangan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "今天是闹钟没响，还是你俩商量好了一起休假？"
+      },
+      "surprise": 70,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-046",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说不擅长拍照",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "那咱俩搭档吧，你负责摆姿势，我负责拍一百张挑一张。"
+      },
+      "surprise": 71,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-047",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说你印尼语不错",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "谢谢！咱们最好趁我还没说错下一句，赶紧结束考试。😂"
+      },
+      "surprise": 72,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-048",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说自己能吃辣",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "先统一一下标准，你说的“有点辣”是几颗辣椒？"
+      },
+      "surprise": 73,
+      "warmth": 76,
+      "clarity": 91,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "libraryOnly": true,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-053",
+      "categoryId": "praise_detail",
+      "category": "夸人和欣赏",
+      "situation": "对方分享砍价成功",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "从五十万砍到二十五万？快教教我，你最后说了哪一句？"
+      },
+      "surprise": 66,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方分享诀窍",
+        "text": {
+          "zh": "这句我要记下来，下回去市场就试试。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-061",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "好累 capek capek banget",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "是身体累，还是今天跟人打交道太累了？"
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 dua-duanya 两个都累",
+        "text": {
+          "zh": "那今天不用费力找话题了。想吐槽我就听着，想安静也行。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-062",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "累得不想说话 capek",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "今天辛苦了。先歇会儿吧，这条不用回。"
+      },
+      "surprise": 8,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-065",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "等医院的消息",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "一直等消息，心里很难踏实。这几天你也辛苦了。"
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-066",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "陪爸爸复查 kontrol",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "又要陪爸爸来回跑一趟，路上也挺累的。希望这次一切顺利。"
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 90,
+      "subject": "father",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "checkup"
+      ]
+    },
+    {
+      "id": "chat-067",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方想独处 pengen sendiri dulu",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "好，我先不打扰你。哪天想聊了，随时找我。"
+      },
+      "surprise": 8,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-084",
+      "categoryId": "deep_talk",
+      "category": "聊得更深",
+      "situation": "聊理想的一天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "假如有一天谁都不用你操心，你最想怎么过？"
+      },
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-087",
+      "categoryId": "deep_talk",
+      "category": "聊得更深",
+      "situation": "聊表达关心",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "你累的时候，别人做什么小事最能让你觉得被关心？"
+      },
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说只想有人听",
+        "text": {
+          "zh": "好，我记住了。下次我就先听你讲完。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-088",
+      "categoryId": "deep_talk",
+      "category": "聊得更深",
+      "situation": "聊小幸福",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "你有没有一个小习惯，做完就觉得今天还不错？"
+      },
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "empathy"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-091",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "约咖啡",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这周六下午我想找个地方喝咖啡。你要是有空，一起去吗？"
+      },
+      "surprise": 45,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 boleh 可以",
+        "text": {
+          "zh": "你觉得三点合适吗？咱们找个你过去方便的地方。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-092",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "约对方推荐的店",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "你之前推荐的那家店，我一直想去试试。你下次休息要不要一起去？"
+      },
+      "surprise": 57,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-095",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "两种选择",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "下次见面，你想去安静的地方坐着聊，还是边走边找好吃的？"
+      },
+      "surprise": 57,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-136",
+      "categoryId": "lang_culture",
+      "category": "学语言和文化",
+      "situation": "请对方推荐印尼菜",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "我想试试地道的印尼菜，第一次吃应该点什么？"
+      },
+      "surprise": 50,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-140",
+      "categoryId": "lang_culture",
+      "category": "学语言和文化",
+      "situation": "约饭前问饮食习惯",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "下次一起吃饭，你有什么不吃的吗？需要找清真餐厅吗？"
+      },
+      "surprise": 62,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-145",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方说自己回消息慢",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "你按自己的节奏回就好，我不会催你。"
+      },
+      "surprise": 8,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 64,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "direction": "respect",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-171",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发海边照片 pantai",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这张照片就差一点海浪声了。那边风大吗？"
+      },
+      "surprise": 52,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说风很大 kencang banget",
+        "text": {
+          "zh": "那头发这么整齐的照片是怎么拍到的？😂"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-172",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方晒咖啡馆 ngopi",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "那家店是咖啡好喝，还是坐下就不想走？"
+      },
+      "surprise": 48,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说 tempatnya 环境",
+        "text": {
+          "zh": "那我得记下来，我一直在找适合坐着看书的地方。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-174",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发猫咪 kucing",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这只猫一直这么黏人，还是听到零食袋响了？"
+      },
+      "surprise": 67,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说平时很高冷",
+        "text": {
+          "zh": "那今天被它选中，挺光荣的啊。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-176",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发车窗雨景 hujan",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "这个画面像电影开头。要你配首歌，你会选哪首？"
+      },
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-214",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "猜真实经历",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "咱俩各讲两件关于自己的事，一真一假。你想先猜还是先讲？"
+      },
+      "surprise": 71,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方让你先讲",
+        "text": {
+          "zh": "那我先想个听起来比真事还真的假故事。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-215",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "用电影名总结今天",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "如果今天是一部电影，你会给它取什么片名？"
+      },
+      "surprise": 76,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-216",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "表情猜食物",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "来，猜一道印尼小吃。🍌🍫🧀"
+      },
+      "surprise": 73,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-219",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "只能留一种早餐",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "如果接下来一个月早餐只能吃同一样，你选什么才不会腻？"
+      },
+      "surprise": 68,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-237",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说想家 kangen rumah",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "今天是突然想家了，还是碰到了什么特别像家里的东西？"
+      },
+      "surprise": 22,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-266",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方问吃了吗 udah makan belum",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刚吃完，今天总算没糊弄肚子。你呢，吃过了还是还在挑？"
+      },
+      "surprise": 58,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "followUp": {
+        "expectedReply": "对方说还没吃 belum",
+        "text": {
+          "zh": "快去吃点东西，别饿过头了。今天想吃米饭还是面？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-276",
+      "categoryId": "praise_detail",
+      "category": "夸人和欣赏",
+      "situation": "对方熬过忙碌的一周",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "这周好几件事全挤在一起，你居然一件件都扛下来了，真的挺厉害的。"
+      },
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "appreciation",
+        "recognition"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-294",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发夜景或下班路上的照片",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这张晚上的灯光拍得好有感觉。是刚忙完在回家的路上吗？"
+      },
+      "surprise": 52,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-316",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "线下刚见完面，觉得对方本人比照片或文字里更随和",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "说实话，刚才见面感觉你比我想象中更随和，聊起来一点都不紧张。"
+      },
+      "surprise": 42,
+      "warmth": 85,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-318",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "在共同兴趣活动（运动/读书/看展等）中刚认识对方",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "今天这场活动感觉怎么样？你是不是平时也常来这类局？"
+      },
+      "surprise": 32,
+      "warmth": 74,
+      "clarity": 95,
+      "engagement": 83,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "callback",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 89,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-319",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识不久，想用轻松的二选一快速拉近距离",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "先摸个底：如果现在突然多出两小时空闲，你是去吃顿好的，还是直接补觉？"
+      },
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑着选了其中一项",
+        "text": {
+          "zh": "行，看出来了，你是很懂得照顾自己状态的那种人。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-321",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚加好友，不想查户口，想从当下轻松切入",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刚认识就不走面试流程了，你今天有没有遇到什么稍微开心一点的小事？"
+      },
+      "surprise": 59,
+      "warmth": 82,
+      "clarity": 93,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "expression"
+      ],
+      "technique": [
+        "reversal",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-324",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚加好友，对方头像是一张很安静的风景或海边照",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "你头像这片海看着挺治愈的，是自己去玩的时候拍的吗？"
+      },
+      "surprise": 34,
+      "warmth": 77,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "attention",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-325",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识对方，发现对方说话很有条理、不敷衍",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "跟刚认识的人聊天能这么顺畅其实挺难得的，你接话真的很舒服。"
+      },
+      "surprise": 40,
+      "warmth": 87,
+      "clarity": 93,
+      "engagement": 83,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-326",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚加好友，对方资料里几乎空白，没有太多切入点",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "你主页藏得挺深的，看来只能靠聊天一点点解锁你的人物设定了。"
+      },
+      "surprise": 68,
+      "warmth": 75,
+      "clarity": 91,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑说自己只是懒得发动态",
+        "text": {
+          "zh": "懂了，属于线下生活很丰富、线上懒得营业的那一派。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-327",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识对方，想自然聊到彼此的作息或日常状态",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "平时工作或学习节奏忙不忙？怕我找你聊天正好撞上你最忙的时候。"
+      },
+      "surprise": 30,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 81,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-329",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "刚认识对方，想表达第一印象不错但不显得刻意奉承",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "虽然刚聊没几句，但感觉你是那种说话很真诚、不绕弯子的人。"
+      },
+      "surprise": 38,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "recognition",
+        "specialness"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-331",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "中午刚吃完饭，想自然找刚认识不久的对方聊两句，不想问‘吃了吗’",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刚吃完午饭开始犯困了，你那边现在是满血状态还是已经在撑眼皮了？"
+      },
+      "surprise": 41,
+      "warmth": 76,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "participation",
+        "understanding"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-332",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "路上看到一个很有意思的画面或小店，想顺手分享给对方开启聊天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刚路过一家招牌写得特别离谱的小店，第一反应居然是想发给你看看。"
+      },
+      "surprise": 58,
+      "warmth": 81,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方好奇问写了什么",
+        "text": {
+          "zh": "上面写着‘不好吃不收钱，但一般都挺好吃’，老板自信得我想进去验证一下。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-335",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "刚泡好一杯茶或买了杯饮料，想随口找对方聊聊天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刚点了一杯平时没喝过的口味，感觉像在开盲盒，你点单一般保守还是爱冒险？"
+      },
+      "surprise": 44,
+      "warmth": 75,
+      "clarity": 93,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-336",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "傍晚下班路上看到好看的晚霞，想自然分享给对方",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "今天下班这会儿的天色特别温柔，突然觉得忙了一天也还算值得。"
+      },
+      "surprise": 36,
+      "warmth": 83,
+      "clarity": 92,
+      "engagement": 80,
+      "reward": [
+        "expression",
+        "joy"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-338",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "想起对方前两天提过的一件小事，拿来作为今天的开场白",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "对了，你上次说要去试试的那家店，后来去了吗？到底踩没踩雷？"
+      },
+      "surprise": 38,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "attention",
+        "specialness"
+      ],
+      "technique": [
+        "callback",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方分享去那家店的体验",
+        "text": {
+          "zh": "听你这么一说我更心动了，下次路过我也去凑个热闹。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-341",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "听见一首很舒服的歌，想顺手安利给刚认识不久的对方",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刚单曲循环到一首挺适合下班听的歌，莫名觉得你会喜欢这种调调。"
+      },
+      "surprise": 42,
+      "warmth": 84,
+      "clarity": 92,
+      "engagement": 85,
+      "reward": [
+        "specialness",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方问是什么歌",
+        "text": {
+          "zh": "发给你听听看，要是猜中了你的口味，我今晚可以小小得意一下。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-342",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "在纠结晚饭吃什么，借这个日常小事找对方互动",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "急需一位场外顾问：今晚是吃热乎汤面，还是来点重口味的炒菜？"
+      },
+      "surprise": 60,
+      "warmth": 76,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "participation",
+        "joy"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-343",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "和对方已经比较熟了，下午茶时间想逗一下对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "汇报一下，我现在正式进入摸鱼窗口期，你那边进度怎么样？"
+      },
+      "surprise": 62,
+      "warmth": 79,
+      "clarity": 93,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-345",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "已经熟悉，看到一个好笑的段子或日常趣事想分享",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "刚遇到一件离谱到我憋不住的事，你现在方便听我吐槽三十秒吗？"
+      },
+      "surprise": 57,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑说快讲听着呢",
+        "text": {
+          "zh": "刚才我点外卖备注不要香菜，结果老板给我单装了一整袋香菜当赠品，我直接看傻了。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-349",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "熟悉阶段，晚上刷手机无聊，想轻松找对方搭个话",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "我手机快被我刷出火星子了，你今晚在干嘛呢？借点好点子打发时间。"
+      },
+      "surprise": 63,
+      "warmth": 77,
+      "clarity": 92,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-350",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "暧昧阶段，白天突然想到对方，想发一条带点小偏爱的开场",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "刚忙完一阵，手机里一堆消息，但我最先想点开的还是你的对话框。"
+      },
+      "surprise": 48,
+      "warmth": 90,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "对方有点害羞或笑着回应",
+        "text": {
+          "zh": "顺口说句大实话而已，今天累不累呀？"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-354",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "恋爱阶段，白天工作间隙想给对方发一句轻松的想念",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "中途插播一条小通知：今天也有在认真想你，等下班一起吃顿好的。"
+      },
+      "surprise": 46,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-355",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "恋爱阶段，想用一点小俏皮开启下班前的聊天",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "还有一小时下班，你现在是打算乖乖等我，还是已经开始物色今晚吃什么了？"
+      },
+      "surprise": 55,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-361",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "之前约过但没成行，过了一段时间想轻松重新捡起话题",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "翻记录发现上次聊到一半各自忙飞了，现在你那阵忙劲过去了吗？"
+      },
+      "surprise": 36,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "callback",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-362",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "很久没联系，借问一个小建议自然切入（不显得有求于人）",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "好久不见，突然想起你对吃喝玩乐挺有研究的，最近有没有什么新发现可以抄作业？"
+      },
+      "surprise": 42,
+      "warmth": 79,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "recognition",
+        "participation"
+      ],
+      "technique": [
+        "recognition",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-363",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "很久没联系，用一点玩笑口吻活跃气氛",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "你好，这里是失联人口回访中心，请问你最近状态打几分？"
+      },
+      "surprise": 70,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方打了个分数",
+        "text": {
+          "zh": "听起来还有上涨空间，来聊聊看缺的那几分是被什么扣走的。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-365",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "看到一张旧照片或路过两人初识的地点，顺势发消息",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刚才路过咱们上次见面的那片街区，突然想起好久没跟你聊两句了。"
+      },
+      "surprise": 38,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 83,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "old_photo"
+      ]
+    },
+    {
+      "id": "chat-367",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "很久没联系，想先给对方台阶，不让对方觉得不联系很尴尬",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "其实我平时也不太会维系联系，但隔一阵总觉得应该来问候一下你。"
+      },
+      "surprise": 35,
+      "warmth": 85,
+      "clarity": 93,
+      "engagement": 81,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-368",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "和已经熟悉的朋友一阵子没聊，想用熟人间的轻松调侃重启",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "好久没见你出来冒泡了，是不是偷偷在憋什么大招呢？"
+      },
+      "surprise": 60,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方说最近确实在忙一件新事",
+        "text": {
+          "zh": "我就说嘛，你一安静肯定是在默默攒进度，快展开讲讲。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-369",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟悉的朋友，各忙各的过了一两个月，想真诚聊聊近况",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "前阵子两边都忙得脚不沾地，这会儿总算喘口气，来交换一下近况吧？"
+      },
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-370",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟悉的朋友，曾经一起聊过某部剧或爱好，出新作时想起对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "那部咱们以前一起追的系列居然出新的了，我第一个想到的就是来通知你。"
+      },
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "callback",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "对方惊喜说还不知道",
+        "text": {
+          "zh": "那你赶紧去瞅一眼，看完咱们再来对一遍观后感。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-374",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "熟悉阶段，纯粹隔了很久想自然打个招呼，不找借口",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "也没什么特别的事，就是翻联系人看到你，想问问你最近过得好不好。"
+      },
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-376",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "暧昧对象有一周多没怎么联系，想不带埋怨地重新升温",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "这几天各忙各的，突然安静下来还真有点不习惯，你最近还好吗？"
+      },
+      "surprise": 42,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "对方说自己也挺忙的但有想到你",
+        "text": {
+          "zh": "听到你这么说，前几天那点小冷清瞬间就补回来了。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-377",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "暧昧阶段隔了几天没聊，用轻松撒娇式的玩笑自然接回",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "报告一下，我的想念额度已经攒满了，现在申请重新上线跟你聊一会儿。"
+      },
+      "surprise": 66,
+      "warmth": 89,
+      "clarity": 93,
+      "engagement": 90,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "flirting",
+        "exaggeration"
+      ],
+      "direction": "fun",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-379",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "恋爱中因为各自出差或忙碌一两天没好好聊天，重新连线",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "这两天忙得像打仗，总算腾出整块时间了，快来跟我补课你这两天都干嘛了。"
+      },
+      "surprise": 38,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-386",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "对方回‘udah’或‘吃了/做了’，想顺势延展成轻松小话题",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这么快就搞定了？那给自己今天的发挥打个分呗，满意吗？"
+      },
+      "surprise": 42,
+      "warmth": 77,
+      "clarity": 94,
+      "engagement": 85,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-387",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "对方连续两次只回表情包或一两个字，体面给空间不强聊",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "看你回得挺简短，估计这会儿不方便打字，你先忙你的，空了再聊。"
+      },
+      "surprise": 28,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-396",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "熟悉阶段，对方只回‘好吧’或‘ya udah’，体谅对方不想多聊",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "听着你好像有点累了，不拉着你硬聊了，你先放松歇会儿，回头再说。"
+      },
+      "surprise": 30,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 76,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "respect",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-415",
+      "categoryId": "slow_ghost",
+      "category": "慢回与重启",
+      "situation": "对方明显变冷淡、回复越来越稀疏，想体面留白不死缠烂打",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "看你最近节奏挺满的，那我就不频繁打扰啦，什么时候想闲聊随时敲我就行。"
+      },
+      "surprise": 28,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 72,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "direction": "respect",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-462",
+      "categoryId": "natural_close",
+      "category": "自然收尾",
+      "situation": "初识阶段，感觉到对方有点困或累了，顺手把收尾递过去",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "看你今天折腾挺久的，早点洗漱躺平吧，剩下的咱们改天慢慢聊。"
+      },
+      "surprise": 30,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 77,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-471",
+      "categoryId": "natural_close",
+      "category": "自然收尾",
+      "situation": "熟悉阶段，自己要专注看书、追剧或独处，大方告知对方",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "我打算把手机放远点看会儿书，晚点再看消息，你也好好享受今晚。"
+      },
+      "surprise": 30,
+      "warmth": 81,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "space",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-483",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方说刚吃完饭，现在很饱",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "吃饱了就先歇会儿吧，人一吃撑脑子就只想放空，别急着干活。"
+      },
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 93,
+      "engagement": 76,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 89,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-502",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方说正在纠结晚饭吃什么",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "把你的备选名单报出来，我来当今天的无情替你做决定机器。"
+      },
+      "surprise": 66,
+      "warmth": 74,
+      "clarity": 92,
+      "engagement": 91,
+      "reward": [
+        "participation",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "choice"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方报了两个选项",
+        "text": {
+          "zh": "选第一个！如果听到这个结果你心里有点犹豫，那其实你真正想吃的是第二个。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-514",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "对方说吃完饭突然又想吃点小零食",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "正餐和零食本来就是两个独立的胃，想吃就吃点，我永远站你这边。"
+      },
+      "surprise": 64,
+      "warmth": 88,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "reversal",
+        "flirting"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-551",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说去市场或网购砍价成功，便宜了好多",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "砍价成功那一秒的爽感，简直比白捡钱还过瘾，教教我你是怎么开口的？"
+      },
+      "surprise": 64,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 90,
+      "reward": [
+        "recognition",
+        "curiosity"
+      ],
+      "technique": [
+        "exaggeration",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方分享了自己的砍价技巧",
+        "text": {
+          "zh": "记下来了，下次买东西要是老板不松口，我就直接派你出马谈判。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-552",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说跟老板软磨硬泡终于把价格砍下来了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这谈判能力不进商务部都可惜了，省下来的钱四舍五入就是今天纯赚的。"
+      },
+      "surprise": 68,
+      "warmth": 74,
+      "clarity": 92,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "reversal"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-553",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说叠加优惠券购物省了一大笔钱",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "把满减和券算得这么明白，你这是把省钱玩成技术活了。"
+      },
+      "surprise": 42,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-554",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说趁打折囤了日用品，省了不少预算",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "会过日子的人真的让人佩服，买必需品还能省一笔，看着就舒心。"
+      },
+      "surprise": 32,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 76,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-555",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说公司通知涨工资了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "恭喜涨薪！实力得到真金白银的认可，比听一百句画大饼都实在。"
+      },
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "recognition"
+      ],
+      "direction": "natural",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方说涨幅还挺满意的",
+        "text": {
+          "zh": "那今天必须允许自己小小奢侈一下，庆祝身价再上一个台阶。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "excludes": [
+        "cancelled",
+        "failed",
+        "no_raise",
+        "exam_fail",
+        "no_promotion"
+      ]
+    },
+    {
+      "id": "chat-556",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说今年调薪幅度超出预期",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "哇，老板这次总算开眼了！看来你平时在公司早就是核心战力了。"
+      },
+      "surprise": 64,
+      "warmth": 82,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "teasing",
+        "recognition"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方谦虚说运气好",
+        "text": {
+          "zh": "运气可不会平白无故给你加工资，这就是你实打实的底气。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-565",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说花小钱买到了超级好用的宝藏好物",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "捡到宝了！这种性价比拉满的好东西快分享下，我也顺便抄个作业。"
+      },
+      "surprise": 40,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "curiosity",
+        "recognition"
+      ],
+      "technique": [
+        "curiosity",
+        "recognition"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方发来了好物名称或链接",
+        "text": {
+          "zh": "看描述我就心动了，你这安利水平比专业博主还有说服力。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-566",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说淘到一件质量超好又便宜的东西",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "你这挑东西的眼光也太毒了吧，花小钱办大事的感觉简直不要太爽。"
+      },
+      "surprise": 44,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-567",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说在二手市场或清仓区砍价淘到心头好",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "既淘到好物又砍了价，属于是把快乐叠了双倍buff啊！"
+      },
+      "surprise": 62,
+      "warmth": 78,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "recognition"
+      ],
+      "technique": [
+        "exaggeration",
+        "recognition"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-568",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说今天忍住没冲动消费，成功省下一笔",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "能把手指从结算键上挪开的人都是狠人，今晚钱包肯定默默感谢你。"
+      },
+      "surprise": 68,
+      "warmth": 76,
+      "clarity": 92,
+      "engagement": 84,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-570",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说刚收到一笔项目奖金或绩效",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "绩效到手！这笔钱花起来肯定格外香，打算先实现哪个小愿望？"
+      },
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方说想买件心仪很久的东西",
+        "text": {
+          "zh": "冲就完了！用自己拼出来的奖金买单，拿在手里都更有分量。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-576",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说在超市临期折扣区买到很划算的零食或牛奶",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "打折区的快乐谁逛谁知道！只要在保质期内，半价买到的味道感觉更香。"
+      },
+      "surprise": 60,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-579",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说自己比价三家，最后用最低价拿下了同款",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "货比三家绝不吃亏，你这消费观既清醒又精明，我得向你多学习。"
+      },
+      "surprise": 36,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 89,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-580",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说升职加薪后感觉责任更重，有点小紧张",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "会有点紧张恰恰说明你很认真，一步步来就行，你比自己想象中更能扛事。"
+      },
+      "surprise": 36,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-581",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说今天跟同事拼单免了运费还满减",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "薅到免运费的羊毛虽然没多少钱，但快乐是真的一点不打折！"
+      },
+      "surprise": 58,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "direction": "fun",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-585",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说涨工资了，但还没想好怎么规划多出来的收入",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "先拿一小部分买件你喜欢的东西留作纪念，剩下的慢慢存着，仪式感和安全感两手抓。"
+      },
+      "surprise": 38,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-586",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "对方说自己砍价时差点笑场，但还是硬着头皮砍下来了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "哈哈哈，脑补到你一本正经憋笑谈价的画面了，结果赢了就是好演技！"
+      },
+      "surprise": 68,
+      "warmth": 80,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-606",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了健身房打卡或跑步轨迹的动态",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "刷到你的运动打卡，我瞬间觉得手里刚拿起的零食不香了，太自律了吧！"
+      },
+      "surprise": 68,
+      "warmth": 76,
+      "clarity": 93,
+      "engagement": 86,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-609",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张逛夜市或街头小吃的照片",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "烟火气直接溢出屏幕了！你手里那份看着最诱人，踩雷了还是真好吃？"
+      },
+      "surprise": 42,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "followUp": {
+        "expectedReply": "对方说巨好吃强烈推荐",
+        "text": {
+          "zh": "听你这么一说我更馋了，下次去夜市我直接照着你这份清单点。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-610",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张笑得很自然的抓拍自拍",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "这张笑得也太有感染力了，我盯着看了两秒，感觉今天工作那点烦心事都消了一半。"
+      },
+      "surprise": 46,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "flirting"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-612",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张雨天窗外和热饮的动态",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "雨天配一杯热饮，画面安静得像部慢节奏电影，今天心情还不错吧？"
+      },
+      "surprise": 36,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-613",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了和朋友聚餐的合照或大桌菜",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "看着就好热闹！这么一大桌菜，哪一道是今天的全场MVP？"
+      },
+      "surprise": 38,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-617",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张喝冰美式配甜点的咖啡厅动态",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "苦咖啡配小甜点，你这叫精准能量对冲，既解馋又没负罪感对不对？"
+      },
+      "surprise": 64,
+      "warmth": 78,
+      "clarity": 92,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-618",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了分享一首歌的动态",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "点进去听了一下，前奏刚响就被抓住了，你平时的歌单品味一直这么在线吗？"
+      },
+      "surprise": 40,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "recognition",
+        "curiosity"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-619",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了一张旅行中的小众街景或复古咖啡馆",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "你总能发现这种藏在角落里的宝藏地方，下次带我去当一次你的随行摄影师吧？"
+      },
+      "surprise": 54,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 92,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-620",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了自拍，配文开玩笑说今天随便拍的",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "随便拍都这么好看，那认真拍岂不是要直接把我的手机屏幕惊艳到闪屏？"
+      },
+      "surprise": 68,
+      "warmth": 88,
+      "clarity": 92,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "flirting"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-623",
+      "categoryId": "story_reply",
+      "category": "回复动态",
+      "situation": "对方发了在海边看日落的视频或照片",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "日落很美，但镜头里如果能再多一个你在旁边，那才是我心里最完美的画面。"
+      },
+      "surprise": 46,
+      "warmth": 96,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-638",
+      "categoryId": "night_shift",
+      "category": "夜班前后",
+      "situation": "对方上夜班前说怕今晚太无聊",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "无聊了就随时给我留言，我睡前看到就回，睡着了明早起来第一时间接你茬。"
+      },
+      "surprise": 36,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "excludes": [
+        "night_shift_done"
+      ]
+    },
+    {
+      "id": "chat-661",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说今天累得连话都不想说了",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "那今天就别勉强自己聊天了，先好好躺着放空一下，等有精力了再回我。"
+      },
+      "surprise": 12,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 68,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "谢谢理解，今天真的太耗电了",
+        "text": {
+          "zh": "电量见底就该立刻进入省电模式，今晚好好充电。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-662",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方忙了一整天终于下班回家",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "辛苦扛完这一整天了，回到家先洗个热水澡，把外面的疲惫都冲掉吧。"
+      },
+      "surprise": 14,
+      "warmth": 90,
+      "clarity": 94,
+      "engagement": 70,
+      "reward": [
+        "recognition",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-663",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方连续加班几天，表示整个人快散架了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "听着都觉得你肩膀发沉了，今晚什么正事都先放一边，允许自己彻底偷个懒。"
+      },
+      "surprise": 16,
+      "warmth": 93,
+      "clarity": 93,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "accompany",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-664",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说自己最近总觉得莫名很累，提不起劲",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "有时候不是身体累，是心一直绷着太久了。今天就算什么都不做，也没关系的。"
+      },
+      "surprise": 18,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 72,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-665",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方出差奔波了一天刚到酒店",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "奔波了一天终于能落脚了，先点份热乎的饭吃，别的琐事明天再说。"
+      },
+      "surprise": 12,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 68,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "support",
+      "qualityScore": 90,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-666",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方周末也得处理杂事，觉得根本没休息到",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "周末还被琐事追着跑太消耗人了，等忙完这阵，必须留出半天只属于你自己的时间。"
+      },
+      "surprise": 15,
+      "warmth": 91,
+      "clarity": 92,
+      "engagement": 75,
+      "reward": [
+        "understanding",
+        "recognition"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-667",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方晚上发消息说累到只想找个角落躲起来",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "那我这儿就当你的临时避风角吧，不用装作很有精神，想发呆还是想吐槽我都接着。"
+      },
+      "surprise": 22,
+      "warmth": 95,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "你这么说我一下子松了口气",
+        "text": {
+          "zh": "能让你松一口气就值了，慢慢喘口气，我不催你。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-668",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "恋爱中对方说今天累坏了，想被抱一下",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "隔着屏幕先给你一个紧紧的拥抱，今晚什么都不用操心，靠在我这儿歇会儿。"
+      },
+      "surprise": 15,
+      "warmth": 97,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-669",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方深夜发消息说翻来覆去睡不着",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "睡不着的时候越逼自己睡越清醒，要不先坐起来喝口温水，或者随便聊聊别的分散下注意力？"
+      },
+      "surprise": 14,
+      "warmth": 91,
+      "clarity": 95,
+      "engagement": 78,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "direction": "accompany",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-670",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方凌晨两点还在醒着，觉得很孤单",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "凌晨的安静确实容易让人胡思乱想，没关系，我这会儿也还没睡，陪你待一会儿。"
+      },
+      "surprise": 12,
+      "warmth": 93,
+      "clarity": 94,
+      "engagement": 76,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-671",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说脑子里像放电影一样停不下来，怎么都睡不着",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "脑子一到晚上就爱自动加班，要是愿意的话，把那些乱七八糟的念头倒一点给我，兴许能轻点。"
+      },
+      "surprise": 20,
+      "warmth": 93,
+      "clarity": 93,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "accompany",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "其实也没什么大事，就是杂七杂八的",
+        "text": {
+          "zh": "杂七杂八的小事堆一块最磨人，挑最烦的那一件先说就行。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-672",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方失眠，担心明天上班没精神",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "先别急着算还能睡几个小时，越算越焦虑。闭上眼睛哪怕只是闭目养神，身体也是在休息的。"
+      },
+      "surprise": 15,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 70,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-673",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方半夜醒了就再也睡不着，发消息打招呼",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "半夜突然醒来最难受了，不用硬熬着看天花板，想听我随便讲点无聊小事催眠吗？"
+      },
+      "surprise": 24,
+      "warmth": 91,
+      "clarity": 93,
+      "engagement": 84,
+      "reward": [
+        "attention",
+        "joy"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-674",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "暧昧期对方说睡不着，觉得夜太长了",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "那今晚的夜我帮你分担一半，你困了随时直接睡，不用跟我道晚安，我看着消息就行。"
+      },
+      "surprise": 20,
+      "warmth": 96,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-675",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方说明明累得不行，躺在床上却怎么都睡不着",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "那种身体沉得要命、神经却还亮着灯的感觉真的太折磨人了。先把手机亮度调暗一点，慢慢放空，我在这儿不打扰你。"
+      },
+      "surprise": 15,
+      "warmth": 94,
+      "clarity": 94,
+      "engagement": 70,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-676",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方连续几天累又失眠，情绪有点崩溃",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "又累又睡不着是最消耗耐心的，你现在觉得烦躁太正常了。今晚不用逼自己马上睡着，能舒服地躺着就先算过关。"
+      },
+      "surprise": 12,
+      "warmth": 95,
+      "clarity": 95,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "感觉自己像一台关不了机的电脑",
+        "text": {
+          "zh": "那就先合上盖子进休眠模式，不用强行关机，慢慢等它凉下来。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-677",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方加班到很晚回家，累过头反而睡不着",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "忙过头确实容易睡不着，大脑还没收到下班通知呢。要不要放点轻一点的白噪音，或者听点雨声缓一缓？"
+      },
+      "surprise": 18,
+      "warmth": 91,
+      "clarity": 94,
+      "engagement": 76,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-678",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方眼皮打架但脑子还在转，发消息叹气",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "听着就好心疼，身体明明在求救了。先深呼吸几下，把肩膀松下来，剩下的交给时间，不用跟自己较劲。"
+      },
+      "surprise": 10,
+      "warmth": 93,
+      "clarity": 94,
+      "engagement": 68,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-679",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "暧昧期对方累且失眠，觉得很无力",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "真想能帮把你脑子里的开关轻轻按掉。你现在什么都别回也没关系，知道有人在惦记你好好休息就好。"
+      },
+      "surprise": 18,
+      "warmth": 96,
+      "clarity": 94,
+      "engagement": 76,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-680",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "恋爱中对方累极了却失眠，发语音听起来很虚弱",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "听你声音都哑了，心疼死我了。把手机放枕头边，想听我轻声陪你聊两句，还是直接安静放着我都听你的。"
+      },
+      "surprise": 12,
+      "warmth": 98,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "direction": "accompany",
+      "qualityScore": 96,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-681",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方独自在外地生活，突然说有点想家",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "一个人在外面待久了，突然想家那一下确实特别戳人。现在最想念家里的哪道菜，还是家里的哪个人？"
+      },
+      "surprise": 14,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "empathy",
+        "curiosity"
+      ],
+      "direction": "understanding",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "突然特别想吃家里做的热汤面",
+        "text": {
+          "zh": "家的味道真的最难替代，说得我都跟着嘴馋了，有空跟我讲讲你家那碗面是什么味儿的。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-682",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "过节的时候对方没能回家，情绪有点低落",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "每逢节日没法回家，那种落差感真的很难藏住。要不要给家里打个视频，哪怕就看看他们也踏实点？"
+      },
+      "surprise": 10,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "chat-683",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方刚和家里通完电话，挂了之后觉得屋里更安静了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "挂掉家里电话那一瞬间，房间确实会突然显得特别空。我这会儿有空，陪你随便聊会儿，把房间填热闹点。"
+      },
+      "surprise": 16,
+      "warmth": 94,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "after_family_call"
+      ]
+    },
+    {
+      "id": "chat-684",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方在异国他乡打拼，说听到家乡话突然想哭",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "在异乡突然听见熟悉口音，防线一下就松了，想哭就哭一会儿，你在外面已经很勇敢了。"
+      },
+      "surprise": 12,
+      "warmth": 95,
+      "clarity": 95,
+      "engagement": 72,
+      "reward": [
+        "recognition",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hometown_accent"
+      ]
+    },
+    {
+      "id": "chat-685",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "对方翻到以前在家拍的照片，感慨很久没回去了",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "旧照片最容易勾起回忆了，平时忙着往前赶，偶尔停下来想念家里也是很温暖的事。"
+      },
+      "surprise": 14,
+      "warmth": 91,
+      "clarity": 93,
+      "engagement": 74,
+      "reward": [
+        "understanding",
+        "appreciation"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "old_photo"
+      ]
+    },
+    {
+      "id": "chat-710",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "恋爱中对方半夜焦虑得睡不着，胡思乱想",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "别一个人把那些担心越滚越大，现在就发给我，不管是多小的事，我们一起拆开看，天塌下来也有我一起顶着。"
+      },
+      "surprise": 12,
+      "warmth": 97,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 96,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-734",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方说家里长辈突然生病住院了，正在赶去医院",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "听到这个消息好担心，你路上千万注意安全别太急。现在先专心陪着家人，不用顾着回我消息，有需要帮忙随时说。"
+      },
+      "surprise": 4,
+      "warmth": 96,
+      "clarity": 97,
+      "engagement": 66,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "刚办完住院手续，谢谢关心",
+        "text": {
+          "zh": "手续办妥就先稳住心神，陪护也很耗体力，记得抽空吃口热饭照顾好自己。"
+        }
+      },
+      "subject": "family",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hospitalized"
+      ]
+    },
+    {
+      "id": "chat-735",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方陪家人在医院等检查结果，心里七上八下",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "在医院走廊等结果的那段时间最煎熬了，希望一切都平安顺利。你如果坐着发慌想找人说说话，我随时在。"
+      },
+      "surprise": 5,
+      "warmth": 96,
+      "clarity": 96,
+      "engagement": 72,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 95,
+      "subject": "family",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "waiting_result"
+      ]
+    },
+    {
+      "id": "chat-736",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方明天要带家人去医院复查，很紧张",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "复查前心里悬着太正常了，祝明天一切指标都顺顺利利、平平安安。今晚早点歇着，养足精神明天陪家人。"
+      },
+      "surprise": 5,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 94,
+      "subject": "family",
+      "timeState": "preparing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "checkup"
+      ]
+    },
+    {
+      "id": "chat-737",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方在医院通宵陪护生病的家人，非常疲惫",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "在医院守了一整夜肯定累坏了，家里有没有人能白天替你一会儿？你也要照顾好自己，才有力气照顾家人。"
+      },
+      "surprise": 5,
+      "warmth": 96,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 95,
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hospitalized",
+        "night_watch"
+      ]
+    },
+    {
+      "id": "chat-738",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方家人复查结果不错，对方长舒一口气",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "太好了！听到复查顺利真的替你和家人高兴，这段时间悬着的心终于能放下来了。"
+      },
+      "surprise": 8,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 76,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "support",
+      "qualityScore": 94,
+      "subject": "family",
+      "timeState": "completed",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "checkup"
+      ]
+    },
+    {
+      "id": "chat-739",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方家人准备做手术，对方在手术室外等待",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "现在心里肯定特别揪着，祝手术一切平安顺利。你不用回我消息，知道我在这边默默陪你一起等就好。"
+      },
+      "surprise": 3,
+      "warmth": 97,
+      "clarity": 97,
+      "engagement": 66,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "accompany",
+      "qualityScore": 96,
+      "subject": "family",
+      "timeState": "preparing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "pre_surgery"
+      ]
+    },
+    {
+      "id": "chat-740",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方家人刚出院回家休养，对方忙着照料",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "能平安出院回家休养就踏实多了，祝长辈恢复得越来越好。你忙着照料也别忘了让自己喘口气。"
+      },
+      "surprise": 5,
+      "warmth": 94,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 93,
+      "subject": "family",
+      "timeState": "completed",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "recovery"
+      ]
+    },
+    {
+      "id": "chat-741",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方说外地家人身体不舒服，自己又赶不回去，很自责",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "不在身边偏偏家里出事，那种干着急的感觉太难受了。别太责怪自己，你心里一直记挂着、帮着联系安排，家人都能感受到你的心意。"
+      },
+      "surprise": 6,
+      "warmth": 95,
+      "clarity": 95,
+      "engagement": 72,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "understanding",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "总觉得自己离家太远了",
+        "text": {
+          "zh": "出门在外谁都会有这种无力感，先把家里的情况问清楚，需要查什么资料或安排什么我也能帮你一起看。"
+        }
+      },
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "long_distance"
+      ]
+    },
+    {
+      "id": "chat-742",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "暧昧期对方家人生病，对方说最近可能没法顾上聊天",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "家人最重要，千万别为我分心。你安心处理家里的事，想说话或者累了的时候随时发给我，我一直都在。"
+      },
+      "surprise": 5,
+      "warmth": 97,
+      "clarity": 96,
+      "engagement": 70,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "support",
+      "qualityScore": 96,
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-743",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "恋爱中对方家人生病住院，对方强撑着怕家人担心",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "你在家人面前一直强装镇定，肯定憋得特别辛苦。在我这儿不用硬撑，有什么怕的、累的都可以跟我说，我们一起扛。"
+      },
+      "surprise": 6,
+      "warmth": 98,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "direction": "accompany",
+      "qualityScore": 96,
+      "subject": "family",
+      "timeState": "ongoing",
+      "polarity": "affirmative",
+      "intent": "share",
+      "requires": [
+        "hospitalized"
+      ]
+    },
+    {
+      "id": "chat-745",
+      "categoryId": "family_health",
+      "category": "生病与家人",
+      "situation": "对方担心父母年纪大了不肯去体检，心里发愁",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "长辈好像都这样，怕花钱也怕麻烦孩子，劝起来确实让人又急又心疼。你已经很细心了，慢慢哄着来，别把自己急坏了。"
+      },
+      "surprise": 10,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 76,
+      "reward": [
+        "understanding",
+        "recognition"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "understanding",
+      "qualityScore": 92,
+      "subject": "family",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-751",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方说今晚想一个人静一静，不想聊天",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "好，完全理解。你安心享受独处时间，不用挂念回消息，等你想聊的时候再找我。"
+      },
+      "surprise": 4,
+      "warmth": 90,
+      "clarity": 97,
+      "engagement": 62,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-752",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方说最近社交电量耗尽，需要几天独处恢复",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "社交电量低的时候确实需要彻底清静几天，我这几天就不发消息打扰你啦，好好给自己充充电。"
+      },
+      "surprise": 5,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 62,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-753",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "对方心情复杂，表示想先自己消化一会儿",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "没问题，你按自己的节奏慢慢消化就好。我不追问也不催你，需要人陪的时候我都在。"
+      },
+      "surprise": 4,
+      "warmth": 93,
+      "clarity": 96,
+      "engagement": 64,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 94,
+      "followUp": {
+        "expectedReply": "谢谢你没一直问我怎么了",
+        "text": {
+          "zh": "每个人都有想先自己待会儿的时候，尊重你的空间是应该的。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-754",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "周末对方想自己窝在家里看书听歌，不打算社交",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "自己安静看书听歌的周末听起来太舒服了，那我不打扰你的独处时光啦，祝你周末惬意。"
+      },
+      "surprise": 6,
+      "warmth": 89,
+      "clarity": 96,
+      "engagement": 64,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "gentle_close",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-755",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "暧昧期对方说今天状态不太好，想早点关机独处",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "好呀，把手机收起来好好放空一晚，不用担心我会多想。祝你今晚睡得踏实，明天见。"
+      },
+      "surprise": 5,
+      "warmth": 94,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-756",
+      "categoryId": "boundary_respect",
+      "category": "尊重和边界",
+      "situation": "恋爱中对方说想自己待一两个小时理清思绪",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "好，我把空间留给你，不发消息打扰。等你理清楚或者想找我的时候，随时喊我一声就行。"
+      },
+      "surprise": 4,
+      "warmth": 95,
+      "clarity": 97,
+      "engagement": 65,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "space",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-844",
+      "categoryId": "playful_tease",
+      "category": "轻松调侃",
+      "situation": "对方说今天无聊到发呆，问你有什么解闷的办法",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "我这儿有两项服务：一是陪你瞎聊，二是听你吐槽今天为什么这么无聊，你选哪个？"
+      },
+      "surprise": 42,
+      "warmth": 81,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-963",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "周末天气很好，想约对方去公园或江边轻松散步",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这周天气预报说傍晚微风刚好，有没有兴趣一起去河边走走、买杯冰美式消消食？不想出门也没关系。"
+      },
+      "surprise": 38,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "participation",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-964",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "看到一个有趣的展览或市集，想约对方一起逛",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "这周有个插画小展看着很合你审美，我正缺个能一起边看边吐槽的搭子，你有空捧个场吗？"
+      },
+      "surprise": 58,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "recognition",
+        "participation"
+      ],
+      "technique": [
+        "detail",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-965",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方之前帮你推荐了好东西，借机请对方喝一杯表达感谢",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "上次你推荐的那家太靠谱了，这周让我请杯咖啡答谢一下吧，地点你挑顺路的就好。"
+      },
+      "surprise": 35,
+      "warmth": 86,
+      "clarity": 96,
+      "engagement": 89,
+      "reward": [
+        "appreciation",
+        "participation"
+      ],
+      "technique": [
+        "callback",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-966",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "用二选一的方式降低邀约压力，让对方轻松做决定",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "周末要是想出来透透气，我这儿有两个方案：A是找家安静的店喝甜品，B是随便逛街吃小吃，或者C在家躺平下次再约，你选哪项？"
+      },
+      "surprise": 62,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 93,
+      "reward": [
+        "participation",
+        "security"
+      ],
+      "technique": [
+        "choice",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-968",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "想真诚表达期待见面，但又不想给对方造成压迫感",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "在手机上跟你聊得这么开心，其实挺好奇真人版聊起来是什么感觉，等你哪天方便咱们约杯茶吧。"
+      },
+      "surprise": 44,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "specialness",
+        "curiosity"
+      ],
+      "technique": [
+        "recognition",
+        "curiosity"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-969",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "聊到一家刚开的甜品店或面包房，轻松发出试吃邀约",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "听说新开那家碱水面包出炉特别香，一个人去买显得太像去进货了，你要不要来当我的分担合伙人？"
+      },
+      "surprise": 66,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 91,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "teasing"
+      ],
+      "direction": "fun",
+      "qualityScore": 92,
+      "followUp": {
+        "expectedReply": "对方笑着说合伙人有试吃优先权吗",
+        "text": {
+          "zh": "必须有，刚出炉最热的那一口归你，我负责排队和端盘子。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-971",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "已经比较熟了，想约对方看一场口碑不错的新电影",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "这周上映那部片子评分挺高，我不想一个人看完没地方讨论，要不要一起去，看完顺便吃碗热乎的？"
+      },
+      "surprise": 42,
+      "warmth": 87,
+      "clarity": 96,
+      "engagement": 91,
+      "reward": [
+        "participation",
+        "specialness"
+      ],
+      "technique": [
+        "detail",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-972",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方最近工作很累，想约对方出来放松一下",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "看你这周连轴转挺累的，周末别想工作的事了，我带你去个安静又好吃的地方充充电，你要是只想睡懒觉我也能等你睡醒。"
+      },
+      "surprise": 42,
+      "warmth": 91,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-973",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "想约对方去逛逛夜市或创意市集，氛围轻松好玩",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "周六晚上老街那边有夜市，据说能从街头吃到街尾，敢不敢跟我组队挑战一下胃容量？"
+      },
+      "surprise": 64,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 92,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方笑着说怕自己吃两口就饱了",
+        "text": {
+          "zh": "没事，你负责每样尝第一口，剩下的全交给我兜底，完美分工。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-975",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "用轻松的理由约对方周末一起看日落",
+      "stageMin": 2,
+      "relationship": "熟悉",
+      "text": {
+        "zh": "最近几天的晚霞都像开了滤镜，一个人看总觉得少了点什么，周六傍晚要不要一起去天台或者海边蹲一次？"
+      },
+      "surprise": 48,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 91,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "imagination",
+        "detail"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-977",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧期，直接又温柔地表达想见面",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "其实也没什么特别的借口，就是这几天突然很想见见你，这周末挑一天出来一起吃饭好不好？"
+      },
+      "surprise": 46,
+      "warmth": 93,
+      "clarity": 97,
+      "engagement": 91,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "recognition"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 95,
+      "followUp": {
+        "expectedReply": "对方笑着说怎么突然这么直接",
+        "text": {
+          "zh": "想见你这件事，绕弯子反而显得不够真诚嘛。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-979",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧期，用半撒娇半幽默的方式约周末",
+      "stageMin": 3,
+      "relationship": "暧昧",
+      "text": {
+        "zh": "提前递交一份周末约会申请表：申请人是我，内容是吃好吃的和陪你散步，请问审批官给不给过？"
+      },
+      "surprise": 64,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 93,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "teasing",
+        "flirting"
+      ],
+      "direction": "fun",
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-980",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱中，工作周太忙想预约一个专属的慢约会",
+      "stageMin": 4,
+      "relationship": "恋爱",
+      "text": {
+        "zh": "这周我们都太忙了，周六把手机调静音，去周边找个安静的小镇住一晚或者吃顿好的，只管彼此，好不好？"
+      },
+      "surprise": 42,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 91,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "imagination"
+      ],
+      "direction": "heartfelt",
+      "qualityScore": 96,
+      "followUp": {
+        "expectedReply": "对方立刻答应说正需要这样放松一天",
+        "text": {
+          "zh": "太棒了，行程和订位我来安排，你只需要带着好心情出门就行。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-996",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "聊天有点平淡，发起一个轻松的二选一小游戏热场",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "来玩个十秒二选一吧：如果以后只能保留一种快乐，你是选‘永远吃不胖的宵夜’，还是‘每天早上醒来精神满分’？"
+      },
+      "surprise": 64,
+      "warmth": 81,
+      "clarity": 96,
+      "engagement": 94,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方纠结半天选了其中一个并反问你",
+        "text": {
+          "zh": "我选吃不胖的宵夜，毕竟困了可以喝咖啡，但半夜的烤串无可替代。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-997",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "用超能力脑洞打开话匣子，轻松了解对方性格",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "送你一个不太宏大但很实用的生活超能力：A是一秒听懂猫狗说话，B是永远不用排队，你领哪一个？"
+      },
+      "surprise": 66,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 93,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-998",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "玩一个三个词形容今天的小游戏，自然分享日常",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "用三个词总结一下你今天过得怎么样？我先来：咖啡续命、轻微摸鱼、现在很放松。"
+      },
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 92,
+      "reward": [
+        "participation",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "direction": "natural",
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-1000",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "玩互猜小游戏，增加互动趣味",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "咱们玩个盲猜游戏吧：我猜你喝奶茶或者咖啡，大概率偏爱少糖微冰，猜对的话我是不是能拿个小奖励？"
+      },
+      "surprise": 60,
+      "warmth": 83,
+      "clarity": 95,
+      "engagement": 93,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "direction": "fun",
+      "qualityScore": 93,
+      "followUp": {
+        "expectedReply": "对方惊讶说居然猜中了，问你想要什么奖励",
+        "text": {
+          "zh": "奖励很简单，换你来猜我一个生活习惯，看看咱们默契度有几分。"
+        }
+      },
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    },
+    {
+      "id": "chat-1001",
+      "categoryId": "fun_games",
+      "category": "一起玩个游戏",
+      "situation": "玩‘如果今天是一首歌’的轻松联想游戏",
+      "stageMin": 1,
+      "relationship": "初识",
+      "text": {
+        "zh": "如果给今天配一首背景音乐，你觉得你的今天像轻快的流行歌、慵懒爵士，还是节奏紧凑的摇滚？"
+      },
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 90,
+      "reward": [
+        "expression",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "direction": "natural",
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share"
+    }
+  ]
+}

@@ -46,6 +46,10 @@
     return Math.max(lo, Math.min(hi, v));
   }
 
+  function isQuestionText(text) {
+    return /[?？]/.test(String(text || ''));
+  }
+
   function getOpeningKey(text) {
     const clean = String(text || '').trim().toLowerCase().replace(/^[^\p{L}\p{N}]+/gu, '');
     if (!clean) return '';
@@ -85,7 +89,7 @@
     const polish = bundle?.polish || { intents: [] };
     const rawPhrases = bundle?.phrases || [];
 
-    // Pre-compile regexes once (zero re-compilation per query)
+    // Pre-compile regexes once
     const normRules = (rules.normalizations || []).map(r => ({
       re: new RegExp(r.pattern, r.flags || 'g'),
       replace: r.replace
@@ -98,6 +102,12 @@
       score: r.score || 35,
       priority: r.priority || 80
     }));
+
+    // Pre-compile Layer-1 fact extractors
+    const fx = rules.factExtractors || {};
+    const subjectExtractors = (fx.subjects || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
+    const timeExtractors = (fx.timeStates || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
+    const factExtractors = (fx.facts || []).map(e => ({ id: e.id, re: new RegExp(e.pattern, e.flags || '') }));
 
     const negCfg = rules.negations || {};
     const negWordTokens = new Set(negCfg.wordTokens || []);
@@ -136,7 +146,33 @@
       return normalizeBase(stripped).replace(/\s+/g, ' ').trim();
     }
 
-    // Build phraseMap
+    function extractFacts(rawMessage, normalized, words) {
+      const combined = `${rawMessage} ${normalized}`;
+      let subject = 'unknown';
+      for (const se of subjectExtractors) {
+        if (se.re.test(combined)) { subject = se.id; break; }
+      }
+
+      let timeState = 'unknown';
+      for (const te of timeExtractors) {
+        if (te.re.test(combined)) { timeState = te.id; break; }
+      }
+
+      const facts = new Set();
+      for (const fe of factExtractors) {
+        if (fe.re.test(combined)) facts.add(fe.id);
+      }
+      if (timeState !== 'unknown') facts.add(timeState);
+      if (subject !== 'unknown') facts.add(`subject:${subject}`);
+
+      const polarity = (timeState === 'cancelled' || facts.has('no_raise') || facts.has('exam_fail') || facts.has('no_promotion'))
+        ? 'negative'
+        : 'affirmative';
+
+      return { subject, timeState, polarity, facts, words };
+    }
+
+    // Build phraseMap with factual metadata
     const phraseMap = new Map();
     const relToStage = {};
     for (const st of (settings.stages || [])) {
@@ -148,6 +184,7 @@
     for (const p of rawPhrases) {
       const tf = resolveTextFields(p, settings);
       const fuText = p.followUp ? resolveTextFields(p.followUp, settings) : { primary: '', secondary: '' };
+      const searchBlob = normalizeBase([p.category, p.situation, tf.primary, tf.secondary, p.followUp?.expectedReply, fuText.primary, fuText.secondary].filter(Boolean).join(' '));
       phraseMap.set(p.id, {
         id: p.id,
         categoryId: p.categoryId || '',
@@ -171,14 +208,22 @@
         reward: Array.isArray(p.reward) ? p.reward : ['understanding'],
         technique: Array.isArray(p.technique) ? p.technique : ['detail'],
         direction: p.direction || 'natural',
-        qualityScore: p.qualityScore ?? 88
+        qualityScore: p.qualityScore ?? 88,
+        subject: p.subject || 'any',
+        timeState: p.timeState || 'any',
+        polarity: p.polarity || 'affirmative',
+        intent: p.intent || 'share',
+        requires: Array.isArray(p.requires) ? p.requires : [],
+        excludes: Array.isArray(p.excludes) ? p.excludes : [],
+        libraryOnly: Boolean(p.libraryOnly),
+        _searchBlob: searchBlob
       });
     }
 
-    // Pre-compile topic index for O(tokens) fast lookup
+    // Pre-compile topic index
     const topicById = new Map();
-    const wordKeyMap = new Map(); // normKey -> [{ topicIdx, wordCount, isNegKey, priority, specificity }]
-    const scriptKeys = [];        // non-space script keys (zh/th/ja)
+    const wordKeyMap = new Map();
+    const scriptKeys = [];
     let maxWordKeyLen = 1;
 
     topics.forEach((topic, idx) => {
@@ -194,39 +239,21 @@
           (keyHasNegZhRe && keyHasNegZhRe.test(nk))
         );
         if (isScript) {
-          scriptKeys.push({
-            key: nk,
-            topicIdx: idx,
-            len: nk.length,
-            isNegKey,
-            priority,
-            specificity
-          });
+          scriptKeys.push({ key: nk, topicIdx: idx, len: nk.length, isNegKey, priority, specificity });
         } else {
           const wc = nk.split(' ').length;
           if (wc > maxWordKeyLen) maxWordKeyLen = Math.min(wc, 7);
           let arr = wordKeyMap.get(nk);
           if (!arr) { arr = []; wordKeyMap.set(nk, arr); }
-          arr.push({
-            topicIdx: idx,
-            len: nk.length,
-            wordCount: wc,
-            isNegKey,
-            priority,
-            specificity
-          });
+          arr.push({ topicIdx: idx, len: nk.length, wordCount: wc, isNegKey, priority, specificity });
         }
       }
     });
 
-    // Pre-compile polish intent index
-    const polishEntries = [];
-    for (const intent of (polish.intents || [])) {
-      const normKeys = (intent.keys || [])
-        .map(k => normalizeForMatch(k))
-        .filter(Boolean);
-      polishEntries.push({ intent, normKeys });
-    }
+    const polishEntries = (polish.intents || []).map(intent => ({
+      intent,
+      normKeys: (intent.keys || []).map(k => normalizeForMatch(k)).filter(Boolean)
+    }));
 
     function resolveOption(option, sourceType, sourceLabel) {
       if (!option) return null;
@@ -238,6 +265,7 @@
           ref: base.id,
           sourceType: sourceType || 'library',
           sourceLabel: sourceLabel || base.cat || '',
+          title: base.title,
           direction: option.direction || base.direction || 'natural',
           stageMin: option.level != null ? Number(option.level) : base.stageMin,
           primary: base.primary,
@@ -254,7 +282,14 @@
           clarity: option.clarity ?? base.clarity,
           engagement: option.engagement ?? base.engagement,
           reward: option.reward || base.reward,
-          technique: option.technique || base.technique
+          technique: option.technique || base.technique,
+          subject: option.subject || base.subject || 'any',
+          timeState: option.timeState || base.timeState || 'any',
+          polarity: option.polarity || base.polarity || 'affirmative',
+          intent: option.intent || base.intent || 'share',
+          requires: option.requires || base.requires || [],
+          excludes: option.excludes || base.excludes || [],
+          _searchBlob: base._searchBlob
         };
       }
       const tf = resolveTextFields(option, settings);
@@ -264,6 +299,7 @@
         ref: null,
         sourceType: sourceType || 'recommend',
         sourceLabel: sourceLabel || '',
+        title: option.situation || sourceLabel || '',
         direction: option.direction || 'natural',
         stageMin: Number(option.stageMin ?? option.level ?? 1),
         primary: tf.primary,
@@ -280,8 +316,91 @@
         clarity: option.clarity ?? 90,
         engagement: option.engagement ?? 78,
         reward: Array.isArray(option.reward) ? option.reward : ['understanding'],
-        technique: Array.isArray(option.technique) ? option.technique : ['detail']
+        technique: Array.isArray(option.technique) ? option.technique : ['detail'],
+        subject: option.subject || 'any',
+        timeState: option.timeState || 'any',
+        polarity: option.polarity || 'affirmative',
+        intent: option.intent || 'share',
+        requires: Array.isArray(option.requires) ? option.requires : [],
+        excludes: Array.isArray(option.excludes) ? option.excludes : [],
+        _searchBlob: normalizeBase(`${sourceLabel || ''} ${tf.primary} ${tf.secondary}`)
       };
+    }
+
+    function passesFactFilter(opt, inputFacts) {
+      if (!inputFacts) return true;
+      const inFacts = inputFacts.facts;
+
+      // 1. requires: every required fact must exist in input facts
+      if (opt.requires && opt.requires.length) {
+        for (const req of opt.requires) {
+          if (!inFacts.has(req)) return false;
+        }
+      }
+
+      // 2. excludes: if any excluded fact exists in input facts, reject
+      if (opt.excludes && opt.excludes.length) {
+        for (const ex of opt.excludes) {
+          if (inFacts.has(ex)) return false;
+        }
+      }
+
+      // 3. subject conflict
+      if (opt.subject && opt.subject !== 'any' && inputFacts.subject && inputFacts.subject !== 'unknown') {
+        const isFamilyCompat = opt.subject === 'family' && (inputFacts.subject === 'father' || inputFacts.subject === 'mother');
+        if (!isFamilyCompat && opt.subject !== inputFacts.subject) return false;
+      }
+
+      // 4. timeState conflict
+      if (opt.timeState && opt.timeState !== 'any' && inputFacts.timeState && inputFacts.timeState !== 'unknown') {
+        if (opt.timeState !== inputFacts.timeState) return false;
+      }
+
+      // 5. polarity conflict
+      if (opt.polarity === 'affirmative' && inputFacts.polarity === 'negative' && opt.excludes?.includes('cancelled')) {
+        return false;
+      }
+
+      return true;
+    }
+
+    function computeDynamicScenarioFit(opt, inputFacts, rawNorm) {
+      let fit = 52;
+      if (!inputFacts) return 75;
+      const inFacts = inputFacts.facts;
+
+      // Subject alignment (+22 exact, +12 family-compatible, +4 generic)
+      if (opt.subject && opt.subject !== 'any') {
+        if (opt.subject === inputFacts.subject) fit += 22;
+        else if (opt.subject === 'family' && (inputFacts.subject === 'father' || inputFacts.subject === 'mother')) fit += 12;
+      } else {
+        fit += 4;
+      }
+
+      // Specific required facts matched (+24 for 1, +30 for 2+); low-assumption bonus (+10) when input has sparse facts
+      if (opt.requires && opt.requires.length) {
+        const matchedReq = opt.requires.filter(r => inFacts.has(r)).length;
+        fit += Math.min(30, matchedReq * 20);
+      } else if (inFacts.size <= 2) {
+        fit += 10;
+      }
+
+      // TimeState exact alignment (+14)
+      if (opt.timeState && opt.timeState !== 'any' && opt.timeState === inputFacts.timeState) {
+        fit += 14;
+      }
+
+      // Lexical / situation overlap with actual input tokens (up to +10)
+      if (rawNorm && opt._searchBlob) {
+        const words = inputFacts.words || [];
+        let overlap = 0;
+        for (const w of words) {
+          if (w.length >= 2 && opt._searchBlob.includes(w)) overlap++;
+        }
+        fit += Math.min(10, overlap * 3);
+      }
+
+      return clamp(fit, 0, 100);
     }
 
     function computeTargetSweetSpot(prefs, sceneType) {
@@ -301,7 +420,6 @@
 
       if (sceneRange) {
         if (isSensitive || scoring.scenePriorityOverProfile) {
-          // If ranges overlap, tighten within scene range; if conflict, scene range wins
           const interLo = Math.max(lo, sceneRange[0]);
           const interHi = Math.min(hi, sceneRange[1]);
           if (!isSensitive && interHi - interLo >= 10) {
@@ -321,10 +439,10 @@
       if (val >= lo && val <= hi) {
         const mid = (lo + hi) / 2;
         const half = Math.max(1, (hi - lo) / 2);
-        return 100 - (Math.abs(val - mid) / half) * 8;
+        return 100 - (Math.abs(val - mid) / half) * 6;
       }
       const dist = val < lo ? (lo - val) : (val - hi);
-      return Math.max(0, 92 - dist * 2.6);
+      return Math.max(0, 86 - dist * 3.0);
     }
 
     function scoreCandidate(opt, prefs, ctx) {
@@ -336,26 +454,26 @@
       const gAdj = scoring.goalAdjust?.[goal] || {};
       const target = ctx.target;
 
-      // 1. Scenario fit (30%)
-      const scenarioScore = opt.scenarioFit != null ? opt.scenarioFit : (opt.ref ? 92 : 95);
+      // 1. Dynamic scenario fit (30%)
+      const scenarioScore = computeDynamicScenarioFit(opt, ctx.inputFacts, ctx.rawNorm);
 
       // 2. Psychological reward match (25%)
       const targetRewards = ctx.targetRewards || [];
-      let rewardScore = 65;
+      let rewardScore = 62;
       if (targetRewards.length && Array.isArray(opt.reward)) {
         const matched = opt.reward.filter(r => targetRewards.includes(r)).length;
-        rewardScore = matched > 0 ? Math.min(100, 72 + matched * 18) : 50;
+        rewardScore = matched > 0 ? Math.min(100, 72 + matched * 18) : 48;
       }
-      // Emotional personality boosts warmth inside reward/empathy dimension
       if (target.warmthWeight > 1.0) {
-        rewardScore = Math.min(100, rewardScore * 0.65 + (opt.warmth || 70) * 0.35 * Math.min(1.2, target.warmthWeight));
+        rewardScore = Math.min(100, rewardScore * 0.62 + (opt.warmth || 70) * 0.38 * Math.min(1.2, target.warmthWeight));
       }
 
-      // 3. Surprise sweet-spot bell-curve (20%)
-      const surpriseScore = scoreSurprise(opt.surprise ?? 45, target.lo, target.hi);
+      // 3. Surprise sweet-spot bell-curve (20% — can be ablated via ctx.disableSurprise)
+      const surpriseScore = ctx.disableSurprise ? 0 : scoreSurprise(opt.surprise ?? 45, target.lo, target.hi);
+      const surpriseWeight = ctx.disableSurprise ? 0 : weights.surprise;
 
       // 4. Stage + personality + goal profile match (15%)
-      let profileScore = 68;
+      let profileScore = 66;
       if (stage >= 3 && opt.stageMin === stage) profileScore += 18;
       else if (stage === 2 && opt.stageMin === 2) profileScore += 8;
 
@@ -376,16 +494,18 @@
       // 5. Engagement potential (10%)
       const engagementScore = clamp(opt.engagement ?? 75, 0, 100);
 
-      return (
+      const total = (
         scenarioScore * weights.scenario +
         rewardScore * weights.reward +
-        surpriseScore * weights.surprise +
+        surpriseScore * surpriseWeight +
         profileScore * weights.profile +
         engagementScore * weights.engagement
       );
+      return { total, scenarioScore, surpriseScore };
     }
 
     function filterAndRank(options, prefs, ctx) {
+      const tFilter0 = performance.now();
       const stage = Number(prefs?.stage) || 1;
       const minClarity = scoring.hardFilters?.minClarity ?? 55;
       const maxSensSurprise = scoring.hardFilters?.maxSurpriseOnSensitive ?? 40;
@@ -396,31 +516,48 @@
 
       const seen = new Set();
       const filtered = [];
+      let factRejected = 0;
+
       for (const opt of options) {
         if (!opt || !opt.id || !opt.primary) continue;
         if (seen.has(opt.id)) continue;
-        // Hard priority filters (cannot be offset by other scores)
         if (opt.stageMin > stage) continue;
         if ((opt.clarity ?? 90) < minClarity) continue;
         if (isSensitive && scoring.hardFilters?.forbidFunOnSensitive) {
           if (opt.direction === 'fun' || (opt.surprise ?? 0) > maxSensSurprise) continue;
           if ((opt.technique || []).some(t => t === 'teasing' || t === 'exaggeration' || t === 'flirting')) continue;
         }
+        // Layer-1 Hard Factual Filter (cannot be offset by high scores)
+        if (!passesFactFilter(opt, ctx?.inputFacts)) {
+          factRejected++;
+          continue;
+        }
         seen.add(opt.id);
         filtered.push(opt);
       }
+      const filterMs = performance.now() - tFilter0;
 
-      const enriched = filtered.map(opt => ({
-        ...opt,
-        _score: scoreCandidate(opt, prefs, {
+      const tRank0 = performance.now();
+      const enriched = filtered.map(opt => {
+        const sc = scoreCandidate(opt, prefs, {
           target: { ...target, isSensitive },
-          targetRewards: ctx?.targetRewards || []
-        })
-      }));
+          targetRewards: ctx?.targetRewards || [],
+          inputFacts: ctx?.inputFacts,
+          rawNorm: ctx?.rawNorm,
+          disableSurprise: Boolean(ctx?.disableSurprise)
+        });
+        return {
+          ...opt,
+          _score: sc.total,
+          _scenarioFit: sc.scenarioScore,
+          _inSweetSpot: (opt.surprise ?? 45) >= target.lo && (opt.surprise ?? 45) <= target.hi
+        };
+      });
 
-      // Deterministic reproducible sort: score desc, then stable ID asc
       enriched.sort((a, b) => (b._score - a._score) || String(a.id).localeCompare(String(b.id)));
-      return { ranked: enriched, isSensitive, isBoundary, target };
+      const rankMs = performance.now() - tRank0;
+
+      return { ranked: enriched, isSensitive, isBoundary, target, factRejected, filterMs, rankMs };
     }
 
     function selectDiverseBatch(ranked, seenSet, prefs, ctx, batchSize = 3) {
@@ -429,7 +566,10 @@
 
       const isSensitive = Boolean(ctx?.isSensitive);
       const isBoundary = Boolean(ctx?.isBoundary);
+      const sceneType = ctx?.sceneType || 'daily';
       const goal = prefs?.goal || 'auto';
+      const target = ctx?.target || computeTargetSweetSpot(prefs, sceneType);
+      const maxQuestions = (isSensitive || sceneType === 'tired') ? 1 : 2;
 
       let slotOrder;
       if (isBoundary) {
@@ -445,27 +585,59 @@
       const usedOpenings = new Set();
       const usedTechniques = new Set();
       const usedRewards = new Set();
+      let questionCount = 0;
 
       function pickForDirection(dirName) {
         const dirSpec = scoring.directionSpecs?.[dirName] || {};
+        const eligibleAll = unseen.filter(cand => !chosenIds.has(cand.id));
+        const hasNonQAll = eligibleAll.some(u => !isQuestionText(u.primary) && !isQuestionText(u.secondary));
+        const qFiltered = eligibleAll.filter(cand => {
+          const candIsQ = isQuestionText(cand.primary) || isQuestionText(cand.secondary);
+          return !(candIsQ && questionCount >= maxQuestions && hasNonQAll);
+        });
+        const basePool = qFiltered.length ? qFiltered : eligibleAll;
+
+        // On normal scenes, prefer exact-direction candidates for natural/heartfelt,
+        // and strictly sweet-spot-first for fun (preferring fun+inSpot, then any inSpot).
+        const isInSpot = c => (c.surprise ?? 45) >= target.lo && (c.surprise ?? 45) <= target.hi;
+        let pool = basePool;
+        if (!isSensitive && !isBoundary) {
+          if (dirName === 'fun') {
+            const funInSpot = basePool.filter(c => c.direction === 'fun' && isInSpot(c));
+            const anyInSpot = basePool.filter(isInSpot);
+            pool = funInSpot.length ? funInSpot : (anyInSpot.length ? anyInSpot : basePool);
+          } else if (dirName === 'natural' || dirName === 'heartfelt') {
+            const exactDirPool = basePool.filter(c => c.direction === dirName);
+            pool = exactDirPool.length ? exactDirPool : basePool;
+          }
+        }
+
         let best = null;
         let bestAdj = -Infinity;
 
-        for (const cand of unseen) {
-          if (chosenIds.has(cand.id)) continue;
+        for (const cand of pool) {
           let adj = cand._score || 0;
 
-          // Strong preference for matching direction slot
-          if (cand.direction === dirName) adj += 32;
-          else if (dirSpec.preferredTechniques?.some(t => (cand.technique || []).includes(t))) adj += 10;
+          // Sweet-spot priority: prevent direction bonus from overriding sweet-spot accuracy!
+          const inSpot = (cand.surprise ?? 45) >= target.lo && (cand.surprise ?? 45) <= target.hi;
+          if (dirName === 'fun') {
+            if (inSpot) adj += 26;
+            else adj -= 12;
+          } else if (inSpot) {
+            adj += 8;
+          }
+
+          // Direction alignment
+          if (cand.direction === dirName) adj += 18;
+          else if (dirSpec.preferredTechniques?.some(t => (cand.technique || []).includes(t))) adj += 7;
 
           // Diversity bonus for new technique / new reward
-          if ((cand.technique || []).some(t => !usedTechniques.has(t))) adj += 8;
-          if ((cand.reward || []).some(r => !usedRewards.has(r))) adj += 6;
+          if ((cand.technique || []).some(t => !usedTechniques.has(t))) adj += 9;
+          if ((cand.reward || []).some(r => !usedRewards.has(r))) adj += 5;
 
           // Penalize duplicate opening prefix in same 3-card batch
           const openKey = getOpeningKey(cand.primary);
-          if (openKey && usedOpenings.has(openKey)) adj -= 22;
+          if (openKey && usedOpenings.has(openKey)) adj -= 24;
 
           if (adj > bestAdj || (adj === bestAdj && best && String(cand.id) < String(best.id))) {
             bestAdj = adj;
@@ -486,6 +658,7 @@
             : (['natural', 'fun', 'heartfelt'].includes(picked.direction) ? picked.direction : targetDir)
         });
         chosenIds.add(picked.id);
+        if (isQuestionText(picked.primary) || isQuestionText(picked.secondary)) questionCount++;
         const ok = getOpeningKey(picked.primary);
         if (ok) usedOpenings.add(ok);
         for (const t of (picked.technique || [])) usedTechniques.add(t);
@@ -497,27 +670,38 @@
       return { batch: chosen, remaining };
     }
 
-    function matchReply(rawMessage, prefs, manualTopicId) {
+    function matchReply(rawMessage, prefs, manualTopicId, opts) {
+      const tMatch0 = performance.now();
       const trimmed = String(rawMessage || '').trim();
       const normalized = normalizeForMatch(trimmed);
+      const words = tokenizerFn(normalized);
+      const inputFacts = trimmed ? extractFacts(trimmed, normalized, words) : null;
 
       if (manualTopicId) {
         const idx = topicById.get(manualTopicId);
         if (idx !== undefined) {
           const topic = topics[idx];
           const resolved = topic.options.map(o => resolveOption(o, 'reply', topic.name)).filter(Boolean);
-          const { ranked, isSensitive, isBoundary } = filterAndRank(resolved, prefs, {
+          const matchMs = performance.now() - tMatch0;
+          const { ranked, isSensitive, isBoundary, target, factRejected, filterMs, rankMs } = filterAndRank(resolved, prefs, {
             sceneType: topic.sceneType || 'daily',
             safety: Boolean(topic.safety),
-            targetRewards: topic.targetRewards || []
+            targetRewards: topic.targetRewards || [],
+            inputFacts,
+            rawNorm: normalized,
+            disableSurprise: Boolean(opts?.disableSurprise)
           });
           return {
             status: 'matched',
             manual: true,
             confidence: 'high',
             topic,
+            facts: inputFacts,
+            targetSweetSpot: target,
             safety: isSensitive,
             isBoundary,
+            factRejected,
+            timing: { matchMs, filterMs, rankMs },
             options: ranked
           };
         }
@@ -527,7 +711,6 @@
         return { status: 'empty', options: [] };
       }
 
-      // Check ambiguous short inputs first
       if (ambiguousMap[normalized]) {
         const info = ambiguousMap[normalized];
         const suggestions = (info.suggestions || [])
@@ -537,11 +720,11 @@
           status: 'ambiguous',
           reason: info.reason,
           suggestions,
+          facts: inputFacts,
           options: []
         };
       }
 
-      const words = tokenizerFn(normalized);
       const hasQuestionPunc = qPunc.some(p => trimmed.includes(p));
       const hasSecondPerson = words.some(w => qSecondTokens.has(w)) || qSecondChars.some(c => trimmed.includes(c));
       const hasFirstPerson = words.some(w => qFirstTokens.has(w)) || qFirstChars.some(c => trimmed.includes(c));
@@ -549,7 +732,7 @@
         qEndChars.some(c => trimmed.replace(/[?？!！。.\s]+$/, '').endsWith(c));
       const isQuestionToUser = (hasQuestionPunc || endsWithQuestion || hasSecondPerson) && !hasFirstPerson;
 
-      const hits = new Map(); // topicIdx -> { score, priority, specificity, isNegKey }
+      const hits = new Map();
       let sawNegatedPositive = false;
 
       function recordHit(idx, score, priority, specificity, isNegKey) {
@@ -570,17 +753,15 @@
         }
       }
 
-      // 1. Pattern rules (numbers, currency bargains, family illness, etc.)
+      // 1. Pattern rules
       for (const pr of patternRules) {
         if (pr.re.test(trimmed) || pr.re.test(normalized)) {
           const idx = topicById.get(pr.targetTopicId);
-          if (idx !== undefined) {
-            recordHit(idx, pr.score, pr.priority, 3, false);
-          }
+          if (idx !== undefined) recordHit(idx, pr.score, pr.priority, 3, false);
         }
       }
 
-      // 2. Word n-gram exact lookup (O(words * maxWordKeyLen))
+      // 2. Word n-gram lookup
       for (let i = 0; i < words.length; i++) {
         let phrase = '';
         const limit = Math.min(maxWordKeyLen, words.length - i);
@@ -604,13 +785,10 @@
               }
             }
 
-            // Guard: "kamu capek nggak" asks about user, not sender being tired
             const tid = topics[entry.topicIdx]?.id;
             if (tid === 'tired' && hasSecondPerson && !hasFirstPerson && (words[i + n] === 'nggak' || hasQuestionPunc)) {
               const qIdx = topicById.get('ask_you_tired');
-              if (qIdx !== undefined) {
-                recordHit(qIdx, 26, topics[qIdx].priority || 78, 2, false);
-              }
+              if (qIdx !== undefined) recordHit(qIdx, 26, topics[qIdx].priority || 88, 2, false);
               continue;
             }
 
@@ -620,7 +798,7 @@
         }
       }
 
-      // 3. Non-space script keys (Chinese / Thai / Japanese)
+      // 3. Non-space script keys
       if (hasNonSpaceScript(normalized)) {
         for (let i = 0; i < scriptKeys.length; i++) {
           const entry = scriptKeys[i];
@@ -636,14 +814,12 @@
         }
       }
 
-      // 4. Compound multi-intent rules (e.g., tired + insomnia -> tired_insomnia)
+      // 4. Compound rules
       const hitTopicIds = new Set([...hits.keys()].map(idx => topics[idx].id));
       for (const cr of (rules.compoundRules || [])) {
         if (cr.requireTopics.every(reqId => hitTopicIds.has(reqId))) {
           const targetIdx = topicById.get(cr.targetTopicId);
-          if (targetIdx !== undefined) {
-            recordHit(targetIdx, 120, Math.max(92, topics[targetIdx].priority || 92), 4, false);
-          }
+          if (targetIdx !== undefined) recordHit(targetIdx, 120, Math.max(92, topics[targetIdx].priority || 92), 4, false);
         }
       }
 
@@ -651,6 +827,7 @@
         return {
           status: 'unmatched',
           negated: sawNegatedPositive,
+          facts: inputFacts,
           reason: sawNegatedPositive
             ? (settings.ui?.negatedTitle || '检测到否定表达，暂不按相反情绪推荐。')
             : (settings.ui?.unmatchedTitle || '暂时没找到直接匹配的情境。'),
@@ -673,11 +850,15 @@
         ? 'high'
         : (bestEntry[1].score >= (rules.lowConfidenceThreshold || 6) ? 'medium' : 'low');
 
+      const matchMs = performance.now() - tMatch0;
       const resolved = bestTopic.options.map(o => resolveOption(o, 'reply', bestTopic.name)).filter(Boolean);
-      const { ranked, isSensitive, isBoundary } = filterAndRank(resolved, prefs, {
+      const { ranked, isSensitive, isBoundary, target, factRejected, filterMs, rankMs } = filterAndRank(resolved, prefs, {
         sceneType: bestTopic.sceneType || 'daily',
         safety: Boolean(bestTopic.safety),
-        targetRewards: bestTopic.targetRewards || []
+        targetRewards: bestTopic.targetRewards || [],
+        inputFacts,
+        rawNorm: normalized,
+        disableSurprise: Boolean(opts?.disableSurprise)
       });
 
       return {
@@ -686,8 +867,12 @@
         confidence,
         topic: bestTopic,
         secondaryTopics: rankedTopics.slice(1, 3).map(e => topics[e[0]]),
+        facts: inputFacts,
+        targetSweetSpot: target,
         safety: isSensitive,
         isBoundary,
+        factRejected,
+        timing: { matchMs, filterMs, rankMs },
         options: ranked
       };
     }
@@ -707,7 +892,7 @@
       }
 
       const resolved = rawOptions.map(o => resolveOption(o, 'opener', o._label)).filter(Boolean);
-      const { ranked, isSensitive, isBoundary } = filterAndRank(resolved, prefs, {
+      const { ranked, isSensitive, isBoundary, target } = filterAndRank(resolved, prefs, {
         sceneType: scenario.sceneType || 'daily',
         safety: false,
         targetRewards: scenario.targetRewards || []
@@ -716,6 +901,7 @@
       return {
         status: ranked.length ? 'matched' : 'unmatched',
         scenario,
+        targetSweetSpot: target,
         safety: isSensitive,
         isBoundary,
         options: ranked
@@ -731,12 +917,12 @@
         const intent = intents.find(it => it.id === manualIntentId);
         if (intent) {
           const resolved = (intent.options || []).map(o => resolveOption(o, 'polish', intent.label)).filter(Boolean);
-          const { ranked, isSensitive, isBoundary } = filterAndRank(resolved, prefs, {
+          const { ranked, isSensitive, isBoundary, target } = filterAndRank(resolved, prefs, {
             sceneType: intent.sceneType || 'daily',
             safety: Boolean(intent.safety),
             targetRewards: intent.targetRewards || []
           });
-          return { status: 'matched', manual: true, intent, safety: isSensitive, isBoundary, options: ranked };
+          return { status: 'matched', manual: true, intent, targetSweetSpot: target, safety: isSensitive, isBoundary, options: ranked };
         }
       }
 
@@ -767,7 +953,7 @@
       }
 
       const resolved = (bestIntent.options || []).map(o => resolveOption(o, 'polish', bestIntent.label)).filter(Boolean);
-      const { ranked, isSensitive, isBoundary } = filterAndRank(resolved, prefs, {
+      const { ranked, isSensitive, isBoundary, target } = filterAndRank(resolved, prefs, {
         sceneType: bestIntent.sceneType || 'daily',
         safety: Boolean(bestIntent.safety),
         targetRewards: bestIntent.targetRewards || []
@@ -777,10 +963,25 @@
         status: 'matched',
         manual: false,
         intent: bestIntent,
+        targetSweetSpot: target,
         safety: isSensitive,
         isBoundary,
         options: ranked
       };
+    }
+
+    function searchPhrases(query, opts) {
+      const terms = normalizeBase(String(query || '').trim()).split(/\s+/).filter(Boolean);
+      const catId = opts?.categoryId || '';
+      const stageMin = Number(opts?.stageMin || 0);
+      const out = [];
+      for (const p of phraseMap.values()) {
+        if (catId && p.categoryId !== catId) continue;
+        if (stageMin && p.stageMin !== stageMin) continue;
+        if (terms.length && !terms.every(t => p._searchBlob.includes(t))) continue;
+        out.push(p);
+      }
+      return out;
     }
 
     return {
@@ -790,12 +991,14 @@
       phraseMap,
       normalizeBase,
       normalizeForMatch,
+      extractFacts,
       resolveTextFields: obj => resolveTextFields(obj, settings),
       computeTargetSweetSpot,
       selectDiverseBatch,
       matchReply,
       getOpeners,
-      matchPolish
+      matchPolish,
+      searchPhrases
     };
   }
 
