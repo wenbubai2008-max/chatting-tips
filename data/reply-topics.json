@@ -582,7 +582,8 @@
           "recognition"
         ]
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "woke",
@@ -5751,8 +5752,69 @@
           "empathy",
           "recognition"
         ]
+      },
+      {
+        "optionId": "rep-workrant-02",
+        "direction": "understanding",
+        "stageMin": 1,
+        "text": {
+          "id": "Dengarnya aja udah bikin capek. Wajar banget kalau kamu kesal hari ini, nggak usah dipendam sendiri.",
+          "zh": "听着就让人觉得心累。今天遇到这种事生气太正常了，不用一个人憋着。"
+        },
+        "surprise": 20,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "comfort"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-workrant-03",
+        "direction": "accompany",
+        "stageMin": 1,
+        "text": {
+          "id": "Sabar ya, hari ini emang berat banget rasanya. Aku di sini kalau kamu masih mau cerita atau sekadar buang unek-unek.",
+          "zh": "辛苦了，今天确实挺让人消耗的。如果你还想接着吐槽或者说说话，我都在这儿听着。"
+        },
+        "surprise": 22,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ]
+      },
+      {
+        "optionId": "rep-workrant-04",
+        "direction": "support",
+        "stageMin": 1,
+        "text": {
+          "id": "Kalau udah selesai nanti, coba istirahat sebentar dan lepasin dulu pikiran soal kerjaan. Jangan sampai kebawa stres terus.",
+          "zh": "忙完手头先让自己喘口气吧，今晚尽量别再反复想这些烦心事了，别让别人的问题继续消耗你。"
+        },
+        "surprise": 24,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 70,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "support"
+        ]
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "ask_you_where",
@@ -7251,8 +7313,8 @@
         "stageMin": 1,
         "direction": "natural",
         "text": {
-          "id": "Hai, nggak perlu dipikirin chat yang kemarin ya. Tiba-tiba ingat sesuatu yang lucu aja jadi kepikiran kamu.",
-          "zh": "嗨，昨天的消息不用在意啦。刚好想到件挺好玩的事，顺手跟你分享一下。"
+          "id": "Halo, santai aja ya kalau tadi lagi sibuk. Kebetulan aku lagi kepikiran sesuatu yang seru, mau cerita dikit.",
+          "zh": "嗨，刚才忙的话不用在意啦。刚好想到件挺好玩的事，顺手跟你分享一下。"
         },
         "surprise": 34,
         "warmth": 78,
@@ -7267,7 +7329,8 @@
           "curiosity"
         ]
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "slow_reply",
@@ -7424,7 +7487,8 @@
       {
         "ref": "chat-415"
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "awkward_silence",
@@ -11805,7 +11869,8 @@
       {
         "ref": "chat-065"
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "concert_event",

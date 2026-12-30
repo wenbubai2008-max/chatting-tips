@@ -518,7 +518,8 @@
           "id": "Hari ini pasti berat banget sampai pikiran belum mau berhenti. Nggak perlu maksa tidur, aku temenin sebentar sampai kamu tenang ya."
         }
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "woke",
@@ -5247,8 +5248,66 @@
         "text": {
           "id": "Wajar banget kamu kesal, beban kerja kayak gitu emang bikin capek hati. Kalau mau cerita lagi aku dengerin ya."
         }
+      },
+      {
+        "optionId": "rep-workrant-02",
+        "direction": "understanding",
+        "stageMin": 1,
+        "surprise": 20,
+        "warmth": 90,
+        "clarity": 96,
+        "engagement": 74,
+        "reward": [
+          "understanding",
+          "comfort"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Dengarnya aja udah bikin capek. Wajar banget kalau kamu kesal hari ini, nggak usah dipendam sendiri."
+        }
+      },
+      {
+        "optionId": "rep-workrant-03",
+        "direction": "accompany",
+        "stageMin": 1,
+        "surprise": 22,
+        "warmth": 92,
+        "clarity": 96,
+        "engagement": 76,
+        "reward": [
+          "comfort",
+          "security"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Sabar ya, hari ini emang berat banget rasanya. Aku di sini kalau kamu masih mau cerita atau sekadar buang unek-unek."
+        }
+      },
+      {
+        "optionId": "rep-workrant-04",
+        "direction": "support",
+        "stageMin": 1,
+        "surprise": 24,
+        "warmth": 88,
+        "clarity": 96,
+        "engagement": 70,
+        "reward": [
+          "comfort",
+          "understanding"
+        ],
+        "technique": [
+          "support"
+        ],
+        "text": {
+          "id": "Kalau udah selesai nanti, coba istirahat sebentar dan lepasin dulu pikiran soal kerjaan. Jangan sampai kebawa stres terus."
+        }
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "ask_you_where",
@@ -6647,10 +6706,11 @@
           "curiosity"
         ],
         "text": {
-          "id": "Hai, nggak perlu dipikirin chat yang kemarin ya. Tiba-tiba ingat sesuatu yang lucu aja jadi kepikiran kamu."
+          "id": "Halo, santai aja ya kalau tadi lagi sibuk. Kebetulan aku lagi kepikiran sesuatu yang seru, mau cerita dikit."
         }
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "slow_reply",
@@ -6793,7 +6853,8 @@
       {
         "ref": "chat-415"
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "awkward_silence",
@@ -10823,7 +10884,8 @@
       {
         "ref": "chat-065"
       }
-    ]
+    ],
+    "safety": true
   },
   {
     "id": "concert_event",

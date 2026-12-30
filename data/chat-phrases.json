@@ -2120,7 +2120,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "covering_others"
+      ]
     },
     {
       "id": "chat-065",
@@ -9222,7 +9225,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "revisions"
+      ]
     },
     {
       "id": "chat-282",
@@ -22542,7 +22548,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "after_hours_msg"
+      ]
     },
     {
       "id": "chat-692",
@@ -22572,7 +22581,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "want_resign"
+      ]
     },
     {
       "id": "chat-693",
@@ -22640,7 +22652,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "revisions"
+      ]
     },
     {
       "id": "chat-695",
@@ -22670,7 +22685,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "blamed"
+      ]
     },
     {
       "id": "chat-696",
@@ -22700,7 +22718,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "empty_promise"
+      ]
     },
     {
       "id": "chat-697",
@@ -22730,7 +22751,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "public_scold"
+      ]
     },
     {
       "id": "chat-698",
@@ -22760,7 +22784,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "meeting"
+      ]
     },
     {
       "id": "chat-699",
@@ -29592,7 +29619,10 @@
       "subject": "any",
       "timeState": "any",
       "polarity": "affirmative",
-      "intent": "share"
+      "intent": "share",
+      "requires": [
+        "dinner_explain"
+      ]
     },
     {
       "id": "chat-911",

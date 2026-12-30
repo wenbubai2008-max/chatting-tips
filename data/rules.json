@@ -463,6 +463,14 @@
         "otw"
       ],
       "targetTopicId": "rain_commute"
+    },
+    {
+      "id": "late_reply_and_missed_call",
+      "requireTopics": [
+        "late_reply_sorry",
+        "missed_call"
+      ],
+      "targetTopicId": "missed_call"
     }
   ],
   "patternRules": [
@@ -1036,7 +1044,7 @@
     },
     {
       "id": "busy_working_id_zh",
-      "pattern": "\\blagi\\s+kerja\\b|在上班|在公司上班|上班呢|忙得不可开交",
+      "pattern": "\\blagi\\s+kerja\\b|在上班|在公司上班|在公司工作|上班呢|忙得不可开交",
       "flags": "i",
       "targetTopicId": "busy",
       "score": 40,
@@ -1105,6 +1113,38 @@
       "targetTopicId": "shopping_spree",
       "score": 40,
       "priority": 76
+    },
+    {
+      "id": "work_rant_general_zh",
+      "pattern": "(?:老板|领导|主管|上司|同事|客户).{0,10}(?:态度|太差|费劲|画饼|画大饼|开会|会议|糟心|烦|气|崩溃|离谱|难缠)|工作.{0,6}(?:糟心|破事|太烦|崩溃)|职场.{0,6}(?:破事|烦)",
+      "flags": "",
+      "targetTopicId": "work_rant",
+      "score": 44,
+      "priority": 96
+    },
+    {
+      "id": "work_rant_general_id",
+      "pattern": "\\b(?:atasan|bos|klien|rekan\\s+kerja)\\b.{0,18}\\b(?:bad\\s+mood|nyebelin|ribet|bikin\\s+pusing|parah|malesin|stres)\\b",
+      "flags": "i",
+      "targetTopicId": "work_rant",
+      "score": 44,
+      "priority": 96
+    },
+    {
+      "id": "jealous_general_zh",
+      "pattern": "对谁都.{0,4}(?:这么|这样)|跟很多人.{0,4}聊|对别人也.{0,6}(?:这样|这么|温柔|甜|好)",
+      "flags": "",
+      "targetTopicId": "jealous",
+      "score": 42,
+      "priority": 84
+    },
+    {
+      "id": "jealous_general_id",
+      "pattern": "\\b(?:perhatian|manis|baik)\\s+ke\\s+orang\\s+lain\\b|\\bchat\\s+orang\\s+lain\\b",
+      "flags": "i",
+      "targetTopicId": "jealous",
+      "score": 42,
+      "priority": 84
     }
   ],
   "ambiguousShortInputs": {
@@ -1448,6 +1488,46 @@
       {
         "id": "pet",
         "pattern": "猫|狗|宠物|\\bkucing\\b|\\banjing\\b|\\banabul\\b",
+        "flags": "i"
+      },
+      {
+        "id": "empty_promise",
+        "pattern": "画饼|画大饼|空头支票|空话|\\bjanji\\s+kosong\\b|\\bpemberi\\s+harapan\\b",
+        "flags": "i"
+      },
+      {
+        "id": "want_resign",
+        "pattern": "想辞职|想离职|辞职|离职|\\bpengen\\s+resign\\b|\\bmau\\s+resign\\b",
+        "flags": "i"
+      },
+      {
+        "id": "blamed",
+        "pattern": "甩锅|背锅|\\bdisalahin\\b|\\bdilempar\\s+tanggung\\s+jawab\\b",
+        "flags": "i"
+      },
+      {
+        "id": "public_scold",
+        "pattern": "当众|大家面前|甩脸色|\\bdi\\s+depan\\s+orang\\b|\\bdi\\s+depan\\s+umum\\b",
+        "flags": "i"
+      },
+      {
+        "id": "after_hours_msg",
+        "pattern": "下班.{0,6}(?:工作群|消息|轰炸)|\\bchat\\s+kerja\\s+pas\\s+pulang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "revisions",
+        "pattern": "改了.{0,4}版|反复改|说改就改|一直改|\\brevisi\\s+terus\\b|\\bganti\\s+terus\\b",
+        "flags": "i"
+      },
+      {
+        "id": "covering_others",
+        "pattern": "替别人收尾|收拾烂摊子|擦屁股|\\bberesin\\s+kerjaan\\s+orang\\b",
+        "flags": "i"
+      },
+      {
+        "id": "dinner_explain",
+        "pattern": "聚餐|吃饭|\\bmakan\\s+bareng\\b",
         "flags": "i"
       }
     ],
