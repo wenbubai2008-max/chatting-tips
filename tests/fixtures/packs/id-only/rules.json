@@ -1975,6 +1975,46 @@
       "targetTopicId": "after_date_agreed_next",
       "score": 70,
       "priority": 112
+    },
+    {
+      "id": "stop_contact_v263_pat",
+      "pattern": "\\bjangan\\s+(?:hubungi|chat|kontak|cari)\\s+(?:aku\\s+)?lagi\\b",
+      "flags": "i",
+      "targetTopicId": "stop_contact",
+      "score": 80,
+      "priority": 120
+    },
+    {
+      "id": "stop_invite_pat",
+      "pattern": "\\bjangan\\s+(?:ajak|ngajak)\\s+(?:aku\\s+)?(?:lagi|keluar|ketemu)?\\b",
+      "flags": "i",
+      "targetTopicId": "stop_contact",
+      "score": 78,
+      "priority": 119
+    },
+    {
+      "id": "reject_invite_pat",
+      "pattern": "\\b(?:nggak|gak|ga|tidak|engga|belum)\\s+(?:mau|pengen|pengin|bisa|tertarik)\\s+(?:makan|sarapan|nonton|ngopi|minum|main|jalan(?:-jalan)?|nongkrong|belanja|ketemu|ketemuan|telepon(?:an)?|telpon(?:an)?|call|liburan|trip)\\s+(?:bareng|sama)\\s+(?:kamu|lu)\\b|\\b(?:nggak|gak|ga|tidak|engga)\\s+(?:mau|pengen|pengin)\\s+(?:diajak|ketemu|ketemuan|pergi\\s+bareng|makan\\s+bareng|nonton\\s+bareng|ngopi\\s+bareng|main\\s+bareng|jalan\\s+bareng|belanja\\s+bareng|liburan\\s+bareng|teleponan)\\b",
+      "flags": "i",
+      "targetTopicId": "reject_date",
+      "score": 76,
+      "priority": 118
+    },
+    {
+      "id": "temp_reschedule_pat",
+      "pattern": "\\b(?:hari\\s+ini|besok|malam\\s+ini|weekend\\s+ini).{0,16}(?:nggak|gak|ga|tidak)\\s+bisa.{0,12}(?:ganti\\s+hari|lain\\s+kali|reschedule|kapan-kapan)\\b",
+      "flags": "i",
+      "targetTopicId": "date_reschedule",
+      "score": 75,
+      "priority": 117
+    },
+    {
+      "id": "just_added_nervous_pat",
+      "pattern": "\\bbaru\\s+(?:kenal|save\\s+kontak|add).{0,16}(?:gugup|grogi|malu|deg-degan|canggung)\\b",
+      "flags": "i",
+      "targetTopicId": "just_added_contact",
+      "score": 74,
+      "priority": 116
     }
   ],
   "ambiguousShortInputs": {
@@ -2191,7 +2231,7 @@
       },
       {
         "id": "stop_contact",
-        "pattern": "\\bjangan\\s+chat\\s+aku\\s+lagi\\b|\\bjangan\\s+hubungi\\s+aku\\s+lagi\\b|\\bstop\\s+(?:chat|cari)\\s+aku\\b|\\bjangan\\s+cari\\s+aku\\s+lagi\\b|\\bjangan\\s+gangguin\\s+aku\\s+lagi\\b",
+        "pattern": "\\bjangan\\s+(?:hubungi|chat|kontak|cari|ganggu)\\s+(?:aku\\s+)?lagi\\b|\\bblock\\s+aku\\b|\\bhapus\\s+kontak\\b",
         "flags": "i"
       },
       {
@@ -2662,6 +2702,16 @@
       {
         "id": "received_location",
         "pattern": "\\bshareloc\\b|\\bfix\\s+ya\\b|\\budah\\s+sampai\\s+di\\s+lokasi\\b|\\blokasi\\s+udah\\s+dikirim\\b",
+        "flags": "i"
+      },
+      {
+        "id": "stop_invite",
+        "pattern": "\\bjangan\\s+(?:ajak|ngajak)\\s+(?:aku\\s+)?(?:lagi|keluar|ketemu)?\\b",
+        "flags": "i"
+      },
+      {
+        "id": "reject_invite",
+        "pattern": "\\b(?:nggak|gak|ga|tidak|engga|belum)\\s+(?:mau|pengen|pengin|bisa|tertarik)\\s+(?:makan|sarapan|nonton|ngopi|minum|main|jalan(?:-jalan)?|nongkrong|belanja|ketemu|ketemuan|telepon(?:an)?|telpon(?:an)?|call|liburan|trip)\\s+(?:bareng|sama)\\s+(?:kamu|lu)\\b|\\b(?:nggak|gak|ga|tidak|engga)\\s+(?:mau|pengen|pengin)\\s+(?:diajak|ketemu|ketemuan|pergi\\s+bareng|makan\\s+bareng|nonton\\s+bareng|ngopi\\s+bareng|main\\s+bareng|jalan\\s+bareng|belanja\\s+bareng|liburan\\s+bareng|teleponan)\\b",
         "flags": "i"
       }
     ],

@@ -303,6 +303,18 @@
       if (facts.has('cancelled_meet')) {
         eventState = 'cancelled';
       }
+      // V2.6.3 Systemic Intent Priority: stop_contact / stop_invite / reject_invite / reject_meet
+      // strictly override ALL invite_* facts before candidate filtering & ranking!
+      if (facts.has('stop_contact') || facts.has('stop_invite') || facts.has('reject_invite') || facts.has('reject_meet')) {
+        for (const f of [...facts]) {
+          if (f.startsWith('invite_')) facts.delete(f);
+        }
+        if (facts.has('reject_invite')) {
+          facts.delete('dont_want_eat');
+          facts.delete('meal_planned');
+        }
+        if (eventState === 'unknown' || eventState === 'planned') eventState = 'cancelled';
+      }
       if (facts.has('meet_pre_nervous')) {
         facts.delete('meet_after');
         if (eventState === 'unknown') eventState = 'planned';
@@ -375,6 +387,7 @@
       if (timeOfDay !== 'unknown') facts.add(`tod:${timeOfDay}`);
 
       const polarity = (
+        facts.has('stop_contact') || facts.has('stop_invite') || facts.has('reject_invite') || facts.has('reject_meet') ||
         eventState === 'cancelled' ||
         resultState === 'negative' ||
         facts.has('no_raise') ||
