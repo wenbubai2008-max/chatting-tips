@@ -1,92 +1,70 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "scenarios": [
     {
       "id": "new",
       "label": "刚刚认识",
       "subtitle": "自然开场，不尴尬、不冒犯",
       "icon": "wave",
+      "sceneType": "daily",
       "options": [
-        {
-          "ref": "chat-001",
-          "tone": "好奇",
-          "level": 1
-        },
-        {
-          "ref": "chat-002",
-          "tone": "轻松",
-          "level": 1
-        },
-        {
-          "ref": "chat-006",
-          "tone": "好奇",
-          "level": 1
-        },
-        {
-          "ref": "chat-007",
-          "tone": "自然",
-          "level": 1
-        },
-        {
-          "ref": "chat-161",
-          "tone": "有趣",
-          "level": 1
-        },
-        {
-          "ref": "chat-162",
-          "tone": "有趣",
-          "level": 1
-        },
-        {
-          "ref": "chat-081",
-          "tone": "走心",
-          "level": 1
-        },
-        {
-          "ref": "chat-214",
-          "tone": "互动",
-          "level": 1
-        },
-        {
-          "ref": "chat-219",
-          "tone": "轻松",
-          "level": 1
-        },
+        { "ref": "chat-001" },
+        { "ref": "chat-006" },
+        { "ref": "chat-007" },
+        { "ref": "chat-136" },
+        { "ref": "chat-316" },
+        { "ref": "chat-318" },
+        { "ref": "chat-319" },
+        { "ref": "chat-321" },
+        { "ref": "chat-324" },
+        { "ref": "chat-325" },
+        { "ref": "chat-326" },
+        { "ref": "chat-327" },
+        { "ref": "chat-329" },
         {
           "optionId": "open-new-01",
-          "level": 1,
-          "tone": "自然",
-          "id": "Halo! Senang bisa kenalan sama kamu. Minggu ini lagi sibuk apa nih?",
-          "zh": "你好呀！很高兴认识你。这周都在忙些什么呢？"
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Halo! Senang bisa kenalan sama kamu. Minggu ini lagi sibuk apa nih?",
+            "zh": "你好呀！很高兴认识你。这周都在忙些什么呢？"
+          },
+          "surprise": 38,
+          "warmth": 80,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": ["attention", "participation"],
+          "technique": ["detail", "curiosity"]
         },
         {
           "optionId": "open-new-02",
-          "level": 2,
-          "tone": "有趣",
-          "id": "Kalau hari ini kamu dikasih waktu kosong 2 jam tanpa gangguan, paling pengen ngapain?",
-          "zh": "如果今天白给你两小时完全没人打扰的时间，你最想干嘛？"
-        },
-        {
-          "ref": "chat-298",
-          "tone": "有趣",
-          "level": 1
-        },
-        {
-          "ref": "chat-299",
-          "tone": "轻松",
-          "level": 1
-        },
-        {
-          "ref": "chat-136",
-          "tone": "请教",
-          "level": 1
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Kalau hari ini kamu dikasih waktu kosong 2 jam tanpa gangguan, paling pengen ngapain?",
+            "zh": "如果今天白给你两小时完全没人打扰的时间，你最想干嘛？"
+          },
+          "surprise": 64,
+          "warmth": 76,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": ["curiosity", "expression", "joy"],
+          "technique": ["imagination", "choice"]
         },
         {
           "optionId": "open-new-03",
-          "level": 3,
-          "tone": "暧昧",
-          "id": "Dari sekian banyak orang yang baru kenal, entah kenapa ngobrol sama kamu rasanya paling nggak perlu jaim. 😄",
-          "zh": "明明才认识不久，不知道为什么跟你聊天就是最不用端着。"
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Dari sekian banyak orang yang baru kenal, entah kenapa ngobrol sama kamu rasanya paling nggak perlu jaim. 😄",
+            "zh": "明明才认识不久，不知道为什么跟你聊天就是最不用端着。"
+          },
+          "surprise": 58,
+          "warmth": 86,
+          "clarity": 92,
+          "engagement": 82,
+          "reward": ["specialness", "appreciation"],
+          "technique": ["recognition", "flirting"]
         }
       ]
     },
@@ -95,87 +73,53 @@
       "label": "久未联系",
       "subtitle": "轻松重新搭话，不责备、不尴尬",
       "icon": "clock",
+      "sceneType": "cooling",
       "options": [
-        {
-          "ref": "chat-011",
-          "tone": "自然",
-          "level": 1
-        },
-        {
-          "ref": "chat-014",
-          "tone": "坦诚",
-          "level": 1
-        },
-        {
-          "ref": "chat-013",
-          "tone": "关心",
-          "level": 2
-        },
-        {
-          "ref": "chat-016",
-          "tone": "体贴",
-          "level": 1
-        },
-        {
-          "ref": "chat-018",
-          "tone": "坦诚",
-          "level": 2
-        },
-        {
-          "ref": "chat-019",
-          "tone": "有趣",
-          "level": 2
-        },
-        {
-          "ref": "chat-201",
-          "tone": "好奇",
-          "level": 2
-        },
-        {
-          "ref": "chat-202",
-          "tone": "互动",
-          "level": 2
-        },
-        {
-          "ref": "chat-017",
-          "tone": "关心",
-          "level": 2
-        },
-        {
-          "ref": "chat-020",
-          "tone": "直球",
-          "level": 3
-        },
+        { "ref": "chat-011" },
+        { "ref": "chat-014" },
+        { "ref": "chat-015" },
+        { "ref": "chat-016" },
+        { "ref": "chat-361" },
+        { "ref": "chat-362" },
+        { "ref": "chat-363" },
+        { "ref": "chat-365" },
+        { "ref": "chat-367" },
+        { "ref": "chat-368" },
+        { "ref": "chat-369" },
+        { "ref": "chat-370" },
+        { "ref": "chat-374" },
+        { "ref": "chat-376" },
+        { "ref": "chat-377" },
+        { "ref": "chat-379" },
         {
           "optionId": "open-rec-01",
-          "level": 1,
-          "tone": "轻松",
-          "id": "Halo, udah lama nggak ngobrol! Semoga belakangan ini hari-hari kamu lancar ya.",
-          "zh": "嗨，好久没聊啦！希望你这阵子过得都挺顺的。"
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Halo, udah lama nggak ngobrol! Semoga belakangan ini hari-hari kamu lancar ya.",
+            "zh": "嗨，好久没聊啦！希望你这阵子过得都挺顺的。"
+          },
+          "surprise": 32,
+          "warmth": 82,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": ["attention", "security"],
+          "technique": ["detail", "empathy"]
         },
         {
           "optionId": "open-rec-02",
-          "level": 1,
-          "tone": "好奇",
-          "id": "Tiba-tiba keinget kita udah lama nggak chat. Belakangan lagi ada hal seru apa?",
-          "zh": "突然想起咱们好久没聊天了。最近有什么好玩的事吗？"
-        },
-        {
-          "ref": "chat-278",
-          "tone": "走心",
-          "level": 2
-        },
-        {
-          "ref": "chat-015",
-          "tone": "怀念",
-          "level": 2
-        },
-        {
-          "optionId": "open-rec-03",
-          "level": 4,
-          "tone": "亲密",
-          "id": "Sayang, baru beberapa jam nggak chat aja rasanya udah kayak lama banget. Kerjaan kamu udah agak longgar belum?",
-          "zh": "宝贝，才几个小时没聊怎么感觉过了好久。你手头忙得差不多了吗？"
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, baru beberapa jam nggak chat aja rasanya udah kayak lama banget. Kerjaan kamu udah agak longgar belum?",
+            "zh": "宝贝，才几个小时没聊怎么感觉过了好久。你手头忙得差不多了吗？"
+          },
+          "surprise": 48,
+          "warmth": 92,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": ["specialness", "attention"],
+          "technique": ["flirting", "detail"]
         }
       ]
     },
@@ -184,90 +128,52 @@
       "label": "日常聊天",
       "subtitle": "找个轻松好玩的话题延续感情",
       "icon": "sun",
+      "sceneType": "daily",
       "options": [
-        {
-          "ref": "chat-003",
-          "tone": "有趣",
-          "level": 2
-        },
-        {
-          "ref": "chat-005",
-          "tone": "有趣",
-          "level": 2
-        },
-        {
-          "ref": "chat-211",
-          "tone": "互动",
-          "level": 1
-        },
-        {
-          "ref": "chat-215",
-          "tone": "有趣",
-          "level": 2
-        },
-        {
-          "ref": "chat-216",
-          "tone": "有趣",
-          "level": 1
-        },
-        {
-          "ref": "chat-217",
-          "tone": "轻松",
-          "level": 2
-        },
-        {
-          "ref": "chat-084",
-          "tone": "走心",
-          "level": 1
-        },
-        {
-          "ref": "chat-088",
-          "tone": "暖心",
-          "level": 2
-        },
-        {
-          "ref": "chat-008",
-          "tone": "暧昧",
-          "level": 3
-        },
-        {
-          "ref": "chat-220",
-          "tone": "暧昧",
-          "level": 3
-        },
+        { "ref": "chat-003" },
+        { "ref": "chat-005" },
+        { "ref": "chat-084" },
+        { "ref": "chat-088" },
+        { "ref": "chat-331" },
+        { "ref": "chat-332" },
+        { "ref": "chat-335" },
+        { "ref": "chat-336" },
+        { "ref": "chat-338" },
+        { "ref": "chat-341" },
+        { "ref": "chat-343" },
+        { "ref": "chat-345" },
+        { "ref": "chat-350" },
+        { "ref": "chat-354" },
+        { "ref": "chat-355" },
         {
           "optionId": "open-daily-01",
-          "level": 1,
-          "tone": "轻松",
-          "id": "Hari ini kalau dikasih nilai 1 sampai 10, sejauh ini dapat angka berapa?",
-          "zh": "如果给今天打 1 到 10 分，到现在为止能打几分？"
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Hari ini kalau dikasih nilai 1 sampai 10, sejauh ini dapat angka berapa?",
+            "zh": "如果给今天打 1 到 10 分，到现在为止能打几分？"
+          },
+          "surprise": 54,
+          "warmth": 78,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": ["participation", "expression", "joy"],
+          "technique": ["curiosity", "choice"]
         },
         {
           "optionId": "open-daily-02",
-          "level": 4,
-          "tone": "亲密",
-          "id": "Sayang, hari ini ada cerita seru atau hal kecil yang bikin kamu senyum nggak?",
-          "zh": "宝贝，今天有没有什么好玩的事，或者让你笑出来的小瞬间？"
-        },
-        {
-          "ref": "chat-298",
-          "tone": "有趣",
-          "level": 1
-        },
-        {
-          "ref": "chat-299",
-          "tone": "好奇",
-          "level": 1
-        },
-        {
-          "ref": "chat-300",
-          "tone": "走心",
-          "level": 2
-        },
-        {
-          "ref": "chat-277",
-          "tone": "欣赏",
-          "level": 2
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Sayang, hari ini ada cerita seru atau hal kecil yang bikin kamu senyum nggak?",
+            "zh": "宝贝，今天有没有什么好玩的事，或者让你笑出来的小瞬间？"
+          },
+          "surprise": 44,
+          "warmth": 92,
+          "clarity": 95,
+          "engagement": 86,
+          "reward": ["attention", "expression", "specialness"],
+          "technique": ["detail", "empathy"]
         }
       ]
     },
@@ -276,90 +182,39 @@
       "label": "回复动态",
       "subtitle": "顺着照片、朋友圈自然接话",
       "icon": "spark",
+      "sceneType": "happy",
       "options": [
-        {
-          "ref": "chat-009",
-          "tone": "自然",
-          "level": 1
-        },
-        {
-          "ref": "chat-030",
-          "tone": "好奇",
-          "level": 1
-        },
-        {
-          "ref": "chat-171",
-          "tone": "自然",
-          "level": 1
-        },
-        {
-          "ref": "chat-172",
-          "tone": "好奇",
-          "level": 1
-        },
-        {
-          "ref": "chat-174",
-          "tone": "有趣",
-          "level": 1
-        },
-        {
-          "ref": "chat-175",
-          "tone": "好奇",
-          "level": 1
-        },
-        {
-          "ref": "chat-177",
-          "tone": "欣赏",
-          "level": 1
-        },
-        {
-          "ref": "chat-173",
-          "tone": "有趣",
-          "level": 2
-        },
-        {
-          "ref": "chat-176",
-          "tone": "走心",
-          "level": 2
-        },
-        {
-          "ref": "chat-178",
-          "tone": "有趣",
-          "level": 2
-        },
+        { "ref": "chat-009" },
+        { "ref": "chat-030" },
+        { "ref": "chat-171" },
+        { "ref": "chat-172" },
+        { "ref": "chat-174" },
+        { "ref": "chat-176" },
+        { "ref": "chat-294" },
+        { "ref": "chat-606" },
+        { "ref": "chat-609" },
+        { "ref": "chat-610" },
+        { "ref": "chat-612" },
+        { "ref": "chat-613" },
+        { "ref": "chat-617" },
+        { "ref": "chat-618" },
+        { "ref": "chat-619" },
+        { "ref": "chat-620" },
+        { "ref": "chat-623" },
         {
           "optionId": "open-story-01",
-          "level": 1,
-          "tone": "欣赏",
-          "id": "Foto barusan kelihatan tenang banget suasananya. Itu diambil di mana?",
-          "zh": "刚才那张照片氛围看着好舒服，是在哪儿拍的呀？"
-        },
-        {
-          "optionId": "open-story-02",
-          "level": 4,
-          "tone": "亲密",
-          "id": "Story kamu barusan bikin aku senyum sendiri. Kapan-kapan ajak aku ke sana juga dong sayang.",
-          "zh": "刚看你发的动态我都跟着笑了。宝贝，改天也带我去那儿逛逛呗。"
-        },
-        {
-          "ref": "chat-294",
-          "tone": "自然",
-          "level": 1
-        },
-        {
-          "ref": "chat-295",
-          "tone": "有趣",
-          "level": 1
-        },
-        {
-          "ref": "chat-274",
-          "tone": "欣赏",
-          "level": 1
-        },
-        {
-          "ref": "chat-284",
-          "tone": "暧昧",
-          "level": 3
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Foto barusan kelihatan tenang banget suasananya. Itu diambil di mana?",
+            "zh": "刚才那张照片氛围看着好舒服，是在哪儿拍的呀？"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": ["appreciation", "curiosity"],
+          "technique": ["detail", "curiosity"]
         }
       ]
     },
@@ -368,85 +223,478 @@
       "label": "想约见面",
       "subtitle": "自然提出邀约，给对方留余地",
       "icon": "cup",
+      "sceneType": "daily",
       "options": [
-        {
-          "ref": "chat-091",
-          "tone": "自然",
-          "level": 1
-        },
-        {
-          "ref": "chat-092",
-          "tone": "体贴",
-          "level": 1
-        },
-        {
-          "ref": "chat-094",
-          "tone": "轻松",
-          "level": 2
-        },
-        {
-          "ref": "chat-095",
-          "tone": "体贴",
-          "level": 2
-        },
-        {
-          "ref": "chat-093",
-          "tone": "体贴",
-          "level": 2
-        },
-        {
-          "ref": "chat-212",
-          "tone": "有趣",
-          "level": 2
-        },
+        { "ref": "chat-091" },
+        { "ref": "chat-092" },
+        { "ref": "chat-095" },
+        { "ref": "chat-140" },
+        { "ref": "chat-963" },
+        { "ref": "chat-964" },
+        { "ref": "chat-965" },
+        { "ref": "chat-966" },
+        { "ref": "chat-968" },
+        { "ref": "chat-969" },
+        { "ref": "chat-971" },
+        { "ref": "chat-972" },
+        { "ref": "chat-973" },
+        { "ref": "chat-975" },
+        { "ref": "chat-977" },
+        { "ref": "chat-979" },
+        { "ref": "chat-980" },
         {
           "optionId": "open-date-01",
-          "level": 1,
-          "tone": "轻松",
-          "id": "Aku lagi pengen coba tempat kopi baru minggu ini. Kalau kamu sempat dan lagi santai, mau ikut sekalian?",
-          "zh": "这周我想去试一家新咖啡馆。你要是刚好有空又想出门，要不要一起？"
-        },
-        {
-          "optionId": "open-date-02",
-          "level": 2,
-          "tone": "自然",
-          "id": "Akhir pekan ini kamu ada rencana belum? Kalau kosong, aku pengen ajak kamu makan bareng.",
-          "zh": "这周末你有安排了吗？要是空着，想约你一起吃顿饭。"
-        },
-        {
-          "optionId": "open-date-03",
-          "level": 3,
-          "tone": "暧昧",
-          "id": "Kayaknya kita udah cukup lama ngobrol lewat chat. Minggu ini pindah ke meja kopi beneran, gimana? 😄",
-          "zh": "感觉咱们在手机里聊够久啦。这周换到真正的咖啡桌对面聊，怎么样？"
-        },
-        {
-          "optionId": "open-date-04",
-          "level": 4,
-          "tone": "亲密",
-          "id": "Sayang, weekend ini aku pengen habisin waktu bareng kamu. Kamu lagi pengen makan apa atau ke mana?",
-          "zh": "宝贝，这周末想跟你一起过。你最近想吃什么，或者想去哪儿逛？"
-        },
-        {
-          "ref": "chat-296",
-          "tone": "自然",
-          "level": 1
-        },
-        {
-          "ref": "chat-297",
-          "tone": "体贴",
-          "level": 1
-        },
-        {
-          "ref": "chat-140",
-          "tone": "尊重",
-          "level": 1
-        },
-        {
-          "ref": "chat-286",
-          "tone": "暧昧",
-          "level": 3
+          "stageMin": 3,
+          "direction": "fun",
+          "text": {
+            "id": "Kayaknya kita udah cukup lama ngobrol lewat chat. Minggu ini pindah ke meja kopi beneran, gimana? 😄",
+            "zh": "感觉咱们在手机里聊够久啦。这周换到真正的咖啡桌对面聊，怎么样？"
+          },
+          "surprise": 66,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": ["joy", "participation", "specialness"],
+          "technique": ["contrast", "flirting"]
         }
+      ]
+    },
+    {
+      "id": "read_restart",
+      "label": "已读不回重启",
+      "subtitle": "不提旧账不施压，轻松把对话接回来",
+      "icon": "chat",
+      "sceneType": "cooling",
+      "options": [
+        { "ref": "chat-408" },
+        { "ref": "chat-409" },
+        { "ref": "chat-410" },
+        { "ref": "chat-411" },
+        { "ref": "chat-412" },
+        { "ref": "chat-414" },
+        { "ref": "chat-415" },
+        { "ref": "chat-417" },
+        { "ref": "chat-418" },
+        { "ref": "chat-419" },
+        { "ref": "chat-420" },
+        { "ref": "chat-421" },
+        { "ref": "chat-423" },
+        { "ref": "chat-425" },
+        {
+          "optionId": "open-read-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Barusan lewat depan tempat yang kelihatannya bakal cocok sama selera kamu, jadi kepikiran nyapa sebentar. Minggu ini lancar?",
+            "zh": "刚路过一个看着挺合你胃口的地方，顺手过来打个招呼。这周还顺利吗？"
+          },
+          "surprise": 40,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": ["attention", "security"],
+          "technique": ["detail", "callback"]
+        },
+        {
+          "optionId": "open-read-02",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Nggak ada maksud nagih balasan kok, cuma lagi kepikiran kamu aja. Kalau kerjaan udah agak santai, kabarin ya.",
+            "zh": "不是来催你回消息的，就是刚好想到你。等你忙完松快点再聊就行。"
+          },
+          "surprise": 38,
+          "warmth": 88,
+          "clarity": 95,
+          "engagement": 80,
+          "reward": ["security", "understanding", "specialness"],
+          "technique": ["empathy", "detail"]
+        }
+      ]
+    },
+    {
+      "id": "awkward_save",
+      "label": "冷场救场",
+      "subtitle": "聊干了不用硬撑，换个有趣角度破冰",
+      "icon": "refresh",
+      "sceneType": "bored",
+      "options": [
+        { "ref": "chat-431" },
+        { "ref": "chat-432" },
+        { "ref": "chat-433" },
+        { "ref": "chat-434" },
+        { "ref": "chat-435" },
+        { "ref": "chat-436" },
+        { "ref": "chat-437" },
+        { "ref": "chat-438" },
+        { "ref": "chat-439" },
+        { "ref": "chat-442" },
+        { "ref": "chat-443" },
+        { "ref": "chat-445" },
+        { "ref": "chat-446" },
+        { "ref": "chat-447" },
+        { "ref": "chat-449" },
+        { "ref": "chat-450" }
+      ]
+    },
+    {
+      "id": "weekend_open",
+      "label": "周末开场",
+      "subtitle": "借周五或周末放松节奏自然切入",
+      "icon": "sun",
+      "sceneType": "happy",
+      "options": [
+        { "ref": "chat-163" },
+        { "ref": "chat-333" },
+        { "ref": "chat-339" },
+        { "ref": "chat-346" },
+        { "ref": "chat-364" },
+        { "ref": "chat-417" },
+        { "ref": "chat-895" },
+        { "ref": "chat-963" },
+        { "ref": "chat-966" },
+        { "ref": "chat-970" },
+        { "ref": "chat-972" },
+        { "ref": "chat-973" },
+        { "ref": "chat-975" },
+        { "ref": "chat-979" },
+        { "ref": "chat-980" },
+        {
+          "optionId": "open-wknd-01",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Mode weekend udah resmi aktif! Hari ini kamu tim rebahan total atau tim cari angin ke luar? 😄",
+            "zh": "周末模式正式开启！你今天是彻底躺平派，还是出门透透气派？"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": ["joy", "participation"],
+          "technique": ["choice", "contrast"]
+        },
+        {
+          "optionId": "open-wknd-02",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Akhir pekan gini enaknya nggak usah mikirin kerjaan dulu. Kamu ada rencana kecil yang bikin semangat minggu ini?",
+            "zh": "周末就该先把工作放一边。这两天有没有什么让你有点期待的小安排？"
+          },
+          "surprise": 44,
+          "warmth": 84,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": ["understanding", "expression"],
+          "technique": ["empathy", "curiosity"]
+        }
+      ]
+    },
+    {
+      "id": "night_chat",
+      "label": "睡前夜聊",
+      "subtitle": "夜晚节奏慢下来，温柔又容易拉近距离",
+      "icon": "clock",
+      "sceneType": "flirt",
+      "options": [
+        { "ref": "chat-003" },
+        { "ref": "chat-200" },
+        { "ref": "chat-229" },
+        { "ref": "chat-285" },
+        { "ref": "chat-298" },
+        { "ref": "chat-313" },
+        { "ref": "chat-340" },
+        { "ref": "chat-349" },
+        { "ref": "chat-352" },
+        { "ref": "chat-442" },
+        { "ref": "chat-615" },
+        { "ref": "chat-881" },
+        { "ref": "chat-885" },
+        { "ref": "chat-904" },
+        {
+          "optionId": "open-night-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Malam-malam gini udah santai di rumah? Kalau belum ngantuk, boleh nemenin ngobrol sebentar?",
+            "zh": "这么晚已经在家歇着了吧？要是还不困，介意聊两句吗？"
+          },
+          "surprise": 42,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 84,
+          "reward": ["attention", "security"],
+          "technique": ["detail", "empathy"]
+        },
+        {
+          "optionId": "open-night-02",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Jam rawan scroll HP tanpa sadar udah tiba nih. Kamu lagi nonton sesuatu atau cuma bengong nunggu ngantuk? 😄",
+            "zh": "又到了容易无意识刷手机的深夜时段。你是在看什么，还是干躺着等困意上门？"
+          },
+          "surprise": 62,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": ["joy", "participation"],
+          "technique": ["teasing", "choice"]
+        }
+      ]
+    },
+    {
+      "id": "morning_open",
+      "label": "早安开启",
+      "subtitle": "清爽不油腻的早安问候，开启好心情",
+      "icon": "sun",
+      "sceneType": "daily",
+      "options": [
+        { "ref": "chat-337" },
+        { "ref": "chat-339" },
+        { "ref": "chat-353" },
+        { "ref": "chat-799" },
+        { "ref": "chat-902" },
+        { "ref": "chat-219" },
+        { "ref": "chat-191" },
+        {
+          "optionId": "open-mrn-01",
+          "stageMin": 1,
+          "direction": "natural",
+          "text": {
+            "id": "Selamat pagi! Udah sempat sarapan atau ngopi dulu belum sebelum mulai aktivitas?",
+            "zh": "早安呀！开始忙之前，有空先吃口早饭或者喝杯咖啡了吗？"
+          },
+          "surprise": 38,
+          "warmth": 84,
+          "clarity": 96,
+          "engagement": 82,
+          "reward": ["attention", "participation"],
+          "technique": ["detail", "curiosity"]
+        },
+        {
+          "optionId": "open-mrn-02",
+          "stageMin": 1,
+          "direction": "fun",
+          "text": {
+            "id": "Pagi! Hari ini bangun dengan nyawa penuh, atau masih mode setengah loading? 😄",
+            "zh": "早呀！今天醒来是满血复活，还是还卡在开机加载中？"
+          },
+          "surprise": 60,
+          "warmth": 80,
+          "clarity": 95,
+          "engagement": 88,
+          "reward": ["joy", "participation"],
+          "technique": ["exaggeration", "choice"]
+        },
+        {
+          "optionId": "open-mrn-03",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Pagi! Semoga hari ini ramah buat kamu dan nggak ada hal ribet yang bikin pusing ya.",
+            "zh": "早安！希望今天对你温柔一点，别碰上什么烦心事。"
+          },
+          "surprise": 40,
+          "warmth": 86,
+          "clarity": 96,
+          "engagement": 76,
+          "reward": ["security", "attention"],
+          "technique": ["empathy", "detail"]
+        },
+        {
+          "optionId": "open-mrn-04",
+          "stageMin": 2,
+          "direction": "natural",
+          "text": {
+            "id": "Pagi! Cuaca di tempat kamu hari ini cerah nggak? Semoga jalan berangkatnya lancar ya.",
+            "zh": "早上好！你那边今天天气晴朗吗？希望出门一路顺畅。"
+          },
+          "surprise": 40,
+          "warmth": 82,
+          "clarity": 95,
+          "engagement": 82,
+          "reward": ["attention", "participation"],
+          "technique": ["detail", "curiosity"]
+        },
+        {
+          "optionId": "open-mrn-05",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Laporan pagi: aku udah berhasil menang lawan kasur hari ini. Kamu skornya berapa sama alarm? 😂",
+            "zh": "早间汇报：我今天成功战胜床铺了。你跟闹钟的战绩怎么样？"
+          },
+          "surprise": 64,
+          "warmth": 80,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": ["joy", "curiosity"],
+          "technique": ["exaggeration", "teasing"]
+        },
+        {
+          "optionId": "open-mrn-06",
+          "stageMin": 3,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Selamat pagi! Entah kenapa hari rasanya lebih semangat kalau dibuka dengan nyapa kamu dulu.",
+            "zh": "早安！不知道为什么，每天先跟你打个招呼，总觉得今天更有干劲。"
+          },
+          "surprise": 56,
+          "warmth": 90,
+          "clarity": 94,
+          "engagement": 82,
+          "reward": ["specialness", "attention"],
+          "technique": ["flirting", "detail"]
+        },
+        {
+          "optionId": "open-mrn-07",
+          "stageMin": 4,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Pagi sayangku, semalam tidurnya nyenyak? Jangan lupa sarapan ya, semangat buat hari ini!",
+            "zh": "早安我家宝贝，昨晚睡得香吗？记得吃早饭呀，今天也要加油！"
+          },
+          "surprise": 46,
+          "warmth": 94,
+          "clarity": 96,
+          "engagement": 84,
+          "reward": ["specialness", "security", "attention"],
+          "technique": ["empathy", "detail"]
+        }
+      ]
+    },
+    {
+      "id": "food_weather",
+      "label": "美食与天气",
+      "subtitle": "聊吃的、聊咖啡、聊下雨，人人好接话",
+      "icon": "cup",
+      "sceneType": "daily",
+      "options": [
+        { "ref": "chat-002" },
+        { "ref": "chat-006" },
+        { "ref": "chat-079" },
+        { "ref": "chat-219" },
+        { "ref": "chat-298" },
+        { "ref": "chat-334" },
+        { "ref": "chat-335" },
+        { "ref": "chat-336" },
+        { "ref": "chat-342" },
+        { "ref": "chat-348" },
+        { "ref": "chat-408" },
+        { "ref": "chat-442" },
+        { "ref": "chat-449" },
+        { "ref": "chat-882" },
+        { "ref": "chat-886" },
+        { "ref": "chat-899" }
+      ]
+    },
+    {
+      "id": "fun_game",
+      "label": "趣味二选一",
+      "subtitle": "用轻巧小游戏和脑洞瞬间活跃气氛",
+      "icon": "dice",
+      "sceneType": "bored",
+      "options": [
+        { "ref": "chat-211" },
+        { "ref": "chat-213" },
+        { "ref": "chat-214" },
+        { "ref": "chat-215" },
+        { "ref": "chat-216" },
+        { "ref": "chat-217" },
+        { "ref": "chat-218" },
+        { "ref": "chat-219" },
+        { "ref": "chat-220" },
+        { "ref": "chat-996" },
+        { "ref": "chat-997" },
+        { "ref": "chat-998" },
+        { "ref": "chat-999" },
+        { "ref": "chat-1000" },
+        { "ref": "chat-1001" },
+        { "ref": "chat-1002" },
+        { "ref": "chat-1003" },
+        { "ref": "chat-1004" }
+      ]
+    },
+    {
+      "id": "flirt_open",
+      "label": "暧昧升温",
+      "subtitle": "带点偏爱和俏皮，把好感说得刚刚好",
+      "icon": "star",
+      "sceneType": "flirt",
+      "options": [
+        { "ref": "chat-008" },
+        { "ref": "chat-079" },
+        { "ref": "chat-080" },
+        { "ref": "chat-200" },
+        { "ref": "chat-220" },
+        { "ref": "chat-350" },
+        { "ref": "chat-351" },
+        { "ref": "chat-352" },
+        { "ref": "chat-354" },
+        { "ref": "chat-377" },
+        { "ref": "chat-882" },
+        { "ref": "chat-886" },
+        { "ref": "chat-897" },
+        { "ref": "chat-899" },
+        {
+          "optionId": "open-flirt-01",
+          "stageMin": 1,
+          "direction": "heartfelt",
+          "text": {
+            "id": "Entah kenapa tiap kali ada hal seru hari ini, kamu jadi salah satu orang pertama yang kepikiran buat aku ceritain.",
+            "zh": "不知道为什么，今天遇到好玩的事，你总是我第一批想分享的人。"
+          },
+          "surprise": 54,
+          "warmth": 86,
+          "clarity": 94,
+          "engagement": 84,
+          "reward": ["specialness", "appreciation"],
+          "technique": ["detail", "recognition"]
+        },
+        {
+          "optionId": "open-flirt-02",
+          "stageMin": 2,
+          "direction": "fun",
+          "text": {
+            "id": "Tadi sempat cari alasan keren buat ngechat kamu, tapi akhirnya nyerah—emang lagi pengen ngobrol aja sih. 😄",
+            "zh": "刚才本来想找个高级借口来找你聊天，后来放弃了——纯粹就是想找你聊。"
+          },
+          "surprise": 68,
+          "warmth": 84,
+          "clarity": 94,
+          "engagement": 88,
+          "reward": ["joy", "specialness"],
+          "technique": ["reversal", "flirting"]
+        }
+      ]
+    },
+    {
+      "id": "after_meet",
+      "label": "见面后延续",
+      "subtitle": "约会完报平安、夸细节，顺势埋下下次伏笔",
+      "icon": "spark",
+      "sceneType": "happy",
+      "options": [
+        { "ref": "chat-251" },
+        { "ref": "chat-252" },
+        { "ref": "chat-253" },
+        { "ref": "chat-254" },
+        { "ref": "chat-255" },
+        { "ref": "chat-259" },
+        { "ref": "chat-981" },
+        { "ref": "chat-982" },
+        { "ref": "chat-983" },
+        { "ref": "chat-984" },
+        { "ref": "chat-985" },
+        { "ref": "chat-986" },
+        { "ref": "chat-987" },
+        { "ref": "chat-989" },
+        { "ref": "chat-990" },
+        { "ref": "chat-992" },
+        { "ref": "chat-993" },
+        { "ref": "chat-994" }
       ]
     },
     {
