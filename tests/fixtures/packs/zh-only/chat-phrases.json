@@ -84648,6 +84648,4986 @@
           "zh": "好呀，我手机相册随时给你留好专属位置。"
         }
       }
+    },
+    {
+      "id": "chat-2620",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方主动询问几点见面，轻松配合对方节奏",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你看你几点方便，我这边时间都挺好协调的。"
+      },
+      "followUp": {
+        "expectedReply": "那下午三四点怎么样？",
+        "text": {
+          "zh": "这个点挺舒服的，不赶早也不算晚，那就按这个节奏来。"
+        }
+      }
+    },
+    {
+      "id": "chat-2621",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问几点见面，给出轻松的时段选项减少决策压力",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 81,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你更喜欢下午悠闲一点，还是傍晚顺便吃个饭？"
+      },
+      "followUp": {
+        "expectedReply": "傍晚吧，白天可能有点晒",
+        "text": {
+          "zh": "懂了，避开大太阳才是正经事，那咱们往傍晚靠。"
+        }
+      }
+    },
+    {
+      "id": "chat-2622",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "商量见面时间时贴心考虑避开通勤高峰",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 85,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "咱们挑个不堵车的时段见，省得把好心情耗在路上。"
+      },
+      "followUp": {
+        "expectedReply": "确实，避开晚高峰舒服多了",
+        "text": {
+          "zh": "对吧，错峰出门感觉整条路都在给咱们让道。"
+        }
+      }
+    },
+    {
+      "id": "chat-2623",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段对方问几点见面，轻幽默把决定权交给对方",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 47,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这场约会的总导演是你，你定个开场时间我就准时入场。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈那总导演要好好想想",
+        "text": {
+          "zh": "行，我先去候场区热身，等导演发通告。"
+        }
+      }
+    },
+    {
+      "id": "chat-2624",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段对方问几点见面，用轻巧反差缓解拘谨",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "只要别定在闹钟还在闹脾气的点，其他时间我都行。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈放心，我也起不来那么早",
+        "text": {
+          "zh": "太好了，看来咱俩的生物钟已经先达成共识了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2625",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段对方问几点见面，拿挑衣服缓冲时间开个善意玩笑",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "teasing",
+        "detail"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "按你出门前挑衣服的时长倒推一下，咱别卡太紧。"
+      },
+      "followUp": {
+        "expectedReply": "被你看穿了，挑衣服确实费时间",
+        "text": {
+          "zh": "没关系，慢慢挑，反正不管穿哪套我都会认真夸的。"
+        }
+      }
+    },
+    {
+      "id": "chat-2626",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段对方问几点见面，用轻夸张表达期待见面的心情",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "fun",
+      "surprise": 66,
+      "warmth": 87,
+      "clarity": 93,
+      "engagement": 90,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "exaggeration",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要是由我定可能就太早了，还是你来帮我踩个刹车吧。"
+      },
+      "followUp": {
+        "expectedReply": "你是有多想早点见啊",
+        "text": {
+          "zh": "也就从收到你消息那秒就开始倒计时的程度吧。"
+        }
+      }
+    },
+    {
+      "id": "chat-2627",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段对方问几点见面，温和体谅对方当天的安排",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 32,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "不用为了迁就我把日程挤太满，你按自己舒服的点定就好。"
+      },
+      "followUp": {
+        "expectedReply": "你好贴心，那我看完手头事告诉你",
+        "text": {
+          "zh": "好呀，你先安心忙自己的，定好了随时发我。"
+        }
+      }
+    },
+    {
+      "id": "chat-2628",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段欣赏对方提前沟通时间的细致感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你提前商量时间这点让人挺安心的，感觉跟你约会很省心。"
+      }
+    },
+    {
+      "id": "chat-2629",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段对方问几点见面，轻描淡写表达期待",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "imagination",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "只要你定了那个点，那天好像突然就有了盼头。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈你也太会说了吧",
+        "text": {
+          "zh": "真不是客套，定好时间我连干活都有劲了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2630",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱阶段对方问几点见面，温暖笃定地给出安全感",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "heartfelt",
+      "surprise": 42,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "empathy"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "几点都可以，反正那天最期待的就是见到你的那一刻。"
+      }
+    },
+    {
+      "id": "chat-2631",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方询问在哪里见面，体贴兼顾两人的交通距离",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 83,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "选个离咱俩都折中的区域吧，这样谁都不用跑太远。"
+      },
+      "followUp": {
+        "expectedReply": "好呀，你大概在哪个片区附近？",
+        "text": {
+          "zh": "我待会儿发你我这边的大致范围，咱直接找中间评价不错的店。"
+        }
+      }
+    },
+    {
+      "id": "chat-2632",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问在哪见面，用氛围二选一轻松缩小范围",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你更想找个安静能聊天的小店，还是热闹好逛的地方？"
+      },
+      "followUp": {
+        "expectedReply": "安静一点的吧，比较好说话",
+        "text": {
+          "zh": "我也偏爱安静点的，那我挑两家氛围舒服的发你选。"
+        }
+      }
+    },
+    {
+      "id": "chat-2633",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段商量地点，先按口味反推地方更高效",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 83,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "participation",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "咱们先定想吃什么再定地方，不然光看地图容易挑花眼。"
+      },
+      "followUp": {
+        "expectedReply": "有道理，最近有点想喝咖啡吃甜品",
+        "text": {
+          "zh": "那范围一下子就小了，我刚好记得两家甜品不腻的咖啡馆。"
+        }
+      }
+    },
+    {
+      "id": "chat-2634",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段挑见面地点，留出饭后顺路散步的想象空间",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 87,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "specialness"
+      ],
+      "technique": [
+        "imagination",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "找个附近好散步的街区吧，坐久了还能顺便出去吹吹风。"
+      }
+    },
+    {
+      "id": "chat-2635",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段对方问在哪见面，轻松分工化解尴尬",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要不你当选址顾问，我负责带着好胃口准时报到。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈那我可不客气了",
+        "text": {
+          "zh": "尽管挑，踩雷了我也不退货，顺便还能一起吐槽。"
+        }
+      }
+    },
+    {
+      "id": "chat-2636",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段用轻松门槛回应选址问题，降低对方压力",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我对地方要求很低，只要椅子舒服、音乐不抢话就行。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈这个标准挺实在的",
+        "text": {
+          "zh": "毕竟是出来聊天的，总不能聊两句就得靠吼吧。"
+        }
+      }
+    },
+    {
+      "id": "chat-2637",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段把选约会地点比喻成挑电影开场白",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 84,
+      "clarity": 93,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "imagination",
+        "reversal"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "挑地方其实最有趣了，像在给这次见面选个好看的开场布景。"
+      },
+      "followUp": {
+        "expectedReply": "那你想要什么风格的布景？",
+        "text": {
+          "zh": "灯光暖一点、咖啡香一点的，听着就很适合聊一下午。"
+        }
+      }
+    },
+    {
+      "id": "chat-2638",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段用轻夸张回应选地方，自带笑点和松弛感",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "fun",
+      "surprise": 66,
+      "warmth": 87,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "exaggeration",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你敢让我选，我可能专门挑家太舒服、让人赖着不想走的店。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈那倒挺不错的",
+        "text": {
+          "zh": "那我就不客气了，专门找沙发最软的那种。"
+        }
+      }
+    },
+    {
+      "id": "chat-2639",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段主动照顾对方回程方便",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 32,
+      "warmth": 89,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "定在离你近一点的区域吧，这样你到时候回去也轻松。"
+      },
+      "followUp": {
+        "expectedReply": "那你过来会不会太远了？",
+        "text": {
+          "zh": "不远，我顺路过去就行，你少折腾一点更好。"
+        }
+      }
+    },
+    {
+      "id": "chat-2640",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段用隐性赞美肯定对方的审美和品味",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "appreciation",
+        "recognition"
+      ],
+      "technique": [
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我挺相信你挑地方的眼光，你推荐的氛围肯定不会差。"
+      }
+    },
+    {
+      "id": "chat-2641",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段自然把重点从地点落到对方身上",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "specialness",
+        "appreciation"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "地方其实只是背景板，能坐你对面聊聊天才是这次的重点。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈那找个好坐的地方就行",
+        "text": {
+          "zh": "成交，待会儿把备选发你，咱们挑个最顺眼的。"
+        }
+      }
+    },
+    {
+      "id": "chat-2642",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱阶段把选地点变成建立共同记忆的小仪式",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "heartfelt",
+      "surprise": 48,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "挑一家以后路过还会想再拉你进去的小店吧。"
+      }
+    },
+    {
+      "id": "chat-2643",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方赴约路上迟到或堵车，第一时间安抚别着急",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 30,
+      "warmth": 86,
+      "clarity": 97,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "没事没事，路上注意安全最重要，慢慢来我不急。"
+      },
+      "followUp": {
+        "expectedReply": "真不好意思，前面堵得动不了",
+        "text": {
+          "zh": "路况谁也控制不了，别自责，到了给我发个消息就行。"
+        }
+      }
+    },
+    {
+      "id": "chat-2644",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方晚到几分钟，顺势说自己正好可以放松喘口气",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "完全没关系，正好让我多坐一会儿看看周围环境。"
+      },
+      "followUp": {
+        "expectedReply": "你已经坐下了吗？",
+        "text": {
+          "zh": "嗯呢，位置挺舒服的，你慢慢过来就好别小跑。"
+        }
+      }
+    },
+    {
+      "id": "chat-2645",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段对方快到了但略晚，顺手帮点喝的化解愧疚",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "别急，你先告诉我待会儿想喝什么，我提前帮你看好。"
+      },
+      "followUp": {
+        "expectedReply": "来杯冰美式或者少糖奶茶就行",
+        "text": {
+          "zh": "收到，等你一进门就能先喝口冰的降降温。"
+        }
+      }
+    },
+    {
+      "id": "chat-2646",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段把迟到甩锅给红绿灯，帮对方轻松下台阶",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "红绿灯总爱在约会前故意磨蹭，不算你的锅，慢慢来。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈真的，连着吃了三个红灯",
+        "text": {
+          "zh": "那后面的绿灯肯定都在排队等你，安全过来就行。"
+        }
+      }
+    },
+    {
+      "id": "chat-2647",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段用轻角色代入帮堵车的对方卸下心理负担",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你先专心闯关破堵车，我在这边当先遣队帮你占好位。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈谢谢先遣队，我马上突围",
+        "text": {
+          "zh": "好嘞，等你顺利突围咱们直接进入放松模式。"
+        }
+      }
+    },
+    {
+      "id": "chat-2648",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段把晚到几分钟幽默说成压轴登场",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 85,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "就当是主角压轴出场了，多等几分钟也挺合理的。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈你这台阶给得太舒服了",
+        "text": {
+          "zh": "那主角待会儿记得带着好心情进场就行。"
+        }
+      }
+    },
+    {
+      "id": "chat-2649",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱阶段把堵车解读成见面前的悬念铺垫",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "堵车大概是想替我拉长一点期待感，安全到我身边就行。"
+      },
+      "followUp": {
+        "expectedReply": "马上就到啦，别等无聊了",
+        "text": {
+          "zh": "一点不无聊，想着你就在路上了心里已经很踏实。"
+        }
+      }
+    },
+    {
+      "id": "chat-2650",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段真诚减轻对方的自责感，强调安全第一",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 30,
+      "warmth": 90,
+      "clarity": 97,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "真不用道歉，平平安安到这儿比准点重要多了。"
+      }
+    },
+    {
+      "id": "chat-2651",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段肯定对方及时报备的贴心举动",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 38,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "谢谢你第一时间告诉我，收到消息我就完全安心了。"
+      },
+      "followUp": {
+        "expectedReply": "怕你干等着急嘛",
+        "text": {
+          "zh": "有你这句话就不可能着急啦，路上别看手机了注意安全。"
+        }
+      }
+    },
+    {
+      "id": "chat-2652",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段体贴对方别因为赶路弄得狼狈紧张",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "heartfelt",
+      "surprise": 36,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "别为了赶时间把自己弄得气喘吁吁的，舒舒服服过来就好。"
+      }
+    },
+    {
+      "id": "chat-2653",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段表达因为知道要见你，等待一点也不觉得漫长",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 93,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "知道马上就能见到你，多等这一会儿其实一点都不觉得长。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈我也快到了，转个弯就到",
+        "text": {
+          "zh": "好呀，那我抬头看着门口准备接驾了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2654",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方临时有事商量改约，爽快理解不施压",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 28,
+      "warmth": 86,
+      "clarity": 97,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "完全没关系，你先把突发的事处理好，咱们另挑一天见。"
+      },
+      "followUp": {
+        "expectedReply": "真的很抱歉临时鸽了你",
+        "text": {
+          "zh": "真别放在心上，计划赶不上变化挺常见的，你先安心忙。"
+        }
+      }
+    },
+    {
+      "id": "chat-2655",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段自然给台阶，让对方空下来再联系",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 83,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "没事呀，日程撞车挺正常的，等你忙完看哪天合适再告诉我。"
+      }
+    },
+    {
+      "id": "chat-2656",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段对方改约，温柔安抚不让对方有负罪感",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 89,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "别有负担，改到你不用两头赶的那天，咱们见得也更痛快。"
+      }
+    },
+    {
+      "id": "chat-2657",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱阶段对方临时改约，从容笃定地给安全感",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 92,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你先安心忙你的，咱俩的约会又不会长腿跑掉，改天一样甜。"
+      },
+      "followUp": {
+        "expectedReply": "谢谢你这么体谅我",
+        "text": {
+          "zh": "跟你还客气啥，忙完累了记得找我歇会儿。"
+        }
+      }
+    },
+    {
+      "id": "chat-2658",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段对方临时改约，用轻巧意外解释化解尴尬",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 45,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "reversal",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "往好处想，这样还能多留几天期待感，你先忙正事。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈被你这么一说轻松多了",
+        "text": {
+          "zh": "那就好，你踏实去忙，下次见面咱们再补回来。"
+        }
+      }
+    },
+    {
+      "id": "chat-2659",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段把改期归咎于今天日程爱加戏，零指责感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 47,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "看来日程表突然想加戏，没关系，咱改天再绕开它。"
+      }
+    },
+    {
+      "id": "chat-2660",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段用改期兑换券的小比喻轻松接住改约",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "行，那我先给你盖个改期免单章，等你空了随时来兑现。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈这张券有效期多久呀",
+        "text": {
+          "zh": "长期有效不催单，你忙顺了直接发我时间就行。"
+        }
+      }
+    },
+    {
+      "id": "chat-2661",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段用温和视角转换让改约显得更值得期待",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "reversal",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "把见面挪到不忙的那天，等于直接升级成从容版约会了。"
+      },
+      "followUp": {
+        "expectedReply": "这个说法我喜欢，那我尽快把事搞定",
+        "text": {
+          "zh": "慢慢处理别太累，升级版约会随时等你上线。"
+        }
+      }
+    },
+    {
+      "id": "chat-2662",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段真诚安抚对方，绝不施压",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 26,
+      "warmth": 89,
+      "clarity": 97,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "真别不好意思，急事肯定优先，咱们改天见面一样开心。"
+      }
+    },
+    {
+      "id": "chat-2663",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段肯定对方提前沟通的尊重感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 87,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "谢谢你提前跟我说，这样我这边也好安排，你先忙自己的。"
+      },
+      "followUp": {
+        "expectedReply": "怕耽误你原本的计划",
+        "text": {
+          "zh": "一点没耽误，正好借这个空档歇一歇，你别有压力。"
+        }
+      }
+    },
+    {
+      "id": "chat-2664",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段体贴对方，希望见面时对方是放松状态",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我更想见一个轻轻松松的你，而不是一边赴约一边惦记事情。"
+      },
+      "followUp": {
+        "expectedReply": "你这么说我心里踏实多了",
+        "text": {
+          "zh": "嗯，先把那件事稳稳落地，咱们再挑个舒服的日子见。"
+        }
+      }
+    },
+    {
+      "id": "chat-2665",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱阶段给足温柔包容，消除任何歉意负担",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "heartfelt",
+      "surprise": 38,
+      "warmth": 95,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "在我这儿不用为改时间愧疚，忙完告诉我，下次见得更痛快。"
+      },
+      "followUp": {
+        "expectedReply": "好，等我忙完第一时间找你定新时间",
+        "text": {
+          "zh": "嗯，我等你消息，忙的时候也记得照顾好自己。"
+        }
+      }
+    },
+    {
+      "id": "chat-2666",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方对邀约还在犹豫，给足空间不施压",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 32,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 74,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "不急，你先看自己安排，顺手了再告诉我一声就行。"
+      }
+    },
+    {
+      "id": "chat-2667",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方想再考虑，轻松接住并留出备选余地",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 76,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "choice"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "完全没问题，这次不凑巧的话，咱们换个轻松点的时间也行。"
+      },
+      "followUp": {
+        "expectedReply": "好，我明早确认完跟你说",
+        "text": {
+          "zh": "行，你慢慢对日程，定不了也没事。"
+        }
+      }
+    },
+    {
+      "id": "chat-2668",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方犹豫要不要出门，自然顺着节奏商量轻量方案",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要是觉得出门太折腾，咱们改成短一点的碰面也完全可以。"
+      },
+      "followUp": {
+        "expectedReply": "短一点的倒是可以考虑",
+        "text": {
+          "zh": "那就在离你近的地方喝杯东西，不耽误你后面休息。"
+        }
+      }
+    },
+    {
+      "id": "chat-2669",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方在考虑怎么安排，顺势问清顾虑点方便配合",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "participation",
+        "understanding"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你在纠结时间还是地点呀，说出来咱们一起调成最省力的。"
+      },
+      "followUp": {
+        "expectedReply": "主要是怕那天太赶，路上折腾",
+        "text": {
+          "zh": "那优先选你顺路的地方，绝不让你来回奔波。"
+        }
+      }
+    },
+    {
+      "id": "chat-2670",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方犹豫去不去，用幽默给台阶完全不施压",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "reversal",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这份邀请长期有效且不收违约金，你慢慢考虑。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈还不收违约金，那我放心想一想",
+        "text": {
+          "zh": "甚至支持随时改期，售后体验包你满意。"
+        }
+      }
+    },
+    {
+      "id": "chat-2671",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方有点犹豫要不要出门，拟人化被窝和出门的拉扯",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "empathy"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "理解，出门前那一关本来就很难过，沙发引力太大了。"
+      },
+      "followUp": {
+        "expectedReply": "对呀一想到要换衣服出门就开始犹豫",
+        "text": {
+          "zh": "那这次要是沙发赢了，我心服口服认输。"
+        }
+      }
+    },
+    {
+      "id": "chat-2672",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方说要看看安排，用轻角色扮演化解尴尬",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "teasing",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "行，那我先把提案交上去，静候大忙人审批结果。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈说得我像大老板一样",
+        "text": {
+          "zh": "那当然，你的空闲时间本来就是稀缺资源。"
+        }
+      }
+    },
+    {
+      "id": "chat-2673",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉以上对方犹豫，轻巧调侃同时完全给足退路",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "不用纠结，去的话算我赚到，不去的话我把名额留到下次。"
+      },
+      "followUp": {
+        "expectedReply": "你这么说我压力一下小多了",
+        "text": {
+          "zh": "本来就该轻松点，见面又不是交作业。"
+        }
+      }
+    },
+    {
+      "id": "chat-2674",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方犹豫，真诚表达尊重与无负担态度",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你愿意直说还在考虑，我觉得比勉强答应舒服多了。"
+      }
+    },
+    {
+      "id": "chat-2675",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方怕爽约不好意思，温柔安抚强调状态优先",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "约出来本来就是图开心，要是状态不对咱就改天，别有负担。"
+      },
+      "followUp": {
+        "expectedReply": "谢谢你这么体谅，我确认好就告诉你",
+        "text": {
+          "zh": "嗯呐，不管最后怎么定，我都挺高兴问了这一嘴。"
+        }
+      }
+    },
+    {
+      "id": "chat-2676",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段对方犹豫，温柔表达愿意等又不给压力",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "heartfelt",
+      "surprise": 48,
+      "warmth": 92,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "flirting",
+        "empathy"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "按你的节奏来就好，反正我想见你的心情又不会过期。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈这句话听着还挺安心的",
+        "text": {
+          "zh": "安心就行，等你哪天觉得刚好想出门了再喊我。"
+        }
+      }
+    },
+    {
+      "id": "chat-2677",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱阶段对方犹豫出门，体贴配合对方状态",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "heartfelt",
+      "surprise": 36,
+      "warmth": 92,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "不想动的话咱就不硬撑着出门，窝着休息也挺好的。"
+      }
+    },
+    {
+      "id": "chat-2678",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方爽快答应邀约，自然开心接住并顺势进入安排",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 38,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "太好了，你这么爽快，我这一下就更有干劲做攻略了。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈不用太隆重，随便逛逛就行",
+        "text": {
+          "zh": "放心，走轻松路线，绝不把你排成特种兵行程。"
+        }
+      }
+    },
+    {
+      "id": "chat-2679",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方说正好也想去，自然放大同频默契",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "没想到咱俩刚好想到一块去了，那这趟肯定错不了。"
+      }
+    },
+    {
+      "id": "chat-2680",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方痛快同意，轻快确认并顺手征求偏好",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "attention",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "就喜欢你这种干脆劲儿，你有什么特别想避雷的忌口吗？"
+      },
+      "followUp": {
+        "expectedReply": "我不怎么挑食，别太辣就行",
+        "text": {
+          "zh": "收到，微辣以内安全区已锁定。"
+        }
+      }
+    },
+    {
+      "id": "chat-2681",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方爽快答应，主动接过筹备小事",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "recognition",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "行，那细节先交给我去打探，你到时候轻装上阵就行。"
+      },
+      "followUp": {
+        "expectedReply": "那我啥也不用操心啦？",
+        "text": {
+          "zh": "你就负责带着好心情出场，剩下的归我。"
+        }
+      }
+    },
+    {
+      "id": "chat-2682",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方爽快答应，用轻夸张放大开心",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哇，你答应得这么痛快，我差点以为自己在走好运通道。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈哪有那么夸张，我也想出去透透气",
+        "text": {
+          "zh": "那咱俩属于双向奔赴透透气，效率拉满。"
+        }
+      }
+    },
+    {
+      "id": "chat-2683",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方说算我一个，用角色代入制造轻松笑点",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "teasing",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "成团成功，现在正式宣布你获得头号搭子席位。"
+      },
+      "followUp": {
+        "expectedReply": "头号搭子有什么隐藏福利吗",
+        "text": {
+          "zh": "有优先点菜权，外加一路免费听我讲冷笑话。"
+        }
+      }
+    },
+    {
+      "id": "chat-2684",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方高兴应约，把日历拟人化制造新意",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "exaggeration"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我日历上平平无奇的那一天，刚被你一句话直接点亮了。"
+      }
+    },
+    {
+      "id": "chat-2685",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方欣然同意，真诚肯定这份爽快",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 38,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "被你这么干脆地接住邀约，心里一下就觉得特别踏实。"
+      }
+    },
+    {
+      "id": "chat-2686",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉阶段对方痛快赴约，自然表达珍惜",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "谢谢你愿意把空闲分给我，我会好好准备这次见面的。"
+      }
+    },
+    {
+      "id": "chat-2687",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧阶段对方高兴答应，温暖表达奔赴感",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "empathy",
+        "flirting"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "本来只是试着约一下，被你一口答应的感觉实在太好了。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈以后想约直接说就行",
+        "text": {
+          "zh": "好，你这话给了我不少底气，下次就不犹豫了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2688",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱阶段对方开心答应，温柔流露专属期待",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "imagination",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "跟你出门从来不用想太多，只要定下来心情就会变晴。"
+      }
+    },
+    {
+      "id": "chat-2689",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "约好见面后对方问下一步干嘛，给出轻松二选一",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "participation",
+        "security"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "先找家舒服的店垫垫肚子，吃完看状态决定逛街还是坐着聊。"
+      },
+      "followUp": {
+        "expectedReply": "听起来挺舒服的，不用赶场",
+        "text": {
+          "zh": "对，留点空白最自在，走到哪算哪。"
+        }
+      }
+    },
+    {
+      "id": "chat-2690",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问除了吃饭还想逛哪儿，抛轻选项方便拍板",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 38,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你更偏爱热闹一点的市集小店，还是安静吹风散步？"
+      },
+      "followUp": {
+        "expectedReply": "我想逛逛有意思的小店",
+        "text": {
+          "zh": "行，那我提前挑条好逛又不挤的路线。"
+        }
+      }
+    },
+    {
+      "id": "chat-2691",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问要不要准备什么，轻松打消顾虑",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "啥也不用特别准备，穿双舒服好走的鞋就够了。"
+      }
+    },
+    {
+      "id": "chat-2692",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问见面吃啥，邀请对方先提名想吃的口味",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "curiosity",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你最近心里有没有偷偷馋了很久的一口，咱直接去拔草。"
+      },
+      "followUp": {
+        "expectedReply": "最近有点想吃热乎乎的汤面或者火锅",
+        "text": {
+          "zh": "这个提议太对胃口了，我来找两家口碑好的给你挑。"
+        }
+      }
+    },
+    {
+      "id": "chat-2693",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "熟悉以上聊约会后续安排，分工合作增添期待",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "participation",
+        "joy"
+      ],
+      "technique": [
+        "choice",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要不咱俩分工，我定吃饭的地方，你挑饭后去哪儿晃悠。"
+      },
+      "followUp": {
+        "expectedReply": "好呀，那我去找家有意思的甜品店",
+        "text": {
+          "zh": "成交，我已经开始替自己留甜品胃了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2694",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问要准备什么，用轻幽默化解正式感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "带个空肚子就行，其余装备我这边尽量配齐。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈听起来要带我去吃大餐",
+        "text": {
+          "zh": "大餐小馆都行，关键是不许让你饿着回家。"
+        }
+      }
+    },
+    {
+      "id": "chat-2695",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问见面后干嘛，用盲盒概念制造趣味期待",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "imagination",
+        "reversal"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "上半场认真干饭，下半场开个街头随机散步盲盒怎么样？"
+      },
+      "followUp": {
+        "expectedReply": "随机盲盒听起来挺好玩的",
+        "text": {
+          "zh": "而且走到哪家看着顺眼就推门进去，全凭直觉。"
+        }
+      }
+    },
+    {
+      "id": "chat-2696",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问还有什么安排，用反差幽默化解规划焦虑",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "imagination"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "原计划是吃顿好的再散步，隐藏计划是顺便把聊天记录转成面基版。"
+      }
+    },
+    {
+      "id": "chat-2697",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧期对方问要准备什么，轻撩又不油腻",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 88,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "准备好多留点时间给我，怕咱们聊顺了根本不想散场。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈你还挺有自信聊不完的",
+        "text": {
+          "zh": "这不是有你在嘛，单看线上咱俩就挺能聊的。"
+        }
+      }
+    },
+    {
+      "id": "chat-2698",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方认真问安排，真诚肯定一起商量的感觉",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "还没见面呢，光是一起商量去哪儿就已经挺有意思了。"
+      }
+    },
+    {
+      "id": "chat-2699",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "暧昧期对方问还有什么安排，温柔流露专属心意",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "flirting",
+        "imagination"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "只要是和你一起，哪怕只是吃完饭沿着街随便走走都很值得期待。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈说得我都开始期待那天天气好了",
+        "text": {
+          "zh": "那咱俩一起许个愿，求那天风轻一点、云淡一点。"
+        }
+      }
+    },
+    {
+      "id": "chat-2700",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "恋爱期商量约会细节，温柔宠溺把决定权留给对方",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 94,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "imagination",
+        "recognition"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这次行程你说了算，我想陪你把清单上惦记的小事都逛一遍。"
+      }
+    },
+    {
+      "id": "chat-2701",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "对方问怎么不主动联系，坦诚接住不编借口",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "attention"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你这么一问我才反应过来，确实该多主动点，下次换我先敲你。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈那我可记着这句话了",
+        "text": {
+          "zh": "记着就行，过两天看到有意思的我就直接甩给你。"
+        }
+      }
+    },
+    {
+      "id": "chat-2702",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "熟悉阶段对方质疑不够主动，大方沟通聊天节奏",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "specialness"
+      ],
+      "technique": [
+        "choice",
+        "flirting"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "那以后咱俩说好，我随时发日常给你，你可别嫌我话多。"
+      },
+      "followUp": {
+        "expectedReply": "哪会嫌烦，本来就爱听你分享",
+        "text": {
+          "zh": "有你这句话，我的分享欲马上就要上线营业了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2703",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "恋爱阶段对方问怎么不先找，爽快承接不找借口",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我的问题，不找借口，从下一顿吃什么开始我主动向你汇报。"
+      }
+    },
+    {
+      "id": "chat-2704",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识阶段对方问怎么不先联系，轻幽默化解不编理由",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "原来你一直在等我先出牌呀，早知道我就不攒着话题了。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈你还攒着什么话题呢",
+        "text": {
+          "zh": "刚攒了个关于周末去哪发呆的，正好现在拆开聊。"
+        }
+      }
+    },
+    {
+      "id": "chat-2705",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识阶段对方质疑不主动，轻反差接住把主动权转成乐趣",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "主要是你每次先开口都太自然，害我差点养成等你点名的习惯。"
+      },
+      "followUp": {
+        "expectedReply": "这也能夸到我头上呀",
+        "text": {
+          "zh": "那下一回合换我来点名，看我能不能接住你的水准。"
+        }
+      }
+    },
+    {
+      "id": "chat-2706",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "暧昧阶段对方嗔怪不先找，自信轻撩反客为主",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 86,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "听起来我又慢了一步，本该我主动的戏份被你抢先啦。"
+      },
+      "followUp": {
+        "expectedReply": "哼，那下次可不许再慢半拍",
+        "text": {
+          "zh": "遵命，下次一定抢在你点开输入框之前出现。"
+        }
+      }
+    },
+    {
+      "id": "chat-2707",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识阶段对方问怎么不先联系，真诚反馈被在意的感受",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 34,
+      "warmth": 88,
+      "clarity": 95,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "谢谢你肯直说，其实我很乐意先找你，只是之前没把握好分寸。"
+      }
+    },
+    {
+      "id": "chat-2708",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "熟悉阶段对方问为什么不先发消息，走心珍惜这份直率",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "recognition",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你愿意问我这句，比闷在心里猜来猜去好太多了。"
+      },
+      "followUp": {
+        "expectedReply": "我就是觉得老是我先找你有点奇怪",
+        "text": {
+          "zh": "明白你的感受，之后聊天我也会多往前迈几步。"
+        }
+      }
+    },
+    {
+      "id": "chat-2709",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "暧昧阶段对方问怎么不主动，坦白在意不拐弯",
+      "stageMin": 3,
+      "relationship": "相互暧昧",
+      "direction": "heartfelt",
+      "surprise": 48,
+      "warmth": 92,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "contrast",
+        "flirting"
+      ],
+      "qualityScore": 95,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "其实我心里惦记的次数，比发出去的消息多多了。"
+      },
+      "followUp": {
+        "expectedReply": "那你惦记的时候就发过来呀",
+        "text": {
+          "zh": "好，以后藏不住的时候就直接敲你对话框。"
+        }
+      }
+    },
+    {
+      "id": "chat-2710",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "恋爱阶段对方委屈问怎么不先联系，温柔安抚给足安全感",
+      "stageMin": 4,
+      "relationship": "已经恋爱",
+      "direction": "heartfelt",
+      "surprise": 36,
+      "warmth": 94,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "让你一直等我消息是我疏忽了，以后不想让你有这种落空感。"
+      }
+    },
+    {
+      "id": "chat-2711",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "对方初次见面前有点紧张，自然正常化这种期待感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 86,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "有那么一点点紧张挺正常的，说明咱俩都挺认真对待这次见面。"
+      },
+      "followUp": {
+        "expectedReply": "对呀就是怕见面突然不知道说啥",
+        "text": {
+          "zh": "没事，聊不下去咱就先认真评价桌上的饮品，绝对不尬。"
+        }
+      }
+    },
+    {
+      "id": "chat-2712",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "对方说见面前有点慌，轻松降低心理预期",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "咱俩平时线上都能聊这么顺，换个面对面其实也就多看几眼而已。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈你这么一说好像确实没啥好慌的",
+        "text": {
+          "zh": "就当把手机屏幕放大成真人版，照常聊就行。"
+        }
+      }
+    },
+    {
+      "id": "chat-2713",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "对方初次见面前紧张，用小游戏式约定消解紧绷",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "reversal",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "那咱俩见面头三分钟统一允许卡壳，顺带当成破冰彩蛋。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈三分钟一到就必须自然了吗",
+        "text": {
+          "zh": "超时也能续费，反正今天不赶时间。"
+        }
+      }
+    },
+    {
+      "id": "chat-2714",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "对方见面前忐忑，用轻松反差逗笑缓和情绪",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "别慌，真要冷场了我就开始背菜单，包你瞬间笑出声。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈为了不听你背菜单我也会努力找话题的",
+        "text": {
+          "zh": "看吧，这一招还没用上就已经提前破冰了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2715",
+      "categoryId": "first_meet",
+      "category": "初次认识",
+      "situation": "对方初次见面前紧张，温柔接住把紧张翻成可爱信号",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "appreciation"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "听你这么说反倒觉得很可爱，放心，见面的时候我会多照顾节奏的。"
+      }
+    },
+    {
+      "id": "chat-2716",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方试探问哪天有空，自然回应并反问对方节奏",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "curiosity",
+        "choice"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我这周后半段挺好挪时间的，你那边哪天比较松呀？"
+      },
+      "followUp": {
+        "expectedReply": "周六下午我应该比较空",
+        "text": {
+          "zh": "那我先记着周六下午，等你确认想干嘛咱们再细聊。"
+        }
+      }
+    },
+    {
+      "id": "chat-2717",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问最近何时有空，轻松开放时间窗口不提前锁死",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 38,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "participation",
+        "curiosity"
+      ],
+      "technique": [
+        "choice",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "平时晚上或者周末都能凑一凑，看你想约什么局啦。"
+      },
+      "followUp": {
+        "expectedReply": "想找个安静点的咖啡店坐坐",
+        "text": {
+          "zh": "那选个下午光线好的时段挺合适，咱们对对哪天都有空。"
+        }
+      }
+    },
+    {
+      "id": "chat-2718",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段对方试探问有空吗，轻幽默回应增加互动感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "reversal",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我的日程表刚才支棱起来了，说要听听你的提案再决定哪天有空。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈还没想好呢，就是先问问你空不空",
+        "text": {
+          "zh": "那好办，我先给你留两个备选空档，咱们边聊边想。"
+        }
+      }
+    },
+    {
+      "id": "chat-2719",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识阶段对方问哪天方便，用轻反差幽默把气氛带松弛",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 48,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要是一起吃好吃的，我这周突然就能腾出好几个空位。"
+      },
+      "followUp": {
+        "expectedReply": "哈哈原来是用美食就能约出来的",
+        "text": {
+          "zh": "准确说，是美食加聊得来的人，双重加成。"
+        }
+      }
+    },
+    {
+      "id": "chat-2720",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "对方问最近哪天有空，真诚表达愿意为对方留出时间",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 90,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "平时节奏虽然碎，但你来问的话，我挺愿意专门空出一段时间的。"
+      }
+    },
+    {
+      "id": "chat-2721",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方问想不想她，真诚自然地给正向反馈",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "specialness",
+        "attention"
+      ],
+      "technique": [
+        "callback",
+        "empathy"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "会呀，闲下来的时候偶尔会想到咱们上次聊的那些事。"
+      }
+    },
+    {
+      "id": "chat-2722",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方试探问想不想她，用小反差轻松接招",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 68,
+      "warmth": 80,
+      "clarity": 93,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "本来想装淡定说还行，结果手比脑子诚实，先点开对话框了。"
+      },
+      "followUp": {
+        "expectedReply": "对方调侃说你这装淡定失败得太快了",
+        "text": {
+          "zh": "主要在你这儿也没必要端着，直接说实话省事。"
+        }
+      }
+    },
+    {
+      "id": "chat-2723",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方问想不想她，温和带点欣赏感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "specialness",
+        "appreciation"
+      ],
+      "technique": [
+        "recognition",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "说不想太假了，毕竟跟你聊天确实是最近挺期待的事。"
+      }
+    },
+    {
+      "id": "chat-2724",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方逗问想不想她，轻抛回去互动",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 76,
+      "clarity": 94,
+      "engagement": 90,
+      "reward": [
+        "curiosity",
+        "joy"
+      ],
+      "technique": [
+        "teasing",
+        "reversal"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这题我答有的话，你能顺便透个底你那边什么情况吗？"
+      }
+    },
+    {
+      "id": "chat-2725",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方试探是不是对谁都这么会聊，淡定反差回应",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 66,
+      "warmth": 78,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我要是对谁都这么能聊，手机电量早撑不到下午了。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说那我岂不是挺费电的",
+        "text": {
+          "zh": "放心，给你留的电我一般都是满格起步。"
+        }
+      }
+    },
+    {
+      "id": "chat-2726",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方问是不是跟很多人同时聊，坦然稳重不急着自证",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "specialness"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哪有那么多精力呀，能聊到一块去的人本来就不多。"
+      }
+    },
+    {
+      "id": "chat-2727",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方试探你对别人是不是也一样，轻松转换视角",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 58,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "appreciation",
+        "specialness"
+      ],
+      "technique": [
+        "reversal",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "聊天是双向的呀，主要是你接梗太顺，才显得我话变多了。"
+      },
+      "followUp": {
+        "expectedReply": "对方说原来是我的功劳呀",
+        "text": {
+          "zh": "至少占七成吧，剩下三成算我运气好遇到你。"
+        }
+      }
+    },
+    {
+      "id": "chat-2728",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方好奇自己在你这里算不算特别，真诚不过度",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "specialness",
+        "security"
+      ],
+      "technique": [
+        "contrast",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "平时我其实挺慢热的，能在刚认识就聊这么放松的，你算头一个。"
+      }
+    },
+    {
+      "id": "chat-2729",
+      "categoryId": "praise_detail",
+      "category": "夸人和欣赏",
+      "situation": "初识对方问为什么愿意跟她聊，从聊天氛围真诚切入",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 88,
+      "clarity": 96,
+      "engagement": 84,
+      "reward": [
+        "appreciation",
+        "security"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "跟你聊天不用反复斟酌措辞，这种自在感其实挺难得的。"
+      },
+      "followUp": {
+        "expectedReply": "对方说我也觉得跟你聊挺放松的",
+        "text": {
+          "zh": "那看来咱们频率一开始就对上了，省了好多磨合期。"
+        }
+      }
+    },
+    {
+      "id": "chat-2730",
+      "categoryId": "praise_detail",
+      "category": "夸人和欣赏",
+      "situation": "初识对方问自己哪里好，用轻松具体的角度夸她有分寸又有趣",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 56,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "appreciation",
+        "recognition"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你说话既有梗又不让人尴尬，这本事可比想象中稀缺多了。"
+      }
+    },
+    {
+      "id": "chat-2731",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方笑着问为什么喜欢跟她聊，用轻微幽默化解直球",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 85,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "appreciation",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "大概因为你自带降压功能，再累的一天聊两句都能缓过来。"
+      },
+      "followUp": {
+        "expectedReply": "对方开玩笑说那你得给我算顾问费",
+        "text": {
+          "zh": "好说，下次见面先请你喝杯你最爱的饮料抵账。"
+        }
+      }
+    },
+    {
+      "id": "chat-2732",
+      "categoryId": "praise_detail",
+      "category": "夸人和欣赏",
+      "situation": "初识对方好奇你欣赏她哪一点，点出真实细节不油腻",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "appreciation",
+        "expression"
+      ],
+      "technique": [
+        "detail",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你分享日常的时候特别鲜活，连普通小事听你讲都变好玩了。"
+      }
+    },
+    {
+      "id": "chat-2733",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方半开玩笑吃醋让你找别人去，轻松接梗顺毛",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "teasing",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哎哟别赶我走呀，我这刚找到最聊得来的搭子呢。"
+      },
+      "followUp": {
+        "expectedReply": "对方嘴硬说我哪有赶你走",
+        "text": {
+          "zh": "那就好，那我继续赖在这儿跟你聊下一茬。"
+        }
+      }
+    },
+    {
+      "id": "chat-2734",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方流露一点在意，温柔接住不戳破尴尬",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "security",
+        "appreciation"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "看你这么直接说出来其实挺可爱的，放心，我没拿别人跟你比过。"
+      },
+      "followUp": {
+        "expectedReply": "对方有点不好意思地说我就是随口一说",
+        "text": {
+          "zh": "随口一说我也当真听着，反正不想让你聊着聊着心里不痛快。"
+        }
+      }
+    },
+    {
+      "id": "chat-2735",
+      "categoryId": "emotional_test",
+      "category": "试探与吃醋",
+      "situation": "初识对方微酸调侃你跟朋友玩得开心，轻松自证不油腻",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "specialness",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "exaggeration"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "跟朋友那是日常社交，跟你聊天才算正经充电，性质不一样。"
+      }
+    },
+    {
+      "id": "chat-2736",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方说梦到你了，轻快有趣地代入客串角色",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "teasing",
+        "curiosity"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我在你梦里表现还行吧？没给你添乱我就放心了。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说你在梦里还请我吃东西了",
+        "text": {
+          "zh": "梦里那个我还挺上道啊，看来现实里不能被他比下去。"
+        }
+      }
+    },
+    {
+      "id": "chat-2737",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方分享做了个好梦，给一个轻松讨喜的解释",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 60,
+      "warmth": 82,
+      "clarity": 94,
+      "engagement": 84,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "imagination",
+        "reversal"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "说明你昨晚睡得挺踏实，连梦境都在给你发心情补贴。"
+      }
+    },
+    {
+      "id": "chat-2738",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方说昨晚梦到好玩的场景，顺着好奇接话",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 48,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 88,
+      "reward": [
+        "curiosity",
+        "attention"
+      ],
+      "technique": [
+        "detail",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "趁着还没忘赶紧讲讲，好梦的剧情一般醒十分钟就开始掉帧了。"
+      },
+      "followUp": {
+        "expectedReply": "对方把梦里的片段讲了一遍",
+        "text": {
+          "zh": "这画面感也太强了，感觉比最近看的好多电影都有意思。"
+        }
+      }
+    },
+    {
+      "id": "chat-2739",
+      "categoryId": "voice_call",
+      "category": "语音和电话",
+      "situation": "初识对方想语音聊天，轻松幽默化解第一次通话的小紧张",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 80,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "可以呀，刚好让我的大拇指下个班，换耳朵上岗听你讲。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说怕突然冷场怎么办",
+        "text": {
+          "zh": "没事，真冷场了我就负责数三秒，然后随便抛个冷知识救场。"
+        }
+      }
+    },
+    {
+      "id": "chat-2740",
+      "categoryId": "voice_call",
+      "category": "语音和电话",
+      "situation": "初识对方想语音或打电话，给一个低压力的时间锚点",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 44,
+      "warmth": 82,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "行呀，先聊个十来分钟试试手感，聊得顺再往下延长。"
+      }
+    },
+    {
+      "id": "chat-2741",
+      "categoryId": "voice_call",
+      "category": "语音和电话",
+      "situation": "初识对方提出想听声音打个电话，温和自然表达期待",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 46,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "curiosity",
+        "specialness"
+      ],
+      "technique": [
+        "curiosity",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "挺好的呀，文字聊了这么久，确实也挺好奇你平时说话是什么语气。"
+      }
+    },
+    {
+      "id": "chat-2742",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方轻撩或夸你甜，不慌不油地接住玩笑",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "exaggeration",
+        "teasing"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你这么突然发大招，我差点没接稳，容我深呼吸两秒。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说没想到你这么容易害羞",
+        "text": {
+          "zh": "主要平时没怎么防着你，冷不丁夸一句杀伤力翻倍。"
+        }
+      }
+    },
+    {
+      "id": "chat-2743",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方说害羞了或脸红了，温和给台阶不调戏过头",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 48,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "teasing",
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哈哈那我先收着点夸，免得你等会儿都不好意思打字了。"
+      },
+      "followUp": {
+        "expectedReply": "对方回才没有不好意思呢",
+        "text": {
+          "zh": "行，嘴硬也算可爱的一种，我先给你记一笔。"
+        }
+      }
+    },
+    {
+      "id": "chat-2744",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方释放善意小暧昧，落落大方地回应好感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 44,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 84,
+      "reward": [
+        "appreciation",
+        "specialness"
+      ],
+      "technique": [
+        "recognition",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你偶尔这么直球还挺让人招架不住的，不过听着确实很受用。"
+      }
+    },
+    {
+      "id": "chat-2745",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "初识对方做噩梦惊醒，温和安抚并把注意力拉回当下安全感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "understanding",
+      "surprise": 18,
+      "warmth": 92,
+      "clarity": 97,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "做噩梦醒来那一瞬最难受了，现在醒过来了，先慢慢把呼吸放平。"
+      }
+    },
+    {
+      "id": "chat-2746",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "初识对方因噩梦睡不着，轻柔陪伴不逼问梦境内容",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "accompany",
+      "surprise": 22,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "security",
+        "attention"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要是现在还睡不踏实，我先陪你随便聊两句别的，把刚才的画面冲淡一点。"
+      },
+      "followUp": {
+        "expectedReply": "对方说谢谢，现在好一点了但还是有点晃神",
+        "text": {
+          "zh": "不急着马上睡，先听点轻音乐或者随便发发呆，等困意自己回来。"
+        }
+      }
+    },
+    {
+      "id": "chat-2747",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "初识对方梦到不好的事心里发慌，温和给予踏实感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 26,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 78,
+      "reward": [
+        "security",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "detail"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "梦里的情节再逼真也只是大脑太累在乱剪辑，现实里什么事都没发生。"
+      }
+    },
+    {
+      "id": "chat-2748",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "初识对方没涨成工资很泄气，站在对方一边先认可失落",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "understanding",
+      "surprise": 18,
+      "warmth": 90,
+      "clarity": 96,
+      "engagement": 80,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "满怀期待等来的结果落空了，换谁心里都堵得慌，今天真不用强打精神。"
+      }
+    },
+    {
+      "id": "chat-2749",
+      "categoryId": "comfort_care",
+      "category": "安慰和陪伴",
+      "situation": "初识对方说调薪泡汤，不给说教建议，安静留出吐槽空间",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "accompany",
+      "surprise": 20,
+      "warmth": 91,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "expression"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这种事最磨人了，平时付出了那么多却没被看见，想发发牢骚我听着。"
+      },
+      "followUp": {
+        "expectedReply": "对方吐槽公司画大饼让人挺寒心的",
+        "text": {
+          "zh": "确实让人寒心，今晚先彻底把工作扔一边，别再为了公司的事耗自己情绪了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2750",
+      "categoryId": "good_news",
+      "category": "分享好消息",
+      "situation": "初识对方工作上被夸，把成就放大并顺势接住开心",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "recognition",
+        "joy"
+      ],
+      "technique": [
+        "exaggeration",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这下藏不住实力了吧，感觉你今天走路都能自带背景音乐。"
+      },
+      "followUp": {
+        "expectedReply": "对方开心地说哈哈也没有那么夸张啦",
+        "text": {
+          "zh": "难得被正经夸一次，今晚必须加个菜或者买杯好喝的庆祝一下。"
+        }
+      }
+    },
+    {
+      "id": "chat-2751",
+      "categoryId": "work_money",
+      "category": "职场与省钱",
+      "situation": "初识对方说被老板或客户表扬，自然好奇细节让对方多讲讲",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 46,
+      "warmth": 85,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "recognition",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "太提气了！具体是哪块做得特别出彩，快展开讲讲让我也沾沾喜气。"
+      }
+    },
+    {
+      "id": "chat-2752",
+      "categoryId": "good_news",
+      "category": "分享好消息",
+      "situation": "初识对方获得表扬，用轻松第三方视角捧场",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 58,
+      "warmth": 84,
+      "clarity": 94,
+      "engagement": 85,
+      "reward": [
+        "recognition",
+        "appreciation"
+      ],
+      "technique": [
+        "reversal",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "说明你平时攒的口碑到账了，人家这次算是有眼光。"
+      }
+    },
+    {
+      "id": "chat-2753",
+      "categoryId": "flirt_warm",
+      "category": "一点暧昧",
+      "situation": "初识对方问为什么不先发消息，轻松认账不甩锅",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 81,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "contrast",
+        "detail"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "被你看穿了，我总纠结开头说啥才不突兀，纠结着就错过了时机。"
+      },
+      "followUp": {
+        "expectedReply": "对方说随便发句在干嘛就行呀",
+        "text": {
+          "zh": "收到免审通行证，那以后想到好玩的我就直接往你这儿丢了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2754",
+      "categoryId": "daily_reply",
+      "category": "日常接话",
+      "situation": "初识对方质疑不主动联系，真诚表达尊重节奏并给出调整",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 40,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "attention",
+        "security"
+      ],
+      "technique": [
+        "empathy",
+        "recognition"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "刚认识还不太摸得准你什么时候空闲，既然你这么说，以后我就不客气多主动啦。"
+      }
+    },
+    {
+      "id": "chat-2755",
+      "categoryId": "after_date",
+      "category": "见面之后",
+      "situation": "初次见面后对方说今天很开心，轻松放大愉快的余韵",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 50,
+      "warmth": 86,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "callback",
+        "recognition"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我刚还在复盘呢，第一次见面居然一点都没冷场，咱们配合挺默契。"
+      },
+      "followUp": {
+        "expectedReply": "对方说对呀感觉像认识很久的朋友",
+        "text": {
+          "zh": "确实，就是那种不用找话题也能自然聊下去的舒服劲儿。"
+        }
+      }
+    },
+    {
+      "id": "chat-2756",
+      "categoryId": "after_date",
+      "category": "见面之后",
+      "situation": "初次见面后回味，用轻快反差夸对方本人比线上更生动",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 88,
+      "reward": [
+        "joy",
+        "appreciation"
+      ],
+      "technique": [
+        "contrast",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "今天算是把网友身份正式转正了，线下聊确实比打字生动太多。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说那转正考核算通过了吗",
+        "text": {
+          "zh": "高分通过，而且我已经开始默默期待下一次见面了。"
+        }
+      }
+    },
+    {
+      "id": "chat-2757",
+      "categoryId": "after_date",
+      "category": "见面之后",
+      "situation": "初次见面后自然延续话题，轻问一个轻松的反馈点",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 46,
+      "warmth": 84,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "curiosity",
+        "expression"
+      ],
+      "technique": [
+        "curiosity",
+        "callback"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "今天聊得太投入，回头才发现好多想问你的小事都忘了问，你今天最喜欢哪一段？"
+      }
+    },
+    {
+      "id": "chat-2758",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识对方提到见面，轻松勾勒低压力短会面场景",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 84,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "security",
+        "participation"
+      ],
+      "technique": [
+        "imagination",
+        "choice"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "找个你顺路的周末下午，随便喝杯东西散散步就挺舒服，不用搞得太正式。"
+      },
+      "followUp": {
+        "expectedReply": "对方说听起来挺轻松的，周六下午应该可以",
+        "text": {
+          "zh": "好呀，那我先挑两家口碑不错的店发你看看，你选一家看着顺眼的。"
+        }
+      }
+    },
+    {
+      "id": "chat-2759",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识聊到线下见面，用轻松幽默降低见面的仪式感压力",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "contrast",
+        "imagination"
+      ],
+      "qualityScore": 94,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "文字聊了这么多轮，感觉是时候约一杯咖啡，把咱们从平面网友升级成立体朋友了。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说这个升级说法挺新鲜",
+        "text": {
+          "zh": "那你看这周还是下周比较空，咱们挑个最不赶的时间？"
+        }
+      }
+    },
+    {
+      "id": "chat-2760",
+      "categoryId": "date_invite",
+      "category": "邀约见面",
+      "situation": "初识对方说想见一面，真诚接住并表达同等期待",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "heartfelt",
+      "surprise": 40,
+      "warmth": 87,
+      "clarity": 96,
+      "engagement": 86,
+      "reward": [
+        "specialness",
+        "participation"
+      ],
+      "technique": [
+        "recognition",
+        "imagination"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我也挺期待见面的，平时聊得这么合拍，坐下来喝杯东西肯定更自在。"
+      }
+    },
+    {
+      "id": "chat-2761",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "初识对方只回表情包或哈哈，轻松调侃不给压力",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 62,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "看来你今天开启了表情包代打模式，我先替你把文字版翻译成心情不错。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说哈哈被你猜中了，刚有点懒得打字",
+        "text": {
+          "zh": "完全理解，那你接着发图就行，我负责给你配旁白。"
+        }
+      }
+    },
+    {
+      "id": "chat-2762",
+      "categoryId": "short_reply",
+      "category": "回得很短",
+      "situation": "初识对方只发了一个贴图，用斗图轻互动接球",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 58,
+      "warmth": 78,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "participation"
+      ],
+      "technique": [
+        "exaggeration",
+        "teasing"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这张图的气场太足了，我得翻翻相册找张势均力敌的回敬一下。"
+      }
+    },
+    {
+      "id": "chat-2763",
+      "categoryId": "awkward_silence",
+      "category": "冷场与升温",
+      "situation": "初识聊完一个话题冷场，抛一个轻松二选一重新点亮对话",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 56,
+      "warmth": 79,
+      "clarity": 95,
+      "engagement": 89,
+      "reward": [
+        "curiosity",
+        "participation"
+      ],
+      "technique": [
+        "choice",
+        "curiosity"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "趁着刚换档，来个快问快答吧，你更吃甜口零食还是咸香派？"
+      },
+      "followUp": {
+        "expectedReply": "对方选了咸香派说薯片永远赢",
+        "text": {
+          "zh": "薯片确实很难输，那你最私藏的那个口味能分享一下吗？"
+        }
+      }
+    },
+    {
+      "id": "chat-2764",
+      "categoryId": "awkward_silence",
+      "category": "冷场与升温",
+      "situation": "初识话题告一段落，自然切入对方近期的小兴趣",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 42,
+      "warmth": 81,
+      "clarity": 96,
+      "engagement": 87,
+      "reward": [
+        "curiosity",
+        "expression"
+      ],
+      "technique": [
+        "curiosity"
+      ],
+      "qualityScore": 91,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "顺便切换个轻松点的，你最近有没有刷到什么意外好看的剧或者视频？"
+      }
+    },
+    {
+      "id": "chat-2765",
+      "categoryId": "awkward_silence",
+      "category": "冷场与升温",
+      "situation": "初识突然安静不知道接啥，大方调侃冷场化解尴尬",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 64,
+      "warmth": 80,
+      "clarity": 94,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "understanding"
+      ],
+      "technique": [
+        "contrast",
+        "imagination"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "刚那话题收得太干净，搞得咱俩像刚开完一场高效短会。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说哈哈那下一项议程是什么",
+        "text": {
+          "zh": "下一项议程很简单，聊聊你今天最期待的一顿饭。"
+        }
+      }
+    },
+    {
+      "id": "chat-2766",
+      "categoryId": "slow_ghost",
+      "category": "慢回与重启",
+      "situation": "初识对方说忘了回消息，把消息拟人化轻松给台阶",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 85,
+      "reward": [
+        "understanding",
+        "joy"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "没事呀，估计我那条消息跑去跟别的新通知排队聊天了。"
+      },
+      "followUp": {
+        "expectedReply": "对方不好意思地说真的被工作消息刷下去了",
+        "text": {
+          "zh": "太懂那种通知栏炸掉的感觉了，那你这会儿忙完告一段落了吧？"
+        }
+      }
+    },
+    {
+      "id": "chat-2767",
+      "categoryId": "slow_ghost",
+      "category": "慢回与重启",
+      "situation": "初识对方说刚看到消息，幽默化解歉意不端架子",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 83,
+      "clarity": 95,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "security"
+      ],
+      "technique": [
+        "exaggeration",
+        "contrast"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "放心，我的消息保质期很长，隔几个小时拆开照样新鲜。"
+      }
+    },
+    {
+      "id": "chat-2768",
+      "categoryId": "slow_ghost",
+      "category": "慢回与重启",
+      "situation": "初识对方道歉忘了回复，大方体谅保持轻松感",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 34,
+      "warmth": 86,
+      "clarity": 96,
+      "engagement": 82,
+      "reward": [
+        "understanding",
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "别客气啦，大家平时都挺忙的，想起来回一句我就挺开心了。"
+      }
+    },
+    {
+      "id": "chat-2769",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "初识对方隔了几天突然发消息，轻快接茬不翻旧账",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 82,
+      "clarity": 95,
+      "engagement": 87,
+      "reward": [
+        "joy",
+        "attention"
+      ],
+      "technique": [
+        "imagination",
+        "teasing"
+      ],
+      "qualityScore": 93,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哈哈我还以为你去哪个信号死角度假了，这几天过得怎么样？"
+      },
+      "followUp": {
+        "expectedReply": "对方说前几天忙昏头了都没顾上看手机",
+        "text": {
+          "zh": "听着就够累的，现在总算能喘口气了，趁机好好补个懒觉。"
+        }
+      }
+    },
+    {
+      "id": "chat-2770",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "初识对方几天后突然打招呼，轻松幽默重启对话",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 46,
+      "warmth": 83,
+      "clarity": 94,
+      "engagement": 86,
+      "reward": [
+        "joy",
+        "specialness"
+      ],
+      "technique": [
+        "imagination",
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你这上线节奏挺像彩蛋，隔几天突然蹦出来还挺惊喜的。"
+      },
+      "followUp": {
+        "expectedReply": "对方笑着说那以后多掉点彩蛋",
+        "text": {
+          "zh": "欢迎随时掉落，刚好这几天我也攒了点日常可以跟你分享。"
+        }
+      }
+    },
+    {
+      "id": "chat-2771",
+      "categoryId": "reconnect",
+      "category": "久未联系",
+      "situation": "初识对方隔几天重新联系，温和自然接住不施压",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 36,
+      "warmth": 85,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "attention",
+        "understanding"
+      ],
+      "technique": [
+        "empathy",
+        "curiosity"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "好久没看到你冒泡了，刚还挺意外的，最近过得怎么样呀？"
+      }
     }
   ]
 }

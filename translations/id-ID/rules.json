@@ -722,7 +722,7 @@
     },
     {
       "id": "after_date_pat",
-      "pattern": "\\bseru\\s+banget\\s+ketemu\\b|\\bhabis\\s+ketemu(?:an)?\\b",
+      "pattern": "\\bseru\\s+banget\\s+ketemu\\b|\\bhabis\\s+ketemu(?:an)?\\s+(?:tadi|seru|seneng|senang|asik|happy)\\b",
       "flags": "i",
       "targetTopicId": "after_first_date",
       "score": 40,
@@ -766,7 +766,7 @@
       "flags": "i",
       "targetTopicId": "reject_date",
       "score": 50,
-      "priority": 98
+      "priority": 115
     },
     {
       "id": "no_raise_pat",
@@ -1834,15 +1834,15 @@
     },
     {
       "id": "before_first_meet_nervous_pat",
-      "pattern": "\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|pertama)\\b|\\b(?:mau\\s+ketemu|mau\\s+ketemuan|sebelum\\s+ketemu).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b",
+      "pattern": "\\b(?:besok|sebentar\\s+lagi|bentar\\s+lagi|mau|sebelum).{0,14}(?:ketemu|ketemuan).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b|\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|pertama)\\b|\\b(?:mau\\s+ketemu|mau\\s+ketemuan|sebelum\\s+ketemu).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b",
       "flags": "i",
       "targetTopicId": "before_first_meet_nervous",
-      "score": 70,
-      "priority": 112
+      "score": 72,
+      "priority": 114
     },
     {
       "id": "confirm_date_detail_pat",
-      "pattern": "\\bjam\\s+berapa\\s+(?:kita\\s+)?ketemu\\b|\\bketemu\\s+di\\s+mana\\b",
+      "pattern": "\\bfix\\s+ya\\s+jam\\b|\\bshareloc\\s+tempatnya\\b|\\baku\\s+udah\\s+sampai\\s+di\\s+lokasi\\b|\\bjam\\s+dan\\s+tempat\\s+fix\\b",
       "flags": "i",
       "targetTopicId": "confirm_date_detail",
       "score": 68,
@@ -1935,6 +1935,46 @@
       "targetTopicId": "late_night_miss_talk",
       "score": 66,
       "priority": 108
+    },
+    {
+      "id": "ask_meet_time_pat",
+      "pattern": "\\b(?:ketemu|ketemuan)\\s+jam\\s+berapa\\b|\\b(?:enaknya|bisa|mau|kira-kira)\\s+jam\\s+berapa\\s*(?:kita\\s+)?(?:ketemu|ketemuan)?\\b|\\bjam\\s+berapa\\s+(?:kita\\s+)?(?:ketemu|ketemuan)\\b",
+      "flags": "i",
+      "targetTopicId": "ask_meet_time",
+      "score": 70,
+      "priority": 113
+    },
+    {
+      "id": "ask_meet_place_pat",
+      "pattern": "\\b(?:di\\s+mana\\s+ketemunya|ketemuan\\s+di\\s+mana|mau\\s+ketemu\\s+di\\s+mana|tempat\\s+ketemunya\\s+di\\s+mana|enaknya\\s+janjian\\s+di\\s+mana|pilih\\s+tempat\\s+di\\s+mana)\\b",
+      "flags": "i",
+      "targetTopicId": "ask_meet_place",
+      "score": 70,
+      "priority": 113
+    },
+    {
+      "id": "date_running_late_pat",
+      "pattern": "\\bterjebak\\s+macet\\s+otw\\s+ketemu\\b|\\bmacet\\s+nih\\s+kayaknya\\s+telat\\b|\\bmaaf\\s+aku\\s+agak\\s+telat\\b|\\bbentar\\s+lagi\\s+nyampe\\s+maaf\\s+telat\\b|\\bkayaknya\\s+telat\\s+dikit\\b|\\btunggu\\s+bentar\\s+ya\\s+agak\\s+telat\\b",
+      "flags": "i",
+      "targetTopicId": "date_running_late",
+      "score": 70,
+      "priority": 113
+    },
+    {
+      "id": "date_reschedule_pat",
+      "pattern": "\\b(?:boleh\\s+ganti\\s+hari|reschedule|geser\\s+jadwal|pindah\\s+hari\\s+lain|batal\\s+ganti\\s+besok|jadwal\\s+bentrok\\s+ganti\\s+waktu)\\b",
+      "flags": "i",
+      "targetTopicId": "date_reschedule",
+      "score": 70,
+      "priority": 110
+    },
+    {
+      "id": "after_date_agreed_next_pat",
+      "pattern": "\\bhabis\\s+ketemu\\s+enaknya\\s+ke\\s+mana\\b|\\bhabis\\s+itu\\s+kita\\s+ngapain\\b|\\bselain\\s+makan\\s+mau\\s+mampir\\b|\\bperlu\\s+siapin\\s+apa\\b|\\bnanti\\s+rencananya\\s+ngapain\\b|\\bada\\s+rencana\\s+tambahan\\s+pas\\s+ketemu\\b|\\bnanti\\s+pas\\s+ketemu\\s+mau\\s+makan\\s+apa\\b",
+      "flags": "i",
+      "targetTopicId": "after_date_agreed_next",
+      "score": 70,
+      "priority": 112
     }
   ],
   "ambiguousShortInputs": {
@@ -2606,7 +2646,7 @@
       },
       {
         "id": "meet_pre_nervous",
-        "pattern": "\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|date)\\b|\\b(?:mau\\s+ketemu|mau\\s+ketemuan|sebelum\\s+ketemu).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b",
+        "pattern": "\\b(?:besok|sebentar\\s+lagi|bentar\\s+lagi|mau|sebelum|pertama\\s+kali).{0,14}(?:ketemu|ketemuan|date).{0,16}(?:grogi|gugup|deg-degan|nervous)\\b|\\b(?:grogi|gugup|deg-degan|nervous).{0,16}(?:ketemu|ketemuan|pertama)\\b",
         "flags": "i"
       },
       {
@@ -2617,6 +2657,11 @@
       {
         "id": "meet_after",
         "pattern": "\\b(?:habis|baru\\s+selesai|seru\\s+banget)\\s+(?:ketemu|ketemuan|pisah)\\b",
+        "flags": "i"
+      },
+      {
+        "id": "received_location",
+        "pattern": "\\bshareloc\\b|\\bfix\\s+ya\\b|\\budah\\s+sampai\\s+di\\s+lokasi\\b|\\blokasi\\s+udah\\s+dikirim\\b",
         "flags": "i"
       }
     ],

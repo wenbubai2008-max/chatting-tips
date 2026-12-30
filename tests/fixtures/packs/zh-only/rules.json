@@ -805,7 +805,7 @@
       "flags": "i",
       "targetTopicId": "reject_date",
       "score": 50,
-      "priority": 98
+      "priority": 115
     },
     {
       "id": "no_raise_pat",
@@ -2201,15 +2201,15 @@
     },
     {
       "id": "before_first_meet_nervous_pat",
-      "pattern": "(?:见面前|见你之前|要见面了?|马上要见面|第一次见面).{0,8}(?:紧张|慌|忐忑|发抖)",
+      "pattern": "(?:见面前|见你之前|(?:明天|马上|即将|一会儿|等下|准备|就要|要|第一次).{0,6}见(?:面|你)了?).{0,8}(?:紧张|慌|忐忑|发抖)",
       "flags": "i",
       "targetTopicId": "before_first_meet_nervous",
-      "score": 70,
-      "priority": 112
+      "score": 72,
+      "priority": 114
     },
     {
       "id": "confirm_date_detail_pat",
-      "pattern": "(?:几点|什么时候|哪儿|哪里|在哪).{0,4}(?:见面|集合|碰面)",
+      "pattern": "时间地点.{0,4}定好|发你定位了|收到定位|那就这么定了|那就定晚上|我到地方了",
       "flags": "i",
       "targetTopicId": "confirm_date_detail",
       "score": 68,
@@ -2302,6 +2302,46 @@
       "targetTopicId": "late_night_miss_talk",
       "score": 66,
       "priority": 108
+    },
+    {
+      "id": "ask_meet_time_pat",
+      "pattern": "几点.{0,3}(?:见面|碰面|碰头|方便出来|钟见面|见)|什么时候碰面|我们定几点|大约几点见",
+      "flags": "i",
+      "targetTopicId": "ask_meet_time",
+      "score": 70,
+      "priority": 113
+    },
+    {
+      "id": "ask_meet_place_pat",
+      "pattern": "(?:在哪[里儿]?|去哪[里儿]?|选哪[里儿]?|约在|去哪家店|约哪个地方).{0,4}(?:见面|碰面|地方|店见|见)|约在哪里|约在什么地方",
+      "flags": "i",
+      "targetTopicId": "ask_meet_place",
+      "score": 70,
+      "priority": 113
+    },
+    {
+      "id": "date_running_late_pat",
+      "pattern": "(?:堵在路上|赴约路上|路上堵车).{0,6}(?:晚点到|迟到|等我)|(?:可能|不好意思).{0,6}(?:晚到|晚几分钟)|快到了再等我一下",
+      "flags": "i",
+      "targetTopicId": "date_running_late",
+      "score": 70,
+      "priority": 113
+    },
+    {
+      "id": "date_reschedule_pat",
+      "pattern": "(?:能不能|想|咱们把|今天突然去不了想).{0,8}(?:改天约|改个时间|改约|改到明天|换一天|挪一下)|时间冲突想换一天",
+      "flags": "i",
+      "targetTopicId": "date_reschedule",
+      "score": 70,
+      "priority": 110
+    },
+    {
+      "id": "after_date_agreed_next_pat",
+      "pattern": "见面那天想先吃什么|那见面后我们干嘛|约好后顺便|定好了那我要准备什么|除了吃饭还想逛|那天我们顺便|约完之后还有什么安排",
+      "flags": "i",
+      "targetTopicId": "after_date_agreed_next",
+      "score": 70,
+      "priority": 112
     }
   ],
   "ambiguousShortInputs": {
@@ -2993,7 +3033,7 @@
       },
       {
         "id": "meet_pre_nervous",
-        "pattern": "(?:见面|见你|约会|第一?次见面).{0,8}(?:紧张|慌|忐忑|发抖|心跳)|(?:见面前|见你之前|马上要见面|要见面了).{0,8}(?:紧张|慌|忐忑)",
+        "pattern": "(?:明天|马上|即将|一会儿|等下|准备|就要|要|第一?次|见你之前|见面前).{0,6}(?:见(?:面|你)).{0,8}(?:紧张|慌|忐忑|发抖|心跳)|(?:见面前|见你之前|马上要见面|要见面了).{0,8}(?:紧张|慌|忐忑)",
         "flags": "i"
       },
       {
@@ -3004,6 +3044,11 @@
       {
         "id": "meet_after",
         "pattern": "(?:刚分开|才分开|见完面|见面后|第一次见面.{0,4}(?:好开心|特别开心|很开心|挺开心))",
+        "flags": "i"
+      },
+      {
+        "id": "received_location",
+        "pattern": "发你定位了|定位发你|收到定位|时间地点.{0,4}定好|那就这么定了|那就定晚上",
         "flags": "i"
       }
     ],

@@ -60,6 +60,7 @@ node scripts/test-browser.js
 
 ## 维护文档索引
 
+- [永久内容创作规范（所有 AI 创作前必读）](docs/CONTENT-STANDARD.md)
 - [多语言翻译与单语言构建操作手册（AI & 人工通用）](docs/TRANSLATION-GUIDE.md)
 - [V2.2 审核与升级说明](docs/V2.2-AUDIT.md)
 - [V2.2 自动化测试与验收报告](docs/V2.2-TEST-REPORT.md)

@@ -4,8 +4,9 @@
 
 ## 1. 扩充前必读
 
-1. 先查看 `docs/PHRASE-CATALOG.md`（由 `scripts/generate-catalog.js` 自动生成），了解现有所有独立话术的 ID、场景与表达，**避免重复或近义改写**。
-2. 查看 `data/settings.json` 中的 `categories` 与 `data/scoring.json` 中的 `rewardTags` / `techniqueTags` 枚举，**只使用已定义的稳定英文 ID**。
+1. **首要必读**：先完整阅读 [`docs/CONTENT-STANDARD.md`](CONTENT-STANDARD.md)（永久内容创作规范：6 步场景分析、12 种创作方法、配比与 L1–L5 意外分级、后续对话标准、10 项量化红线及 15 选 10 独立筛选流程）。
+2. 查看 `docs/PHRASE-CATALOG.md`（由 `scripts/generate-catalog.js` 自动生成），了解现有所有独立话术的 ID、场景与表达，**避免重复或近义改写**。
+3. 查看 `data/settings.json` 中的 `categories` 与 `data/scoring.json` 中的 `rewardTags` / `techniqueTags` 枚举，**只使用已定义的稳定英文 ID**。
 
 ## 2. 话术质量红线（低于 85 分禁止入库）
 

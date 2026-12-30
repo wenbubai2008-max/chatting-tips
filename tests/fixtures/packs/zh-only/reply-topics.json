@@ -3899,6 +3899,18 @@
       },
       {
         "ref": "chat-1530"
+      },
+      {
+        "ref": "chat-2721"
+      },
+      {
+        "ref": "chat-2722"
+      },
+      {
+        "ref": "chat-2723"
+      },
+      {
+        "ref": "chat-2724"
       }
     ]
   },
@@ -10563,6 +10575,15 @@
       },
       {
         "ref": "chat-1373"
+      },
+      {
+        "ref": "chat-2750"
+      },
+      {
+        "ref": "chat-2751"
+      },
+      {
+        "ref": "chat-2752"
       }
     ]
   },
@@ -12363,6 +12384,18 @@
       },
       {
         "ref": "chat-1499"
+      },
+      {
+        "ref": "chat-2725"
+      },
+      {
+        "ref": "chat-2726"
+      },
+      {
+        "ref": "chat-2727"
+      },
+      {
+        "ref": "chat-2728"
       }
     ]
   },
@@ -12543,6 +12576,18 @@
         "direction": "heartfelt",
         "stageMin": 3,
         "surprise": 44
+      },
+      {
+        "ref": "chat-2729"
+      },
+      {
+        "ref": "chat-2730"
+      },
+      {
+        "ref": "chat-2731"
+      },
+      {
+        "ref": "chat-2732"
       }
     ]
   },
@@ -12832,6 +12877,15 @@
       },
       {
         "ref": "chat-1518"
+      },
+      {
+        "ref": "chat-2733"
+      },
+      {
+        "ref": "chat-2734"
+      },
+      {
+        "ref": "chat-2735"
       }
     ]
   },
@@ -14919,6 +14973,15 @@
       },
       {
         "ref": "chat-1780"
+      },
+      {
+        "ref": "chat-2745"
+      },
+      {
+        "ref": "chat-2746"
+      },
+      {
+        "ref": "chat-2747"
       }
     ]
   },
@@ -15104,6 +15167,15 @@
       },
       {
         "ref": "chat-1485"
+      },
+      {
+        "ref": "chat-2736"
+      },
+      {
+        "ref": "chat-2737"
+      },
+      {
+        "ref": "chat-2738"
       }
     ]
   },
@@ -16587,6 +16659,15 @@
         "text": {
           "zh": "谢谢你约我呀。如果这会儿不太方便说话，晚点安静一点我再回拨给你。"
         }
+      },
+      {
+        "ref": "chat-2739"
+      },
+      {
+        "ref": "chat-2740"
+      },
+      {
+        "ref": "chat-2741"
       }
     ]
   },
@@ -17194,6 +17275,15 @@
       },
       {
         "ref": "chat-1524"
+      },
+      {
+        "ref": "chat-2742"
+      },
+      {
+        "ref": "chat-2743"
+      },
+      {
+        "ref": "chat-2744"
       }
     ]
   },
@@ -19129,6 +19219,12 @@
       },
       {
         "ref": "chat-1800"
+      },
+      {
+        "ref": "chat-2748"
+      },
+      {
+        "ref": "chat-2749"
       }
     ]
   },
@@ -19975,6 +20071,42 @@
       },
       {
         "ref": "chat-2601"
+      },
+      {
+        "ref": "chat-2701"
+      },
+      {
+        "ref": "chat-2702"
+      },
+      {
+        "ref": "chat-2703"
+      },
+      {
+        "ref": "chat-2704"
+      },
+      {
+        "ref": "chat-2705"
+      },
+      {
+        "ref": "chat-2706"
+      },
+      {
+        "ref": "chat-2707"
+      },
+      {
+        "ref": "chat-2708"
+      },
+      {
+        "ref": "chat-2709"
+      },
+      {
+        "ref": "chat-2710"
+      },
+      {
+        "ref": "chat-2753"
+      },
+      {
+        "ref": "chat-2754"
       }
     ]
   },
@@ -20048,6 +20180,15 @@
       },
       {
         "ref": "chat-2607"
+      },
+      {
+        "ref": "chat-2755"
+      },
+      {
+        "ref": "chat-2756"
+      },
+      {
+        "ref": "chat-2757"
       }
     ]
   },
@@ -20199,6 +20340,15 @@
         "text": {
           "zh": "听到你主动约我挺开心的。如果这周时间凑不上，咱们提前定个都舒服的时间见面。"
         }
+      },
+      {
+        "ref": "chat-2758"
+      },
+      {
+        "ref": "chat-2759"
+      },
+      {
+        "ref": "chat-2760"
       }
     ]
   },
@@ -20933,6 +21083,21 @@
       },
       {
         "ref": "chat-2259"
+      },
+      {
+        "ref": "chat-2716"
+      },
+      {
+        "ref": "chat-2717"
+      },
+      {
+        "ref": "chat-2718"
+      },
+      {
+        "ref": "chat-2719"
+      },
+      {
+        "ref": "chat-2720"
       }
     ]
   },
@@ -20971,7 +21136,10 @@
         "ref": "chat-2264"
       },
       {
-        "ref": "chat-2265"
+        "ref": "chat-2265",
+        "requires": [
+          "received_location"
+        ]
       },
       {
         "ref": "chat-2266"
@@ -21065,6 +21233,21 @@
       },
       {
         "ref": "chat-2289"
+      },
+      {
+        "ref": "chat-2711"
+      },
+      {
+        "ref": "chat-2712"
+      },
+      {
+        "ref": "chat-2713"
+      },
+      {
+        "ref": "chat-2714"
+      },
+      {
+        "ref": "chat-2715"
       }
     ]
   },
@@ -22097,6 +22280,12 @@
         "direction": "heartfelt",
         "stageMin": 4,
         "surprise": 44
+      },
+      {
+        "ref": "chat-2761"
+      },
+      {
+        "ref": "chat-2762"
       }
     ]
   },
@@ -22210,6 +22399,15 @@
         "direction": "heartfelt",
         "stageMin": 4,
         "surprise": 44
+      },
+      {
+        "ref": "chat-2763"
+      },
+      {
+        "ref": "chat-2764"
+      },
+      {
+        "ref": "chat-2765"
       }
     ]
   },
@@ -22323,6 +22521,15 @@
         "direction": "heartfelt",
         "stageMin": 4,
         "surprise": 40
+      },
+      {
+        "ref": "chat-2766"
+      },
+      {
+        "ref": "chat-2767"
+      },
+      {
+        "ref": "chat-2768"
       }
     ]
   },
@@ -22436,6 +22643,417 @@
         "direction": "heartfelt",
         "stageMin": 4,
         "surprise": 40
+      },
+      {
+        "ref": "chat-2769"
+      },
+      {
+        "ref": "chat-2770"
+      },
+      {
+        "ref": "chat-2771"
+      }
+    ]
+  },
+  {
+    "id": "ask_meet_time",
+    "name": "询问几点见面",
+    "sceneType": "daily",
+    "priority": 80,
+    "specificity": 2,
+    "targetRewards": [
+      "participation",
+      "security",
+      "joy"
+    ],
+    "keys": [
+      "几点见面",
+      "我们定几点",
+      "什么时候碰面",
+      "几点方便出来",
+      "几点钟见面合适",
+      "大约几点见",
+      "几点碰头合适"
+    ],
+    "options": [
+      {
+        "ref": "chat-2620"
+      },
+      {
+        "ref": "chat-2621"
+      },
+      {
+        "ref": "chat-2622"
+      },
+      {
+        "ref": "chat-2623"
+      },
+      {
+        "ref": "chat-2624"
+      },
+      {
+        "ref": "chat-2625"
+      },
+      {
+        "ref": "chat-2626"
+      },
+      {
+        "ref": "chat-2627"
+      },
+      {
+        "ref": "chat-2628"
+      },
+      {
+        "ref": "chat-2629"
+      },
+      {
+        "ref": "chat-2630"
+      }
+    ]
+  },
+  {
+    "id": "ask_meet_place",
+    "name": "询问在哪里见面",
+    "sceneType": "daily",
+    "priority": 80,
+    "specificity": 2,
+    "targetRewards": [
+      "participation",
+      "curiosity",
+      "joy"
+    ],
+    "keys": [
+      "约在哪里",
+      "在哪里见面",
+      "去哪儿见面",
+      "我们约哪个地方",
+      "选哪里碰面",
+      "去哪家店见",
+      "约在什么地方"
+    ],
+    "options": [
+      {
+        "ref": "chat-2631"
+      },
+      {
+        "ref": "chat-2632"
+      },
+      {
+        "ref": "chat-2633"
+      },
+      {
+        "ref": "chat-2634"
+      },
+      {
+        "ref": "chat-2635"
+      },
+      {
+        "ref": "chat-2636"
+      },
+      {
+        "ref": "chat-2637"
+      },
+      {
+        "ref": "chat-2638"
+      },
+      {
+        "ref": "chat-2639"
+      },
+      {
+        "ref": "chat-2640"
+      },
+      {
+        "ref": "chat-2641"
+      },
+      {
+        "ref": "chat-2642"
+      }
+    ]
+  },
+  {
+    "id": "date_running_late",
+    "name": "赴约路上迟到或堵车",
+    "sceneType": "daily",
+    "priority": 82,
+    "specificity": 2,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "joy"
+    ],
+    "keys": [
+      "可能要晚到一会",
+      "路上堵车要迟到了",
+      "不好意思我要晚几分钟",
+      "快到了再等我一下",
+      "堵在路上晚点到",
+      "赴约路上有点堵"
+    ],
+    "options": [
+      {
+        "ref": "chat-2643"
+      },
+      {
+        "ref": "chat-2644"
+      },
+      {
+        "ref": "chat-2645"
+      },
+      {
+        "ref": "chat-2646"
+      },
+      {
+        "ref": "chat-2647"
+      },
+      {
+        "ref": "chat-2648"
+      },
+      {
+        "ref": "chat-2649"
+      },
+      {
+        "ref": "chat-2650"
+      },
+      {
+        "ref": "chat-2651"
+      },
+      {
+        "ref": "chat-2652"
+      },
+      {
+        "ref": "chat-2653"
+      }
+    ]
+  },
+  {
+    "id": "date_reschedule",
+    "name": "临时改约或商量改时间",
+    "sceneType": "cooling",
+    "priority": 82,
+    "specificity": 2,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "attention"
+    ],
+    "keys": [
+      "能不能改天约",
+      "临时有事想改个时间",
+      "今天突然去不了想改约",
+      "咱们把见面改到明天行吗",
+      "时间冲突想换一天",
+      "见面时间能挪一下吗"
+    ],
+    "options": [
+      {
+        "ref": "chat-2654"
+      },
+      {
+        "ref": "chat-2655"
+      },
+      {
+        "ref": "chat-2656"
+      },
+      {
+        "ref": "chat-2657"
+      },
+      {
+        "ref": "chat-2658"
+      },
+      {
+        "ref": "chat-2659"
+      },
+      {
+        "ref": "chat-2660"
+      },
+      {
+        "ref": "chat-2661"
+      },
+      {
+        "ref": "chat-2662"
+      },
+      {
+        "ref": "chat-2663"
+      },
+      {
+        "ref": "chat-2664"
+      },
+      {
+        "ref": "chat-2665"
+      }
+    ]
+  },
+  {
+    "id": "invite_hesitate_negotiate",
+    "name": "对方对邀约犹豫或想再商量",
+    "sceneType": "daily",
+    "priority": 80,
+    "specificity": 2,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "participation"
+    ],
+    "keys": [
+      "我再考虑一下吧",
+      "还不确定去不去",
+      "我得看看那天安排",
+      "有点犹豫要不要出门",
+      "晚点再答复你行吗",
+      "让我再想想怎么安排",
+      "不确定那天方不方便"
+    ],
+    "options": [
+      {
+        "ref": "chat-2666"
+      },
+      {
+        "ref": "chat-2667"
+      },
+      {
+        "ref": "chat-2668"
+      },
+      {
+        "ref": "chat-2669"
+      },
+      {
+        "ref": "chat-2670"
+      },
+      {
+        "ref": "chat-2671"
+      },
+      {
+        "ref": "chat-2672"
+      },
+      {
+        "ref": "chat-2673"
+      },
+      {
+        "ref": "chat-2674"
+      },
+      {
+        "ref": "chat-2675"
+      },
+      {
+        "ref": "chat-2676"
+      },
+      {
+        "ref": "chat-2677"
+      }
+    ]
+  },
+  {
+    "id": "invite_accepted_happy",
+    "name": "对方爽快答应邀约",
+    "sceneType": "happy",
+    "priority": 80,
+    "specificity": 2,
+    "targetRewards": [
+      "joy",
+      "appreciation",
+      "participation"
+    ],
+    "keys": [
+      "好呀我答应了",
+      "行啊那就一起去",
+      "可以呀正好我也想去",
+      "没问题算我一个",
+      "好啊我很期待见面",
+      "可以我这周刚好想去",
+      "没问题那就这么说定了"
+    ],
+    "options": [
+      {
+        "ref": "chat-2678"
+      },
+      {
+        "ref": "chat-2679"
+      },
+      {
+        "ref": "chat-2680"
+      },
+      {
+        "ref": "chat-2681"
+      },
+      {
+        "ref": "chat-2682"
+      },
+      {
+        "ref": "chat-2683"
+      },
+      {
+        "ref": "chat-2684"
+      },
+      {
+        "ref": "chat-2685"
+      },
+      {
+        "ref": "chat-2686"
+      },
+      {
+        "ref": "chat-2687"
+      },
+      {
+        "ref": "chat-2688"
+      }
+    ]
+  },
+  {
+    "id": "after_date_agreed_next",
+    "name": "同意约会后的下一步聊天",
+    "sceneType": "happy",
+    "priority": 79,
+    "specificity": 2,
+    "targetRewards": [
+      "participation",
+      "curiosity",
+      "joy"
+    ],
+    "keys": [
+      "那见面后我们干嘛",
+      "约好后顺便聊聊去吃啥",
+      "定好了那我要准备什么",
+      "除了吃饭还想逛哪儿",
+      "那天我们顺便去哪逛",
+      "约完之后还有什么安排",
+      "见面那天想先吃什么"
+    ],
+    "options": [
+      {
+        "ref": "chat-2689"
+      },
+      {
+        "ref": "chat-2690"
+      },
+      {
+        "ref": "chat-2691"
+      },
+      {
+        "ref": "chat-2692"
+      },
+      {
+        "ref": "chat-2693"
+      },
+      {
+        "ref": "chat-2694"
+      },
+      {
+        "ref": "chat-2695"
+      },
+      {
+        "ref": "chat-2696"
+      },
+      {
+        "ref": "chat-2697"
+      },
+      {
+        "ref": "chat-2698"
+      },
+      {
+        "ref": "chat-2699"
+      },
+      {
+        "ref": "chat-2700"
       }
     ]
   }
