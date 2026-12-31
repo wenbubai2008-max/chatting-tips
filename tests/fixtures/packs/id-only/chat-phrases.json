@@ -116409,6 +116409,2712 @@
       "text": {
         "id": "Oke, aku ngerti dan aku hormati itu."
       }
+    },
+    {
+      "id": "chat-3700",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "endless_revision",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Revisi lagi? Capeknya kebayang."
+      }
+    },
+    {
+      "id": "chat-3701",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "endless_revision",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "File-nya udah sampai final berapa nih?"
+      }
+    },
+    {
+      "id": "chat-3702",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "endless_revision",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Yang paling bikin kesel, bagian mana yang mesti diulang?"
+      }
+    },
+    {
+      "id": "chat-3703",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "crave_specific_food",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Bakso kuah panas emang susah ditolak."
+      }
+    },
+    {
+      "id": "chat-3704",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "crave_specific_food",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Baru baca kata bakso, aku ikut laper."
+      }
+    },
+    {
+      "id": "chat-3705",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "crave_specific_food",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu tim banyak sambal atau kuah bening aja?"
+      }
+    },
+    {
+      "id": "chat-3706",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "traffic_jam",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Macet gitu, duduk aja capek."
+      }
+    },
+    {
+      "id": "chat-3707",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "traffic_jam",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kayaknya jalan kaki bisa nyalip, ya."
+      }
+    },
+    {
+      "id": "chat-3708",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "traffic_jam",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nanti kalau udah sampai, baru cerita lagi ya."
+      }
+    },
+    {
+      "id": "chat-3709",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "night_shift_done",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Akhirnya kelar juga shift malamnya."
+      }
+    },
+    {
+      "id": "chat-3710",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "night_shift_done",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Orang lain baru mulai, kamu udah boleh rebahan."
+      }
+    },
+    {
+      "id": "chat-3711",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "night_shift_done",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Abis shift malam biasanya lapar atau langsung ngantuk?"
+      }
+    },
+    {
+      "id": "chat-3712",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "scolded_by_boss",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Duh, nggak enak banget dimarahin bos."
+      }
+    },
+    {
+      "id": "chat-3713",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "scolded_by_boss",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau masih kesel, sini, aku dengerin."
+      }
+    },
+    {
+      "id": "chat-3714",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "scolded_by_boss",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Yang paling kepikiran dari omongannya apa?"
+      }
+    },
+    {
+      "id": "chat-3715",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "overtime",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Lembur itu capeknya dobel, ya."
+      }
+    },
+    {
+      "id": "chat-3716",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "overtime",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau bisa, jam pulangnya aku majuin buat kamu."
+      }
+    },
+    {
+      "id": "chat-3717",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "overtime",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Masih banyak yang harus diberesin?"
+      }
+    },
+    {
+      "id": "chat-3718",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "home",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Baru sampai rumah, hujannya malah berhenti."
+      }
+    },
+    {
+      "id": "chat-3719",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "home",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu masuk rumah, hujannya ikut absen pulang."
+      }
+    },
+    {
+      "id": "chat-3720",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "home",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sempat kehujanan di jalan?"
+      }
+    },
+    {
+      "id": "chat-3721",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "just_vent_no_advice",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Cerita aja, aku dengerin."
+      }
+    },
+    {
+      "id": "chat-3722",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "just_vent_no_advice",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Mode kasih saran aku matiin dulu."
+      }
+    },
+    {
+      "id": "chat-3723",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "just_vent_no_advice",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Mau mulai dari bagian yang paling bikin kesel juga boleh."
+      }
+    },
+    {
+      "id": "chat-3724",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_pending",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nunggu hasilnya gini emang bikin kepikiran."
+      }
+    },
+    {
+      "id": "chat-3725",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_pending",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku temenin nunggu dari sini ya."
+      }
+    },
+    {
+      "id": "chat-3726",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_pending",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau mau ngobrol biar nggak kepikiran terus, aku ada."
+      }
+    },
+    {
+      "id": "chat-3727",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_retest",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Harus kontrol lagi ya. Semoga lancar."
+      }
+    },
+    {
+      "id": "chat-3728",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_retest",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Bolak-balik kontrol juga nguras tenaga."
+      }
+    },
+    {
+      "id": "chat-3729",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_retest",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau mau cerita soal kontrolnya, aku siap dengerin."
+      }
+    },
+    {
+      "id": "chat-3730",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_good",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ikut lega dengar hasilnya bagus."
+      }
+    },
+    {
+      "id": "chat-3731",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_good",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Akhirnya bisa tarik napas lega sedikit, ya."
+      }
+    },
+    {
+      "id": "chat-3732",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "family_checkup_good",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Gimana perasaanmu pas dengar hasilnya?"
+      }
+    },
+    {
+      "id": "chat-3733",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "compliment_your_chat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku juga nyaman ngobrol sama kamu."
+      }
+    },
+    {
+      "id": "chat-3734",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "compliment_your_chat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Pantes niatnya balas sebentar, malah keterusan."
+      }
+    },
+    {
+      "id": "chat-3735",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "compliment_your_chat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sama kamu, cerita hal sepele pun rasanya seru."
+      }
+    },
+    {
+      "id": "chat-3736",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Seneng banget baca pesanmu."
+      }
+    },
+    {
+      "id": "chat-3737",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Wah, keduluan. Aku baru mau bilang itu."
+      }
+    },
+    {
+      "id": "chat-3738",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Mau denger suaraku sebentar?"
+      }
+    },
+    {
+      "id": "chat-3739",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Iya, rasanya lama banget ya."
+      }
+    },
+    {
+      "id": "chat-3740",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kayaknya kalender kita jalannya beda, deh."
+      }
+    },
+    {
+      "id": "chat-3741",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku paling kangen pas kita ketawa bareng."
+      }
+    },
+    {
+      "id": "chat-3742",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "askmiss",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Iya, aku kangen."
+      }
+    },
+    {
+      "id": "chat-3743",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "askmiss",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tadi sedikit. Habis kamu tanya, nambah."
+      }
+    },
+    {
+      "id": "chat-3744",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "askmiss",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu sendiri gimana?"
+      }
+    },
+    {
+      "id": "chat-3745",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "waiting_for_you_text",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Maaf bikin kamu nunggu kabar."
+      }
+    },
+    {
+      "id": "chat-3746",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "waiting_for_you_text",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ternyata ada yang nungguin namaku muncul, ya."
+      }
+    },
+    {
+      "id": "chat-3747",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "waiting_for_you_text",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku di sini sekarang. Tadi mau cerita apa?"
+      }
+    },
+    {
+      "id": "chat-3748",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "why_no_text_first",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Iya juga, seringnya kamu yang mulai."
+      }
+    },
+    {
+      "id": "chat-3749",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "why_no_text_first",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau aku mulai sekarang, masih dihitung nggak?"
+      }
+    },
+    {
+      "id": "chat-3750",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "why_no_text_first",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku seneng kamu bilang terus terang."
+      }
+    },
+    {
+      "id": "chat-3751",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "flirt_back",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku jadi ikut senyum bacanya."
+      }
+    },
+    {
+      "id": "chat-3752",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "flirt_back",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Senyummu ternyata bisa nular lewat chat."
+      }
+    },
+    {
+      "id": "chat-3753",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "flirt_back",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Bagian mana yang bikin kamu senyum?"
+      }
+    },
+    {
+      "id": "chat-3754",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "saw_something_reminded",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Seneng deh kamu jadi inget aku."
+      }
+    },
+    {
+      "id": "chat-3755",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "saw_something_reminded",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Asyik, aku bisa muncul tanpa kirim chat."
+      }
+    },
+    {
+      "id": "chat-3756",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "saw_something_reminded",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Apa yang paling ngingetin kamu sama aku?"
+      }
+    },
+    {
+      "id": "chat-3757",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Boleh kok tanya langsung ke aku."
+      }
+    },
+    {
+      "id": "chat-3758",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Daripada nebak-nebak, mending kita omongin."
+      }
+    },
+    {
+      "id": "chat-3759",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ada yang bikin kamu ragu sama maksudku?"
+      }
+    },
+    {
+      "id": "chat-3760",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "got_praised",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Wah, dipuji bos! Ikut seneng."
+      }
+    },
+    {
+      "id": "chat-3761",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "got_praised",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalimat itu boleh diputar ulang pas kerjaan lagi berat."
+      }
+    },
+    {
+      "id": "chat-3762",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "got_praised",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Tadi bosmu bilang apa?"
+      }
+    },
+    {
+      "id": "chat-3763",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "miss_hometown_food",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Masakan rumah emang susah dicari gantinya."
+      }
+    },
+    {
+      "id": "chat-3764",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "miss_hometown_food",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kadang yang dikangenin sekalian suasana di meja makan, ya."
+      }
+    },
+    {
+      "id": "chat-3765",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "miss_hometown_food",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Masakan apa yang paling kamu kangenin?"
+      }
+    },
+    {
+      "id": "chat-3766",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "invite_accepted_happy",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Asyik, jadi ya!"
+      }
+    },
+    {
+      "id": "chat-3767",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "invite_accepted_happy",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Oke, aku catat biar nggak cuma jadi wacana."
+      }
+    },
+    {
+      "id": "chat-3768",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "invite_accepted_happy",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kita atur waktunya bareng ya."
+      }
+    },
+    {
+      "id": "chat-3769",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "not_had_time_to_eat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sampai nggak sempat makan, ya."
+      }
+    },
+    {
+      "id": "chat-3770",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "not_had_time_to_eat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Perutmu pasti udah minta jatah istirahat."
+      }
+    },
+    {
+      "id": "chat-3771",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "not_had_time_to_eat",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Sekarang udah bisa makan sebentar?"
+      }
+    },
+    {
+      "id": "chat-3772",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "before_night_shift",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Oh, nanti masuk malam ya."
+      }
+    },
+    {
+      "id": "chat-3773",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "before_night_shift",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Semoga sempat santai dulu sebelum berangkat."
+      }
+    },
+    {
+      "id": "chat-3774",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "before_night_shift",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Biasanya sebelum shift malam kamu ngapain?"
+      }
+    },
+    {
+      "id": "chat-3775",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "date_reschedule",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Oke, nggak apa-apa."
+      }
+    },
+    {
+      "id": "chat-3776",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "date_reschedule",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Makasih udah kasih tahu aku."
+      }
+    },
+    {
+      "id": "chat-3777",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "date_reschedule",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Soal jadwalnya kita bahas nanti aja."
+      }
+    },
+    {
+      "id": "chat-3778",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "after_meet_miss",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Baru pisah, udah pengin ketemu lagi ya."
+      }
+    },
+    {
+      "id": "chat-3779",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "after_meet_miss",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kayaknya tadi kita salah pilih jam pulang."
+      }
+    },
+    {
+      "id": "chat-3780",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "after_meet_miss",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Bagian mana dari tadi yang pengin kamu ulang?"
+      }
+    },
+    {
+      "id": "chat-3781",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "define_relationship_hint",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku seneng kamu berani bahas ini."
+      }
+    },
+    {
+      "id": "chat-3782",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "define_relationship_hint",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Aku nggak mau kamu harus terus nebak."
+      }
+    },
+    {
+      "id": "chat-3783",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "define_relationship_hint",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau menurutmu, kita sekarang gimana?"
+      }
+    },
+    {
+      "id": "chat-3784",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kamu lagi pengin tahu posisimu di hatiku, ya?"
+      }
+    },
+    {
+      "id": "chat-3785",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "testing_feelings",
+      "stageMin": 2,
+      "relationship": "Sedang PDKT",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Kalau sama kamu, aku beneran nyimak kok."
+      }
+    },
+    {
+      "id": "chat-3786",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ada yang bikin kamu ngerasa aku kurang serius?"
+      }
+    },
+    {
+      "id": "chat-3787",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "tired",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Capek banget ya hari ini."
+      }
+    },
+    {
+      "id": "chat-3788",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "tired",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nggak usah cari bahan obrolan, aku aja yang cerita."
+      }
+    },
+    {
+      "id": "chat-3789",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "tired",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Mau cerita atau ditemenin diam-diam aja?"
+      }
+    },
+    {
+      "id": "chat-3790",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "busy",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Pantes, kerjaannya masih numpuk ya."
+      }
+    },
+    {
+      "id": "chat-3791",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "busy",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Chatku jangan sampai jadi tambahan kerjaan, ya."
+      }
+    },
+    {
+      "id": "chat-3792",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "busy",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nanti kalau udah longgar, kita lanjut ngobrol."
+      }
+    },
+    {
+      "id": "chat-3793",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ngopi aja boleh."
+      }
+    },
+    {
+      "id": "chat-3794",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Boleh, malah enak buat ngobrol santai."
+      }
+    },
+    {
+      "id": "chat-3795",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ada kafe yang lagi pengin kamu coba?"
+      }
+    },
+    {
+      "id": "chat-3796",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Makan aja yuk."
+      }
+    },
+    {
+      "id": "chat-3797",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Urusan makan aku gampang diajak."
+      }
+    },
+    {
+      "id": "chat-3798",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Lagi pengin makan apa?"
+      }
     }
   ]
 }
