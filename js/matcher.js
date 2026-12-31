@@ -375,14 +375,43 @@
         f.delete('reject_invite');
       }
 
+      // V3.1 rich semantic structure fields
+      const completion = /(?:\bbelum\s+(?:beres|selesai|kelar|pulang|makan|sarapan|naik)\b|还没(?:有)?(?:做完|忙完|完成|结束|吃|下班|到家))/i.test(normColloq)
+        ? 'not_done'
+        : (/(?:\b(?:udah|sudah|baru|habis)\s+(?:beres|selesai|kelar|makan|sarapan)\b|已经(?:做完|忙完|完成|吃))/i.test(normColloq) ? 'done' : 'unknown');
+      const isFamilyThird = /\b(?:ayah|ibu|mama|papa|ortu|orang\s+tua|bapak)\b|爸爸|妈妈|父母|家里人/i.test(normColloq);
+      const isFoodTemp = /\b(?:bakso|mie|soto|sop|sup|bubur|kopi|teh|susu|minum|makan|makanan|minuman)\b.{0,12}\b(?:panas|dingin|hangat)\b/i.test(normColloq);
+      const isMissHomeOrFood = /\b(?:kangen|rindu)\b.{0,18}\b(?:rumah|kampung|masakan|makanan|ibu|mama|ayah|papa|orang\s+tua|keluarga)\b/i.test(normColloq);
+      const isNoRaise = /\b(?:belum|nggak|tidak)\s+(?:ada\s+)?(?:naik\s+gaji|kenaikan\s+gaji)\b|没涨工资|还没加薪/i.test(normColloq);
+      const isDeclineCallChat = /\b(?:nggak|tidak)\s+mau\s+(?:telpon|telepon|call|vc)\b.{0,12}\bchat\b|\bchat\s+aja\b.{0,12}\b(?:jangan|nggak)\s+(?:telpon|telepon|call)\b|不想打电话.{0,6}打字/i.test(normColloq);
+      const isKeepDistance = /\bjaga\s+jarak\b|保持距离/i.test(normColloq);
+      const isForgetTiredCompliment = /\bkamu\b.{0,24}\b(?:lupa|hilang|ilang)\b.{0,16}\b(?:capek|cape|lelah|sedih|bete|stres)\b/i.test(normColloq);
+      const checkupResult = /\bhasil\b.{0,18}\b(?:bagus|baik|normal|aman|membaik)\b|结果(?:很好|正常|不错)/i.test(normColloq)
+        ? 'positive'
+        : (/\bhasil\b.{0,18}\b(?:belum\s+keluar|pending|nunggu|menunggu)\b|结果还没出来/i.test(normColloq) ? 'pending' : 'unknown');
+
       return {
         event: primaryEvent,
-        subject: inputFacts?.subject || 'partner',
+        subject: inputFacts?.subject || (isFamilyThird ? 'third_person' : 'partner'),
         target: isSoloNeg ? 'solo' : (primaryEvent !== 'general' && /你|跟你|和你|\bkamu\b/i.test(normColloq) ? 'user' : 'unknown'),
-        intent,
-        polarity: (intent === 'reject_invite' || intent === 'stop_invite' || intent === 'stop_contact' || intent === 'no_appetite') ? 'negative' : (compoundPositiveTopic ? 'mixed' : (inputFacts?.polarity || 'affirmative')),
+        intent: isDeclineCallChat ? 'decline_call' : (isKeepDistance ? 'need_space' : (isForgetTiredCompliment ? 'compliment' : intent)),
+        emotion: /\b(?:capek|cape|lelah|tepar)\b/i.test(normColloq) && !isForgetTiredCompliment ? 'tired'
+          : (/\b(?:sedih|galau|nangis|kecewa)\b/i.test(normColloq) && !isForgetTiredCompliment ? 'sad'
+          : (/\b(?:senang|happy|seru|bahagia|syukurlah)\b/i.test(normColloq) || isForgetTiredCompliment ? 'happy'
+          : (/\b(?:marah|kesel|emosi|sebel)\b/i.test(normColloq) ? 'angry' : 'neutral'))),
+        polarity: (intent === 'reject_invite' || intent === 'stop_invite' || intent === 'stop_contact' || intent === 'no_appetite' || isNoRaise || isKeepDistance) ? 'negative' : (compoundPositiveTopic ? 'mixed' : (inputFacts?.polarity || 'affirmative')),
         timeState,
-        boundary,
+        completion,
+        checkupResult,
+        isFamilyThird,
+        isFoodTemp,
+        isMissHomeOrFood,
+        isNoRaise,
+        isDeclineCallChat,
+        isKeepDistance,
+        isForgetTiredCompliment,
+        question: /[?？]/.test(String(rawMessage || '')),
+        boundary: isKeepDistance ? 'temp_space' : boundary,
         confidence: intent === 'unknown' ? 0.5 : 0.92,
         compoundPositiveTopic,
         hasDoubleNeg,
@@ -392,6 +421,42 @@
 
     function isTopicCompatibleWithFrame(topicId, frame) {
       if (!frame || !topicId) return true;
+      if (frame.isKeepDistance) {
+        return topicId === 'boundary' || topicId === 'space' || topicId === 'need_space_not_reject';
+      }
+      if (frame.isDeclineCallChat) {
+        return topicId === 'decline_call_now' || topicId === 'boundary';
+      }
+      if (frame.isForgetTiredCompliment) {
+        return !['tired', 'sad', 'annoyed', 'work_rant', 'sick'].includes(topicId);
+      }
+      if (frame.completion === 'not_done' && ['task_done', 'offwork', 'ate', 'full_eating'].includes(topicId)) {
+        return false;
+      }
+      if (frame.completion === 'done' && ['currently_eating', 'not_had_time_to_eat'].includes(topicId)) {
+        return false;
+      }
+      if (frame.isNoRaise && ['salary_raise', 'promotion', 'good_news_general'].includes(topicId)) {
+        return false;
+      }
+      if (frame.polarity === 'negative' && topicId === 'promotion') {
+        return false;
+      }
+      if (frame.checkupResult === 'positive' && ['family_checkup_pending', 'family_checkup_retest'].includes(topicId)) {
+        return false;
+      }
+      if (frame.checkupResult === 'pending' && ['family_checkup_good'].includes(topicId)) {
+        return false;
+      }
+      if (frame.isFoodTemp && ['hot_weather', 'cold_weather'].includes(topicId)) {
+        return false;
+      }
+      if (frame.isMissHomeOrFood && topicId === 'missyou') {
+        return false;
+      }
+      if (frame.isFamilyThird && topicId === 'sick') {
+        return false;
+      }
       if (frame.compoundPositiveTopic) {
         if (topicId === 'reject_date' || topicId === 'stop_contact') return false;
         return true;
@@ -752,6 +817,263 @@
       normKeys: (intent.keys || []).map(k => normalizeForMatch(k)).filter(Boolean)
     }));
 
+    // =========================================================================
+    // V3.1 Multi-Layer Offline Retrieval Indices (Lexicon + BM25 + Char 3-gram)
+    // =========================================================================
+    const lexicon = bundle?.lexicon || null;
+    const fillerSet = new Set((lexicon?.fillerTokens || [
+      'nih','sih','deh','dong','ya','yah','kok','tuh','lah','mah','kan','aja','doang',
+      'banget','gitu','kayak','agak','lumayan','beneran','emang','cuma','tadi','dulu',
+      'masih','ini','itu','yang','dan','atau','di','ke','dari','sama','dengan','buat',
+      'untuk','pas','kalau','soal','jadi','juga','terus','aku','kamu','dia','kita'
+    ]).map(t => normalizeForMatch(t)).filter(Boolean));
+
+    const lexPhraseEntries = [];
+    const topicDocs = topics.map(() => new Set()); // normalized content tokens per topic
+    const topicNgrams = topics.map(() => new Set()); // char 3-grams per topic
+
+    function addCharNgrams(set, str) {
+      const s = String(str || '').replace(/\s+/g, '');
+      if (s.length < 3) return;
+      for (let i = 0; i <= s.length - 3; i++) {
+        set.add(s.slice(i, i + 3));
+      }
+    }
+
+    function contentTokens(normStr) {
+      return String(normStr || '').split(/\s+/).filter(t => t && t.length >= 2 && !fillerSet.has(t));
+    }
+
+    // Index all topic keys (non-CJK especially)
+    topics.forEach((topic, idx) => {
+      for (const rk of (topic.keys || [])) {
+        const nk = normalizeForMatch(rk);
+        if (!nk || hasNonSpaceScript(nk)) continue;
+        for (const tok of contentTokens(nk)) {
+          topicDocs[idx].add(tok);
+          if (tok.length >= 4) addCharNgrams(topicNgrams[idx], tok);
+        }
+      }
+    });
+
+    // Index shared Indonesian semantic lexicon (when provided)
+    if (lexicon && Array.isArray(lexicon.concepts)) {
+      for (const c of lexicon.concepts) {
+        const validIdxs = (c.topics || []).map(id => topicById.get(id)).filter(x => x !== undefined);
+        if (!validIdxs.length) continue;
+        const w = Number(c.weight || 1.0);
+        for (const rawTerm of (c.terms || [])) {
+          const nt = normalizeForMatch(rawTerm);
+          if (!nt) continue;
+          lexPhraseEntries.push({ nt, idxs: validIdxs, weight: w, len: nt.split(/\s+/).length });
+          for (const idx of validIdxs) {
+            for (const tok of contentTokens(nt)) {
+              topicDocs[idx].add(tok);
+              if (tok.length >= 4) addCharNgrams(topicNgrams[idx], tok);
+            }
+          }
+        }
+      }
+    }
+    // Sort longer phrases first for higher-specificity lexicon matching
+    lexPhraseEntries.sort((a, b) => b.nt.length - a.nt.length);
+
+    // Build BM25-like IDF map over topicIdx
+    const tokInvIdx = new Map(); // token -> Array<topicIdx>
+    const totalDocs = Math.max(1, topics.length);
+    for (let idx = 0; idx < topics.length; idx++) {
+      for (const tok of topicDocs[idx]) {
+        if (!tokInvIdx.has(tok)) tokInvIdx.set(tok, []);
+        tokInvIdx.get(tok).push(idx);
+      }
+    }
+    const tokIdf = new Map();
+    for (const [tok, list] of tokInvIdx.entries()) {
+      const df = list.length;
+      tokIdf.set(tok, Math.log((totalDocs - df + 0.5) / (df + 0.5) + 1));
+    }
+
+    // Build char 3-gram inverted index
+    const ngramInvIdx = new Map(); // 3-gram -> Array<topicIdx>
+    for (let idx = 0; idx < topics.length; idx++) {
+      for (const ng of topicNgrams[idx]) {
+        if (!ngramInvIdx.has(ng)) ngramInvIdx.set(ng, []);
+        ngramInvIdx.get(ng).push(idx);
+      }
+    }
+
+    const SHORT_AFFIRM_RE = /^(?:iya|iy|ya|yes|yup|yap|yoi|hooh|bener|benar|betul|banget|pastinya|jelas|siap|oke|ok|sip|boleh|gas|gaskeun|mau|tentu)$/i;
+    const SHORT_NEG_RE = /^(?:nggak|ngga|gak|ga|gk|tidak|engga|enggak|belum|blm|belom|bukan|jangan|skip)$/i;
+    const SHORT_DONE_RE = /^(?:udah|sudah|dah|udh|beres|kelar|selesai)$/i;
+    const SHORT_NOTYET_RE = /^(?:belum|blm|belom)$/i;
+    const SHORT_UNSURE_RE = /^(?:gatau|gatw|nggak tau|tidak tau|terserah|bebas|hmm|hm|bingung|mungkin|lihat nanti)$/i;
+    const SHORT_LAUGH_RE = /^(?:wkwk+|haha+|hehe+|hihi+|lol)$/i;
+
+    function resolveShortReplyWithContext(prevRaw, currNorm) {
+      const prevN = normalizeForMatch(prevRaw);
+      if (!prevN || !currNorm) return null;
+      const tokens = currNorm.split(/\s+/).filter(Boolean);
+      if (tokens.length > 3) return null;
+
+      const isAff = SHORT_AFFIRM_RE.test(currNorm);
+      const isNeg = SHORT_NEG_RE.test(currNorm);
+      const isDone = SHORT_DONE_RE.test(currNorm);
+      const isNotYet = SHORT_NOTYET_RE.test(currNorm);
+      const isUnsure = SHORT_UNSURE_RE.test(currNorm);
+      const isLaugh = SHORT_LAUGH_RE.test(currNorm);
+      if (!isAff && !isNeg && !isDone && !isNotYet && !isUnsure && !isLaugh) return null;
+
+      if (isLaugh) return { topicId: 'laugh', reason: 'ctx_laugh' };
+      if (/capek|cape|lelah|tepar|tired|exhaust/.test(prevN)) {
+        if (isAff) return { topicId: 'tired', reason: 'ctx_tired_yes' };
+        if (isNeg) return { topicId: 'fine', reason: 'ctx_tired_no' };
+      }
+      if (/kangen|rindu|miss/.test(prevN)) {
+        if (isAff) return { topicId: 'missyou', reason: 'ctx_miss_yes' };
+        if (isNeg) return { topicId: 'boundary', reason: 'ctx_miss_no' };
+      }
+      if (/makan|sarapan|eat|laper|lapar/.test(prevN)) {
+        if (isDone || isAff) return { topicId: 'ate', reason: 'ctx_eat_done' };
+        if (isNotYet) return { topicId: 'hungry', reason: 'ctx_eat_not_yet' };
+        if (isNeg) return { topicId: 'no_appetite', reason: 'ctx_eat_no' };
+      }
+      if (/ketemu|jalan|ngopi|nonton|mabar|nongkrong|meet/.test(prevN)) {
+        if (isAff) return { topicId: 'invite_accepted_happy', reason: 'ctx_invite_yes' };
+        if (isNeg) return { topicId: 'reject_date', reason: 'ctx_invite_no' };
+        if (isUnsure) return { topicId: 'invite_hesitate_negotiate', reason: 'ctx_invite_unsure' };
+      }
+      if (/telpon|telepon|call|vc/.test(prevN)) {
+        if (isAff) return { topicId: 'phone_call_invite', reason: 'ctx_call_yes' };
+        if (isNeg) return { topicId: 'decline_call_now', reason: 'ctx_call_no' };
+      }
+      if (/sibuk|busy|kerja|meeting|rapat|lembur/.test(prevN)) {
+        if (isAff) return { topicId: 'busy', reason: 'ctx_busy_yes' };
+        if (isDone) return { topicId: 'offwork', reason: 'ctx_busy_done' };
+        if (isNotYet) return { topicId: 'overtime', reason: 'ctx_busy_not_done' };
+        if (isNeg) return { topicId: 'ask_free_time', reason: 'ctx_busy_free' };
+      }
+      if (/marah|kesel|kesal|ngambek|angry|bad mood/.test(prevN)) {
+        if (isAff) return { topicId: 'angry', reason: 'ctx_angry_yes' };
+        if (isNeg) return { topicId: 'fine', reason: 'ctx_angry_no' };
+      }
+      if (/sedih|galau|sad|nangis|down/.test(prevN)) {
+        if (isAff) return { topicId: 'sad', reason: 'ctx_sad_yes' };
+        if (isNeg) return { topicId: 'fine', reason: 'ctx_sad_no' };
+      }
+      if (/sakit|demam|flu|pusing|sick/.test(prevN)) {
+        if (isDone && /nggak|tidak/.test(prevN)) return { topicId: 'fine', reason: 'ctx_sick_recovered' };
+        if (isAff) return { topicId: 'sick', reason: 'ctx_sick_yes' };
+        if (isNeg) return { topicId: 'fine', reason: 'ctx_sick_no' };
+      }
+      if (/ngantuk|tidur|sleep|bobo|melek/.test(prevN)) {
+        if (isAff) return { topicId: 'sleepy', reason: 'ctx_sleep_yes' };
+        if (isNeg || isNotYet) return { topicId: 'insomnia', reason: 'ctx_sleep_no' };
+      }
+      if (/sampai|nyampe|rumah|home/.test(prevN)) {
+        if (isAff || isDone) return { topicId: 'home', reason: 'ctx_home_yes' };
+        if (isNeg || isNotYet) return { topicId: 'otw', reason: 'ctx_home_not_yet' };
+      }
+      if (/gaji|payday|naik gaji/.test(prevN)) {
+        if (isAff || isDone) return { topicId: 'payday', reason: 'ctx_payday_yes' };
+        if (isNotYet || isNeg) return { topicId: 'salary_wait_end_month', reason: 'ctx_payday_not_yet' };
+      }
+      if (/ujian|exam|lulus/.test(prevN)) {
+        if (isAff || isDone) return { topicId: 'exam_pass', reason: 'ctx_exam_pass' };
+        if (isNeg || isNotYet) return { topicId: 'exam_fail', reason: 'ctx_exam_fail' };
+      }
+      if (/aman|baik|oke|sehat|fine/.test(prevN)) {
+        if (isAff) return { topicId: 'fine', reason: 'ctx_fine_yes' };
+        if (isNeg) return { topicId: 'sad', reason: 'ctx_fine_no' };
+      }
+      if (/senang|seru|happy|bagus/.test(prevN)) {
+        if (isAff) return { topicId: 'good_news_general', reason: 'ctx_good_yes' };
+        if (isNeg) return { topicId: 'sad', reason: 'ctx_good_no' };
+      }
+      if (/bosen|gabut|bosan|bored/.test(prevN)) {
+        if (isAff) return { topicId: 'bored', reason: 'ctx_bored_yes' };
+        if (isNeg) return { topicId: 'fine', reason: 'ctx_bored_no' };
+      }
+      if (/hujan|rain/.test(prevN)) {
+        if (isAff) return { topicId: 'rain', reason: 'ctx_rain_yes' };
+        if (isNeg) return { topicId: 'hot_weather', reason: 'ctx_rain_no' };
+      }
+      if (/suka|sayang|love|serius/.test(prevN)) {
+        if (isAff) return { topicId: 'subtle_confess_hint', reason: 'ctx_like_yes' };
+        if (isNeg) return { topicId: 'boundary', reason: 'ctx_like_no' };
+      }
+      if (isUnsure) return { topicId: 'indecisive', reason: 'ctx_unsure' };
+      return null;
+    }
+
+    function runMultiLayerFallback(normStr, ablationMode, intentFrame) {
+      const mode = ablationMode || 'E';
+      if (mode === 'A') return []; // V3.0 baseline: exact only
+      const scoreMap = new Map(); // topicIdx -> { lex, bm25, ngram, total }
+      const bump = (idx, field, val) => {
+        if (!scoreMap.has(idx)) scoreMap.set(idx, { lex: 0, bm25: 0, ngram: 0, total: 0 });
+        scoreMap.get(idx)[field] += val;
+      };
+
+      // Layer B: Shared Lexicon subphrase match
+      const padded = ` ${normStr} `;
+      for (const e of lexPhraseEntries) {
+        if (padded.includes(` ${e.nt} `)) {
+          const boost = e.weight * (1 + Math.min(2, e.len - 1) * 0.45);
+          for (const idx of e.idxs) bump(idx, 'lex', boost);
+        }
+      }
+
+      // Layer C: Weighted BM25 token recall
+      const qTokens = contentTokens(normStr);
+      if ((mode === 'C' || mode === 'D' || mode === 'E') && qTokens.length > 0) {
+        for (const qt of qTokens) {
+          const postings = tokInvIdx.get(qt);
+          if (!postings) continue;
+          const idf = tokIdf.get(qt) || 0.5;
+          for (const idx of postings) {
+            const dl = Math.max(1, topicDocs[idx].size);
+            const normLen = 1 / (1 + 0.08 * dl);
+            bump(idx, 'bm25', idf * (1.2 + normLen));
+          }
+        }
+      }
+
+      // Layer D: Character 3-gram similarity recall (handles affixes & typos)
+      if ((mode === 'D' || mode === 'E') && qTokens.length > 0) {
+        const qNgrams = new Set();
+        for (const qt of qTokens) {
+          if (qt.length >= 4) addCharNgrams(qNgrams, qt);
+        }
+        if (qNgrams.size >= 2) {
+          const ngHits = new Map();
+          for (const ng of qNgrams) {
+            const postings = ngramInvIdx.get(ng);
+            if (!postings) continue;
+            for (const idx of postings) {
+              ngHits.set(idx, (ngHits.get(idx) || 0) + 1);
+            }
+          }
+          for (const [idx, overlap] of ngHits.entries()) {
+            const sim = overlap / Math.max(qNgrams.size, 3);
+            if (sim >= 0.25) bump(idx, 'ngram', sim * 2.2);
+          }
+        }
+      }
+
+      const candidates = [];
+      for (const [idx, sc] of scoreMap.entries()) {
+        const tid = topics[idx]?.id;
+        // Layer E: Strict semantic compatibility hard filter
+        if (mode === 'E' && !isTopicCompatibleWithFrame(tid, intentFrame)) continue;
+        const total = sc.lex * 3.0 + sc.bm25 * 1.4 + sc.ngram * 1.1;
+        if (total >= 1.15) {
+          candidates.push({ idx, total, ...sc });
+        }
+      }
+      candidates.sort((a, b) => b.total - a.total);
+      return candidates;
+    }
+
     function resolveAdviceText(option) {
       if (!option) return '';
       if (typeof option.adviceText === 'string' && option.adviceText) return option.adviceText;
@@ -966,12 +1288,13 @@
       if (opt.timeOfDay && opt.timeOfDay !== 'any' && opt.timeOfDay === inputFacts.timeOfDay) fit += 10;
       else if (inputFacts.timeOfDay === 'unknown' && (!opt.timeOfDay || opt.timeOfDay === 'any')) fit += 6;
 
-      // Lexical / situation overlap with actual input tokens (up to +10)
-      if (rawNorm && opt._searchBlob) {
+      // Lexical overlap with primary reply text (ensures personal & standalone editions rank identically!)
+      if (rawNorm && opt.primary) {
+        const primaryNorm = normalizeBase(opt.primary);
         const words = inputFacts.words || [];
         let overlap = 0;
         for (const w of words) {
-          if (w.length >= 2 && opt._searchBlob.includes(w)) overlap++;
+          if (w.length >= 2 && primaryNorm.includes(w)) overlap++;
         }
         fit += Math.min(10, overlap * 3);
       }
@@ -1345,6 +1668,43 @@
         return { status: 'empty', options: [] };
       }
 
+      // V3.1 Optional previous-message context for short replies (e.g. "Iya", "Belum", "Boleh")
+      const ablationMode = opts?.ablationMode || 'E';
+      let ctxMatch = null;
+      if (ablationMode === 'E' && opts?.prevMessage) {
+        ctxMatch = resolveShortReplyWithContext(opts.prevMessage, normalized);
+        if (ctxMatch && topicById.has(ctxMatch.topicId)) {
+          const ctxTopic = topics[topicById.get(ctxMatch.topicId)];
+          const ctxResolved = (ctxTopic.options || []).map(o => resolveOption(o, 'reply', ctxTopic.name)).filter(Boolean);
+          const ctxOut = filterAndRank(ctxResolved, prefs, {
+            sceneType: ctxTopic.sceneType || 'daily',
+            safety: Boolean(ctxTopic.safety),
+            targetRewards: ctxTopic.targetRewards || [],
+            inputFacts,
+            rawNorm: normalized,
+            disableSurprise: Boolean(opts?.disableSurprise)
+          });
+          if (ctxOut.ranked.length > 0) {
+            return {
+              status: 'matched',
+              manual: false,
+              matchLayer: 'context',
+              contextReason: ctxMatch.reason,
+              confidence: 'high',
+              topic: ctxTopic,
+              secondaryTopics: [],
+              facts: inputFacts,
+              targetSweetSpot: ctxOut.target,
+              safety: ctxOut.isSensitive,
+              isBoundary: ctxOut.isBoundary,
+              factRejected: ctxOut.factRejected,
+              timing: { matchMs: performance.now() - tMatch0, filterMs: ctxOut.filterMs, rankMs: ctxOut.rankMs },
+              options: ctxOut.ranked
+            };
+          }
+        }
+      }
+
       if (ambiguousMap[normalized]) {
         const info = ambiguousMap[normalized];
         const suggestions = (info.suggestions || [])
@@ -1588,10 +1948,33 @@
         }
       }
 
+      let matchLayer = 'exact';
+      if (!hits.size && !sawNegatedPositive && ablationMode !== 'A') {
+        const fuzzy = runMultiLayerFallback(normalized, ablationMode, intentFrame);
+        if (fuzzy.length > 0) {
+          const top = fuzzy[0];
+          const second = fuzzy[1] || null;
+          // Use exact hit scoring if confident; keep top 3 as secondary/suggestedTopics
+          const scoreRatio = second ? (top.total / Math.max(0.01, second.total)) : 2.0;
+          const keepCount = Math.min(3, fuzzy.length);
+          for (let i = 0; i < keepCount; i++) {
+            const fc = fuzzy[i];
+            const pri = i === 0 ? 72 : Math.max(50, 70 - i * 4);
+            recordHit(fc.idx, fc.total * 10, pri, i === 0 ? 3 : 2, false);
+          }
+          matchLayer = top.lex > 0 ? 'lexicon' : (top.bm25 > 0 ? 'bm25' : 'ngram');
+          // Mark borderline close-score fuzzy hits honestly in confidence
+          if (scoreRatio < 1.18 && top.total < 3.5 && ablationMode === 'E') {
+            matchLayer = `${matchLayer}_close`;
+          }
+        }
+      }
+
       if (!hits.size) {
         return {
           status: 'unmatched',
           negated: sawNegatedPositive,
+          matchLayer: 'none',
           facts: inputFacts,
           intentFrame,
           reason: sawNegatedPositive
@@ -1694,6 +2077,7 @@
       return {
         status: 'matched',
         manual: false,
+        matchLayer,
         confidence,
         topic: chosenTopic,
         secondaryTopics: rankedTopics.slice(1, 3).map(e => topics[e[0]]),

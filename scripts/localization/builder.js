@@ -386,6 +386,10 @@ function buildStandaloneSite({ rootDir, sourceDir, translationsRoot, lang, outRo
   if (fs.existsSync(srcAssetsDir)) {
     fs.cpSync(srcAssetsDir, path.join(distDir, 'assets'), { recursive: true });
   }
+  const srcLexId = path.join(sourceDir, 'lexicon-id.json');
+  if (lang === 'id-ID' && fs.existsSync(srcLexId)) {
+    fs.copyFileSync(srcLexId, path.join(distDataDir, 'lexicon-id.json'));
+  }
 
   // Run strict post-build language purity & integrity scan
   const scanReport = scanLanguagePack(distDataDir, {

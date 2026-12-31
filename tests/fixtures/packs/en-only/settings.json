@@ -172,7 +172,9 @@
     "statsExportCsv": "Export Stats CSV",
     "statsClear": "Clear Stats",
     "statsClearedToast": "Local stats cleared",
-    "statsEmpty": "No usage data yet"
+    "statsEmpty": "No usage data yet",
+    "replyCtxToggle": "+ Add my previous message (optional)",
+    "replyCtxPlaceholder": "e.g., Have you eaten? / Are you tired?"
   },
   "stages": [
     {

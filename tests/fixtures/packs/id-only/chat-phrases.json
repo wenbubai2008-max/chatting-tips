@@ -14321,7 +14321,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Nungguin balasan kamu sampai kopiku keburu dingin nih, boleh minta denda ngobrol tambahan lima menit malam ini nggak?"
+        "id": "Nungguin balasan kamu sampai kopiku keburu dingin nih, tebus pakai ngobrol tambahan lima menit malam ini boleh dong?"
       },
       "followUp": {
         "expectedReply": "Dia ketawa dan janji ngobrol lebih lama",
@@ -15821,7 +15821,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kerasa banget hari ini kamu udah terkuras energinya. Langsung istirahat aja ya, nggak usah dipaksain nemenin aku chat, selamat malam."
+        "id": "Kerasa banget hari ini kamu udah capek banget. Langsung istirahat aja ya, nggak usah dipaksain nemenin aku chat, tidur nyenyak ya."
       }
     },
     {
@@ -26018,7 +26018,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kata-kata pas emosi tadi sama sekali nggak tulus, begitu keluar langsung nyesel. Sebeda apa pun kita, nggak seharusnya aku nyakitin kamu, maaf ya."
+        "id": "Kata-kata pas emosi tadi sama sekali nggak dari hati, begitu keluar langsung nyesel. Sehebat apa pun kita berantem, aku nggak boleh nyakitin kamu, maaf ya."
       }
     },
     {
@@ -26352,7 +26352,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Sama sekali nggak ngerepotin kok, aku justru senang kamu mau berbagi cerita. Kamu nggak perlu minta maaf buat perasaanmu yang jujur."
+        "id": "Sama sekali nggak ngerepotin kok, aku malah seneng kamu mau cerita. Nggak perlu minta maaf cuma gara-gara jujur sama perasaan sendiri."
       }
     },
     {
@@ -27483,7 +27483,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Aku punya dua layanan nih: nemenin kamu ngobrol ngalor-ngidul, atau dengerin kamu curhat kenapa hari ini gabut banget. Pilih yang mana?"
+        "id": "Aku punya dua pilihan nih: nemenin kamu ngobrol ngalor-ngidul, atau dengerin kamu curhat kenapa hari ini gabut banget. Pilih yang mana?"
       }
     },
     {
@@ -27512,7 +27512,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Tenang aja, linglung level segitu di mataku masih terhitung normal kok, nggak kena pengurangan poin."
+        "id": "Tenang aja, linglung level segitu di mataku masih wajar banget kok, nggak ngurangin nilai kamu."
       }
     },
     {
@@ -31962,7 +31962,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Curiga banget kamu hari ini bawa aura pembawa happy, udah sampai rumah dan mandi pun mood-ku masih enak terus. Ini termasuk garansi setelah ketemu ya?"
+        "id": "Curiga banget kamu hari ini nularin aura happy deh, udah sampai rumah dan mandi pun mood-ku masih enak terus. Efek ketemu kamu awet banget ya?"
       }
     },
     {
@@ -32896,7 +32896,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Selamat hari jadi buat kita! Makasih udah selalu sabar dan hangat selama ini, tiap hari bareng kamu rasanya tenang dan bersyukur banget."
+        "id": "Happy anniversary buat kita! Makasih udah selalu sabar dan hangat selama ini, tiap hari bareng kamu rasanya tenang dan bersyukur banget."
       }
     },
     {
@@ -32925,7 +32925,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Selamat hari jadi kita! Udah sejauh ini bareng, dari pihakku niat perpanjang kontraknya seratus persen nih, kamu setuju lanjut jadi partner-ku?"
+        "id": "Happy anniversary buat kita! Udah sejauh ini bareng, aku sih seratus persen masih mau lanjut terus sama kamu, kamu masih mau sama aku kan?"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang setuju perpanjang kontrak, tapi lihat dulu performamu hari ini",
@@ -33123,7 +33123,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Pagi sayang, jatah mood bagus hari ini udah aku terima duluan ya, nanti kalau udah melek penuh tinggal ambil."
+        "id": "Pagi sayang, mood bagus buat hari ini udah aku siapin duluan ya, nanti kalau udah melek tinggal ambil."
       }
     },
     {
@@ -34692,7 +34692,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Yang penting udah sampai rumah dengan aman, sisa malam ini sepenuhnya milikmu, santai aja."
+        "id": "Yang penting udah sampai rumah dengan aman, sisa malam ini waktunya santai buat diri sendiri ya."
       }
     },
     {
@@ -35757,7 +35757,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Capek yang rasanya sampai kosong gitu emang paling berat ya, nggak usah sok kuat, biarin diri sendiri lemes bentar."
+        "id": "Capek yang rasanya sampai kosong gitu emang paling berat ya, nggak perlu dipaksain kuat terus kok, istirahat dulu aja bentar."
       },
       "followUp": {
         "expectedReply": "Dia bilang makasih, rasanya akhirnya bisa bernapas lega",
@@ -35823,7 +35823,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Seharian udah bertahan di luar aja kamu udah hebat banget, di depanku nggak perlu sok kuat lagi ya."
+        "id": "Seharian udah berjuang di luar aja kamu udah hebat banget, di depanku nggak perlu maksain diri terus ya, santai aja."
       },
       "followUp": {
         "expectedReply": "Dia bilang bacanya agak bikin mau nangis tapi jadi lega banget",
@@ -36200,7 +36200,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Aku belum tidur dulu nungguin kamu kelar, nggak usah buru-buru bales, yang penting kamu tahu kamu nggak berjuang sendirian."
+        "id": "Aku belum tidur kok sambil nunggu kamu kelar, nggak usah buru-buru balas, yang penting kamu tahu kamu nggak begadang sendirian."
       },
       "followUp": {
         "expectedReply": "Dia terharu bilang kamu tidur duluan aja jangan ikut begadang",
@@ -36754,7 +36754,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Aku numpang ikut nyicip secara virtual dari sini deh, makan pelan-pelan ya, nanti lanjut lagi."
+        "id": "Aku ikutan ngiler dari jauh aja deh, makan pelan-pelan ya, nanti lanjut ngobrol lagi."
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang kalau gitu disisain satu suapan besar deh",
@@ -36882,7 +36882,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Tenang rasanya tahu kamu lagi makan dengan benar, pelan-pelan aja ya, aku nggak ke mana-mana kok."
+        "id": "Lega deh denger kamu lagi makan beneran, pelan-pelan aja ya, aku nggak ke mana-mana kok."
       }
     },
     {
@@ -36940,7 +36940,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Habis makan gini biasanya otak langsung masuk mode hemat daya nih, kamu udah mulai ngantuk belum?"
+        "id": "Habis makan gini biasanya otak langsung ikutan lemes nih, kamu udah mulai ngantuk belum?"
       },
       "followUp": {
         "expectedReply": "Dia bilang memang agak ngantuk kekenyangan dan pengen rebahan",
@@ -37096,7 +37096,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Wah kamu udah kenyang duluan nih, nggak ngasih kesempatan aku nemenin makan secara virtual ya."
+        "id": "Wah kamu udah kenyang duluan nih, nggak ngasih kesempatan aku nemenin makan dari jauh ya."
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang lain kali dikasih tahu duluan deh",
@@ -39327,7 +39327,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Paham banget, kamu sama kasur hari ini kayaknya udah tanda tangan kontrak seharian ya, susah banget dipisahin."
+        "id": "Paham banget, kamu sama kasur hari ini kayaknya udah lengket banget seharian ya, susah banget dipisahin."
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang beneran kayak dikunci sama kasur",
@@ -43152,7 +43152,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Penjualnya pasti masih bengong mikirin tadi kok bisa kebobolan segitu 😂"
+        "id": "Penjualnya pasti masih bengong mikirin tadi kok bisa kebobolan segitu"
       },
       "followUp": {
         "expectedReply": "Dia bangga cerita akhirnya penjualnya sampai ketawa, bilang anggap aja tambah teman baru dikasih harga segitu",
@@ -43222,7 +43222,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kayaknya kamu masuk toko berdiri di depan kasir aja udah otomatis bikin harga turun deh 😄"
+        "id": "Kayaknya kamu masuk toko berdiri di depan kasir aja udah otomatis bikin harga turun deh"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang sebenarnya nggak segitunya kok, cuma agak ngotot dikit",
@@ -43293,7 +43293,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Jago banget ngomongnya, jangan-jangan penjualnya tadi rugi tapi malah ikutan senyum ya? 😂"
+        "id": "Jago banget ngomongnya, jangan-jangan penjualnya tadi rugi tapi malah ikutan senyum ya?"
       },
       "followUp": {
         "expectedReply": "Dia bilang penjualnya bahkan ngasih bonus kecil juga",
@@ -43434,7 +43434,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Akhirnya kantor kamu sadar juga ya kalau mempertahankan kamu tuh nggak murah 😄"
+        "id": "Akhirnya kantor kamu sadar juga ya kalau nahan kamu di sana tuh nggak murah"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang memang sudah lama banget nunggu kenaikan gaji ini",
@@ -43469,7 +43469,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Begitu kabar naik gaji turun, alarm besok pagi kayaknya mendadak terdengar lebih merdu nih 😂"
+        "id": "Begitu kabar naik gaji turun, alarm besok pagi kayaknya mendadak kedengeran lebih merdu nih"
       },
       "followUp": {
         "expectedReply": "Dia ketawa ngakak bilang bener banget, besok dengar alarm aja bisa langsung bangun kerja sambil senyum",
@@ -43639,7 +43639,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Wah, habis ini kalau mau chat kamu harus bikin janji temu dulu nih kayaknya? 😄"
+        "id": "Wah, habis ini kalau mau chat kamu harus bikin janji dulu nih kayaknya?"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang nggak segitunya juga, tetap bisa ngobrol kapan aja kok",
@@ -43709,7 +43709,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Selamat buat jabatan barunya! Pulang kerja hari ini jalannya udah boleh agak gaya dikit nih 😎"
+        "id": "Selamat buat jabatan barunya! Pulang kerja hari ini jalannya udah boleh agak gaya dikit nih"
       },
       "followUp": {
         "expectedReply": "Dia bilang sebenarnya sekarang agak antusias tapi deg-degan juga",
@@ -43879,7 +43879,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Soal-soal yang kamu pelototin tengah malam kemarin akhirnya balas budi juga ya 😄"
+        "id": "Soal-soal yang kamu pelototin tengah malam kemarin akhirnya kebayar juga ya"
       },
       "followUp": {
         "expectedReply": "Dia bilang pengen banget beresin semua catatan belajar dan nggak lihat lagi",
@@ -44019,7 +44019,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Ternyata kemampuan kamu jauh lebih jago daripada rasa panikmu kemarin ya 😄"
+        "id": "Ternyata kemampuan kamu jauh lebih jago daripada rasa panikmu kemarin ya"
       }
     },
     {
@@ -44118,7 +44118,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Akhirnya orang lain sadar juga ya kalau kamu tuh diem-diem jago banget 😄"
+        "id": "Akhirnya orang lain sadar juga ya kalau kamu tuh diem-diem jago banget"
       },
       "followUp": {
         "expectedReply": "Dia merendah bilang sebenarnya cuma kebetulan lagi bagus aja performanya",
@@ -44153,7 +44153,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Pujian kayak gini wajib disimpan nih, buat isi ulang energi pas lagi capek nanti 😂"
+        "id": "Pujian kayak gini wajib disimpan nih, buat naikin mood pas lagi capek nanti"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang udah di-screenshot dan disimpan di galeri",
@@ -44358,7 +44358,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Bunyi notif gajian tuh emang obat paling ampuh, capek sebulan langsung ilang setengah 😂"
+        "id": "Bunyi notif gajian tuh emang obat paling ampuh, capek sebulan langsung ilang setengah"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang sayangnya rasa capek separuhnya balik lagi pas bayar tagihan",
@@ -44461,7 +44461,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Happy payday! Barang-barang di keranjang yang udah nunggu berminggu-minggu akhirnya bakal checkout juga nih? 😆"
+        "id": "Happy payday! Barang-barang di keranjang yang udah nunggu berminggu-minggu akhirnya bakal checkout juga nih?"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang sudah mulai milih-milih mau checkout yang mana dulu",
@@ -44602,7 +44602,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Beban beratnya udah ilang, kayaknya badan kamu langsung berasa lebih enteng dua kilo nih 😄"
+        "id": "Beban beratnya udah ilang, kayaknya badan kamu langsung berasa lebih enteng dua kilo nih"
       },
       "followUp": {
         "expectedReply": "Dia bilang beneran ngerasa akhirnya bisa bernapas lega",
@@ -44671,7 +44671,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Misi selesai! Sekarang giliran otak kamu yang resmi absen pulang nih 😂"
+        "id": "Misi selesai! Sekarang giliran otak kamu yang resmi libur dulu nih"
       },
       "followUp": {
         "expectedReply": "Dia bilang otaknya sekarang udah benar-benar nge-blank",
@@ -44845,7 +44845,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Selamat juara! Sekarang minta tanda tangan masih belum antre panjang kan? 😄"
+        "id": "Selamat juara! Sekarang minta tanda tangan masih belum antre panjang kan?"
       },
       "followUp": {
         "expectedReply": "Dia ketawa ngakak bilang khusus kamu nggak usah antre",
@@ -44951,7 +44951,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Aura pemenang tuh beda ya, sekarang pasti lagi senyum-senyum sendiri kan? 😄"
+        "id": "Aura pemenang tuh beda ya, sekarang pasti lagi senyum-senyum sendiri kan?"
       },
       "followUp": {
         "expectedReply": "Dia ngaku memang lagi senyum-senyum terus nggak berhenti",
@@ -45301,7 +45301,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Keberuntungan akhirnya nemu alamat rumah kamu juga nih, bagi dikit dong hokinya 😄"
+        "id": "Keberuntungan akhirnya nemu alamat rumah kamu juga nih, bagi dikit dong hokinya"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang mau bagi setengah keberuntungannya ke kamu",
@@ -45371,7 +45371,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kabar bagus kayak gini boleh sering-sering nih, aku selalu siap jadi tim sorakmu 😂"
+        "id": "Kabar bagus kayak gini boleh sering-sering nih, aku selalu siap jadi tim hore kamu"
       },
       "followUp": {
         "expectedReply": "Dia ketawa nanya tim sorak narik bayaran nggak nih",
@@ -45541,7 +45541,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Liat hasilnya gini, aplikasi pesan antar hari ini kehilangan pelanggan setia nih kayaknya 😂"
+        "id": "Liat hasilnya gini, aplikasi delivery hari ini kehilangan pelanggan setia nih kayaknya"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang sebenarnya bikinnya gampang banget kok",
@@ -45647,7 +45647,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kalau masakan kamu ini dibuka jadi resto, aku kayaknya udah pasti jadi pelanggan tetap nih 😄"
+        "id": "Kalau masakan kamu ini dibuka jadi resto, aku kayaknya udah pasti jadi pelanggan tetap nih"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang nanti kamu dikasih diskon khusus VIP",
@@ -45753,7 +45753,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Orang lain masih susah lepas dari kasur, kamu udah kelar keringetan aja nih, salut banget 😂"
+        "id": "Orang lain masih susah lepas dari kasur, kamu udah kelar keringetan aja nih, salut banget"
       },
       "followUp": {
         "expectedReply": "Dia bilang sebenarnya sebelum berangkat juga sempat mager sepuluh menit",
@@ -45788,7 +45788,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Habis keringetan sebanyak ini, makan enak malam ini jadi kerasa sah-sah aja ya 😄"
+        "id": "Habis keringetan sebanyak ini, makan enak malam ini jadi kerasa sah-sah aja ya"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang takut sekali makan hasilnya langsung balik nol",
@@ -45858,7 +45858,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kamu rajin banget olahraga, aku yang baca chat aja mendadak ikut benerin posisi duduk nih 😂"
+        "id": "Kamu rajin banget olahraga, aku yang baca chat aja mendadak ikut benerin posisi duduk nih"
       },
       "followUp": {
         "expectedReply": "Dia ketawa nanya kamu biasanya olahraga apa",
@@ -45958,7 +45958,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Hasil buruannya mantap banget nih, dompetnya hari ini kerja lembur ya kayaknya? 😂"
+        "id": "Hasil buruannya mantap banget nih, dompetnya hari ini kerja lembur ya kayaknya?"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang agak sayang uangnya tapi beneran suka banget",
@@ -45993,7 +45993,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Beli barang yang bikin seneng tuh bukan boros, tapi investasi mood yang tepat sasaran 😄"
+        "id": "Beli barang yang bikin seneng tuh bukan boros, tapi investasi mood yang tepat sasaran"
       }
     },
     {
@@ -46149,7 +46149,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kali ini tukang cukurnya beneran dengerin request ya, nggak ngarang bebas, hasilnya cakep banget 😂"
+        "id": "Kali ini tukang cukurnya beneran dengerin request ya, nggak ngarang bebas, hasilnya cakep banget"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang akhirnya ketemu salon yang ngerti maksud pelanggannya",
@@ -46219,7 +46219,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Keluar rumah pakai gaya baru gini, pasti banyak yang curi-curi pandang hari ini deh 😎"
+        "id": "Keluar rumah pakai gaya baru gini, pasti banyak yang curi-curi pandang hari ini deh"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang mulutmu manis banget",
@@ -46360,7 +46360,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Suaranya masih aman nggak tuh? Pas bagian sing-along pasti ikut teriak paling kenceng ya 😄"
+        "id": "Suaranya masih aman nggak tuh? Pas bagian sing-along pasti ikut teriak paling kenceng ya"
       },
       "followUp": {
         "expectedReply": "Dia bilang suaranya memang agak serak tapi puas banget",
@@ -46430,7 +46430,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Efek susah move on habis konser tuh biasanya masih kebawa sampai beberapa hari ke depan nih 😂"
+        "id": "Efek susah move on habis konser tuh biasanya masih kebawa sampai beberapa hari ke depan nih"
       },
       "followUp": {
         "expectedReply": "Dia bilang di jalan pulang masih lanjut muter playlist-nya",
@@ -46572,7 +46572,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Buku yang ini tipe yang bikin nggak bisa berhenti baca, atau malah sukses bikin ngantuk nih? 😂"
+        "id": "Buku yang ini tipe yang bikin nggak bisa berhenti baca, atau malah sukses bikin ngantuk nih?"
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang makin dibaca makin seru sampai nggak bisa berhenti",
@@ -52735,7 +52735,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Gaji tiap bulan tuh kayak cuma mampir wisata di rekening, numpang foto bentar terus langsung pergi."
+        "id": "Gaji tiap bulan tuh kayak cuma numpang lewat di rekening, mampir bentar terus langsung pamit."
       },
       "followUp": {
         "expectedReply": "Dia ngakak bilang pas banget, sama sekali nggak awet",
@@ -52945,7 +52945,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Yang dimakan tengah malam tuh bukan kalori, tapi uang kompensasi capek seharian."
+        "id": "Yang dimakan tengah malam tuh bukan kalori, tapi hadiah buat capek seharian."
       },
       "followUp": {
         "expectedReply": "Dia tertawa bilang pinter banget ngomongnya, jadi makin tenang makannya",
@@ -56359,7 +56359,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kalau boleh punya kekuatan super: bisa ngerti bahasa hewan, atau sekali lihat langsung tahu siapa yang tulus suka sama kamu?"
+        "id": "Andai dapat satu kekuatan super: bisa ngerti bahasa hewan, atau langsung tahu siapa yang tulus suka sama kamu."
       },
       "followUp": {
         "expectedReply": "Kalau dia memilih paham bahasa hewan atau bisa baca isi hati",
@@ -56860,7 +56860,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Ketemu hal nyebelin kayak gitu siapa pun pasti kesel sih, bukan kamu yang baperan."
+        "id": "Ketemu hal nyebelin kayak gitu siapa pun pasti kesel sih, wajar banget kok kalau kamu jadi kesel."
       }
     },
     {
@@ -59695,7 +59695,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Baik, aku sepenuhnya menghargai keputusanmu dan tidak akan menghubungi lagi. Semoga semuanya berjalan lancar untukmu."
+        "id": "Oke, aku hargai banget keputusanmu dan nggak bakal ganggu lagi ya. Semoga semuanya lancar buat kamu."
       }
     },
     {
@@ -59864,7 +59864,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Tadi pas rame belum sempat ngobrol banyak, akhirnya sekarang bisa nyapa kamu lebih santai deh."
+        "id": "Tadi lagi rame banget jadi belum sempat ngobrol banyak, akhirnya sekarang bisa nyapa kamu dengan santai."
       },
       "followUp": {
         "expectedReply": "Dia balas iya tadi rame banget, sekarang kamu udah santai?",
@@ -60214,7 +60214,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Begitu jam 3 sore, otakku langsung otomatis masuk mode hemat daya nih. Di sana masih kuat nggak?"
+        "id": "Begitu jam 3 sore, otakku langsung otomatis melambat nih. Di sana masih kuat nggak?"
       },
       "followUp": {
         "expectedReply": "Haha aku juga udah ngantuk banget nih",
@@ -63501,7 +63501,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Capek banget ya sampai jam segini, malam ini nggak usah sok kuat dulu, makan aja apa pun yang lagi kamu mau."
+        "id": "Capek banget ya sampai jam segini, malam ini manjain diri dulu aja, makan apa pun yang lagi kamu pengen."
       }
     },
     {
@@ -63692,7 +63692,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Hari ini nggak usah sok kuat ya, kalau mau cerita aku dengerin, kalau nggak pengen ngomong kita diem-dieman aja sambil telponan."
+        "id": "Hari ini nggak usah dipaksain kuat ya, kalau mau cerita aku dengerin, kalau nggak pengen ngomong kita diem-dieman aja sambil telponan."
       }
     },
     {

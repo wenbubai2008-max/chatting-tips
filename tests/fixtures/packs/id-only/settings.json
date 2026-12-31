@@ -42,6 +42,8 @@
     "replyClear": "Hapus",
     "replySubmit": "Lihat Saran Balasan",
     "replySampleTitle": "Coba contoh cepat",
+    "replyCtxToggle": "+ Tambah pesan sebelumnya (opsional, tidak disimpan)",
+    "replyCtxPlaceholder": "Contoh: Udah makan? / Kamu capek?",
     "privacyNote": "Diproses lokal di browser, isi chat tidak diunggah.",
     "openerHeroTitle": "Pilih situasi, langsung mulai ngobrol",
     "openerHeroSub": "Pilihan kalimat pembuka yang santai dan sesuai tahap hubungan kalian.",
