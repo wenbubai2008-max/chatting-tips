@@ -116193,6 +116193,222 @@
       "text": {
         "zh": "妥了，坐等那一天到来。"
       }
+    },
+    {
+      "id": "chat-3692",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "家人检查结果等待中",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "等结果挺煎熬的。你想聊的话，我在。"
+      }
+    },
+    {
+      "id": "chat-3693",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "家人检查结果良好",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "听到这个消息，我也松了口气。"
+      }
+    },
+    {
+      "id": "chat-3694",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "家人需要复查",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "希望下次复查顺利。"
+      }
+    },
+    {
+      "id": "chat-3695",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "还没吃饭",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "还没来得及吃，还是还不饿呀？"
+      }
+    },
+    {
+      "id": "chat-3696",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "拒绝本次邀约",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "zh": "好，我明白了，不会勉强你。"
+      }
+    },
+    {
+      "id": "chat-3697",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "暂不接听电话",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "zh": "好，我不打电话了。"
+      }
+    },
+    {
+      "id": "chat-3698",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "对方需要独处空间",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "zh": "好，你先留点时间给自己。"
+      }
+    },
+    {
+      "id": "chat-3699",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "对方明确界限",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "zh": "好，我明白，也尊重你的意思。"
+      }
     }
   ]
 }

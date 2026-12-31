@@ -1948,6 +1948,15 @@
         }
       }
 
+      // An offline ML suggestion is still subject to regular intent and final response filters.
+      if (opts && opts.offlineTopic && topicById.has(opts.offlineTopic)) {
+        const offIdx = topicById.get(opts.offlineTopic);
+        if (isTopicCompatibleWithFrame(topics[offIdx]?.id, intentFrame)) {
+          hits.clear();
+          recordHit(offIdx, 95, 90, 3, false);
+        }
+      }
+
       let matchLayer = 'exact';
       if (!hits.size && !sawNegatedPositive && ablationMode !== 'A') {
         const fuzzy = runMultiLayerFallback(normalized, ablationMode, intentFrame);

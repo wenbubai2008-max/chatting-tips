@@ -174,7 +174,9 @@
     "statsClearedToast": "Local stats cleared",
     "statsEmpty": "No usage data yet",
     "replyCtxToggle": "+ Add my previous message (optional)",
-    "replyCtxPlaceholder": "e.g., Have you eaten? / Are you tired?"
+    "replyCtxPlaceholder": "e.g., Have you eaten? / Are you tired?",
+    "modelFallbackNotice": "Offline enhanced model is not loaded; falling back to the base rule engine.",
+    "confirmNumberNotice": "They mentioned another number; confirm which number to use first."
   },
   "stages": [
     {

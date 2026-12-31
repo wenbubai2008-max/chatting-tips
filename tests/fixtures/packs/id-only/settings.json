@@ -174,7 +174,9 @@
     "statsExportCsv": "Ekspor Statistik CSV",
     "statsClear": "Hapus Statistik",
     "statsClearedToast": "Statistik lokal dibersihkan",
-    "statsEmpty": "Belum ada data penggunaan"
+    "statsEmpty": "Belum ada data penggunaan",
+    "modelFallbackNotice": "Model offline lanjutan belum dimuat, saat ini otomatis beralih ke mesin aturan dasar.",
+    "confirmNumberNotice": "Konfirmasi dulu nomor mana yang mau dipakai."
   },
   "stages": [
     {

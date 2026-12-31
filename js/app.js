@@ -49,6 +49,7 @@
 
   // Runtime state
   let engine = null;
+  let offlineRouter = null;
   let feedbackStore = null;
   let settings = {};
   let storageKey = 'liaoliangju-id-v1';
@@ -461,7 +462,10 @@
     if (!engine) return;
     const raw = $('#reply-input').value;
     updateReplySampleVisibility();
-    const res = engine.matchReply(raw, prefs, ui.reply.manualTopicId);
+    const prev = $('#reply-prev-input')?.value.trim() || '';
+    const res = offlineRouter
+      ? offlineRouter.route(engine, raw, prefs, ui.reply.manualTopicId, prev)
+      : engine.matchReply(raw, prefs, ui.reply.manualTopicId, { prevMessage: prev });
     ui.reply.result = res;
     const box = $('#reply-results');
 
@@ -898,6 +902,16 @@
 
   function switchMode(modeName) {
     if (ui.mode !== modeName) {
+      const prevEl = $('#reply-prev-input');
+      if (prevEl) prevEl.value = '';
+      if (ui.mode === 'reply') {
+        ui.reply.manualTopicId = '';
+        ui.reply.result = null;
+        ui.reply.batch = [];
+        $('#reply-results').hidden = true;
+        $('#reply-results').innerHTML = '';
+        $('#reply-hero').hidden = false;
+      }
       prefs.goal = 'auto';
       syncPrefControls();
       renderPrefDialog();
@@ -1165,10 +1179,26 @@
     $('#reply-samples').addEventListener('click', e => {
       const chip = e.target.closest('button.chip');
       if (!chip) return;
+      const prevEl = $('#reply-prev-input');
+      if (prevEl) prevEl.value = '';
       $('#reply-input').value = chip.textContent;
       ui.reply.manualTopicId = '';
       runReply(true);
     });
+    const prevInputEl = $('#reply-prev-input');
+    if (prevInputEl) {
+      prevInputEl.addEventListener('keydown', e => {
+        if (e.key === 'Enter' && !e.isComposing) {
+          e.preventDefault();
+          if ($('#reply-input').value.trim()) {
+            ui.reply.manualTopicId = '';
+            runReply(true);
+          } else {
+            $('#reply-input').focus();
+          }
+        }
+      });
+    }
     $('#reply-results').addEventListener('change', e => {
       if (e.target.id === 'reply-topic-switch' || e.target.id === 'reply-topic-fallback') {
         if (!e.target.value) return;
@@ -1383,6 +1413,26 @@
           if (lexRes.ok) lexicon = await lexRes.json();
         } catch (_) {
           lexicon = null;
+        }
+      }
+
+      if (settings.primaryField === 'id' && window.createSparioRouter) {
+        try {
+          const m = await fetch(`${dataDir}/spario-model.json`);
+          if (!m.ok) throw new Error('Missing classifier (' + m.status + ')');
+          offlineRouter = window.createSparioRouter(await m.json(), replyTopics);
+        } catch (err) {
+          offlineRouter = null;
+          console.warn('Spario: falling back to base rule matcher', err);
+          const panel = $('#panel-reply');
+          if (panel && !$('#model-fallback-banner')) {
+            const banner = document.createElement('div');
+            banner.id = 'model-fallback-banner';
+            banner.setAttribute('role', 'status');
+            banner.style.cssText = 'margin:0 0 10px;padding:8px 12px;border-radius:10px;font-size:12px;background:#fef3c7;color:#92400e;border:1px solid #fcd34d;';
+            banner.textContent = settings.ui?.modelFallbackNotice || 'Offline enhanced model is not loaded; falling back to the base rule engine.';
+            panel.prepend(banner);
+          }
         }
       }
 

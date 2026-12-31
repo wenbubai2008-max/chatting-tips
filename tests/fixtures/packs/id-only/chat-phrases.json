@@ -116193,6 +116193,222 @@
       "text": {
         "id": "Mantap, tinggal hitung hari nih."
       }
+    },
+    {
+      "id": "chat-3692",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Menunggu hasil pemeriksaan keluarga",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Nunggu hasilnya pasti nggak gampang. Aku di sini kalau kamu mau cerita."
+      }
+    },
+    {
+      "id": "chat-3693",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Hasil pemeriksaan keluarga baik",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Ikut lega dengarnya."
+      }
+    },
+    {
+      "id": "chat-3694",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Keluarga perlu kontrol ulang",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "support",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Semoga kontrol berikutnya lancar ya."
+      }
+    },
+    {
+      "id": "chat-3695",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Belum sempat makan",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "natural",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "id": "Belum sempat makan atau belum lapar?"
+      }
+    },
+    {
+      "id": "chat-3696",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Menolak ajakan kali ini",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "id": "Oke, aku paham. Aku nggak akan maksa."
+      }
+    },
+    {
+      "id": "chat-3697",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Menolak telepon saat ini",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "id": "Oke, aku nggak akan telepon."
+      }
+    },
+    {
+      "id": "chat-3698",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Butuh waktu sendiri dulu",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "id": "Oke, aku kasih kamu waktu dulu ya."
+      }
+    },
+    {
+      "id": "chat-3699",
+      "categoryId": "active_opener",
+      "category": "Pembuka Obrolan",
+      "situation": "Menyampaikan batasan jelas",
+      "stageMin": 1,
+      "relationship": "Baru Kenal",
+      "direction": "respect",
+      "surprise": 30,
+      "warmth": 85,
+      "clarity": 98,
+      "engagement": 50,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "boundary",
+      "text": {
+        "id": "Oke, aku ngerti dan aku hormati itu."
+      }
     }
   ]
 }

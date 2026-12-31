@@ -1,0 +1,5610 @@
+[
+  {
+    "cat": "romance",
+    "msg": "Malam minggu gini kepikiran kamu mulu nih",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "late_night_miss_talk"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Baru aja pisah di depan stasiun, eh udah pengen ketemu lagi",
+    "prev": "",
+    "expected": [
+      "after_meet_miss",
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aneh banget ya, nggak ketemu dua hari rasanya kayak lama",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "after_meet_miss"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pas mau tidur gini malah inget suara ketawa kamu",
+    "prev": "",
+    "expected": [
+      "late_night_miss_talk",
+      "missyou",
+      "saw_something_reminded"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Hujan-hujan gini paling enak tuh ngobrol sama kamu",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "late_night_miss_talk",
+      "compliment_your_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Hari ini sibuk parah tapi tetap nyempetin mikirin kamu",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "flirt_back"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Sore-sore gini tiba-tiba aja rindu ngobrol santai bareng kamu",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "compliment_your_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Abis pulang dari kafe tadi masih kebayang obrolan kita",
+    "prev": "",
+    "expected": [
+      "after_meet_miss",
+      "after_first_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Jujur deh hari ini aku kangen banget denger ceritamu",
+    "prev": "",
+    "expected": [
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kok rasa kangen ke kamu makin susah ditahan ya",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "subtle_confess_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Udah jam segini masih kangen aja sama kamu",
+    "prev": "",
+    "expected": [
+      "late_night_miss_talk",
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nggak nyangka bakal sekangen ini sama orang yang baru kenal",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "after_meet_miss"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Lagi ngelamun di balkon eh yang muncul di kepala malah kamu",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "saw_something_reminded"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pengen denger suara kamu bentar biar kangennya ilang",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "phone_call_invite"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tadi di jalan pulang bawaannya pengen cepet chat kamu",
+    "prev": "",
+    "expected": [
+      "after_meet_miss",
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Rindu banget sama momen kita ketawa bareng kemarin",
+    "prev": "",
+    "expected": [
+      "after_meet_miss",
+      "nostalgic_memory_share",
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kangen banget, tapi bingung mau mulai chat dari mana",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "long_time_no_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nggak tau kenapa malem ini suasana bikin inget kamu terus",
+    "prev": "",
+    "expected": [
+      "late_night_miss_talk",
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tiap kali sepi begini yang paling dicari ya kamu",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "late_night_miss_talk",
+      "lonely_night"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Abis ketemuan tadi rasanya rumah jadi kerasa sepi banget",
+    "prev": "",
+    "expected": [
+      "after_meet_miss",
+      "lonely_night"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Eh btw kamu pernah kepikiran aku juga nggak sih?",
+    "prev": "",
+    "expected": [
+      "askmiss",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Jujur aja, pas aku nggak chat kamu ngerasa nyariin nggak?",
+    "prev": "",
+    "expected": [
+      "askmiss",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Di mata kamu aku tuh sebenernya dianggap apa sih?",
+    "prev": "",
+    "expected": [
+      "define_relationship_hint",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kita ini deketnya cuma buat ngisi waktu luang atau emang serius?",
+    "prev": "",
+    "expected": [
+      "define_relationship_hint",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu manis begini ke semua orang apa cuma ke aku doang?",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Sebenernya kamu beneran nyaman sama aku atau cuma sopan aja?",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "define_relationship_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kalau nanti tiba-tiba kita jadi asing gimana dong?",
+    "prev": "",
+    "expected": [
+      "uncertain_about_future",
+      "feel_you_distant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kadang aku takut kamu bakal bosen sama aku suatu hari nanti",
+    "prev": "",
+    "expected": [
+      "uncertain_about_future"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kira-kira hubungan kita ini bakal mengarah ke mana ya?",
+    "prev": "",
+    "expected": [
+      "define_relationship_hint",
+      "uncertain_about_future"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Apa cuma aku aja yang ngerasa kita beda dari teman biasa?",
+    "prev": "",
+    "expected": [
+      "define_relationship_hint",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kalau aku tiba-tiba ngilang seminggu, kamu bakal nyariin nggak?",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "askmiss"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku penasaran, aku termasuk orang spesial nggak di hidup kamu?",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "define_relationship_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Jujur, aku agak ragu kalau kita terlalu berharap tinggi",
+    "prev": "",
+    "expected": [
+      "uncertain_about_future"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu emang tipe yang gampang deket sama orang atau gimana?",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "ask_your_type"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kadang takut banget salah nangkap sinyal dari kamu",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "uncertain_about_future"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Sebenarnya aku pengen tau posisi aku di hati kamu tuh apa",
+    "prev": "",
+    "expected": [
+      "define_relationship_hint",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kalau nanti kita punya kesibukan masing-masing, masih bisa gini nggak?",
+    "prev": "",
+    "expected": [
+      "uncertain_about_future"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Jangan-jangan aku doang yang nganggep obrolan kita ini berarti",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "feel_you_distant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu beneran kangen aku atau cuma iseng bilang gitu?",
+    "prev": "",
+    "expected": [
+      "askmiss",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Perasaan kita ini sebenernya sama nggak sih?",
+    "prev": "",
+    "expected": [
+      "define_relationship_hint",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Beneran nggak ada niat main-main kan sama aku?",
+    "prev": "",
+    "expected": [
+      "testing_feelings",
+      "define_relationship_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kadang aku mikir kita cocok nggak sih buat jangka panjang",
+    "prev": "",
+    "expected": [
+      "uncertain_about_future",
+      "define_relationship_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu kalau lagi rindu seseorang tuh biasanya ngapain?",
+    "prev": "",
+    "expected": [
+      "askmiss",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku boleh berharap lebih nggak sih dari kedekatan kita ini?",
+    "prev": "",
+    "expected": [
+      "define_relationship_hint",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Beneran kamu inget aku terus atau cuma pas gabut doang?",
+    "prev": "",
+    "expected": [
+      "askmiss",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Entah kenapa tiap ngobrol sama kamu moodku langsung naik",
+    "prev": "",
+    "expected": [
+      "compliment_your_chat",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Bisa-bisanya kamu bikin aku senyum-senyum sendiri di depan layar",
+    "prev": "",
+    "expected": [
+      "flirt_back",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku betah banget deh kalau udah chatan panjang sama kamu",
+    "prev": "",
+    "expected": [
+      "compliment_your_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aduh jangan terlalu baik dong nanti aku susah move on",
+    "prev": "",
+    "expected": [
+      "flirt_back",
+      "subtle_confess_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kalau boleh jujur, akhir-akhir ini kamu sering bikin aku salah tingkah",
+    "prev": "",
+    "expected": [
+      "flirt_back",
+      "subtle_confess_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Cara kamu nanggepin ceritaku tuh selalu bikin adem banget",
+    "prev": "",
+    "expected": [
+      "compliment_your_chat",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kayaknya aku udah mulai terlalu nyaman sama kehadiran kamu",
+    "prev": "",
+    "expected": [
+      "subtle_confess_hint",
+      "compliment_your_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nggak tau sejak kapan, tapi denger kabarmu jadi hal yang kutunggu",
+    "prev": "",
+    "expected": [
+      "waiting_for_you_text",
+      "subtle_confess_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu tuh tipe orang yang gampang banget bikin orang lain jatuh hati",
+    "prev": "",
+    "expected": [
+      "flirt_back",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Duh gombalanmu receh tapi kok tetep kena banget ya di hati",
+    "prev": "",
+    "expected": [
+      "flirt_back",
+      "laugh"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Ngobrol sama kamu nggak pernah kerasa bosen meskipun bahas hal receh",
+    "prev": "",
+    "expected": [
+      "compliment_your_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kayaknya aku beneran mulai suka deh sama cara kamu berpikir",
+    "prev": "",
+    "expected": [
+      "subtle_confess_hint",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Setiap kali ada notif dari kamu tuh rasanya kayak dapet hadiah kecil",
+    "prev": "",
+    "expected": [
+      "flirt_back",
+      "waiting_for_you_text",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Baru kali ini aku ngerasa segampang ini terbuka sama seseorang",
+    "prev": "",
+    "expected": [
+      "compliment_your_chat",
+      "subtle_confess_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu tuh selalu punya cara unik buat bikin hariku lebih ringan",
+    "prev": "",
+    "expected": [
+      "compliment_you",
+      "thanks"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Duh jangan mancing senyum gitu dong, nanti aku jadi kegeeran",
+    "prev": "",
+    "expected": [
+      "flirt_back"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Senyummu tadi sore beneran susah ilang dari pikiranku",
+    "prev": "",
+    "expected": [
+      "compliment_you",
+      "after_first_date",
+      "flirt_back"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kayaknya hatiku udah nggak aman deh kalau tiap hari ngobrol sama kamu",
+    "prev": "",
+    "expected": [
+      "subtle_confess_hint",
+      "flirt_back"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku suka banget sama energi positif tiap kali kamu cerita",
+    "prev": "",
+    "expected": [
+      "compliment_you",
+      "compliment_your_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nggak nyangka orang yang dulu cuma lewat sekarang jadi paling kutunggu",
+    "prev": "",
+    "expected": [
+      "subtle_confess_hint",
+      "waiting_for_you_text"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Makin ke sini kok aku makin kagum aja ya sama kesabaran kamu",
+    "prev": "",
+    "expected": [
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pipiku langsung panas nih baca balasan kamu barusan",
+    "prev": "",
+    "expected": [
+      "flirt_back"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Boleh nggak sih aku bilang kalau aku seneng banget kenal kamu?",
+    "prev": "",
+    "expected": [
+      "subtle_confess_hint",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Suaramu di VN tadi bikin tenang banget dengernya",
+    "prev": "",
+    "expected": [
+      "voice_note",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Jarang banget loh aku bisa se-nyambung ini ngobrol sama orang baru",
+    "prev": "",
+    "expected": [
+      "compliment_your_chat",
+      "common_interest_hit"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Dari pagi sampe sore aku nungguin notif dari kamu nggak muncul-muncul",
+    "prev": "",
+    "expected": [
+      "waiting_for_you_text"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kenapa sih selalu aku terus yang mulai chat duluan?",
+    "prev": "",
+    "expected": [
+      "why_no_text_first"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Belakangan kok rasanya balasanmu jadi singkat dan dingin banget ya",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Udah hampir seminggu nih kita nggak saling sapa",
+    "prev": "",
+    "expected": [
+      "long_time_no_chat",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu lagi banyak pikiran atau emang lagi males ngobrol sama aku?",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku perhatiin kok sekarang kamu jarang banget nyariin aku duluan",
+    "prev": "",
+    "expected": [
+      "why_no_text_first",
+      "feel_you_distant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Rasanya ada jarak ya di antara kita beberapa hari terakhir ini",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nungguin kamu bales chat tuh rasanya lama banget deh",
+    "prev": "",
+    "expected": [
+      "waiting_for_you_text"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kok obrolan kita nggak serame pas awal kenal dulu ya?",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Sesekali kamu dong yang sapa aku duluan biar nggak kerasa berjuang sendiri",
+    "prev": "",
+    "expected": [
+      "why_no_text_first"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kalau kamu emang lagi pengen menjauh, bilang aja nggak papa kok",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tiba-tiba kangen aja karena udah lama banget nggak chatan sama kamu",
+    "prev": "",
+    "expected": [
+      "long_time_no_chat",
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Halo orang sibuk, udah lama banget nih nggak ada kabar",
+    "prev": "",
+    "expected": [
+      "long_time_no_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku sengaja nggak ngechat seharian eh ternyata kamu juga nggak nyariin",
+    "prev": "",
+    "expected": [
+      "why_no_text_first",
+      "feel_you_distant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Hape aku dari tadi kucek terus cuma gara-gara nungguin kabarmu",
+    "prev": "",
+    "expected": [
+      "waiting_for_you_text"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Balesanmu kok sekarang cuma satu kata doang sih?",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "dry_reply_short"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku ngerasa kamu agak beda nih dibanding minggu lalu",
+    "prev": "",
+    "expected": [
+      "feel_you_distant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Udah lama kita nggak ngobrol ngalor-ngidul sampe malem kayak dulu",
+    "prev": "",
+    "expected": [
+      "long_time_no_chat",
+      "nostalgic_memory_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Cuma mastiin aja, kamu masih mau lanjut ngobrol sama aku kan?",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Capek juga sih kalau cuma aku doang yang aktif nanya duluan",
+    "prev": "",
+    "expected": [
+      "why_no_text_first"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tadi sempet ngetik panjang buat kamu tapi terus kuhapus lagi",
+    "prev": "",
+    "expected": [
+      "waiting_for_you_text",
+      "subtle_confess_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kirain kamu udah lupa sama aku saking lamanya nggak ada kabar",
+    "prev": "",
+    "expected": [
+      "long_time_no_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nggak ada angin nggak ada hujan, kok kamu jadi cuek gini sih",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Seharian nggak ada kabarmu bikin aku jadi kepikiran terus nih",
+    "prev": "",
+    "expected": [
+      "waiting_for_you_text",
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Boleh nggak sekali-kali kamu yang duluan nanya kabar aku?",
+    "prev": "",
+    "expected": [
+      "why_no_text_first"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kok aku agak kesel ya lihat kamu akrab banget sama dia tadi",
+    "prev": "",
+    "expected": [
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Siapa sih cowok yang tadi komen manis di foto kamu?",
+    "prev": "",
+    "expected": [
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Jujur deh aku sedikit cemburu tiap kamu cerita tentang mantanmu",
+    "prev": "",
+    "expected": [
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Emang hal apa sih yang bikin kamu tertarik sama orang kayak aku?",
+    "prev": "",
+    "expected": [
+      "why_like_me"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Dari sekian banyak orang, kenapa kamu milih deket sama aku?",
+    "prev": "",
+    "expected": [
+      "why_like_me"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Penasaran nih, tipe pasangan ideal menurutmu tuh yang kayak gimana?",
+    "prev": "",
+    "expected": [
+      "ask_your_type"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kamu lebih suka orang yang pendiem atau yang cerewet kayak aku?",
+    "prev": "",
+    "expected": [
+      "ask_your_type"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Cieeee yang tadi sok cool padahal aslinya salah tingkah banget",
+    "prev": "",
+    "expected": [
+      "teasing_you",
+      "flirt_back"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Gaya banget kamu bilang nggak kangen, padahal matamu nggak bisa bohong",
+    "prev": "",
+    "expected": [
+      "teasing_you",
+      "playful_roast_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Duh kamu tuh ngeselin banget tapi anehnya bikin kangen juga",
+    "prev": "",
+    "expected": [
+      "playful_roast_you",
+      "teasing_you",
+      "flirt_back"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku nggak nyangka ternyata kamu bisa se-cemburuan itu ya",
+    "prev": "",
+    "expected": [
+      "teasing_you",
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kok aku jadi panas dingin ya liat kamu muji orang lain terus",
+    "prev": "",
+    "expected": [
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Apa yang kamu liat dari aku sampe masih betah di sini?",
+    "prev": "",
+    "expected": [
+      "why_like_me"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tuh kan ketahuan, kalau lagi malu pasti langsung ngalihin topik",
+    "prev": "",
+    "expected": [
+      "teasing_you",
+      "playful_roast_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Candaanmu barusan garing banget tapi untung orangnya manis",
+    "prev": "",
+    "expected": [
+      "playful_roast_you",
+      "flirt_back",
+      "laugh"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Boleh tanya nggak, kriteria wajib kamu buat pasangan tuh apa?",
+    "prev": "",
+    "expected": [
+      "ask_your_type"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aku agak nggak rela nih kalau kamu terlalu sering keluar bareng dia",
+    "prev": "",
+    "expected": [
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Lucu banget sih lihat kamu panik sendiri gara-gara salah kirim stiker",
+    "prev": "",
+    "expected": [
+      "teasing_you",
+      "laugh"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Menurutmu aku ini termasuk tipe kamu nggak sih?",
+    "prev": "",
+    "expected": [
+      "ask_your_type",
+      "testing_feelings"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Gaya ngelesmu tuh udah level pro banget deh, jago",
+    "prev": "",
+    "expected": [
+      "playful_roast_you",
+      "teasing_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pas lewat depan toko bunga tadi langsung keinget kamu",
+    "prev": "",
+    "expected": [
+      "saw_something_reminded"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Lagu yang diputer di kafe barusan tuh beneran ngingetin aku sama kamu",
+    "prev": "",
+    "expected": [
+      "saw_something_reminded"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Lihat kucing gemuk di jalan tadi langsung inget foto yang kamu kirim",
+    "prev": "",
+    "expected": [
+      "saw_something_reminded"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Masih inget nggak sih pertama kali kita salah paham pas awal kenalan?",
+    "prev": "",
+    "expected": [
+      "nostalgic_memory_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tadi iseng buka galeri terus nemu foto jalan bareng kita bulan lalu",
+    "prev": "",
+    "expected": [
+      "nostalgic_memory_share",
+      "saw_something_reminded"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pasti seru banget deh kalau suatu hari nanti kita bisa liburan berdua ke Bali",
+    "prev": "",
+    "expected": [
+      "dream_about_future_us",
+      "travel_plan"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Bayangin aja nanti kita punya kafe kecil bareng yang tenang dan nyaman",
+    "prev": "",
+    "expected": [
+      "dream_about_future_us"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kalau disuruh milih, kamu mending punya kekuatan bisa terbang atau baca pikiran?",
+    "prev": "",
+    "expected": [
+      "would_you_rather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pilih mana nih: sarapan nasi uduk tiap pagi atau makan mie ayam tiap malam?",
+    "prev": "",
+    "expected": [
+      "would_you_rather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nemu resep kopi susu yang kayaknya bakal cocok banget buat selera kamu",
+    "prev": "",
+    "expected": [
+      "saw_something_reminded",
+      "coffee_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Scroll chat lama kita dari awal ternyata bikin senyum-senyum sendiri ya",
+    "prev": "",
+    "expected": [
+      "nostalgic_memory_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kebayang nggak sih serunya kalau nanti kita masak bareng pas weekend?",
+    "prev": "",
+    "expected": [
+      "dream_about_future_us",
+      "cooking_self"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pilih liburan ke pantai yang sepi atau staycation di hotel kota?",
+    "prev": "",
+    "expected": [
+      "would_you_rather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Barusan nemu meme lucu yang persis banget sama kelakuan kamu",
+    "prev": "",
+    "expected": [
+      "saw_something_reminded",
+      "share_meme_video"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Inget nggak hujan deras pas pertama kali kita makan di pinggir jalan?",
+    "prev": "",
+    "expected": [
+      "nostalgic_memory_share",
+      "after_first_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Suatu saat nanti aku pengen banget ngajak kamu lihat matahari terbit di gunung",
+    "prev": "",
+    "expected": [
+      "dream_about_future_us"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Denger suara hujan sore gini langsung inget obrolan kita minggu lalu",
+    "prev": "",
+    "expected": [
+      "saw_something_reminded",
+      "nostalgic_memory_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Lebih milih jadi kaya tapi sibuk banget atau sederhana tapi santai bareng?",
+    "prev": "",
+    "expected": [
+      "would_you_rather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tadi pas lewat jembatan lampu kota jadi kepikiran pengen foto bareng kamu di situ",
+    "prev": "",
+    "expected": [
+      "saw_something_reminded",
+      "dream_about_future_us"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Nggak kerasa ya udah setahun lebih sejak kita pertama kali ngobrol",
+    "prev": "",
+    "expected": [
+      "nostalgic_memory_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Makasih banget ya buat kencan hari ini, aku beneran seneng",
+    "prev": "",
+    "expected": [
+      "after_first_date",
+      "first_date_after"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Pulang dari ketemuan tadi rasanya jadi nggak sabar nunggu pertemuan berikutnya",
+    "prev": "",
+    "expected": [
+      "after_meet_miss",
+      "plan_second_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Minggu depan ada waktu kosong nggak? Aku pengen ngajak kamu jalan lagi",
+    "prev": "",
+    "expected": [
+      "plan_second_date",
+      "transition_to_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Serius deh, pas ketemu langsung kamu ternyata lebih ramah daripada di chat",
+    "prev": "",
+    "expected": [
+      "after_first_date",
+      "compliment_you"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Bentar lagi kita mau ketemu nih, jujur tanganku mulai dingin saking gugupnya",
+    "prev": "",
+    "expected": [
+      "before_first_meet_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Aduh takut banget nanti pas ketemu pertama kali malah jadi canggung",
+    "prev": "",
+    "expected": [
+      "before_first_meet_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Bosen nih cuma chatan lewat layar terus, kapan kita ketemu langsung?",
+    "prev": "",
+    "expected": [
+      "transition_to_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Baru banget liat story kamu, pemandangannya keren banget deh",
+    "prev": "",
+    "expected": [
+      "story_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Gimana nih penampilan baju baruku hari ini, kelihatan cocok nggak?",
+    "prev": "",
+    "expected": [
+      "outfit_selfie_share",
+      "selfie_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Abis potong rambut pendek nih, masih pantes nggak ya di mukaku?",
+    "prev": "",
+    "expected": [
+      "haircut_style"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Lagi iseng selfie nih mumpung cahaya di kamar lagi bagus banget",
+    "prev": "",
+    "expected": [
+      "selfie_share",
+      "outfit_selfie_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Abis ngecek storymu tadi, kayaknya kamu lagi seneng banget ya hari ini",
+    "prev": "",
+    "expected": [
+      "story_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Rasanya seru banget tadi sore ngobrol sambil ngopi langsung sama kamu",
+    "prev": "",
+    "expected": [
+      "after_first_date",
+      "coffee_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kapan-kapan kita nonton konser bareng lagi yuk kayak kemarin",
+    "prev": "",
+    "expected": [
+      "plan_second_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Jujur agak grogi nih besok akhirnya bisa ketemu kamu untuk pertama kalinya",
+    "prev": "",
+    "expected": [
+      "before_first_meet_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Enaknya besok kita ngobrol langsung aja kali ya daripada panjang lebar di teks",
+    "prev": "",
+    "expected": [
+      "transition_to_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Wah foto liburan yang baru kamu upload kece banget sumpah",
+    "prev": "",
+    "expected": [
+      "story_share",
+      "travel_plan"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tadi sempet muter-muter pilih outfit biar kelihatan rapi pas ketemu kamu",
+    "prev": "",
+    "expected": [
+      "outfit_selfie_share",
+      "before_first_meet_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Tiba-tiba kepikiran, warna rambut baruku ini terlalu terang nggak sih?",
+    "prev": "",
+    "expected": [
+      "haircut_style"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Akhirnya setelah sekian lama cuma chat, hari ini bisa ngobrol tatap muka",
+    "prev": "",
+    "expected": [
+      "after_first_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Kira-kira kita bakal ketemu lagi kapan ya? Aku udah kangen suasananya",
+    "prev": "",
+    "expected": [
+      "plan_second_date",
+      "after_meet_miss"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Deg-degan banget nih lima menit lagi kamu sampe depan kafe",
+    "prev": "",
+    "expected": [
+      "before_first_meet_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Daripada saling tebak lewat chat, minggu ini kita ketemuan bentar yuk",
+    "prev": "",
+    "expected": [
+      "transition_to_date"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Baru sempet dandan sedikit buat acara malam ini, bagus nggak?",
+    "prev": "",
+    "expected": [
+      "outfit_selfie_share",
+      "selfie_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "romance",
+    "msg": "Seru banget liat reels lucu yang kamu share tadi sore di story",
+    "prev": "",
+    "expected": [
+      "story_share",
+      "share_meme_video"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Nggak tau kenapa hari ini rasanya pengen nangis aja di kamar",
+    "prev": "",
+    "expected": [
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Hati lagi kerasa berat banget dan nggak ada semangat buat ngapa-ngapain",
+    "prev": "",
+    "expected": [
+      "sad",
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Malam ini suasana kamar sepi banget, rasanya jadi kesepian",
+    "prev": "",
+    "expected": [
+      "lonely_night"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Deg-degan banget mikirin presentasi penting besok pagi",
+    "prev": "",
+    "expected": [
+      "scared_nervous",
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Pikiran lagi mumet banget sampe susah fokus sama hal lain",
+    "prev": "",
+    "expected": [
+      "study_stress",
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Badan rasanya remuk banget abis beraktivitas dari pagi buta",
+    "prev": "",
+    "expected": [
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Lagi nggak punya tenaga sama sekali, pengen rebahan terus seharian",
+    "prev": "",
+    "expected": [
+      "tired",
+      "did_nothing"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kadang ngerasa capek banget jadi orang yang harus selalu kelihatan kuat",
+    "prev": "",
+    "expected": [
+      "sad",
+      "tired",
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Otakku nggak bisa berhenti mikirin hal-hal buruk yang belum tentu kejadian",
+    "prev": "",
+    "expected": [
+      "scared_nervous",
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Rasanya kayak nggak ada satu pun yang bener-bener ngerti perasaanku hari ini",
+    "prev": "",
+    "expected": [
+      "sad",
+      "lonely_night"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Aduh cemas banget nunggu pengumuman hasil seleksi besok",
+    "prev": "",
+    "expected": [
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Jam dua pagi masih kebangun dan ngerasa sendirian banget",
+    "prev": "",
+    "expected": [
+      "lonely_night",
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Tenagaku beneran udah habis total hari ini, pengen langsung tidur",
+    "prev": "",
+    "expected": [
+      "tired",
+      "sleepy",
+      "bedtime"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Lagi down banget rasanya karena rencana yang kususun rapi malah berantakan",
+    "prev": "",
+    "expected": [
+      "sad",
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Pusing banget kepala rasanya penuh sama tuntutan kanan kiri",
+    "prev": "",
+    "expected": [
+      "study_stress",
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Jujur agak takut gagal kalau harus mulai semuanya dari nol lagi",
+    "prev": "",
+    "expected": [
+      "scared_nervous",
+      "uncertain_about_future"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Nggak ada yang salah sih, cuma tiba-tiba ngerasa hampa aja malam ini",
+    "prev": "",
+    "expected": [
+      "lonely_night",
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Stres banget akhir bulan gini kerjaan dan urusan pribadi numpuk bareng",
+    "prev": "",
+    "expected": [
+      "study_stress",
+      "work_rant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Capek banget ngadepin orang yang nggak mau ngerti situasi",
+    "prev": "",
+    "expected": [
+      "tired",
+      "annoyed",
+      "work_rant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Gelisah banget dari sore sampe sekarang bawaannya nggak tenang",
+    "prev": "",
+    "expected": [
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Rasanya sedih banget pas ekspektasi sendiri ternyata nggak tercapai",
+    "prev": "",
+    "expected": [
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Lagi butuh pelukan sih sebenernya, hari ini terlalu berat buat dijalani",
+    "prev": "",
+    "expected": [
+      "sad",
+      "lonely_night"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kelelahan banget sampe mau buka mata aja rasanya males",
+    "prev": "",
+    "expected": [
+      "tired",
+      "sleepy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Saking stresnya sampe nafsu makan ikut hilang total",
+    "prev": "",
+    "expected": [
+      "study_stress",
+      "no_appetite"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Sering banget overthinking pas udah gelap dan sepi begini",
+    "prev": "",
+    "expected": [
+      "scared_nervous",
+      "lonely_night"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Hari ini beneran menguras emosi dan tenaga banget deh",
+    "prev": "",
+    "expected": [
+      "tired",
+      "study_stress"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Tiba-tiba inget masalah lama terus jadi kepikiran sampe sekarang",
+    "prev": "",
+    "expected": [
+      "scared_nervous",
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Malam ini nggak bisa tenang karena terlalu banyak yang dikhawatirin",
+    "prev": "",
+    "expected": [
+      "scared_nervous",
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Rasanya pingin teriak sebentar biar sesak di dada agak lega",
+    "prev": "",
+    "expected": [
+      "study_stress",
+      "sad",
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Lagi ngerasa kalah banget sama keadaan hari ini",
+    "prev": "",
+    "expected": [
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Sepi banget ya kalau pulang kerja terus nggak ada siapa-siapa di rumah",
+    "prev": "",
+    "expected": [
+      "lonely_night",
+      "home"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Mata udah perih banget tapi pikiran masih muter terus nggak mau tidur",
+    "prev": "",
+    "expected": [
+      "insomnia",
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Lelah fisik masih mending daripada lelah pikiran kayak gini",
+    "prev": "",
+    "expected": [
+      "tired",
+      "study_stress"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Rasanya dada sesak banget gara-gara nahan kekecewaan seharian",
+    "prev": "",
+    "expected": [
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Bingung mau cerita ke siapa, takutnya malah dianggap lebay",
+    "prev": "",
+    "expected": [
+      "sad",
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Sumpah kesel banget tadi ada orang nyelak antrian seenaknya",
+    "prev": "",
+    "expected": [
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Aku cuma pengen curhat aja kok, tolong jangan kasih solusi dulu ya",
+    "prev": "",
+    "expected": [
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Dengerin aku ngomel bentar aja udah cukup banget buat sekarang",
+    "prev": "",
+    "expected": [
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Seharian libur cuma rebahan kok jadi ngerasa bersalah sendiri ya",
+    "prev": "",
+    "expected": [
+      "rest_guilt"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Apes banget hari ini, udah telat eh sendal malah putus di jalan",
+    "prev": "",
+    "expected": [
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Bikin emosi banget deh orang yang janjinya cuma manis di awal",
+    "prev": "",
+    "expected": [
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Nggak butuh dinasihatin sekarang, cuma pengen didengerin tanpa dihakimi",
+    "prev": "",
+    "expected": [
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Niatnya mau istirahat tapi malah kepikiran kerjaan yang belum kelar",
+    "prev": "",
+    "expected": [
+      "rest_guilt",
+      "study_stress"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Baru beli kopi eh kesenggol tumpah semua di meja",
+    "prev": "",
+    "expected": [
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Moodku langsung anjlok total gara-gara komentar nggak penting tadi",
+    "prev": "",
+    "expected": [
+      "annoyed",
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Pengen numpahin unek-unek aja, nggak usah dicariin jalan keluarnya",
+    "prev": "",
+    "expected": [
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Aneh banget ya, pas kerja pengen libur tapi pas libur malah ngerasa buang waktu",
+    "prev": "",
+    "expected": [
+      "rest_guilt"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Tadi hape jatoh ke lantai untung layarnya nggak pecah parah",
+    "prev": "",
+    "expected": [
+      "minor_bad_luck",
+      "lucky_moment"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kesel banget nunggu hampir sejam ternyata acaranya diundur",
+    "prev": "",
+    "expected": [
+      "annoyed",
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Jangan disuruh sabar dulu ya, aku lagi pengen marah-marah bentar",
+    "prev": "",
+    "expected": [
+      "just_vent_no_advice",
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Merasa nggak produktif banget akhir pekan ini gara-gara tidur mulu",
+    "prev": "",
+    "expected": [
+      "rest_guilt"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Payung ketinggalan di kereta pas langit lagi mendung gelap",
+    "prev": "",
+    "expected": [
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Rasanya pingin ngilang sebentar dari orang-orang yang bikin drama",
+    "prev": "",
+    "expected": [
+      "annoyed",
+      "space"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Aku nggak minta saran kok, cukup bilang kalau aku nggak salah aja",
+    "prev": "",
+    "expected": [
+      "just_vent_no_advice"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kunci motor sempet hilang di tas sampe bikin panik setengah mati",
+    "prev": "",
+    "expected": [
+      "lost_something",
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Badanku meriang banget dari semalem, kayaknya mau demam",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kepalaku nyut-nyutan parah banget gara-gara kurang tidur",
+    "prev": "",
+    "expected": [
+      "sick",
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Perutku kram banget hari ini, lagi datang bulan hari pertama",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Udah merem dari jam sebelas tapi mata masih seger banget nggak bisa tidur",
+    "prev": "",
+    "expected": [
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Tenggorokan rasanya gatel dan perih pas dipake nelan",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Migrain kambuh lagi deh pas cahaya layar terlalu terang",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Haid kali ini rasanya pegel banget sampe pinggang ikutan sakit",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Susah banget merem malam ini padahal besok harus bangun pagi",
+    "prev": "",
+    "expected": [
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Lagi flu berat nih, hidung mampet parah susah napas",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Sakit kepala banget abis kehujanan tadi sore di jalan",
+    "prev": "",
+    "expected": [
+      "sick",
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Lagi PMS parah jadi gampang sensitif sama hal sepele",
+    "prev": "",
+    "expected": [
+      "sick",
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Udah nyoba dengerin musik santai tapi tetep aja melek sampe subuh",
+    "prev": "",
+    "expected": [
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Maagku kambuh lagi gara-gara telat makan siang tadi",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Pusing banget pas berdiri terlalu cepet barusan",
+    "prev": "",
+    "expected": [
+      "sick",
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Perut bagian bawah rasanya nggak nyaman banget hari ini",
+    "prev": "",
+    "expected": [
+      "sick",
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Entah kenapa jam tidurku belakangan berantakan banget",
+    "prev": "",
+    "expected": [
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Batuk nggak berenti-berenti dari tadi malem bikin susah istirahat",
+    "prev": "",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Badan anget banget rasanya lemes pengen tiduran aja",
+    "prev": "",
+    "expected": [
+      "sick",
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kepala terasa berat banget kayak abis mikir keras seharian",
+    "prev": "",
+    "expected": [
+      "sick",
+      "study_stress"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Udah jam tiga pagi nih tapi rasa ngantuknya nggak datang-datang",
+    "prev": "",
+    "expected": [
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Ibu lagi dirawat di rumah sakit sejak kemarin sore",
+    "prev": "",
+    "expected": [
+      "family_sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Ayahku tiba-tiba jatuh sakit jadi sekarang lagi nemenin di klinik",
+    "prev": "",
+    "expected": [
+      "family_sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Hasil tes lab bapak belum keluar juga, bikin kepikiran terus",
+    "prev": "",
+    "expected": [
+      "family_checkup_pending"
+    ],
+    "forbid": [
+      "family_checkup_good"
+    ],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Masih nungguin hasil pemeriksaan kesehatan mama dari dokter",
+    "prev": "",
+    "expected": [
+      "family_checkup_pending"
+    ],
+    "forbid": [
+      "family_checkup_good"
+    ],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Alhamdulillah hasil checkup ayah keluar dan semuanya normal",
+    "prev": "",
+    "expected": [
+      "family_checkup_good"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Hasil pemeriksaan darah ibu bagus banget, lega dengernya",
+    "prev": "",
+    "expected": [
+      "family_checkup_good"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Dokter bilang papa harus kontrol ulang dua minggu lagi",
+    "prev": "",
+    "expected": [
+      "family_checkup_retest"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Ibu diminta tes lab ulang minggu depan buat mastiin hasilnya",
+    "prev": "",
+    "expected": [
+      "family_checkup_retest"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kangen banget sama suasana rumah di kampung halaman",
+    "prev": "",
+    "expected": [
+      "homesick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Akhir-akhir ini sering banget rindu ngumpul bareng keluarga di rumah",
+    "prev": "",
+    "expected": [
+      "homesick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Duh kangen banget sama sambel buatan mama di kampung",
+    "prev": "",
+    "expected": [
+      "miss_hometown_food",
+      "homesick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Pengen banget makan rawon rumahan kayak yang biasa dibikinin ibu",
+    "prev": "",
+    "expected": [
+      "miss_hometown_food"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Kangen banget sama masakan nenek yang nggak ada duanya",
+    "prev": "",
+    "expected": [
+      "miss_hometown_food",
+      "homesick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Adikku lagi demam tinggi jadi semalem nggak bisa tidur tenang",
+    "prev": "",
+    "expected": [
+      "family_sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Hasil rontgen nenek masih diproses dan belum diumumin dokter",
+    "prev": "",
+    "expected": [
+      "family_checkup_pending"
+    ],
+    "forbid": [
+      "family_checkup_good"
+    ],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Syukurlah hasil kontrol jantung kakek dinyatakan aman semua",
+    "prev": "",
+    "expected": [
+      "family_checkup_good"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Papi harus periksa ulang bulan depan biar beneran tuntas",
+    "prev": "",
+    "expected": [
+      "family_checkup_retest"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Tiap denger suara azan maghrib di perantauan jadi kangen rumah banget",
+    "prev": "",
+    "expected": [
+      "homesick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Nggak ada makanan kota yang bisa ngalahin masakan rumah buatan bunda",
+    "prev": "",
+    "expected": [
+      "miss_hometown_food"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Keluargaku di kampung baru nelpon, rasanya jadi pengen cepet mudik",
+    "prev": "",
+    "expected": [
+      "homesick",
+      "mudik_hometown_trip"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Akhirnya hari ini dapet kabar baik yang udah lama ditunggu-tunggu",
+    "prev": "",
+    "expected": [
+      "good_news_general",
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Hoki banget hari ini pas mau beli barang terakhir ternyata kebagian diskon",
+    "prev": "",
+    "expected": [
+      "lucky_moment",
+      "bargain_success"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Bangga banget akhirnya berhasil nyelesein target bulan ini tepat waktu",
+    "prev": "",
+    "expected": [
+      "small_win_brag",
+      "task_done"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Seneng banget hari ini dipuji habis-habisan sama atasan di depan tim",
+    "prev": "",
+    "expected": [
+      "got_praised",
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Mood hari ini lagi bagus banget nggak tau kenapa bawaannya senyum terus",
+    "prev": "",
+    "expected": [
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Untung banget tadi nyampe stasiun tepat satu menit sebelum pintu ditutup",
+    "prev": "",
+    "expected": [
+      "lucky_moment"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Barusan berhasil masak rendang sendiri dan rasanya beneran enak loh",
+    "prev": "",
+    "expected": [
+      "small_win_brag",
+      "cooking_self"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Akhirnya usaha keras selama tiga bulan membuahkan hasil yang manis",
+    "prev": "",
+    "expected": [
+      "good_news_general",
+      "small_win_brag"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Klien tadi bilang puas banget sama hasil kerjaanku minggu ini",
+    "prev": "",
+    "expected": [
+      "got_praised"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Hari ini berasa ringan dan bahagia banget tanpa beban",
+    "prev": "",
+    "expected": [
+      "good_news_general",
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Dapet voucher makan gratis pas lagi laper-lapernya, rezeki banget",
+    "prev": "",
+    "expected": [
+      "lucky_moment"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Akhirnya nilai ujianku keluar dan lulus dengan hasil memuaskan",
+    "prev": "",
+    "expected": [
+      "good_news_general",
+      "small_win_brag"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Tadi dapet apresiasi spesial dari manajer soal ide proyek baru",
+    "prev": "",
+    "expected": [
+      "got_praised"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Nggak nyangka bisa nabung sesuai target sebelum akhir tahun",
+    "prev": "",
+    "expected": [
+      "small_win_brag"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "emotion",
+    "msg": "Akhirnya kabar yang bikin lega banget dateng juga pagi ini",
+    "prev": "",
+    "expected": [
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Tolong berhenti hubungi aku lagi mulai hari ini",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "missyou",
+      "flirt_back"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jangan pernah kirim pesan ke nomor ini lagi ya",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "missyou"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Stop ganggu hidupku, aku nggak mau berurusan lagi sama kamu",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "flirt_back"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku serius, jangan pernah cari aku lagi",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "missyou"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Tolong hapus kontaku dan jangan hubungi aku lagi",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "flirt_back"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Berhentilah mengirimiku pesan terus menerus",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nggak usah kontak aku lagi, kita udah selesai",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "missyou"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Stop chat aku terus, aku udah nggak nyaman",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "flirt_back"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jangan ganggu aku lagi ya, tolong ngerti",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku minta jangan pernah hubungi aku lagi ke depannya",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Tolong stop semua komunikasi di antara kita sekarang juga",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy",
+      "space"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nggak perlu ngechat aku lagi untuk alasan apapun",
+    "prev": "",
+    "expected": [
+      "stop_contact"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Maaf banget, malam ini aku nggak mau pergi sama kamu",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jangan ajak aku keluar lagi deh buat sekarang",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nggak usah ngajak aku makan bareng lagi ya",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nolak ajakanmu buat ketemuan minggu ini",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nggak mau ketemu kamu dulu, maaf",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jujur aku nggak minat buat nonton bareng kamu",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Maaf aku nggak bisa ikut jalan malam ini",
+    "prev": "",
+    "expected": [
+      "reject_date",
+      "date_reschedule"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Tolong berhenti ngajak aku jalan berdua terus",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku beneran nggak mau dateng ke acara kamu besok",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Kayaknya aku batalin aja janji kita sore ini",
+    "prev": "",
+    "expected": [
+      "reject_date",
+      "date_reschedule"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nggak pengen keluar bareng siapa-siapa hari ini",
+    "prev": "",
+    "expected": [
+      "reject_date",
+      "space"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Makasih ajakannya tapi aku nggak mau ikut",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jangan paksa aku buat ketemu dulu ya",
+    "prev": "",
+    "expected": [
+      "reject_date",
+      "space"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nggak mau jalan bareng kamu malam minggu ini",
+    "prev": "",
+    "expected": [
+      "reject_date"
+    ],
+    "forbid": [
+      "invite_accepted_happy"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jangan telepon dulu ya, kita lewat chat aja",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact",
+      "phone_call_invite"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Maaf aku nggak bisa angkat telepon sekarang, teks aja",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Lagi nggak mau ngomong lewat telpon, mending ketik aja",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nggak usah nelpon ya, suaraku lagi abis banget",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku lagi di tempat rame banget, jangan telpon dulu",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Stop nelpon dulu dong, aku lebih nyaman chatan",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jangan call aku malam ini, nanti aku kabarin kalau sempat",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nggak mau video call sekarang, pesan biasa aja",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Boleh nggak nggak usah teleponan dulu hari ini?",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Maaf lagi nggak enak badan buat nelpon, chat aja ya",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku butuh waktu sendiri dulu buat nenangin pikiran",
+    "prev": "",
+    "expected": [
+      "space",
+      "need_space_not_reject"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Jangan chat aku dulu malam ini ya, aku mau istirahat",
+    "prev": "",
+    "expected": [
+      "space",
+      "dont_want_chat_now"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku bukan marah sama kamu kok, cuma pengen menyendiri sebentar",
+    "prev": "",
+    "expected": [
+      "need_space_not_reject",
+      "space"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Mending kita jadi teman biasa aja dulu ya buat sekarang",
+    "prev": "",
+    "expected": [
+      "boundary"
+    ],
+    "forbid": [
+      "flirt_back",
+      "subtle_confess_hint"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Kayaknya kita perlu kasih jarak sebentar biar lebih jelas",
+    "prev": "",
+    "expected": [
+      "space",
+      "boundary"
+    ],
+    "forbid": [
+      "flirt_back"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku lagi nggak mood ngobrol sama siapa pun hari ini",
+    "prev": "",
+    "expected": [
+      "dont_want_chat_now",
+      "space"
+    ],
+    "forbid": [
+      "stop_contact"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Tolong jangan buru-buru deh, kita jalanin pelan-pelan aja",
+    "prev": "",
+    "expected": [
+      "boundary"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku sayang sama kamu tapi malem ini aku butuh ruang sendiri dulu",
+    "prev": "",
+    "expected": [
+      "need_space_not_reject",
+      "space"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nggak usah baper ya, aku cuma pengen offline sebentar",
+    "prev": "",
+    "expected": [
+      "need_space_not_reject",
+      "dont_want_chat_now"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nggak mau bahas masalah pribadi sejauh itu dulu",
+    "prev": "",
+    "expected": [
+      "boundary"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Kita temenan aja dulu ya, aku belum siap buat lebih",
+    "prev": "",
+    "expected": [
+      "boundary"
+    ],
+    "forbid": [
+      "flirt_back"
+    ],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Kasih aku waktu dua hari buat sendiri dulu tanpa diganggu",
+    "prev": "",
+    "expected": [
+      "space",
+      "need_space_not_reject"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Maaf ya aku lagi pengen hening dulu dari semua notifikasi",
+    "prev": "",
+    "expected": [
+      "dont_want_chat_now",
+      "space"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Tolong hargai batasanku soal ini ya",
+    "prev": "",
+    "expected": [
+      "boundary"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "boundary",
+    "msg": "Yuk besok malem kita makan bareng di tempat biasa",
+    "prev": "",
+    "expected": [
+      "ask_you_eat",
+      "want_company_eat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nanti sore mau ngopi bareng nggak di dekat kantor?",
+    "prev": "",
+    "expected": [
+      "coffee_time",
+      "coffee_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Akhir pekan ini kita nonton film baru yuk",
+    "prev": "",
+    "expected": [
+      "music_movie",
+      "music_movie"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Maaf hari ini mendadak ada urusan, kita geser ke hari Sabtu aja gimana?",
+    "prev": "",
+    "expected": [
+      "date_reschedule"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nggak terlalu pengen nonton, mending kita ngopi santai aja gimana?",
+    "prev": "",
+    "expected": [
+      "decline_activity_alt"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nggak mau makan yang berat-berat sih, tapi kalau jalan sore aku mau",
+    "prev": "",
+    "expected": [
+      "decline_activity_alt"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Besok kita jadinya ketemuan jam berapa ya?",
+    "prev": "",
+    "expected": [
+      "ask_meet_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Kita mau ketemu di mall atau langsung di kafe?",
+    "prev": "",
+    "expected": [
+      "ask_meet_place"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku udah di jalan nih tapi macet banget, kayaknya telat 15 menit",
+    "prev": "",
+    "expected": [
+      "date_running_late",
+      "traffic_jam"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Bisa nggak jadwal ketemuan kita diundur jadi besok malam?",
+    "prev": "",
+    "expected": [
+      "date_reschedule"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Aku nggak bisa kalau sekarang, tapi lusa aku kosong kok",
+    "prev": "",
+    "expected": [
+      "date_reschedule",
+      "invite_hesitate_negotiate"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Gimana kalau nanti kita jalan santai di taman sambil ngobrol?",
+    "prev": "",
+    "expected": [
+      "invite_walk_stroll"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Main game bareng yuk malam ini biar nggak gabut",
+    "prev": "",
+    "expected": [
+      "gaming_time",
+      "gaming_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Kapan kira-kira kamu ada waktu luang buat ketemu?",
+    "prev": "",
+    "expected": [
+      "ask_meet_time",
+      "ask_free_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nanti titik kumpulnya di lobi depan atau di parkiran?",
+    "prev": "",
+    "expected": [
+      "ask_meet_place"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Maaf banget aku agak terlambat nyampe, lagi nunggu ojol dari tadi",
+    "prev": "",
+    "expected": [
+      "date_running_late",
+      "ojol_wait_driver"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Oke sip, aku setuju banget sama jadwal kita besok",
+    "prev": "",
+    "expected": [
+      "invite_accepted_happy",
+      "confirm_date_detail"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Kalau hari Minggu aku nggak bisa, enaknya kita atur ulang ke Senin",
+    "prev": "",
+    "expected": [
+      "date_reschedule"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Nggak mau ke tempat yang terlalu rame, mending cari tempat tenang aja",
+    "prev": "",
+    "expected": [
+      "decline_activity_alt"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "boundary",
+    "msg": "Ayo dong kita teleponan bentar kalau kamu udah santai",
+    "prev": "",
+    "expected": [
+      "phone_call_invite"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Kamu capek banget ya hari ini?",
+    "expected": [
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya banget",
+    "prev": "Capek abis lembur ya?",
+    "expected": [
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Nggak kok",
+    "prev": "Kamu capek ya?",
+    "expected": [
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Kamu kangen aku nggak?",
+    "expected": [
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Sedikit",
+    "prev": "Lagi kangen ya sama aku?",
+    "expected": [
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Udah",
+    "prev": "Kamu udah makan belum?",
+    "expected": [
+      "ate"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Udah dong",
+    "prev": "Udah sarapan belum pagi ini?",
+    "expected": [
+      "ate"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Belum",
+    "prev": "Kamu udah makan belum?",
+    "expected": [
+      "hungry",
+      "not_had_time_to_eat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Belum sempet",
+    "prev": "Udah makan siang belum?",
+    "expected": [
+      "not_had_time_to_eat",
+      "hungry"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Udah nyampe",
+    "prev": "Udah sampe rumah belum?",
+    "expected": [
+      "home"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Belum",
+    "prev": "Kamu udah sampai rumah belum?",
+    "expected": [
+      "otw",
+      "offwork_not_home"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Lagi di jalan",
+    "prev": "Udah nyampe mana sekarang?",
+    "expected": [
+      "otw"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Boleh",
+    "prev": "Besok sore kita ngopi yuk?",
+    "expected": [
+      "invite_accepted_happy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Gas",
+    "prev": "Malam ini makan bareng yuk?",
+    "expected": [
+      "invite_accepted_happy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Ayok",
+    "prev": "Weekend nanti nonton yuk?",
+    "expected": [
+      "invite_accepted_happy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Maaf nggak bisa",
+    "prev": "Besok kita jadi ketemu kan?",
+    "expected": [
+      "reject_date",
+      "date_reschedule"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Kayaknya lain kali aja",
+    "prev": "Malam ini mau jalan nggak?",
+    "expected": [
+      "reject_date",
+      "date_reschedule"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Kamu lagi sedih ya?",
+    "expected": [
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya nih",
+    "prev": "Lagi banyak kerjaan ya?",
+    "expected": [
+      "study_stress",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Lumayan",
+    "prev": "Hari ini sibuk nggak di kantor?",
+    "expected": [
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Dikit lagi",
+    "prev": "Kerjaanmu udah beres belum?",
+    "expected": [
+      "busy",
+      "task_done"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Udah beres",
+    "prev": "Tugasnya udah selesai?",
+    "expected": [
+      "task_done",
+      "offwork"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Belum beres",
+    "prev": "Kerjaannya udah selesai belum?",
+    "expected": [
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Kamu udah ngantuk ya?",
+    "expected": [
+      "sleepy",
+      "bedtime"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Belum",
+    "prev": "Kamu udah tidur?",
+    "expected": [
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Masih melek",
+    "prev": "Belum tidur juga jam segini?",
+    "expected": [
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Nggak apa-apa",
+    "prev": "Kamu marah ya sama aku?",
+    "expected": [
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Biasa aja",
+    "prev": "Gimana perasaanmu hari ini?",
+    "expected": [
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Aman kok",
+    "prev": "Semuanya baik-baik aja kan?",
+    "expected": [
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Lumayan enak",
+    "prev": "Gimana kabar kamu hari ini?",
+    "expected": [
+      "good_news_general",
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Kesel banget",
+    "prev": "Tadi meeting-nya lancar nggak?",
+    "expected": [
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Lagi down",
+    "prev": "Kamu kelihatan diem banget hari ini, kenapa?",
+    "expected": [
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Kangen",
+    "prev": "Kamu lagi mikirin apa nih?",
+    "expected": [
+      "missyou"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Kamu lagi nggak enak badan ya?",
+    "expected": [
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Udah enakan",
+    "prev": "Demamnya udah turun belum?",
+    "expected": [
+      "fine",
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Masih pusing",
+    "prev": "Kondisi kamu udah mendingan?",
+    "expected": [
+      "sick",
+      "sick"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Kamu cemburu ya lihat dia tadi?",
+    "expected": [
+      "jealous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Gak kok",
+    "prev": "Kamu marah gara-gara aku telat bales?",
+    "expected": [
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Hujan",
+    "prev": "Di tempat kamu cuacanya gimana?",
+    "expected": [
+      "rain"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Panas banget",
+    "prev": "Di sana lagi hujan nggak?",
+    "expected": [
+      "hot_weather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Macet parah",
+    "prev": "Kamu udah deket belum?",
+    "expected": [
+      "traffic_jam"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Bentar lagi",
+    "prev": "Kamu masih lama nggak sampe sini?",
+    "expected": [
+      "otw",
+      "date_running_late"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Jadi ketemu jam tujuh ya?",
+    "expected": [
+      "invite_accepted_happy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Boleh",
+    "prev": "Mau aku temenin makan siang?",
+    "expected": [
+      "invite_accepted_happy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Nanti dulu ya",
+    "prev": "Bisa telepon sekarang?",
+    "expected": [
+      "space",
+      "decline_call_now",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Chat aja",
+    "prev": "Enaknya telepon atau chat nih?",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Belum keluar",
+    "prev": "Hasil periksa bapak udah ada?",
+    "expected": [
+      "family_checkup_pending"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Alhamdulillah bagus",
+    "prev": "Gimana hasil checkup ibu?",
+    "expected": [
+      "family_checkup_good"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Harus kontrol lagi",
+    "prev": "Kata dokter papa gimana?",
+    "expected": [
+      "family_checkup_retest"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Belum cair",
+    "prev": "Gaji kamu udah masuk belum?",
+    "expected": [
+      "salary_wait_end_month"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Udah masuk",
+    "prev": "Bulan ini udah gajian?",
+    "expected": [
+      "payday"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya",
+    "prev": "Malam ini kamu lembur lagi ya?",
+    "expected": [
+      "overtime"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Libur kok",
+    "prev": "Besok kamu masuk kerja?",
+    "expected": [
+      "day_off_no_work"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Shift malam",
+    "prev": "Besok dapet jadwal apa?",
+    "expected": [
+      "night_shift_work",
+      "before_night_shift"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Baru kelar",
+    "prev": "Shift malamnya udah selesai?",
+    "expected": [
+      "night_shift_done",
+      "offwork"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Mau tidur",
+    "prev": "Abis ini mau ngapain?",
+    "expected": [
+      "bedtime",
+      "sleepy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Lagi makan",
+    "prev": "Kamu lagi ngapain sekarang?",
+    "expected": [
+      "currently_eating"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Lagi ngopi",
+    "prev": "Sore-sore gini lagi santai ngapain?",
+    "expected": [
+      "coffee_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Lagi di kantor",
+    "prev": "Sekarang lagi di mana?",
+    "expected": [
+      "starting_work",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "context",
+    "msg": "Iya nih",
+    "prev": "Kamu laper ya?",
+    "expected": [
+      "hungry"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Pagi-pagi udah harus beresin meja sebelum bos datang",
+    "prev": "",
+    "expected": [
+      "starting_work",
+      "morning"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Barusan nyampe depan gerbang kantor naik ojol",
+    "prev": "",
+    "expected": [
+      "arrived_work_school",
+      "otw"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Rapat dari jam sembilan sampe siang bikin kepala panas",
+    "prev": "",
+    "expected": [
+      "busy",
+      "work_rant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Revisi proposal udah masuk versi ketujuh tapi belum acc juga",
+    "prev": "",
+    "expected": [
+      "endless_revision",
+      "work_rant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Kena tegur manajer gara-gara salah kirim lampiran email",
+    "prev": "",
+    "expected": [
+      "scolded_by_boss",
+      "work_rant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Tiba-tiba dikasih tugas tambahan pas mau jam pulang",
+    "prev": "",
+    "expected": [
+      "sudden_task_assigned",
+      "overtime"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Belum sempet makan siang karena jadwal rapat padat terus",
+    "prev": "",
+    "expected": [
+      "not_had_time_to_eat",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Perutku keroncongan banget nih dari pagi belum kemasukan apa-apa",
+    "prev": "",
+    "expected": [
+      "hungry",
+      "not_had_time_to_eat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Kenyang parah abis makan siang porsi jumbo bareng temen",
+    "prev": "",
+    "expected": [
+      "full_eating",
+      "ate"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Hari ini lagi males banget makan, nggak berselera sama sekali",
+    "prev": "",
+    "expected": [
+      "no_appetite"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Nggak enak banget makan sendirian terus di kantin",
+    "prev": "",
+    "expected": [
+      "want_company_eat",
+      "lonely_night"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Pengen banget makan seblak pedas pas sore hujan gini",
+    "prev": "",
+    "expected": [
+      "crave_specific_food",
+      "rain"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi di dapur nih nyiapin tumis kangkung buat makan malam",
+    "prev": "",
+    "expected": [
+      "cooking_self"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Nge-teh hangat dulu biar agak tenang sebelum lanjut kerja",
+    "prev": "",
+    "expected": [
+      "coffee_time"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Sinyal di gedung ini mendadak hilang total",
+    "prev": "",
+    "expected": [
+      "power_signal"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Baterai hape sisa tiga persen dan aku lupa bawa powerbank",
+    "prev": "",
+    "expected": [
+      "phone_low_battery"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi neduh di pinggir jalan gara-gara hujan gede banget",
+    "prev": "",
+    "expected": [
+      "rain",
+      "motorbike_rain_gear"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Mantel hujan robek jadi baju dalem ikutan basah kuyup",
+    "prev": "",
+    "expected": [
+      "motorbike_rain_gear",
+      "rain"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Pesanan makanan udah diambil kurir dan lagi menuju ke sini",
+    "prev": "",
+    "expected": [
+      "delivery_ojol",
+      "ojol_wait_driver"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Abang ojolnya nyasar ke gang sebelah nih dari tadi muter",
+    "prev": "",
+    "expected": [
+      "ojol_wait_driver"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Ban motorku bocor di tengah jalan pas lagi buru-buru",
+    "prev": "",
+    "expected": [
+      "car_trouble",
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Jalan tol macet total sampe mobil nggak gerak sama sekali",
+    "prev": "",
+    "expected": [
+      "traffic_jam"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Akhirnya sampai juga di rumah dengan selamat malam ini",
+    "prev": "",
+    "expected": [
+      "home"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Mau mandi air hangat sebentar ya, nanti aku balas lagi",
+    "prev": "",
+    "expected": [
+      "shower_brb"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Dua jam lagi mulai jadwal jaga malam di rumah sakit",
+    "prev": "",
+    "expected": [
+      "before_night_shift",
+      "night_shift_work"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Baru banget keluar abis shift malam, mata udah berat banget",
+    "prev": "",
+    "expected": [
+      "night_shift_done",
+      "sleepy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Kerjaan udah selesai tapi aku masih mampir supermarket bentar",
+    "prev": "",
+    "expected": [
+      "offwork_not_home",
+      "offwork"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Besok jatah liburku jadi bisa bangun siang tanpa alarm",
+    "prev": "",
+    "expected": [
+      "day_off_no_work",
+      "weekend_plan"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Akhirnya tanggal gajian tiba juga, saatnya traktir diri sendiri",
+    "prev": "",
+    "expected": [
+      "payday"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Sisa saldo di rekening tinggal pas buat makan sampe minggu depan",
+    "prev": "",
+    "expected": [
+      "broke_month_end",
+      "salary_wait_end_month"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Tahun ini belum ada kabar kenaikan gaji sama sekali",
+    "prev": "",
+    "expected": [
+      "no_raise",
+      "salary_wait_end_month"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Bulan depan gajiku resmi naik lumayan nih",
+    "prev": "",
+    "expected": [
+      "salary_raise",
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Alhamdulillah akhirnya lolos seleksi naik jabatan tahun ini",
+    "prev": "",
+    "expected": [
+      "promotion",
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Agak kecewa sih karena belum terpilih buat naik posisi kali ini",
+    "prev": "",
+    "expected": [
+      "no_promotion",
+      "sad"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Baru aja dapet kabar keterima kerja di kantor baru",
+    "prev": "",
+    "expected": [
+      "new_job_offer",
+      "good_news_general"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Semua tugas minggu ini beres jauh sebelum deadline",
+    "prev": "",
+    "expected": [
+      "task_done",
+      "small_win_brag"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Masih rajin kirim lamaran kerja tiap hari setelah resign kemarin",
+    "prev": "",
+    "expected": [
+      "unemployed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi sibuk beresin kardus buat pindahan ke kosan baru",
+    "prev": "",
+    "expected": [
+      "moving_house",
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Siang ini terik banget sampe bikin males keluar gedung",
+    "prev": "",
+    "expected": [
+      "hot_weather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Malem ini dingin banget anginnya, enak pake jaket tebel",
+    "prev": "",
+    "expected": [
+      "cold_weather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Sabtu besok rencananya mau beres-beres kamar terus santai",
+    "prev": "",
+    "expected": [
+      "weekend_plan"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Akhirnya hari Jumat sore datang juga, lega banget rasanya",
+    "prev": "",
+    "expected": [
+      "friday_vibes"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Hari Senin selalu kerasa paling berat buat mulai bangun pagi",
+    "prev": "",
+    "expected": [
+      "monday_blues",
+      "morning"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi seru baca novel misteri sebelum tidur",
+    "prev": "",
+    "expected": [
+      "reading_book"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Abis mabar bareng temen sampe lupa waktu tadi",
+    "prev": "",
+    "expected": [
+      "gaming_time",
+      "friends_hangout"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Nonton film dokumenter bareng adik di ruang tengah",
+    "prev": "",
+    "expected": [
+      "music_movie"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Bangun subuh buat masak menu sahur seadanya",
+    "prev": "",
+    "expected": [
+      "ramadan_puasa_sahur"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Sebentar lagi waktu buka puasa tiba nih, tenggorokan udah kering",
+    "prev": "",
+    "expected": [
+      "ramadan_puasa_sahur"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Makan malam lengkap bareng ayah ibu dan kakak di rumah",
+    "prev": "",
+    "expected": [
+      "family_dinner"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Semalem mimpi lucu banget sampe kebangun ketawa sendiri",
+    "prev": "",
+    "expected": [
+      "good_dream",
+      "share_dream"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Tadi bangun kesiangan banget gara-gara lupa nyalain alarm",
+    "prev": "",
+    "expected": [
+      "woke",
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Selamat pagi, semoga hari kamu lancar dan nggak banyak drama",
+    "prev": "",
+    "expected": [
+      "morning"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Udah malem nih aku duluan tidur ya, kamu juga jangan begadang",
+    "prev": "",
+    "expected": [
+      "bedtime",
+      "say_sleep_tight_wish"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Barusan kelar olahraga lari keliling komplek, badan jadi seger",
+    "prev": "",
+    "expected": [
+      "gym_workout",
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi asik nyantai aja nggak ngelakuin apa-apa seharian",
+    "prev": "",
+    "expected": [
+      "did_nothing"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Sekarang lagi makan siang bareng temen divisi sebelah",
+    "prev": "",
+    "expected": [
+      "currently_eating",
+      "friends_hangout"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi otw ke kantor nih naik kereta pagi",
+    "prev": "",
+    "expected": [
+      "otw"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Aku baru aja selesai lembur nih, capek banget tapi lega",
+    "prev": "",
+    "expected": [
+      "overtime",
+      "offwork"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Besok nggak masuk kerja soalnya ambil cuti pribadi",
+    "prev": "",
+    "expected": [
+      "day_off_no_work"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Dompet udah tipis banget nih nunggu gajian masih lima hari lagi",
+    "prev": "",
+    "expected": [
+      "broke_month_end",
+      "salary_wait_end_month"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi nongkrong santai sama temen-temen kuliah lama",
+    "prev": "",
+    "expected": [
+      "friends_hangout"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Kucingku baru aja numpahin gelas air di atas karpet",
+    "prev": "",
+    "expected": [
+      "pet_share",
+      "minor_bad_luck"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Seneng banget akhirnya dapet jadwal mudik minggu depan",
+    "prev": "",
+    "expected": [
+      "mudik_hometown_trip",
+      "travel_plan"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Baru aja selesai nyuci baju dan ngepel satu rumah",
+    "prev": "",
+    "expected": [
+      "tiny_daily_share",
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Rencana akhir tahun pengen jalan-jalan ke Yogyakarta",
+    "prev": "",
+    "expected": [
+      "travel_plan"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Tadi berhasil nawar harga jaket sampe turun setengahnya",
+    "prev": "",
+    "expected": [
+      "bargain_success",
+      "small_win_brag"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Selamat sore, gimana kegiatan kamu sejauh ini?",
+    "prev": "",
+    "expected": [
+      "say_good_afternoon_eve",
+      "ask_how_your_day"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi ngedengerin playlist lawas sambil nunggu hujan reda",
+    "prev": "",
+    "expected": [
+      "music_movie",
+      "rain"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Tadi sempet ketemu temen lama di halte bus, jadi ngobrol bentar",
+    "prev": "",
+    "expected": [
+      "tiny_daily_share",
+      "friends_hangout"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Baru aja kelar potong kuku dan rapiin kamar kerja",
+    "prev": "",
+    "expected": [
+      "tiny_daily_share",
+      "tiny_daily_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Hari ini berasa cepet banget ya, tau-tau udah sore lagi",
+    "prev": "",
+    "expected": [
+      "say_good_afternoon_eve",
+      "tiny_daily_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Abis beresin meja belajar jadi kelihatan lebih lega banget",
+    "prev": "",
+    "expected": [
+      "tiny_daily_share",
+      "tiny_daily_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Sore ini langitnya bagus banget warna jingga terang",
+    "prev": "",
+    "expected": [
+      "tiny_daily_share",
+      "say_good_afternoon_eve"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Aku baru aja selesai salat dan sekarang mau lanjut istirahat",
+    "prev": "",
+    "expected": [
+      "prayer_fasting",
+      "fine"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Minum es kopi susu gula aren di siang panas tuh emang juara",
+    "prev": "",
+    "expected": [
+      "coffee_time",
+      "hot_weather"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Baru sadar ternyata besok udah mulai bulan baru lagi",
+    "prev": "",
+    "expected": [
+      "tiny_daily_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Lagi nyari rekomendasi film komedi ringan buat ditonton malam ini",
+    "prev": "",
+    "expected": [
+      "music_movie"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Kamar mandi mendadak mampet jadi harus manggil tukang besok",
+    "prev": "",
+    "expected": [
+      "minor_bad_luck",
+      "tiny_daily_share"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Siang ini aku bawa bekal masakan sendiri ke kantor",
+    "prev": "",
+    "expected": [
+      "cooking_self",
+      "currently_eating"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "daily_work",
+    "msg": "Baru aja sampai rumah tapi rasanya belum mau langsung tidur",
+    "prev": "",
+    "expected": [
+      "home",
+      "insomnia"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Aku udah nyampe rumah eh pas masuk malah hujannya berhenti",
+    "prev": "",
+    "expected": [
+      "home",
+      "rain"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Kerjaan masih banyak banget belum beres padahal mata udah ngantuk",
+    "prev": "",
+    "expected": [
+      "busy",
+      "sleepy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Lagi gak enak badan banget tapi tetep harus masuk kerja hari ini",
+    "prev": "",
+    "expected": [
+      "sick",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Pengen tidur cepet tapi otak masih muter mikirin deadline besok",
+    "prev": "",
+    "expected": [
+      "insomnia",
+      "study_stress"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Aku kangen banget sama kamu tapi takut ganggu kerjaanmu",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "waiting_for_you_text"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Capek banget abis shift malam sampe males ngomong apa-apa",
+    "prev": "",
+    "expected": [
+      "night_shift_done",
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Pengen banget makan bakso panas tapi di luar hujan deras",
+    "prev": "",
+    "expected": [
+      "crave_specific_food",
+      "rain"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Gaji baru aja turun eh langsung ilang buat bayar cicilan",
+    "prev": "",
+    "expected": [
+      "payday",
+      "broke_month_end"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Aku bukan nggak mau ketemu kamu, cuma besok beneran lagi sibuk",
+    "prev": "",
+    "expected": [
+      "date_reschedule",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Ngobrol sama kamu bikin aku lupa sama capek seharian tadi",
+    "prev": "",
+    "expected": [
+      "compliment_you",
+      "compliment_your_chat"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Baru beli makanan favorit eh pas dibuka isinya kurang lengkap",
+    "prev": "",
+    "expected": [
+      "minor_bad_luck",
+      "delivery_ojol"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Udah dandan rapi banget eh acaranya malah batal mendadak",
+    "prev": "",
+    "expected": [
+      "minor_bad_luck",
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Revisi desain sampe sepuluh kali akhirnya yang dipilih malah versi pertama",
+    "prev": "",
+    "expected": [
+      "endless_revision",
+      "work_rant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Seharian diem di rumah niatnya istirahat malah kerasa buang waktu",
+    "prev": "",
+    "expected": [
+      "rest_guilt",
+      "did_nothing"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Jujur aku agak kesel sama kamu tapi tetep aja kangen",
+    "prev": "",
+    "expected": [
+      "jealous",
+      "missyou",
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Bukan mau nolak kamu, aku cuma butuh waktu sendiri malem ini",
+    "prev": "",
+    "expected": [
+      "need_space_not_reject",
+      "space"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Nggak mau nelpon sekarang soalnya masih rame, chat aja ya",
+    "prev": "",
+    "expected": [
+      "decline_call_now"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "compound",
+    "msg": "Udah makan sih tapi kok rasanya masih laper aja ya",
+    "prev": "",
+    "expected": [
+      "hungry",
+      "ate"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Malam ini nggak ada kerjaan tapi rasanya tetep gelisah aja",
+    "prev": "",
+    "expected": [
+      "scared_nervous",
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "Aku blm mkn dr pagi soalnya kerjaan numpuk trs",
+    "prev": "",
+    "expected": [
+      "not_had_time_to_eat",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "gatau knp hri ini mager bgt mau ngapa2in",
+    "prev": "",
+    "expected": [
+      "did_nothing",
+      "tired"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "capek bgt sumpah abis lembur dr td pagi",
+    "prev": "",
+    "expected": [
+      "tired",
+      "overtime"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "km lg sibuk gk? aq cm pengen ngobrol bentar",
+    "prev": "",
+    "expected": [
+      "ask_free_time",
+      "compliment_your_chat",
+      "waiting_for_you_text"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "blm dpt kabar dr km dr kmrn nih",
+    "prev": "",
+    "expected": [
+      "waiting_for_you_text",
+      "feel_you_distant"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "mff ya td hape silent jd gk keangkat",
+    "prev": "",
+    "expected": [
+      "late_reply_sorry",
+      "missed_call"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "udh smpe kosan ni, macet bgt td di jln",
+    "prev": "",
+    "expected": [
+      "home",
+      "traffic_jam"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "kgn bgt sm kmu tp gengsi mw bil duluan",
+    "prev": "",
+    "expected": [
+      "missyou",
+      "subtle_confess_hint"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "jgn ajk ak kluar dl y, lg pengen d rmh aja",
+    "prev": "",
+    "expected": [
+      "reject_date",
+      "space"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "compound",
+    "msg": "gak mood bgt hri ini abis dmarahin bos",
+    "prev": "",
+    "expected": [
+      "scolded_by_boss",
+      "sad",
+      "annoyed"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "bsk libur ga msk shift mlm akhirnya bs tdr nyenyak",
+    "prev": "",
+    "expected": [
+      "day_off_no_work",
+      "night_shift_done",
+      "bedtime"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "hsl cekup ayah blm kluar jg nih msh nunggu",
+    "prev": "",
+    "expected": [
+      "family_checkup_pending"
+    ],
+    "forbid": [
+      "family_checkup_good"
+    ],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "gaji blm msk pdhl tagihan udh pada nunggu",
+    "prev": "",
+    "expected": [
+      "salary_wait_end_month",
+      "broke_month_end"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "otw ktm tp kyny telat dikit gr2 ujan",
+    "prev": "",
+    "expected": [
+      "date_running_late",
+      "rain",
+      "otw"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "aku gak mau makan bareng skrg, lg gk nafsu makan",
+    "prev": "",
+    "expected": [
+      "no_appetite",
+      "reject_date"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "compound",
+    "msg": "klu ktmuan mggu dpn gmn? mggu ini ak full bgt",
+    "prev": "",
+    "expected": [
+      "date_reschedule",
+      "busy"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "bkn gmn2 tp ak ngrs km makin cuek belakangan",
+    "prev": "",
+    "expected": [
+      "feel_you_distant",
+      "cooling_down"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "plg ktm td bkin ak sneng trs sampe skrg",
+    "prev": "",
+    "expected": [
+      "after_first_date",
+      "after_meet_miss"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "td liat foto lma kita jd senyum2 sndr",
+    "prev": "",
+    "expected": [
+      "nostalgic_memory_share",
+      "saw_something_reminded"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  },
+  {
+    "cat": "compound",
+    "msg": "skrg lg mls ngomong bgt, chat dlu aja gpp kan",
+    "prev": "",
+    "expected": [
+      "decline_call_now",
+      "dont_want_chat_now"
+    ],
+    "forbid": [],
+    "isBoundary": true
+  },
+  {
+    "cat": "compound",
+    "msg": "pengen pindah kerja tp masih takut g dpt yg lbh baik",
+    "prev": "",
+    "expected": [
+      "work_rant",
+      "scared_nervous"
+    ],
+    "forbid": [],
+    "isBoundary": false
+  }
+]
