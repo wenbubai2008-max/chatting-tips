@@ -37,6 +37,7 @@ jobs:
           node scripts/test-v261.js
           node scripts/test-reachability.js
           node scripts/test-v263.js
+          node scripts/test-v27.js
           node scripts/test-v27-review.js
           node scripts/test-localization.js
 

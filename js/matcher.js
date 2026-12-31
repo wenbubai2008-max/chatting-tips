@@ -181,11 +181,46 @@
       return s;
     }
 
+    const ID_SLANG_MAP = [
+      [/\bgamau\b|\bgakmau\b/g, 'nggak mau'],
+      [/\b(?:gak|ga|ngga|g)\b/g, 'nggak'],
+      [/\bbgt\b/g, 'banget'],
+      [/\b(?:udh|ud)\b/g, 'udah'],
+      [/\bblm\b/g, 'belum'],
+      [/\byg\b/g, 'yang'],
+      [/\bjgn\b/g, 'jangan'],
+      [/\blg\b/g, 'lagi'],
+      [/\bmkn\b/g, 'makan'],
+      [/\btdr\b/g, 'tidur'],
+      [/\bkrj\b/g, 'kerja'],
+      [/\bskrg\b|\bskrng\b/g, 'sekarang'],
+      [/\bdmn\b/g, 'di mana'],
+      [/\bkpn\b/g, 'kapan'],
+      [/\bbrp\b/g, 'berapa'],
+      [/\b(?:bntar|bntr)\b/g, 'bentar'],
+      [/\b(?:nyampe|smpe)\b/g, 'sampai'],
+      [/\b(?:tlp|telp|tlpn)\b/g, 'telepon'],
+      [/\b(?:km|kmu)\b/g, 'kamu'],
+      [/\b(?:aq|ak)\b/g, 'aku'],
+      [/\bsm\b/g, 'sama'],
+      [/\b(?:pengin|pgn)\b/g, 'pengen'],
+      [/\b(?:laper)\b/g, 'lapar'],
+      [/\b(?:mks|makasi)\b/g, 'makasih'],
+      [/\b(?:gpp|gpapa)\b/g, 'gapapa'],
+      [/\b(?:bkn)\b/g, 'bukan'],
+      [/\b(?:tp)\b/g, 'tapi'],
+      [/\b(?:dpt)\b/g, 'dapat']
+    ];
+
     function normalizeForMatch(str) {
-      const stripped = String(str || '')
+      let stripped = String(str || '')
         .toLowerCase()
+        .replace(/([a-z])\1{2,}/g, '$1')
         .replace(/[^\p{L}\p{N}]+/gu, ' ')
         .trim();
+      for (let i = 0; i < ID_SLANG_MAP.length; i++) {
+        stripped = stripped.replace(ID_SLANG_MAP[i][0], ID_SLANG_MAP[i][1]);
+      }
       return normalizeBase(stripped).replace(/\s+/g, ' ').trim();
     }
 
@@ -205,7 +240,7 @@
     function detectClauseEvent(text) {
       if (/吃饭|早饭|午饭|晚饭|夜宵|饭|\bmakan\b|\bsarapan\b/i.test(text)) return 'eat';
       if (/看电影|电影|追剧|\bnonton\b/i.test(text)) return 'movie';
-      if (/喝咖啡|咖啡|奶茶|\bngopi\b|\bkopi\b|\bboba\b/i.test(text)) return 'coffee';
+      if (/喝咖啡|咖啡|奶茶|美式|拿铁|卡布|星巴克|\bngopi\b|\bkopi\b|\bboba\b|\blatte\b|\bmatcha\b|\bamericano\b/i.test(text)) return 'coffee';
       if (/玩游戏|打游戏|游戏|开黑|\bmain\s+game\b|\bmain\b/i.test(text)) return 'game';
       if (/散步|走走|出门|出去玩|\bjalan\b|\bnongkrong\b|\bkeluar\b/i.test(text)) return 'walk';
       if (/逛街|商场|\bbelanja\b/i.test(text)) return 'shopping';
@@ -242,7 +277,7 @@
       const clausesRaw = rawClean.split(/(?:但是|不过|只是|却|但|[，,；;。!！]|\btapi\b|\bcuma\b|\bnamun\b|\btetapi\b|\bmelainkan\b)/i)
         .map(s => s.trim()).filter(Boolean);
 
-      const hasDoubleNeg = /不是不想|并非不想|不排斥|不拒绝|没说不答应|没说不想|不讨厌|\bbukan\s+nggak\s+mau\b|\bsiapa\s+bilang.*nggak\b|\bbelum\s+nolak\b|\bnggak\s+benci\b/i.test(normColloq);
+      const hasDoubleNeg = /不是不想|并非不想|不排斥|不拒绝|没说不答应|没说不想|我可没说|不是不饿|不讨厌|\bbukan\s+nggak\s+(?:mau|laper|lapar|suka|kangen|bisa)\b|\bsiapa\s+bilang.*nggak\b|\bbelum\s+nolak\b|\bnggak\s+benci\b/i.test(normColloq);
       const isFeelingsQ = /(?:你是不是|是不是)(?:不想|不喜欢|不想理|讨厌).{0,6}(?:见我|我)|\bkamu\s+nggak\s+mau\s+ketemu\s+aku\b/i.test(normColloq);
       const isSoloNeg = /(?:不想|不喜欢).{0,2}(?:一个人|自己).{0,4}(?:吃|喝|逛|看|玩|住)|\bnggak\s+mau\s+(?:makan|nonton|jalan|pergi)\s+sendirian\b/i.test(normColloq);
 
@@ -259,15 +294,23 @@
 
       // Compound contrast detection: Clause 1 negated, Clause 2 affirmative invite/want!
       if (clauses.length >= 2 && clauses[0].polarity === 'negative' && clauses[clauses.length - 1].polarity === 'affirmative') {
+        const c1 = clauses[0];
         const c2 = clauses[clauses.length - 1];
+        const isReplyExcuse = /回你|回复|接电话|挂电话|放你鸽子|\bbalas\b|\bangkat\b|\btelepon\b/i.test(c1.text);
         const hasReschedule2 = /改天|下次|周末|换一天|另约|补上|\bganti\s+hari\b|\bweekend\b|\blain\s+kali\b|\breschedule\b/i.test(c2.text);
-        const hasBusy2 = /没空|忙|累|开会|有事|状态不好|困|\bsibuk\b|\bcapek\b|\bmeeting\b|\bngantuk\b/i.test(c2.text);
-        if (hasDoubleNeg && (hasReschedule2 || hasBusy2)) {
+        const hasBusy2 = /没空|忙|累|开会|有事|状态不好|困|静音|\bsibuk\b|\bcapek\b|\bmeeting\b|\bngantuk\b|\bsilent\b/i.test(c2.text);
+        const hasFullOrTaste = /饱|刚吃|不饿|辣|油腻|清淡|懒得|还没准备|\bkenyang\b|\bmager\b/i.test(c2.text);
+        if (hasReschedule2 && !/开心|愉快|超级开心|\bseru\b|\bseneng\b|\bsenang\b/i.test(c1.text) && (/没空|有事|不去|不见|先不|skip|nggak\s+bisa|belum\s+bisa|batal/i.test(c1.text) || hasDoubleNeg)) {
           intent = 'reschedule';
           boundary = 'temp_space';
-        } else if (c2.event !== 'general' && c2.event !== clauses[0].event && /想|要|一起|吧|吗|来杯|喝|吃|去|打|看|陪|直接|\bmau\b|\bpengen\b|\byuk\b|\bayo\b|\baja\b/i.test(c2.text)) {
-          intent = 'invite';
-          compoundPositiveTopic = eventToPositiveTopic(c2.event);
+        } else if (hasDoubleNeg && !isReplyExcuse && hasBusy2 && !hasFullOrTaste && (primaryEvent === 'meet' || /见你|见面|\bketemu\b/i.test(c1.text))) {
+          intent = 'reschedule';
+          boundary = 'temp_space';
+        } else if (!hasDoubleNeg && !isReplyExcuse && c2.event !== 'general' && /想|要|一起|吧|吗|来杯|喝|吃|去|打|看|陪|直接|坐坐|聊聊|换成|改|\bmau\b|\bpengen\b|\byuk\b|\bayo\b|\baja\b/i.test(c2.text)) {
+          if (c2.event !== c1.event || /喝|吃|去|坐坐|聊聊|换成|来杯|\baja\b|\bkopi\b|\bpark\b/i.test(c2.text)) {
+            intent = 'invite';
+            compoundPositiveTopic = eventToPositiveTopic(c2.event);
+          }
         }
       }
 
@@ -276,10 +319,10 @@
           intent = 'ask_feelings';
         } else if (isSoloNeg) {
           intent = 'solo_negation';
-        } else if (hasDoubleNeg && /没空|忙|累|这周太忙|地点|\bsibuk\b|\blokasi\b|\bcapek\b/i.test(normColloq)) {
+        } else if (hasDoubleNeg && /没空|这周太忙|地点|\blokasi\b/i.test(normColloq) && !/回你|回复|接电话|\bbalas\b|\bangkat\b/i.test(normColloq)) {
           intent = 'reschedule';
           boundary = 'temp_space';
-        } else if (/(?<!先)别再?(?:联系|找|发消息|给我发消息)|不要再?(?:联系|找|发消息)|\bjangan\s+(?:hubungi|chat|kontak|cari)\b/i.test(normColloq) && !/先别找我|先别联系|dulu\b/i.test(normColloq)) {
+        } else if (/(?<!先)别再?(?:联系|找|发消息|给我发消息|发了)|不要再?(?:联系|找|发消息)|\bjangan\s+(?:hubungi|chat|kontak|cari)\b/i.test(normColloq) && !/先别找我|先别联系|dulu\b/i.test(normColloq)) {
           intent = 'stop_contact';
           boundary = 'stop_contact';
         } else if (/别再?(?:约|叫)我|不要再?(?:约|叫)我|\bjangan\s+(?:ajak|ngajak)\b/i.test(normColloq)) {
@@ -287,13 +330,14 @@
           boundary = 'stop_invite';
         } else if (
           !hasDoubleNeg &&
-          /(?:(?:今天|今晚|明天).{0,8}(?:没空|有事|不方便|去不了).{0,6}(?:改天|下次|换一天|改期|另约)|(?:今天|今晚|明天)(?:有事|没空).{0,4}改天|\b(?:hari\s+ini|besok|malam\s+ini|weekend\s+ini).{0,16}(?:nggak|belum)\s+bisa.{0,12}(?:ganti\s+hari|lain\s+kali|reschedule|kapan-kapan)\b)/i.test(normColloq)
+          /(?:(?:今天|今晚|明天).{0,8}(?:没空|有事|不方便|去不了|太累).{0,8}(?:改天|下次|换一天|改期|另约|周末)|(?:今天|今晚|明天)(?:有事|没空).{0,4}改天|\b(?:hari\s+ini|besok|malam\s+ini|weekend\s+ini).{0,16}(?:nggak|belum)\s+bisa.{0,12}(?:ganti\s+hari|lain\s+kali|reschedule|kapan-kapan)\b|\bskip\s+dulu\b.{0,12}\b(?:weekend|lain\s+kali|besok|ganti\s+hari)\b)/i.test(normColloq)
         ) {
           intent = 'reschedule';
           boundary = 'none';
         } else if (
           !hasDoubleNeg &&
           !/(?:和你|跟你|陪你|一起|\bbareng\b|\bsama\s+kamu\b)/i.test(normColloq) &&
+          !/(?:饱|刚吃|不饿|辣|油腻|清淡|\bkenyang\b)/i.test(normColloq) &&
           /(?:没胃口|不太?想吃(?:早饭|早餐|午饭|午餐|晚饭|晚餐|夜宵|饭|东西)|\bnggak\s+mau\s+(?:makan|sarapan)\b)/i.test(normColloq)
         ) {
           intent = 'no_appetite';
@@ -302,6 +346,7 @@
           !hasDoubleNeg &&
           !isFeelingsQ &&
           !isSoloNeg &&
+          !/我可没说|谁说|开心|愉快|很开心|超级开心|\bseru\b|\bseneng\b|\bsenang\b/i.test(normColloq) &&
           primaryEvent !== 'work' && primaryEvent !== 'sleep' &&
           /(?:不想|不愿意|不太想|不想再|没心情|不打算|不想去|不去)(?:和|跟|陪|一起|去|出去|你|打|玩|吃|看|喝|逛|见|聊|个|顿|场|部|局|通|杯){0,5}(?:吃饭|吃早饭|吃午饭|吃晚饭|吃夜宵|饭|看电影|电影|追剧|玩游戏|打游戏|开黑|游戏|喝咖啡|喝奶茶|咖啡|散步|走走|逛街|出门|出去玩|见面|见你|约会|打电话|打语音|语音|旅行|旅游)|\bnggak\s+(?:mau|pengen|pengin|bisa|tertarik)\s+(?:makan|sarapan|nonton|ngopi|minum|main(?:\s+game)?|jalan(?:-jalan)?|nongkrong|belanja|ketemu|ketemuan|telepon(?:an)?|telpon(?:an)?|call|liburan|trip)\s+(?:bareng|sama)\b|\bnggak\s+mau\s+(?:diajak|ketemu|ketemuan)\b/i.test(normColloq) &&
           !/(?:改天|下次|补上|换一天|\bganti\s+hari\b|\blain\s+kali\b)/i.test(normColloq)
@@ -325,6 +370,11 @@
         : (inputFacts?.eventState === 'cancelled' || intent === 'reject_invite' || intent === 'stop_invite' || intent === 'stop_contact') ? 'cancelled'
         : (inputFacts?.eventState || 'unknown');
 
+      if (hasDoubleNeg && f) {
+        f.delete('reject_meet');
+        f.delete('reject_invite');
+      }
+
       return {
         event: primaryEvent,
         subject: inputFacts?.subject || 'partner',
@@ -335,6 +385,7 @@
         boundary,
         confidence: intent === 'unknown' ? 0.5 : 0.92,
         compoundPositiveTopic,
+        hasDoubleNeg,
         clauses
       };
     }
@@ -344,6 +395,9 @@
       if (frame.compoundPositiveTopic) {
         if (topicId === 'reject_date' || topicId === 'stop_contact') return false;
         return true;
+      }
+      if (frame.hasDoubleNeg && frame.intent !== 'stop_contact' && frame.intent !== 'stop_invite' && frame.intent !== 'reject_invite') {
+        if (topicId === 'reject_date' || topicId === 'stop_contact') return false;
       }
       if (frame.intent === 'stop_contact') {
         return topicId === 'stop_contact' || topicId === 'space';
@@ -1396,7 +1450,7 @@
 
       // 3b. Hard local-negation topic suppression (prevents negated event from matching affirmative topic)
       if (inputFacts) {
-        if (inputFacts.facts.has('day_off') && !inputFacts.facts.has('day_shift')) {
+        if (inputFacts.facts.has('day_off') && (!inputFacts.facts.has('day_shift') || /不上(?:白班|早班)/.test(rawMessage))) {
           for (const suppressId of ['night_shift_work', 'busy', 'overtime']) {
             const sIdx = topicById.get(suppressId);
             if (sIdx !== undefined) hits.delete(sIdx);

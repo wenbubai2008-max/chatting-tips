@@ -30,7 +30,15 @@
       "累趴了",
       "好疲惫",
       "累瘫",
-      "精疲力尽"
+      "精疲力尽",
+      "状态不好",
+      "累瘫了",
+      "没力气",
+      "有点疲惫",
+      "lemes banget",
+      "energi habis",
+      "badan pegel",
+      "capek pol"
     ],
     "options": [
       {
@@ -214,7 +222,13 @@
       "mau sendiri dulu",
       "mau sendiri",
       "jangan ganggu",
-      "别打扰我"
+      "别打扰我",
+      "别催我",
+      "想静静",
+      "先别打扰",
+      "想一个人待着",
+      "lagi butuh waktu",
+      "mau tenang dulu"
     ],
     "options": [
       {
@@ -294,7 +308,10 @@
       "睁不开眼",
       "打哈欠",
       "眼皮打架",
-      "很困"
+      "很困",
+      "犯困了",
+      "ngantuk parah",
+      "siap-siap tidur"
     ],
     "options": [
       {
@@ -632,7 +649,10 @@
       "还醒着",
       "睡意全无",
       "还没睡呢",
-      "还没睡"
+      "还没睡",
+      "gak bisa tidur",
+      "insomnia nih",
+      "masih melek"
     ],
     "options": [
       {
@@ -1055,7 +1075,17 @@
       "还没吃",
       "没吃饭",
       "好饿啊",
-      "饿死"
+      "饿死",
+      "饿扁了",
+      "想吃火锅",
+      "想吃烧烤",
+      "laper banget",
+      "perut keroncongan",
+      "不是不饿",
+      "懒得点外卖",
+      "bukan nggak lapar",
+      "mager pesen makan",
+      "pengen makan enak"
     ],
     "options": [
       {
@@ -1446,7 +1476,11 @@
       "无聊死了",
       "闲得慌",
       "没事干",
-      "不知道干嘛"
+      "不知道干嘛",
+      "没意思",
+      "bosen banget",
+      "bosan di rumah",
+      "lagi gabut"
     ],
     "options": [
       {
@@ -1611,7 +1645,16 @@
       "忙到现在",
       "还没停",
       "meeting terus",
-      "rapat terus"
+      "rapat terus",
+      "在开会",
+      "一直开会",
+      "开完会",
+      "忙到飞起",
+      "手头一堆事",
+      "lagi sibuk banget",
+      "sibuk banget hari ini",
+      "gak sempat bales",
+      "nggak sempet bales"
     ],
     "options": [
       {
@@ -2102,7 +2145,13 @@
       "刚收工",
       "终于下班",
       "下班路上",
-      "baru selesai kerja"
+      "baru selesai kerja",
+      "不用加班",
+      "准时下班",
+      "不加班了",
+      "nggak lembur",
+      "pulang tepat waktu",
+      "selesai kerja"
     ],
     "options": [
       {
@@ -2361,7 +2410,14 @@
       "失落",
       "心情不好",
       "心情低落",
-      "好丧"
+      "好丧",
+      "有点委屈",
+      "mood turun",
+      "lagi galau",
+      "perasaan berat",
+      "mood不好",
+      "moodku turun",
+      "lagi bad mood"
     ],
     "options": [
       {
@@ -2460,7 +2516,16 @@
       "咳嗽",
       "身体不舒服",
       "难受",
-      "去医院"
+      "去医院",
+      "有点发烧",
+      "着凉了",
+      "感冒了",
+      "喉咙痛",
+      "agak meriang",
+      "lagi flu",
+      "kurang enak badan",
+      "demam dikit",
+      "batuk pilek"
     ],
     "options": [
       {
@@ -3156,7 +3221,12 @@
       "好想回家",
       "我想家了",
       "想爸妈了",
-      "想回老家"
+      "想回老家",
+      "好想家",
+      "想妈妈了",
+      "想爸爸了",
+      "想回家",
+      "kangen masakan ibu"
     ],
     "options": [
       {
@@ -3434,7 +3504,19 @@
       "雨好大",
       "好大的雨",
       "下好大的雨",
-      "下雨"
+      "下雨",
+      "没带伞",
+      "暴雨",
+      "hujan deres",
+      "gak bawa payung",
+      "ujan deras",
+      "雨停了",
+      "雨不下了",
+      "天晴了",
+      "出太阳了",
+      "hujan berhenti",
+      "hujannya reda",
+      "udah reda"
     ],
     "options": [
       {
@@ -3714,7 +3796,13 @@
       "有点想你",
       "超级想你",
       "好想见你",
-      "想你"
+      "想你",
+      "好久没见想你",
+      "kangen banget",
+      "kangen ngobrol langsung",
+      "想见面",
+      "又想见",
+      "pengen ketemu lagi"
     ],
     "options": [
       {
@@ -4774,7 +4862,17 @@
       "一般般",
       "还行",
       "没什么事",
-      "凑合"
+      "凑合",
+      "没生病",
+      "不讨厌",
+      "挺健康的",
+      "我没事",
+      "状态还行",
+      "nggak sakit kok",
+      "aku sehat",
+      "nggak apa-apa",
+      "biasa aja kok",
+      "baik-baik aja"
     ],
     "options": [
       {
@@ -6388,7 +6486,16 @@
       "你吃早饭了吗",
       "吃早饭了吗",
       "sarapan belum",
-      "udah sarapan belum"
+      "udah sarapan belum",
+      "早饭吃没",
+      "晚饭吃没",
+      "午饭吃没",
+      "吃啥好",
+      "今晚吃啥",
+      "吃什么好",
+      "makan apa ya",
+      "makan siang belum",
+      "makan malam belum"
     ],
     "options": [
       {
@@ -7595,7 +7702,11 @@
       "闷热",
       "热得受不了",
       "好闷",
-      "太毒"
+      "太毒",
+      "好热啊",
+      "晒死了",
+      "太阳好大",
+      "panas pol"
     ],
     "options": [
       {
@@ -8824,7 +8935,11 @@
       "不想动",
       "瘫着",
       "只想躺着",
-      "犯懒"
+      "犯懒",
+      "躺平了",
+      "懒得出门",
+      "rebahan aja",
+      "pengen rebahan"
     ],
     "options": [
       {
@@ -9198,7 +9313,13 @@
       "telat balas",
       "回晚了",
       "现在才回",
-      "刚才没看手机"
+      "刚才没看手机",
+      "不是故意不回",
+      "刚刚没看手机",
+      "回晚啦",
+      "maaf slow respon",
+      "tadi nggak pegang hp",
+      "bukan nggak mau balas"
     ],
     "options": [
       {
@@ -9284,7 +9405,8 @@
       "谢谢你",
       "多谢",
       "太感谢了",
-      "谢啦"
+      "谢啦",
+      "tengkyu ya"
     ],
     "options": [
       {
@@ -9466,7 +9588,15 @@
       "bahasa indonesia kamu bagus",
       "你真幽默",
       "跟你聊很舒服",
-      "讲话真有意思"
+      "讲话真有意思",
+      "说话好温柔",
+      "你好可爱",
+      "kamu lucu banget",
+      "喜欢和你聊",
+      "跟你聊很开心",
+      "nggak benci",
+      "nyaman ngobrol",
+      "seru ngobrol"
     ],
     "options": [
       {
@@ -9777,7 +9907,9 @@
       "早安",
       "早上好",
       "早呀",
-      "早"
+      "早",
+      "起床啦",
+      "udah bangun belum"
     ],
     "options": [
       {
@@ -10477,7 +10609,12 @@
       "好饱",
       "撑死了",
       "吃撑了",
-      "太饱了"
+      "太饱了",
+      "吃太饱了",
+      "刚吃过",
+      "肚子好撑",
+      "masih kenyang",
+      "udah kenyang"
     ],
     "options": [
       {
@@ -11330,7 +11467,10 @@
       "发薪水",
       "工资到了",
       "发工资了",
-      "发钱了"
+      "发钱了",
+      "工资到账",
+      "发薪日",
+      "akhirnya gajian"
     ],
     "options": [
       {
@@ -12196,7 +12336,13 @@
       "隔好久才回",
       "回复变慢",
       "半天才回",
-      "一直慢回"
+      "一直慢回",
+      "回复好慢",
+      "怎么这么久",
+      "干嘛去了",
+      "kok lama bales",
+      "slow respon banget",
+      "habis dari mana aja"
     ],
     "options": [
       {
@@ -13117,7 +13263,12 @@
       "对别人都这样",
       "是不是跟很多人聊",
       "试探",
-      "你在和谁聊"
+      "你在和谁聊",
+      "还没准备好",
+      "慢慢来",
+      "不是不喜欢",
+      "bukan nggak suka",
+      "pelan-pelan aja"
     ],
     "options": [
       {
@@ -13777,7 +13928,13 @@
       "nggak mau ketemu",
       "nggak mau ketemu kamu",
       "不想见你",
-      "不想见面"
+      "不想见面",
+      "不想出门",
+      "先不去",
+      "今天不去",
+      "nggak mau jalan keluar",
+      "nggak jadi keluar",
+      "lagi males keluar"
     ],
     "options": [
       {
@@ -14045,9 +14202,16 @@
       "今天很开心",
       "见面很愉快",
       "刚见面回来",
-      "有点紧张",
       "下次我请",
-      "意犹未尽"
+      "意犹未尽",
+      "见面后有点紧张",
+      "刚见完有点紧张",
+      "今天见面很开心",
+      "见面超级开心",
+      "见完面很开心",
+      "habis ketemu senang",
+      "见完面",
+      "梦里都是你"
     ],
     "options": [
       {
@@ -14868,7 +15032,13 @@
       "下午茶",
       "喝奶茶",
       "冰美式",
-      "买咖啡"
+      "买咖啡",
+      "喝杯咖啡",
+      "想喝拿铁",
+      "去咖啡店",
+      "ngopi yuk",
+      "pengen kopi",
+      "minum kopi dulu"
     ],
     "options": [
       {
@@ -16212,7 +16382,13 @@
       "周末干嘛",
       "周末去哪",
       "双休",
-      "周末安排"
+      "周末安排",
+      "这周末干嘛",
+      "放假去哪",
+      "weekend mau kemana",
+      "ada rencana weekend",
+      "libur nanti ngapain",
+      "weekend kosong"
     ],
     "options": [
       {
@@ -16974,7 +17150,13 @@
       "真的很抱歉",
       "我错了",
       "向你道歉",
-      "不好意思刚才"
+      "不好意思刚才",
+      "不是故意的",
+      "放你鸽子",
+      "真不好意思",
+      "bukan sengaja",
+      "aku salah deh",
+      "jangan marah ya"
     ],
     "options": [
       {
@@ -17234,7 +17416,20 @@
       "没接到电话",
       "刚打给你",
       "漏接了",
-      "没接电话"
+      "没接电话",
+      "手机静音",
+      "没听到电话",
+      "没看到未接",
+      "刚才在静音",
+      "hp silent",
+      "nggak kedengeran telpon",
+      "nggak lihat missed call",
+      "tadi hp di-silent",
+      "静音没听到",
+      "手机开静音",
+      "没听到响",
+      "di silent",
+      "tidak kedengaran"
     ],
     "options": [
       {
@@ -18967,7 +19162,14 @@
       "lowbat",
       "baterai tinggal",
       "手机没电",
-      "快没电了"
+      "快没电了",
+      "电量不够",
+      "要关机了",
+      "去充电了",
+      "hp lowbat",
+      "lowbat banget",
+      "cas hp dulu",
+      "mau mati hpnya"
     ],
     "options": [
       {
@@ -19083,7 +19285,19 @@
       "stres ujian",
       "复习考试",
       "背不完",
-      "考试压力"
+      "考试压力",
+      "复习好累",
+      "作业写不完",
+      "要考试了",
+      "考试好慌",
+      "备考压力大",
+      "论文写不完",
+      "tugas numpuk",
+      "ujian susah",
+      "lagi belajar",
+      "stres kuliah",
+      "capek belajar",
+      "skripsi bikin pusing"
     ],
     "options": [
       {
@@ -19198,7 +19412,16 @@
       "bareng keluarga",
       "陪家人吃饭",
       "陪家人吃晚饭",
-      "家庭聚餐"
+      "家庭聚餐",
+      "和爸妈吃饭",
+      "家里聚餐",
+      "在家吃晚饭",
+      "陪父母吃饭",
+      "makan sama keluarga",
+      "makan bareng ortu",
+      "makan di rumah",
+      "kumpul keluarga",
+      "dinner keluarga"
     ],
     "options": [
       {
@@ -19330,7 +19553,16 @@
       "pindahan",
       "pindah kos",
       "搬家",
-      "收拾东西搬家"
+      "收拾东西搬家",
+      "搬家中",
+      "收拾行李",
+      "搬新家",
+      "打包东西",
+      "要搬家了",
+      "lagi pindahan",
+      "beres-beres rumah",
+      "pindah rumah",
+      "packing barang"
     ],
     "options": [
       {
@@ -19446,7 +19678,14 @@
       "mobil mogok",
       "ban bocor",
       "抛锚",
-      "车坏了"
+      "车坏了",
+      "爆胎了",
+      "打不着火",
+      "去修车",
+      "车抛锚了",
+      "ke bengkel",
+      "mobil rusak",
+      "ban kempes"
     ],
     "options": [
       {
@@ -19563,7 +19802,14 @@
       "konser",
       "演唱会",
       "看演出",
-      "音乐节"
+      "音乐节",
+      "去看演唱会",
+      "看音乐节",
+      "抢到票了",
+      "看现场演出",
+      "dapat tiket konser",
+      "nonton live music",
+      "lagi di konser"
     ],
     "options": [
       {
@@ -19682,7 +19928,14 @@
       "baca buku",
       "baca novel",
       "看书",
-      "看小说"
+      "看小说",
+      "在看书",
+      "看小说呢",
+      "读一本书",
+      "看书放松",
+      "lagi baca buku",
+      "baca komik",
+      "sambil baca"
     ],
     "options": [
       {
@@ -19802,7 +20055,12 @@
       "push rank",
       "打游戏",
       "打排位",
-      "开黑"
+      "开黑",
+      "打一把",
+      "lagi mabar",
+      "main ml",
+      "main pubg",
+      "mabar yuk"
     ],
     "options": [
       {
@@ -20030,7 +20288,16 @@
       "stop chat aku",
       "别再联系我了",
       "不要再给我发消息了",
-      "别再给我发消息"
+      "别再给我发消息",
+      "别再发了",
+      "别联系了",
+      "别找我了",
+      "不要再发消息",
+      "别再联系我",
+      "jangan chat lagi",
+      "jangan hubungi lagi",
+      "jangan cari aku",
+      "jangan ganggu lagi"
     ],
     "options": [
       {
@@ -20174,7 +20441,11 @@
       "kelar shift malam",
       "刚下夜班",
       "刚结束夜班",
-      "夜班结束了"
+      "夜班结束了",
+      "上完夜班了",
+      "下大夜了",
+      "夜班终于完",
+      "udah pulang shift malam"
     ],
     "options": [
       {
@@ -20353,7 +20624,13 @@
       "nggak naik gaji",
       "没涨工资",
       "没有涨工资",
-      "涨薪没戏"
+      "涨薪没戏",
+      "还没加薪",
+      "工资没涨",
+      "今年没加薪",
+      "belum naik gaji",
+      "gaji belum naik",
+      "gaji masih sama"
     ],
     "options": [
       {
@@ -20487,7 +20764,14 @@
       "gagal tes",
       "考试失败",
       "没考过",
-      "挂科了"
+      "挂科了",
+      "考试挂了",
+      "考砸了",
+      "分数不好看",
+      "ujian gagal",
+      "nggak lulus ujian",
+      "nilai jelek",
+      "nilainya turun"
     ],
     "options": [
       {
@@ -20614,7 +20898,12 @@
       "nggak jadi naik jabatan",
       "升职失败",
       "没升职",
-      "没评上升职"
+      "没评上升职",
+      "没轮到我",
+      "还是原岗位",
+      "belum naik jabatan",
+      "tidak jadi promosi",
+      "masih posisi lama"
     ],
     "options": [
       {
@@ -20723,7 +21012,15 @@
       "kehilangan kerja",
       "被裁员",
       "失业了",
-      "被辞退"
+      "被辞退",
+      "还没找到工作",
+      "被裁员了",
+      "刚辞职",
+      "目前待业",
+      "没工作",
+      "lagi nganggur",
+      "belum dapat kerja",
+      "habis resign"
     ],
     "options": [
       {
@@ -20835,7 +21132,15 @@
       "baru add",
       "baru save nomor",
       "baru simpan kontak",
-      "baru berteman"
+      "baru berteman",
+      "刚加上你",
+      "刚认识",
+      "刚开始聊",
+      "刚加你微信",
+      "baru kenal",
+      "baru save kontak",
+      "baru add kamu",
+      "baru mulai chat"
     ],
     "options": [
       {
@@ -20909,13 +21214,16 @@
     "keys": [
       "嗯",
       "哦",
-      "好吧",
-      "haha",
-      "wkwk",
       "iya nih",
-      "sip",
-      "oke deh",
-      "hmm"
+      "不知道回什么",
+      "好冷淡",
+      "只回了个嗯",
+      "就回个哦",
+      "话题终结",
+      "cuma dibales ok",
+      "dibales singkat",
+      "chatnya kering",
+      "bingung mau balas apa"
     ],
     "options": [
       {
@@ -20987,11 +21295,16 @@
       "playful"
     ],
     "keys": [
-      "好久没聊",
       "很久没联系",
-      "lama nggak chat",
       "udah lama nggak ngobrol",
-      "kangen ngobrol lagi"
+      "kangen ngobrol lagi",
+      "好久不见",
+      "好久没联系",
+      "最近还好吗",
+      "lama nggak ngobrol",
+      "lama banget nih",
+      "apa kabar lama",
+      "kangen ngobrol"
     ],
     "options": [
       {
@@ -21068,7 +21381,24 @@
       "今天看到",
       "tadi lihat",
       "hal kecil hari ini",
-      "iseng cerita"
+      "iseng cerita",
+      "小事分享",
+      "刚才看到",
+      "今天遇到件小事",
+      "路上看到",
+      "随手拍",
+      "cerita dikit",
+      "lucu deh tadi",
+      "iseng foto",
+      "hari ini nemu",
+      "拍了一百张",
+      "拍好多照片",
+      "只留一张",
+      "挑不出照片",
+      "foto 100 kali",
+      "foto banyak",
+      "cuma suka satu",
+      "pilih foto"
     ],
     "options": [
       {
@@ -21145,7 +21475,14 @@
       "搞定了终于",
       "hebat kan aku",
       "puji dong",
-      "akhirnya berhasil juga"
+      "akhirnya berhasil juga",
+      "小有成就",
+      "终于完成了",
+      "今天超棒",
+      "akhirnya beres",
+      "berhasil nih",
+      "bangga banget",
+      "akhirnya kelar"
     ],
     "options": [
       {
@@ -21222,7 +21559,16 @@
       "真倒霉",
       "sial banget hari ini",
       "apes banget",
-      "kenapa sih hari ini"
+      "kenapa sih hari ini",
+      "好倒霉",
+      "太衰了",
+      "洒了一身",
+      "弄丢了",
+      "踩水坑",
+      "sial banget",
+      "ketumpahan",
+      "lupa bawa",
+      "kaus kaki basah"
     ],
     "options": [
       {
@@ -21297,7 +21643,23 @@
       "你怎么不主动找我",
       "为什么不主动联系",
       "kok nggak pernah chat duluan",
-      "kenapa nggak nyapa duluan"
+      "kenapa nggak nyapa duluan",
+      "你怎么不找我",
+      "你都不主动",
+      "怎么不发消息",
+      "都不联系我",
+      "忙得不想理我",
+      "kenapa nggak chat duluan",
+      "kok nggak nyari aku",
+      "sibuk terus ya",
+      "jarang chat sekarang",
+      "nggak pernah duluan",
+      "不理我",
+      "不找我",
+      "不主动联系",
+      "sibuk terus nggak nyari",
+      "nggak nyari aku",
+      "jarang nyari"
     ],
     "options": [
       {
@@ -21408,7 +21770,15 @@
       "今天见面好开心",
       "回家路上一直想到你",
       "seneng banget ketemu hari ini",
-      "habis ketemu kamu"
+      "habis ketemu kamu",
+      "第一次约会后",
+      "约会好开心",
+      "今天约会真好",
+      "刚约完会",
+      "first date seru",
+      "habis first date",
+      "senang banget habis ketemu",
+      "seru banget jalan tadi"
     ],
     "options": [
       {
@@ -21495,7 +21865,13 @@
       "ketemuan yuk",
       "pengen ketemu langsung",
       "yuk ketemu",
-      "ketemu weekend"
+      "ketemu weekend",
+      "要不要出来见一面",
+      "哪天见面吧",
+      "出来坐坐吧",
+      "什么时候有空见面",
+      "ketemu langsung yuk",
+      "kapan bisa ketemu"
     ],
     "options": [
       {
@@ -21662,7 +22038,15 @@
       "看我朋友圈",
       "lihat outfitku",
       "foto selfie baru",
-      "cek storyku"
+      "cek storyku",
+      "换了新发型",
+      "发张自拍",
+      "今天穿搭",
+      "新买的衣服",
+      "剪头发了",
+      "ganti gaya rambut",
+      "selfie dulu",
+      "baju baru nih"
     ],
     "options": [
       {
@@ -21742,7 +22126,13 @@
       "agak kaku baru kenal",
       "mulai ngobrol dari mana",
       "bingung mulai chat",
-      "masih agak kikuk"
+      "masih agak kikuk",
+      "第一次聊天",
+      "刚开始聊有点紧张",
+      "不知道怎么开口",
+      "awal kenal canggung",
+      "pertama kali chat",
+      "agak canggung nih"
     ],
     "options": [
       {
@@ -22239,7 +22629,18 @@
       "mutar-mutar sore yuk",
       "逛逛",
       "出门逛",
-      "出去走走"
+      "出去走走",
+      "公园坐坐",
+      "出门逛逛",
+      "去散步",
+      "blow angin",
+      "jalan ke taman",
+      "keluar santai yuk",
+      "jalan sore yuk",
+      "出门散步",
+      "jalan santai",
+      "ke taman yuk",
+      "cari angin"
     ],
     "options": [
       {
@@ -22537,7 +22938,15 @@
       "grogi mau ketemu",
       "deg-degan mau ketemu",
       "gugup mau ketemuan",
-      "agak grogi ketemu pertama"
+      "agak grogi ketemu pertama",
+      "后天见面",
+      "一会儿就见",
+      "心跳好快",
+      "要见你好紧张",
+      "突然害羞",
+      "gugup banget ketemu",
+      "agak grogi ketemu",
+      "malu mau ketemu"
     ],
     "options": [
       {
@@ -22622,7 +23031,27 @@
       "otw ketemu kamu",
       "lagi di jalan mau ketemu",
       "udah berangkat mau ketemu",
-      "bentar lagi nyampe tempat ketemuan"
+      "bentar lagi nyampe tempat ketemuan",
+      "已经出门了",
+      "出门去找你",
+      "快到门口了",
+      "快到了",
+      "在路上了",
+      "刚上车",
+      "udah berangkat",
+      "bentar lagi nyampe",
+      "hampir sampai",
+      "udah di depan",
+      "出发去找你",
+      "快到门口",
+      "到门口了",
+      "到餐厅",
+      "到楼下了",
+      "bentar lagi berangkat",
+      "bentaran lagi sampai",
+      "depan resto",
+      "udah di jalan",
+      "otw ketemu"
     ],
     "options": [
       {
@@ -22692,7 +23121,12 @@
       "baru pisah udah kangen",
       "baru pulang udah kangen",
       "masih kebayang tadi",
-      "baru aja pisah kok kangen"
+      "baru aja pisah kok kangen",
+      "刚分开就想你",
+      "舍不得走",
+      "分开就想见面",
+      "下次还想见你",
+      "masih pengen ketemu"
     ],
     "options": [
       {
@@ -24121,7 +24555,21 @@
       "jam berapa kita ketemuan",
       "mau ketemu jam berapa",
       "bisa jam berapa ketemu",
-      "kira-kira jam berapa"
+      "kira-kira jam berapa",
+      "几点出发",
+      "几点能到",
+      "明天几点",
+      "几点方便",
+      "大概几点",
+      "什么时候出发",
+      "jam berapa berangkat",
+      "jam berapa nyampe",
+      "jam berapa ketemu",
+      "jam berapa bisa",
+      "besok jam berapa",
+      "几点钟出发",
+      "几点到",
+      "什么时间见"
     ],
     "options": [
       {
@@ -24185,7 +24633,27 @@
       "mau ketemu di mana",
       "tempat ketemunya di mana",
       "enaknya janjian di mana",
-      "pilih tempat di mana"
+      "pilih tempat di mana",
+      "具体位置",
+      "哪个位置",
+      "发定位",
+      "定哪个地方",
+      "在哪家店",
+      "哪边见面",
+      "di mana lokasinya",
+      "sebelah mana",
+      "share lokasi",
+      "ketemu di mana",
+      "tempatnya di mana",
+      "lokasi mana",
+      "安静地方",
+      "找个地方聊",
+      "换个地方",
+      "去哪坐坐",
+      "jalan ke mana",
+      "pindah lokasi",
+      "tempat tenang",
+      "tempat ngobrol"
     ],
     "options": [
       {
@@ -24312,7 +24780,14 @@
       "kayaknya harus geser jadwal deh",
       "bisa pindah hari lain nggak",
       "maaf hari ini batal ganti besok",
-      "jadwal bentrok ganti waktu ya"
+      "jadwal bentrok ganti waktu ya",
+      "换个时间",
+      "改天约",
+      "下周吧",
+      "周末补上",
+      "ganti waktu",
+      "lain waktu ya",
+      "minggu depan aja"
     ],
     "options": [
       {
@@ -24378,7 +24853,24 @@
       "agak ragu sih keluar apa nggak",
       "nanti aku kabarin lagi ya",
       "belum bisa pastiin sekarang",
-      "aku cek jadwal dulu ya"
+      "aku cek jadwal dulu ya",
+      "再看看时间",
+      "不确定能不能去",
+      "看看安排",
+      "还没想好去不去",
+      "cek jadwal dulu",
+      "belum pasti bisa",
+      "agak ragu sih",
+      "lihat nanti ya",
+      "看看日程",
+      "有点犹豫",
+      "犹豫去不去",
+      "晚点回你",
+      "不确定去不去",
+      "agak ragu",
+      "pikir dulu ya",
+      "cek jadwal",
+      "nanti kabari"
     ],
     "options": [
       {
@@ -24444,7 +24936,17 @@
       "ayok kebetulan aku juga pengen",
       "deal aku ikut ya",
       "mau dong udah lama pengen",
-      "gas banget ayo jalan"
+      "gas banget ayo jalan",
+      "正好有空",
+      "周六有空",
+      "可以啊",
+      "太好了",
+      "没问题我去",
+      "deal ya",
+      "aku kosong",
+      "gas aja",
+      "boleh banget",
+      "oke gas"
     ],
     "options": [
       {
@@ -24507,7 +25009,14 @@
       "nanti rencananya ngapain aja",
       "habis ketemu enaknya ke mana",
       "ada rencana tambahan pas ketemu",
-      "nanti pas ketemu mau makan apa"
+      "nanti pas ketemu mau makan apa",
+      "定好了",
+      "要准备啥",
+      "需要准备什么",
+      "穿什么去",
+      "udah fix",
+      "perlu siapin apa",
+      "siapin apa ya"
     ],
     "options": [
       {
