@@ -1288,15 +1288,27 @@
       if (opt.timeOfDay && opt.timeOfDay !== 'any' && opt.timeOfDay === inputFacts.timeOfDay) fit += 10;
       else if (inputFacts.timeOfDay === 'unknown' && (!opt.timeOfDay || opt.timeOfDay === 'any')) fit += 6;
 
-      // Lexical overlap with primary reply text (ensures personal & standalone editions rank identically!)
+      // Lexical overlap & concrete Indonesian detail echo with primary reply text (ensures personal & standalone editions rank identically!)
       if (rawNorm && opt.primary) {
         const primaryNorm = normalizeBase(opt.primary);
         const words = inputFacts.words || [];
+        const detailRe = /^(bakso|macet|revisi|lembur|hujan|bos|kopi|soto|mie|motor|ojol|kucing|gaji|shift|pusing|demam|tidur|rapat|deadline|ujian|kangen|cemburu|marah|nangis|lagu|foto|rambut|baju|film|game|telpon|telepon|laptop|kantor|rumah|kos|jalan|panas|dingin|dokter|lab|checkup|cekup|ayah|bapak|ibu|mama|sahur|puasa|nasi|sate|teh|mabar|pindahan|resign)$/;
         let overlap = 0;
+        let detailEcho = 0;
         for (const w of words) {
-          if (w.length >= 2 && primaryNorm.includes(w)) overlap++;
+          if (w.length >= 2 && primaryNorm.includes(w)) {
+            overlap++;
+            if (detailRe.test(w)) detailEcho++;
+          }
         }
-        fit += Math.min(10, overlap * 3);
+        fit += Math.min(10, overlap * 3) + Math.min(10, detailEcho * 5);
+
+        // Prefer natural, punchy Indonesian WhatsApp replies (5-14 words) over bloated >20-word essays
+        if ((opt.contentType || 'reply') === 'reply') {
+          const pwc = String(opt.primary).trim().split(/\s+/).filter(Boolean).length;
+          if (pwc >= 5 && pwc <= 14) fit += 4;
+          else if (pwc > 20) fit -= 6;
+        }
       }
 
       return clamp(fit, 0, 100);
