@@ -63,6 +63,9 @@ jobs:
           node scripts/test-v32-router.js
           node scripts/test-v32-blind500.js
 
+      - name: Run Spario V3.3 integrated detail-card, context & boundary gate
+        run: node scripts/test-v33-research.js
+
       - name: Run 64 real Chrome browser tests across 4 editions
         run: node scripts/test-browser.js
 

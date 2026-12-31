@@ -116409,6 +116409,2712 @@
       "text": {
         "zh": "好，我明白，也尊重你的意思。"
       }
+    },
+    {
+      "id": "chat-3700",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "endless_revision",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "又要改？想想都累。"
+      }
+    },
+    {
+      "id": "chat-3701",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "endless_revision",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "文件名都写到第几个“最终版”了？"
+      }
+    },
+    {
+      "id": "chat-3702",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "endless_revision",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "最烦的是哪部分又得重来？"
+      }
+    },
+    {
+      "id": "chat-3703",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "crave_specific_food",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "热汤肉丸真的很难拒绝。"
+      }
+    },
+    {
+      "id": "chat-3704",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "crave_specific_food",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "光看到肉丸两个字，我也饿了。"
+      }
+    },
+    {
+      "id": "chat-3705",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "crave_specific_food",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你喜欢多放辣酱还是只喝清汤？"
+      }
+    },
+    {
+      "id": "chat-3706",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "traffic_jam",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "堵成这样，光坐着都累。"
+      }
+    },
+    {
+      "id": "chat-3707",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "traffic_jam",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "感觉走路都能超过去了。"
+      }
+    },
+    {
+      "id": "chat-3708",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "traffic_jam",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "等到了再接着聊吧。"
+      }
+    },
+    {
+      "id": "chat-3709",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "night_shift_done",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "终于熬完夜班了。"
+      }
+    },
+    {
+      "id": "chat-3710",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "night_shift_done",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "别人刚开工，你已经可以躺下了。"
+      }
+    },
+    {
+      "id": "chat-3711",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "night_shift_done",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "下了夜班，一般是先饿还是先困？"
+      }
+    },
+    {
+      "id": "chat-3712",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "scolded_by_boss",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "唉，被老板训真不好受。"
+      }
+    },
+    {
+      "id": "chat-3713",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "scolded_by_boss",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要是还在生气，来，我听你说。"
+      }
+    },
+    {
+      "id": "chat-3714",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "scolded_by_boss",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "他说的哪句话最让你放不下？"
+      }
+    },
+    {
+      "id": "chat-3715",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "overtime",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "加班真的加倍累。"
+      }
+    },
+    {
+      "id": "chat-3716",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "overtime",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "要是可以，我就把你的下班时间往前拨。"
+      }
+    },
+    {
+      "id": "chat-3717",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "overtime",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "还有很多没做完吗？"
+      }
+    },
+    {
+      "id": "chat-3718",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "home",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "刚到家，雨偏偏就停了。"
+      }
+    },
+    {
+      "id": "chat-3719",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "home",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你一进家门，雨也跟着打卡下班了。"
+      }
+    },
+    {
+      "id": "chat-3720",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "home",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "路上淋着雨了吗？"
+      }
+    },
+    {
+      "id": "chat-3721",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "just_vent_no_advice",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "尽管说，我听着。"
+      }
+    },
+    {
+      "id": "chat-3722",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "just_vent_no_advice",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我先把出主意模式关掉。"
+      }
+    },
+    {
+      "id": "chat-3723",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "just_vent_no_advice",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "直接从最让你恼火的地方讲也行。"
+      }
+    },
+    {
+      "id": "chat-3724",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_pending",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "这样等结果，确实让人挂心。"
+      }
+    },
+    {
+      "id": "chat-3725",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_pending",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我在这边陪你一起等。"
+      }
+    },
+    {
+      "id": "chat-3726",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_pending",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "想聊点别的分分心，我在。"
+      }
+    },
+    {
+      "id": "chat-3727",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_retest",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "还得复查呀，希望一切顺利。"
+      }
+    },
+    {
+      "id": "chat-3728",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_retest",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "来回复查也挺耗精力的。"
+      }
+    },
+    {
+      "id": "chat-3729",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_retest",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "想聊聊复查的事，我愿意听。"
+      }
+    },
+    {
+      "id": "chat-3730",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_good",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "听到结果不错，我也松了口气。"
+      }
+    },
+    {
+      "id": "chat-3731",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_good",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "终于可以稍微松口气了。"
+      }
+    },
+    {
+      "id": "chat-3732",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "family_checkup_good",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "听到结果时你是什么感觉？"
+      }
+    },
+    {
+      "id": "chat-3733",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "compliment_your_chat",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我跟你聊天也很自在。"
+      }
+    },
+    {
+      "id": "chat-3734",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "compliment_your_chat",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "难怪本来只想回一句，结果一直聊下去了。"
+      }
+    },
+    {
+      "id": "chat-3735",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "compliment_your_chat",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "跟你聊，连小事都变得有意思。"
+      }
+    },
+    {
+      "id": "chat-3736",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "看到你这条消息，我挺开心的。"
+      }
+    },
+    {
+      "id": "chat-3737",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哎呀，被你抢先了，我正想说这句。"
+      }
+    },
+    {
+      "id": "chat-3738",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "想听听我的声音吗？"
+      }
+    },
+    {
+      "id": "chat-3739",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "是呀，感觉好久了。"
+      }
+    },
+    {
+      "id": "chat-3740",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "感觉咱俩的日历走得跟别人不一样。"
+      }
+    },
+    {
+      "id": "chat-3741",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "missyou",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我最想念一起笑的时候。"
+      }
+    },
+    {
+      "id": "chat-3742",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "askmiss",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "嗯，我想你。"
+      }
+    },
+    {
+      "id": "chat-3743",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "askmiss",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "刚才有一点。你一问，又多了一点。"
+      }
+    },
+    {
+      "id": "chat-3744",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "askmiss",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "那你呢？"
+      }
+    },
+    {
+      "id": "chat-3745",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "waiting_for_you_text",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "抱歉，让你等消息了。"
+      }
+    },
+    {
+      "id": "chat-3746",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "waiting_for_you_text",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "原来有人在等我的名字出现在屏幕上呀。"
+      }
+    },
+    {
+      "id": "chat-3747",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "waiting_for_you_text",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我现在在，刚才想聊什么？"
+      }
+    },
+    {
+      "id": "chat-3748",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "why_no_text_first",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "也是，好像经常是你先开口。"
+      }
+    },
+    {
+      "id": "chat-3749",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "why_no_text_first",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "那我现在主动开口，还算不算？"
+      }
+    },
+    {
+      "id": "chat-3750",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "why_no_text_first",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我很高兴你愿意直接告诉我。"
+      }
+    },
+    {
+      "id": "chat-3751",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "flirt_back",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我看了也跟着笑了。"
+      }
+    },
+    {
+      "id": "chat-3752",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "flirt_back",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "原来你的笑隔着屏幕也能传染。"
+      }
+    },
+    {
+      "id": "chat-3753",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "flirt_back",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哪句让你笑了呀？"
+      }
+    },
+    {
+      "id": "chat-3754",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "saw_something_reminded",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你会想到我，我还挺开心的。"
+      }
+    },
+    {
+      "id": "chat-3755",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "saw_something_reminded",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "真好，我不发消息也能突然出现。"
+      }
+    },
+    {
+      "id": "chat-3756",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "saw_something_reminded",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "最让你想起我的是什么？"
+      }
+    },
+    {
+      "id": "chat-3757",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你可以直接问我呀。"
+      }
+    },
+    {
+      "id": "chat-3758",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "与其猜来猜去，咱们聊开吧。"
+      }
+    },
+    {
+      "id": "chat-3759",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "是有什么让你不确定我的心意吗？"
+      }
+    },
+    {
+      "id": "chat-3760",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "got_praised",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哇，被老板夸了！替你高兴。"
+      }
+    },
+    {
+      "id": "chat-3761",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "got_praised",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "工作难熬的时候，可以把那句夸奖重播一下。"
+      }
+    },
+    {
+      "id": "chat-3762",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "got_praised",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "老板怎么夸你的？"
+      }
+    },
+    {
+      "id": "chat-3763",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "miss_hometown_food",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "家里的味道真的很难替代。"
+      }
+    },
+    {
+      "id": "chat-3764",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "miss_hometown_food",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "有时连饭桌上的气氛也一起想念。"
+      }
+    },
+    {
+      "id": "chat-3765",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "miss_hometown_food",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你最想念哪道菜？"
+      }
+    },
+    {
+      "id": "chat-3766",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "invite_accepted_happy",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "好呀，那就说定了！"
+      }
+    },
+    {
+      "id": "chat-3767",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "invite_accepted_happy",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "好，我记下来，别光说不约。"
+      }
+    },
+    {
+      "id": "chat-3768",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "invite_accepted_happy",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "咱们一起定时间吧。"
+      }
+    },
+    {
+      "id": "chat-3769",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "not_had_time_to_eat",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "忙到都顾不上吃饭了呀。"
+      }
+    },
+    {
+      "id": "chat-3770",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "not_had_time_to_eat",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "肚子估计已经在申请休息了。"
+      }
+    },
+    {
+      "id": "chat-3771",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "not_had_time_to_eat",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "现在能抽空吃点了吗？"
+      }
+    },
+    {
+      "id": "chat-3772",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "before_night_shift",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "哦，接下来上夜班呀。"
+      }
+    },
+    {
+      "id": "chat-3773",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "before_night_shift",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "希望你上班前能先放松一会儿。"
+      }
+    },
+    {
+      "id": "chat-3774",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "before_night_shift",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "上夜班前你一般做些什么？"
+      }
+    },
+    {
+      "id": "chat-3775",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "date_reschedule",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "好，没关系。"
+      }
+    },
+    {
+      "id": "chat-3776",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "date_reschedule",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "谢谢你告诉我。"
+      }
+    },
+    {
+      "id": "chat-3777",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "date_reschedule",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "时间咱们回头再聊。"
+      }
+    },
+    {
+      "id": "chat-3778",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "after_meet_miss",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "才刚分开，就想再见了呀。"
+      }
+    },
+    {
+      "id": "chat-3779",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "after_meet_miss",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "看来刚才咱们回去得早了点。"
+      }
+    },
+    {
+      "id": "chat-3780",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "after_meet_miss",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "刚才哪一刻你还想再来一遍？"
+      }
+    },
+    {
+      "id": "chat-3781",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "define_relationship_hint",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我很开心你愿意聊这件事。"
+      }
+    },
+    {
+      "id": "chat-3782",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "define_relationship_hint",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "我不想让你一直靠猜。"
+      }
+    },
+    {
+      "id": "chat-3783",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "define_relationship_hint",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你觉得我们现在是什么关系？"
+      }
+    },
+    {
+      "id": "chat-3784",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "你是想知道你在我心里的位置呀？"
+      }
+    },
+    {
+      "id": "chat-3785",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "testing_feelings",
+      "stageMin": 2,
+      "relationship": "正在追求",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "跟你的话，我是真的在认真听的。"
+      }
+    },
+    {
+      "id": "chat-3786",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "testing_feelings",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "有什么让你觉得我不够认真吗？"
+      }
+    },
+    {
+      "id": "chat-3787",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "tired",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "今天累坏了吧。"
+      }
+    },
+    {
+      "id": "chat-3788",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "tired",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "不用想聊什么，今天换我来讲。"
+      }
+    },
+    {
+      "id": "chat-3789",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "tired",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "想聊聊，还是想有人安静陪着？"
+      }
+    },
+    {
+      "id": "chat-3790",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "busy",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "难怪，手头还堆着活呀。"
+      }
+    },
+    {
+      "id": "chat-3791",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "busy",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "别让回我消息也成了额外的活。"
+      }
+    },
+    {
+      "id": "chat-3792",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "busy",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "等你有空了，咱们接着聊。"
+      }
+    },
+    {
+      "id": "chat-3793",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "那就喝咖啡吧。"
+      }
+    },
+    {
+      "id": "chat-3794",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "行啊，正好能轻松聊聊天。"
+      }
+    },
+    {
+      "id": "chat-3795",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "有没有你最近想试试的咖啡馆？"
+      }
+    },
+    {
+      "id": "chat-3796",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "natural",
+      "surprise": 25,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "那就一起吃饭吧。"
+      }
+    },
+    {
+      "id": "chat-3797",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "fun",
+      "surprise": 65,
+      "warmth": 75,
+      "clarity": 96,
+      "engagement": 65,
+      "reward": [
+        "joy",
+        "curiosity"
+      ],
+      "technique": [
+        "contrast"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "说到吃饭，我可好约了。"
+      }
+    },
+    {
+      "id": "chat-3798",
+      "categoryId": "active_opener",
+      "category": "主动开场",
+      "situation": "decline_activity_alt",
+      "stageMin": 1,
+      "relationship": "刚认识",
+      "direction": "support",
+      "surprise": 40,
+      "warmth": 80,
+      "clarity": 96,
+      "engagement": 85,
+      "reward": [
+        "security"
+      ],
+      "technique": [
+        "empathy"
+      ],
+      "qualityScore": 92,
+      "subject": "any",
+      "timeState": "any",
+      "polarity": "affirmative",
+      "intent": "share",
+      "text": {
+        "zh": "现在想吃什么？"
+      }
     }
   ]
 }

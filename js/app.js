@@ -1420,7 +1420,14 @@
         try {
           const m = await fetch(`${dataDir}/spario-model.json`);
           if (!m.ok) throw new Error('Missing classifier (' + m.status + ')');
-          offlineRouter = window.createSparioRouter(await m.json(), replyTopics);
+          let cards = null;
+          try {
+            const c = await fetch(`${dataDir}/spario-cards.json`);
+            if (c.ok) cards = await c.json();
+          } catch (_) {
+            cards = null;
+          }
+          offlineRouter = window.createSparioRouter(await m.json(), replyTopics, cards);
         } catch (err) {
           offlineRouter = null;
           console.warn('Spario: falling back to base rule matcher', err);

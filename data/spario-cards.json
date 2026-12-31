@@ -1,0 +1,662 @@
+{
+  "revisi": {
+    "topic": "endless_revision",
+    "lines": [
+      {
+        "id": "chat-3700",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3701",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3702",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "bakso": {
+    "topic": "crave_specific_food",
+    "lines": [
+      {
+        "id": "chat-3703",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3704",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3705",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "traffic": {
+    "topic": "traffic_jam",
+    "lines": [
+      {
+        "id": "chat-3706",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3707",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3708",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "shift": {
+    "topic": "night_shift_done",
+    "lines": [
+      {
+        "id": "chat-3709",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3710",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3711",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "boss": {
+    "topic": "scolded_by_boss",
+    "lines": [
+      {
+        "id": "chat-3712",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3713",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3714",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "overtime": {
+    "topic": "overtime",
+    "lines": [
+      {
+        "id": "chat-3715",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3716",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3717",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "rain": {
+    "topic": "home",
+    "lines": [
+      {
+        "id": "chat-3718",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3719",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3720",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "vent": {
+    "topic": "just_vent_no_advice",
+    "lines": [
+      {
+        "id": "chat-3721",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3722",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3723",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "wait": {
+    "topic": "family_checkup_pending",
+    "lines": [
+      {
+        "id": "chat-3724",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3725",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3726",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "again": {
+    "topic": "family_checkup_retest",
+    "lines": [
+      {
+        "id": "chat-3727",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3728",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3729",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "good": {
+    "topic": "family_checkup_good",
+    "lines": [
+      {
+        "id": "chat-3730",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3731",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3732",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "ease": {
+    "topic": "compliment_your_chat",
+    "lines": [
+      {
+        "id": "chat-3733",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3734",
+        "stageMin": 1,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3735",
+        "stageMin": 1,
+        "direction": "support"
+      }
+    ]
+  },
+  "miss": {
+    "topic": "missyou",
+    "lines": [
+      {
+        "id": "chat-3736",
+        "stageMin": 2,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3737",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3738",
+        "stageMin": 2,
+        "direction": "support"
+      }
+    ]
+  },
+  "time": {
+    "topic": "missyou",
+    "lines": [
+      {
+        "id": "chat-3739",
+        "stageMin": 2,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3740",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3741",
+        "stageMin": 2,
+        "direction": "support"
+      }
+    ]
+  },
+  "askmiss": {
+    "topic": "askmiss",
+    "lines": [
+      {
+        "id": "chat-3742",
+        "stageMin": 2,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3743",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3744",
+        "stageMin": 2,
+        "direction": "support"
+      }
+    ]
+  },
+  "waitchat": {
+    "topic": "waiting_for_you_text",
+    "lines": [
+      {
+        "id": "chat-3745",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3746",
+        "stageMin": 1,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3747",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "first": {
+    "topic": "why_no_text_first",
+    "lines": [
+      {
+        "id": "chat-3748",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3749",
+        "stageMin": 1,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3750",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "smile": {
+    "topic": "flirt_back",
+    "lines": [
+      {
+        "id": "chat-3751",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3752",
+        "stageMin": 1,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3753",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "remind": {
+    "topic": "saw_something_reminded",
+    "lines": [
+      {
+        "id": "chat-3754",
+        "stageMin": 1,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3755",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3756",
+        "stageMin": 1,
+        "direction": "support"
+      }
+    ]
+  },
+  "worry": {
+    "topic": "testing_feelings",
+    "lines": [
+      {
+        "id": "chat-3757",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3758",
+        "stageMin": 1,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3759",
+        "stageMin": 1,
+        "direction": "support"
+      }
+    ]
+  },
+  "bosswin": {
+    "topic": "got_praised",
+    "lines": [
+      {
+        "id": "chat-3760",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3761",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3762",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "homefood": {
+    "topic": "miss_hometown_food",
+    "lines": [
+      {
+        "id": "chat-3763",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3764",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3765",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "accept": {
+    "topic": "invite_accepted_happy",
+    "lines": [
+      {
+        "id": "chat-3766",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3767",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3768",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "meal": {
+    "topic": "not_had_time_to_eat",
+    "lines": [
+      {
+        "id": "chat-3769",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3770",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3771",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "future": {
+    "topic": "before_night_shift",
+    "lines": [
+      {
+        "id": "chat-3772",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3773",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3774",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "cancel": {
+    "topic": "date_reschedule",
+    "lines": [
+      {
+        "id": "chat-3775",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3776",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3777",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "near": {
+    "topic": "after_meet_miss",
+    "lines": [
+      {
+        "id": "chat-3778",
+        "stageMin": 1,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3779",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3780",
+        "stageMin": 1,
+        "direction": "support"
+      }
+    ]
+  },
+  "status": {
+    "topic": "define_relationship_hint",
+    "lines": [
+      {
+        "id": "chat-3781",
+        "stageMin": 1,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3782",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3783",
+        "stageMin": 1,
+        "direction": "support"
+      }
+    ]
+  },
+  "special": {
+    "topic": "testing_feelings",
+    "lines": [
+      {
+        "id": "chat-3784",
+        "stageMin": 1,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3785",
+        "stageMin": 2,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3786",
+        "stageMin": 1,
+        "direction": "support"
+      }
+    ]
+  },
+  "exhausted": {
+    "topic": "tired",
+    "lines": [
+      {
+        "id": "chat-3787",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3788",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3789",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "busy": {
+    "topic": "busy",
+    "lines": [
+      {
+        "id": "chat-3790",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3791",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3792",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "altcoffee": {
+    "topic": "decline_activity_alt",
+    "lines": [
+      {
+        "id": "chat-3793",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3794",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3795",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  },
+  "alteat": {
+    "topic": "decline_activity_alt",
+    "lines": [
+      {
+        "id": "chat-3796",
+        "stageMin": 0,
+        "direction": "natural"
+      },
+      {
+        "id": "chat-3797",
+        "stageMin": 0,
+        "direction": "fun"
+      },
+      {
+        "id": "chat-3798",
+        "stageMin": 0,
+        "direction": "support"
+      }
+    ]
+  }
+}

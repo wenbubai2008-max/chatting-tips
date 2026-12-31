@@ -392,8 +392,10 @@ function buildStandaloneSite({ rootDir, sourceDir, translationsRoot, lang, outRo
   if (lang === 'id-ID') {
     const srcRouter = path.join(rootDir, 'js', 'spario-router.js');
     const srcModel = path.join(sourceDir, 'spario-model.json');
+    const srcCards = path.join(sourceDir, 'spario-cards.json');
     if (fs.existsSync(srcRouter)) fs.copyFileSync(srcRouter, path.join(distJsDir, 'spario-router.js'));
     if (fs.existsSync(srcModel)) fs.copyFileSync(srcModel, path.join(distDataDir, 'spario-model.json'));
+    if (fs.existsSync(srcCards)) fs.copyFileSync(srcCards, path.join(distDataDir, 'spario-cards.json'));
   }
   const srcLexId = path.join(sourceDir, 'lexicon-id.json');
   if (lang === 'id-ID' && fs.existsSync(srcLexId)) {
