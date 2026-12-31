@@ -39,6 +39,7 @@ jobs:
           node scripts/test-v263.js
           node scripts/test-v27.js
           node scripts/test-v27-review.js
+          node scripts/test-v30-eval500.js
           node scripts/test-localization.js
 
       - name: Build standalone single-language web packages

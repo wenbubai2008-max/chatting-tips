@@ -1186,7 +1186,7 @@
     },
     {
       "id": "dont_want_eat_id_zh",
-      "pattern": "\\bnggak\\s+mau\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+      "pattern": "(?<!bukan )\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
       "flags": "i",
       "targetTopicId": "fine",
       "score": 52,
@@ -1570,7 +1570,7 @@
     },
     {
       "id": "dont_want_eat_gen",
-      "pattern": "\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+      "pattern": "(?<!bukan )\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
       "flags": "i",
       "targetTopicId": "fine",
       "score": 56,
@@ -2481,7 +2481,7 @@
       },
       {
         "id": "dont_want_eat",
-        "pattern": "\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+        "pattern": "(?<!bukan )\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
         "flags": "i"
       },
       {

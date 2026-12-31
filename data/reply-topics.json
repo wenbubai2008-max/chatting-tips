@@ -38,7 +38,25 @@
       "lemes banget",
       "energi habis",
       "badan pegel",
-      "capek pol"
+      "capek pol",
+      "lelah banget",
+      "tepar banget",
+      "badan tepar",
+      "tenaga habis",
+      "kehabisan energi",
+      "drop banget",
+      "capek fisik",
+      "capek mental",
+      "badan rontok",
+      "pegel semua",
+      "loyo banget",
+      "lemas pol",
+      "nggak ada tenaga",
+      "habis bensin",
+      "pengen rebahan doang",
+      "capek pol hari ini",
+      "rasanya remuk",
+      "capek parah"
     ],
     "options": [
       {
@@ -184,6 +202,48 @@
       },
       {
         "ref": "chat-1961"
+      },
+      {
+        "ref": "chat-3044"
+      },
+      {
+        "ref": "chat-3045"
+      },
+      {
+        "ref": "chat-3046"
+      },
+      {
+        "ref": "chat-3309"
+      },
+      {
+        "ref": "chat-3310"
+      },
+      {
+        "ref": "chat-3311"
+      },
+      {
+        "ref": "chat-3312"
+      },
+      {
+        "ref": "chat-3414"
+      },
+      {
+        "ref": "chat-3437"
+      },
+      {
+        "ref": "chat-3438"
+      },
+      {
+        "ref": "chat-3571"
+      },
+      {
+        "ref": "chat-3572"
+      },
+      {
+        "ref": "chat-3573"
+      },
+      {
+        "ref": "chat-3574"
       }
     ]
   },
@@ -228,7 +288,9 @@
       "先别打扰",
       "想一个人待着",
       "lagi butuh waktu",
-      "mau tenang dulu"
+      "mau tenang dulu",
+      "butuh ruang dulu",
+      "mau istirahat sendiri"
     ],
     "options": [
       {
@@ -281,6 +343,18 @@
       },
       {
         "ref": "chat-1831"
+      },
+      {
+        "ref": "chat-3096"
+      },
+      {
+        "ref": "chat-3383"
+      },
+      {
+        "ref": "chat-3384"
+      },
+      {
+        "ref": "chat-3632"
       }
     ]
   },
@@ -311,7 +385,18 @@
       "很困",
       "犯困了",
       "ngantuk parah",
-      "siap-siap tidur"
+      "siap-siap tidur",
+      "ngantuk pol",
+      "mata merem sendiri",
+      "ngantuk berat",
+      "udah ngantuk nih",
+      "pengen merem",
+      "mata sepet",
+      "ngantuk parah banget",
+      "kepala berat ngantuk",
+      "ngantuk di kantor",
+      "udah jam tidur",
+      "siap bobo"
     ],
     "options": [
       {
@@ -449,6 +534,36 @@
       },
       {
         "ref": "chat-1095"
+      },
+      {
+        "ref": "chat-3013"
+      },
+      {
+        "ref": "chat-3014"
+      },
+      {
+        "ref": "chat-3015"
+      },
+      {
+        "ref": "chat-3271"
+      },
+      {
+        "ref": "chat-3272"
+      },
+      {
+        "ref": "chat-3273"
+      },
+      {
+        "ref": "chat-3447"
+      },
+      {
+        "ref": "chat-3448"
+      },
+      {
+        "ref": "chat-3602"
+      },
+      {
+        "ref": "chat-3603"
       }
     ]
   },
@@ -478,7 +593,16 @@
       "要睡了",
       "早点睡",
       "先睡啦",
-      "tidur duluan"
+      "tidur duluan",
+      "mau bobo",
+      "mau merem dulu",
+      "aku tidur ya",
+      "pamit tidur",
+      "tidur dulu ya",
+      "selamat istirahat",
+      "met bobo",
+      "saatnya tidur",
+      "mau naik kasur"
     ],
     "options": [
       {
@@ -652,7 +776,15 @@
       "还没睡",
       "gak bisa tidur",
       "insomnia nih",
-      "masih melek"
+      "masih melek",
+      "mata masih melek",
+      "susah merem",
+      "begadang lagi",
+      "gak bisa merem",
+      "otak gak mau mati",
+      "kebangun tengah malam",
+      "jam dua belum tidur",
+      "masih terjaga"
     ],
     "options": [
       {
@@ -762,6 +894,30 @@
       },
       {
         "ref": "chat-1566"
+      },
+      {
+        "ref": "chat-3016"
+      },
+      {
+        "ref": "chat-3017"
+      },
+      {
+        "ref": "chat-3018"
+      },
+      {
+        "ref": "chat-3274"
+      },
+      {
+        "ref": "chat-3275"
+      },
+      {
+        "ref": "chat-3276"
+      },
+      {
+        "ref": "chat-3604"
+      },
+      {
+        "ref": "chat-3605"
       }
     ]
   },
@@ -887,6 +1043,12 @@
       },
       {
         "ref": "chat-1572"
+      },
+      {
+        "ref": "chat-3229"
+      },
+      {
+        "ref": "chat-3480"
       }
     ],
     "safety": true
@@ -1047,6 +1209,12 @@
       },
       {
         "ref": "chat-1041"
+      },
+      {
+        "ref": "chat-3149"
+      },
+      {
+        "ref": "chat-3506"
       }
     ]
   },
@@ -1077,15 +1245,19 @@
       "好饿啊",
       "饿死",
       "饿扁了",
-      "想吃火锅",
-      "想吃烧烤",
       "laper banget",
       "perut keroncongan",
-      "不是不饿",
       "懒得点外卖",
-      "bukan nggak lapar",
       "mager pesen makan",
-      "pengen makan enak"
+      "pengen makan enak",
+      "laper pol",
+      "kelaparan banget",
+      "belum keisi",
+      "perut kosong",
+      "pengen makan banget",
+      "lapar parah",
+      "butuh asupan",
+      "laper banget nih"
     ],
     "options": [
       {
@@ -1450,6 +1622,36 @@
       },
       {
         "ref": "chat-1966"
+      },
+      {
+        "ref": "chat-3010"
+      },
+      {
+        "ref": "chat-3011"
+      },
+      {
+        "ref": "chat-3012"
+      },
+      {
+        "ref": "chat-3250"
+      },
+      {
+        "ref": "chat-3251"
+      },
+      {
+        "ref": "chat-3252"
+      },
+      {
+        "ref": "chat-3253"
+      },
+      {
+        "ref": "chat-3405"
+      },
+      {
+        "ref": "chat-3589"
+      },
+      {
+        "ref": "chat-3590"
       }
     ]
   },
@@ -1480,7 +1682,11 @@
       "没意思",
       "bosen banget",
       "bosan di rumah",
-      "lagi gabut"
+      "lagi gabut",
+      "gabut parah",
+      "bosen banget nih",
+      "butuh hiburan",
+      "bosan parah"
     ],
     "options": [
       {
@@ -1654,7 +1860,26 @@
       "lagi sibuk banget",
       "sibuk banget hari ini",
       "gak sempat bales",
-      "nggak sempet bales"
+      "nggak sempet bales",
+      "lagi padet",
+      "jadwal penuh",
+      "sibuk parah",
+      "nggak sempat pegang hp",
+      "kejar target",
+      "kerjaan padat",
+      "lagi fokus kerja",
+      "lagi riweuh",
+      "hectic banget",
+      "super sibuk",
+      "lagi kejar deadline",
+      "belum sempat istirahat",
+      "banyak urusan",
+      "sibuk seharian",
+      "nggak ada jeda",
+      "lagi hectic parah",
+      "on meeting",
+      "rapat seharian",
+      "lagi conference"
     ],
     "options": [
       {
@@ -2121,6 +2346,45 @@
           "id": "Pasti nggak nyaman banget nahan kantuk demi kerja. Nanti begitu kelar langsung istirahat penuh ya.",
           "zh": "硬撑着困意工作挺耗神的，忙完赶紧让自己好好补个觉。"
         }
+      },
+      {
+        "ref": "chat-3029"
+      },
+      {
+        "ref": "chat-3030"
+      },
+      {
+        "ref": "chat-3031"
+      },
+      {
+        "ref": "chat-3286"
+      },
+      {
+        "ref": "chat-3287"
+      },
+      {
+        "ref": "chat-3288"
+      },
+      {
+        "ref": "chat-3289"
+      },
+      {
+        "ref": "chat-3409"
+      },
+      {
+        "ref": "chat-3439"
+      },
+      {
+        "ref": "chat-3440"
+      },
+      {
+        "ref": "chat-3580"
+      },
+      {
+        "ref": "chat-3581"
+      },
+      {
+        "ref": "chat-3582"
       }
     ]
   },
@@ -2151,7 +2415,13 @@
       "不加班了",
       "nggak lembur",
       "pulang tepat waktu",
-      "selesai kerja"
+      "selesai kerja",
+      "udah pulang kerja",
+      "baru pulang kantor",
+      "kelar kerja",
+      "beres kerja",
+      "jam pulang nih",
+      "akhirnya off kerja"
     ],
     "options": [
       {
@@ -2284,6 +2554,30 @@
       },
       {
         "ref": "chat-1956"
+      },
+      {
+        "ref": "chat-3035"
+      },
+      {
+        "ref": "chat-3036"
+      },
+      {
+        "ref": "chat-3037"
+      },
+      {
+        "ref": "chat-3294"
+      },
+      {
+        "ref": "chat-3295"
+      },
+      {
+        "ref": "chat-3296"
+      },
+      {
+        "ref": "chat-3585"
+      },
+      {
+        "ref": "chat-3586"
       }
     ]
   },
@@ -2305,7 +2599,6 @@
       "sebel",
       "bad mood",
       "lagi badmood",
-      "pusing banget",
       "ribet banget",
       "mumet",
       "好烦",
@@ -2316,7 +2609,13 @@
       "不爽",
       "气人",
       "抓狂",
-      "kesal banget"
+      "kesel pol",
+      "bikin emosi",
+      "dongkol banget",
+      "bad mood parah",
+      "bikin naik darah",
+      "nyebelin banget",
+      "bikin muak"
     ],
     "options": [
       {
@@ -2378,6 +2677,27 @@
       },
       {
         "ref": "chat-1755"
+      },
+      {
+        "ref": "chat-3050"
+      },
+      {
+        "ref": "chat-3051"
+      },
+      {
+        "ref": "chat-3316"
+      },
+      {
+        "ref": "chat-3317"
+      },
+      {
+        "ref": "chat-3318"
+      },
+      {
+        "ref": "chat-3578"
+      },
+      {
+        "ref": "chat-3579"
       }
     ]
   },
@@ -2417,7 +2737,17 @@
       "perasaan berat",
       "mood不好",
       "moodku turun",
-      "lagi bad mood"
+      "lagi bad mood",
+      "hati nggak enak",
+      "perasaan kacau",
+      "lagi mellow",
+      "pengen nangis banget",
+      "lagi rapuh",
+      "hati berat",
+      "lagi sedih nih",
+      "kurang bersemangat",
+      "mood anjlok",
+      "feeling down"
     ],
     "options": [
       {
@@ -2479,6 +2809,39 @@
       },
       {
         "ref": "chat-1750"
+      },
+      {
+        "ref": "chat-3047"
+      },
+      {
+        "ref": "chat-3048"
+      },
+      {
+        "ref": "chat-3049"
+      },
+      {
+        "ref": "chat-3313"
+      },
+      {
+        "ref": "chat-3314"
+      },
+      {
+        "ref": "chat-3315"
+      },
+      {
+        "ref": "chat-3449"
+      },
+      {
+        "ref": "chat-3450"
+      },
+      {
+        "ref": "chat-3575"
+      },
+      {
+        "ref": "chat-3576"
+      },
+      {
+        "ref": "chat-3577"
       }
     ]
   },
@@ -2525,7 +2888,19 @@
       "lagi flu",
       "kurang enak badan",
       "demam dikit",
-      "batuk pilek"
+      "batuk pilek",
+      "lagi sakit",
+      "badan nggak enak",
+      "badan panas",
+      "pusing kepala",
+      "tenggorokan sakit",
+      "lagi flu berat",
+      "batuk terus",
+      "pilek parah",
+      "perut sakit",
+      "migrain kambuh",
+      "badan meriang",
+      "nggak fit"
     ],
     "options": [
       {
@@ -2662,6 +3037,27 @@
           "id": "Kalau rasanya makin parah, nggak usah sungkan izin pulang dulu. Kesehatan tetap nomor satu.",
           "zh": "要是实在撑不住就别硬扛啦，身体永远排第一。"
         }
+      },
+      {
+        "ref": "chat-3099"
+      },
+      {
+        "ref": "chat-3100"
+      },
+      {
+        "ref": "chat-3325"
+      },
+      {
+        "ref": "chat-3326"
+      },
+      {
+        "ref": "chat-3327"
+      },
+      {
+        "ref": "chat-3612"
+      },
+      {
+        "ref": "chat-3613"
       }
     ]
   },
@@ -2695,7 +3091,11 @@
       "陪家人复查",
       "家里人生病",
       "外婆住院",
-      "奶奶生病"
+      "奶奶生病",
+      "ortu di rs",
+      "temenin di rumah sakit",
+      "orang tua dirawat",
+      "mama kurang sehat"
     ],
     "options": [
       {
@@ -3102,6 +3502,18 @@
       },
       {
         "ref": "chat-1765"
+      },
+      {
+        "ref": "chat-3101"
+      },
+      {
+        "ref": "chat-3328"
+      },
+      {
+        "ref": "chat-3329"
+      },
+      {
+        "ref": "chat-3614"
       }
     ]
   },
@@ -3135,6 +3547,10 @@
       "很生气",
       "生气",
       "气死",
+      "lagi naik pitam",
+      "lagi marah nih",
+      "bikin murka",
+      "geram banget",
       "kesal banget"
     ],
     "options": [
@@ -3194,6 +3610,18 @@
       },
       {
         "ref": "chat-1770"
+      },
+      {
+        "ref": "chat-3225"
+      },
+      {
+        "ref": "chat-3319"
+      },
+      {
+        "ref": "chat-3320"
+      },
+      {
+        "ref": "chat-3475"
       }
     ]
   },
@@ -3212,7 +3640,6 @@
     "keys": [
       "kangen rumah",
       "rindu rumah",
-      "pengen pulang kampung",
       "kangen keluarga",
       "kangen mama",
       "kangen orang tua",
@@ -3221,12 +3648,15 @@
       "好想回家",
       "我想家了",
       "想爸妈了",
-      "想回老家",
       "好想家",
       "想妈妈了",
       "想爸爸了",
       "想回家",
-      "kangen masakan ibu"
+      "kangen masakan ibu",
+      "pengen pulang rumah",
+      "kangen orang rumah",
+      "kangen ayah",
+      "kangen suasana rumah"
     ],
     "options": [
       {
@@ -3475,6 +3905,18 @@
       },
       {
         "ref": "chat-1775"
+      },
+      {
+        "ref": "chat-3102"
+      },
+      {
+        "ref": "chat-3330"
+      },
+      {
+        "ref": "chat-3331"
+      },
+      {
+        "ref": "chat-3615"
       }
     ]
   },
@@ -3516,7 +3958,15 @@
       "出太阳了",
       "hujan berhenti",
       "hujannya reda",
-      "udah reda"
+      "udah reda",
+      "ujan gede",
+      "hujan lebat",
+      "gerimis terus",
+      "hujan awet",
+      "ujan lagi",
+      "langit mendung banget",
+      "air hujan deres",
+      "musim hujan nih"
     ],
     "options": [
       {
@@ -3643,6 +4093,27 @@
       },
       {
         "ref": "chat-1971"
+      },
+      {
+        "ref": "chat-3023"
+      },
+      {
+        "ref": "chat-3024"
+      },
+      {
+        "ref": "chat-3283"
+      },
+      {
+        "ref": "chat-3284"
+      },
+      {
+        "ref": "chat-3285"
+      },
+      {
+        "ref": "chat-3606"
+      },
+      {
+        "ref": "chat-3607"
       }
     ]
   },
@@ -3662,7 +4133,6 @@
       "hujan di jalan",
       "macet hujan",
       "lagi di jalan hujan",
-      "neduh dulu",
       "下雨在路上",
       "雨天通勤",
       "下雨堵车",
@@ -3768,6 +4238,12 @@
       },
       {
         "ref": "chat-1578"
+      },
+      {
+        "ref": "chat-3228"
+      },
+      {
+        "ref": "chat-3479"
       }
     ]
   },
@@ -3788,7 +4264,6 @@
       "aku kangen kamu",
       "rindu kamu",
       "kangen banget sama kamu",
-      "kangen ngobrol sama kamu",
       "想你了",
       "我想你",
       "好想你",
@@ -3799,10 +4274,15 @@
       "想你",
       "好久没见想你",
       "kangen banget",
-      "kangen ngobrol langsung",
       "想见面",
       "又想见",
-      "pengen ketemu lagi"
+      "pengen ketemu lagi",
+      "rindu banget",
+      "kangen pol",
+      "kangen parah",
+      "pengen ketemu banget",
+      "miss you banget",
+      "kangen berat"
     ],
     "options": [
       {
@@ -4076,6 +4556,45 @@
           "id": "Makasih udah selalu mikirin waktuku. Tapi dengar kamu kangen itu justru bikin hariku terasa lebih hangat.",
           "zh": "其实你肯告诉我这句话，我心里特别暖。就算忙，看到也会很开心。"
         }
+      },
+      {
+        "ref": "chat-3056"
+      },
+      {
+        "ref": "chat-3057"
+      },
+      {
+        "ref": "chat-3058"
+      },
+      {
+        "ref": "chat-3332"
+      },
+      {
+        "ref": "chat-3333"
+      },
+      {
+        "ref": "chat-3334"
+      },
+      {
+        "ref": "chat-3335"
+      },
+      {
+        "ref": "chat-3418"
+      },
+      {
+        "ref": "chat-3441"
+      },
+      {
+        "ref": "chat-3442"
+      },
+      {
+        "ref": "chat-3593"
+      },
+      {
+        "ref": "chat-3594"
+      },
+      {
+        "ref": "chat-3595"
       }
     ]
   },
@@ -4250,6 +4769,12 @@
       },
       {
         "ref": "chat-2724"
+      },
+      {
+        "ref": "chat-3224"
+      },
+      {
+        "ref": "chat-3474"
       }
     ]
   },
@@ -4487,6 +5012,12 @@
       },
       {
         "ref": "chat-1952"
+      },
+      {
+        "ref": "chat-3156"
+      },
+      {
+        "ref": "chat-3511"
       }
     ]
   },
@@ -4515,7 +5046,13 @@
       "正在过去",
       "在开车",
       "骑车呢",
-      "开车呢"
+      "开车呢",
+      "on the way",
+      "lagi otw",
+      "udah di jalan nih",
+      "sedang perjalanan",
+      "meluncur sekarang",
+      "bentar otw"
     ],
     "options": [
       {
@@ -4668,6 +5205,12 @@
       },
       {
         "ref": "chat-1834"
+      },
+      {
+        "ref": "chat-3157"
+      },
+      {
+        "ref": "chat-3512"
       }
     ],
     "safety": true
@@ -4836,6 +5379,12 @@
       },
       {
         "ref": "chat-1319"
+      },
+      {
+        "ref": "chat-3152"
+      },
+      {
+        "ref": "chat-3507"
       }
     ]
   },
@@ -5923,6 +6472,12 @@
           "id": "Syukurlah kalau perasaanmu ringan hari ini.",
           "zh": "听你这么说我就安心了。"
         }
+      },
+      {
+        "ref": "chat-3155"
+      },
+      {
+        "ref": "chat-3510"
       }
     ]
   },
@@ -6013,6 +6568,12 @@
       },
       {
         "ref": "chat-1687"
+      },
+      {
+        "ref": "chat-3153"
+      },
+      {
+        "ref": "chat-3508"
       }
     ]
   },
@@ -6039,7 +6600,11 @@
       "正在吃",
       "吃午饭呢",
       "吃晚饭呢",
-      "吃早饭呢"
+      "吃早饭呢",
+      "lagi makan siang",
+      "lagi makan malam",
+      "lagi ngunyah",
+      "lagi nyuap"
     ],
     "options": [
       {
@@ -6238,6 +6803,9 @@
       },
       {
         "ref": "chat-1146"
+      },
+      {
+        "ref": "chat-3136"
       }
     ]
   },
@@ -6265,7 +6833,10 @@
       "刚吃完饭",
       "吃完了",
       "吃过饭",
-      "刚吃过饭"
+      "sudah makan",
+      "selesai makan",
+      "tadi udah makan",
+      "udah sarapan tadi"
     ],
     "options": [
       {
@@ -6456,6 +7027,9 @@
       },
       {
         "ref": "chat-1156"
+      },
+      {
+        "ref": "chat-3137"
       }
     ]
   },
@@ -6492,10 +7066,13 @@
       "午饭吃没",
       "吃啥好",
       "今晚吃啥",
-      "吃什么好",
       "makan apa ya",
       "makan siang belum",
-      "makan malam belum"
+      "makan malam belum",
+      "lagi makan apa",
+      "udah isi perut belum",
+      "mau makan apa hari ini",
+      "udah sempet makan"
     ],
     "options": [
       {
@@ -6892,6 +7469,45 @@
           "zh": "不想一个人吃就跟我说一声呀，下次有空咱们约着一起吃顿好的。",
           "id": "Kalau lagi nggak pengen makan sendiri bilang aja ya, lain kali pas sama-sama luang kita makan bareng."
         }
+      },
+      {
+        "ref": "chat-3139"
+      },
+      {
+        "ref": "chat-3140"
+      },
+      {
+        "ref": "chat-3141"
+      },
+      {
+        "ref": "chat-3254"
+      },
+      {
+        "ref": "chat-3255"
+      },
+      {
+        "ref": "chat-3256"
+      },
+      {
+        "ref": "chat-3257"
+      },
+      {
+        "ref": "chat-3258"
+      },
+      {
+        "ref": "chat-3434"
+      },
+      {
+        "ref": "chat-3435"
+      },
+      {
+        "ref": "chat-3436"
+      },
+      {
+        "ref": "chat-3591"
+      },
+      {
+        "ref": "chat-3592"
       }
     ]
   },
@@ -7088,6 +7704,15 @@
           "id": "Makasih udah nanya ya. Kalau capek mah tinggal istirahat bareng, kamu juga jangan diforsir.",
           "zh": "谢谢你问我呀，其实状态还可以，倒是你别把自己绷太紧了。"
         }
+      },
+      {
+        "ref": "chat-3233"
+      },
+      {
+        "ref": "chat-3485"
+      },
+      {
+        "ref": "chat-3486"
       }
     ]
   },
@@ -7113,7 +7738,11 @@
       "已经到家",
       "回到家了",
       "刚进家门",
-      "到家啦"
+      "到家啦",
+      "nyampe rumah",
+      "sudah di rumah",
+      "baru masuk rumah",
+      "di rumah aja"
     ],
     "options": [
       {
@@ -7359,6 +7988,24 @@
           "id": "Syukur deh nggak kehujanan lama di jalan. Ganti baju kering dulu biar badan tetap hangat.",
           "zh": "没淋着太多就行，快换身干爽衣服歇一会儿吧。"
         }
+      },
+      {
+        "ref": "chat-3027"
+      },
+      {
+        "ref": "chat-3028"
+      },
+      {
+        "ref": "chat-3280"
+      },
+      {
+        "ref": "chat-3281"
+      },
+      {
+        "ref": "chat-3282"
+      },
+      {
+        "ref": "chat-3609"
       }
     ]
   },
@@ -7451,6 +8098,12 @@
       },
       {
         "ref": "chat-1841"
+      },
+      {
+        "ref": "chat-3226"
+      },
+      {
+        "ref": "chat-3478"
       }
     ]
   },
@@ -7477,7 +8130,15 @@
       "又加班",
       "加班呢",
       "还没下班",
-      "在公司加班"
+      "在公司加班",
+      "lembur lagi",
+      "lembur malam",
+      "belum kelar kantor",
+      "stuck di kantor",
+      "pulang malam kantor",
+      "nambah jam kerja",
+      "lembur sampe malem",
+      "masih kerja di kantor"
     ],
     "options": [
       {
@@ -7674,6 +8335,36 @@
           "id": "Pasti capek banget tenaganya kebuang di revisi. Habis ini jangan lupa kasih diri sendiri waktu buat napas.",
           "zh": "反反复复改这么多次太耗耐心了，忙完赶紧歇口气别再想它啦。"
         }
+      },
+      {
+        "ref": "chat-3032"
+      },
+      {
+        "ref": "chat-3033"
+      },
+      {
+        "ref": "chat-3034"
+      },
+      {
+        "ref": "chat-3290"
+      },
+      {
+        "ref": "chat-3291"
+      },
+      {
+        "ref": "chat-3292"
+      },
+      {
+        "ref": "chat-3293"
+      },
+      {
+        "ref": "chat-3411"
+      },
+      {
+        "ref": "chat-3583"
+      },
+      {
+        "ref": "chat-3584"
       }
     ]
   },
@@ -7706,7 +8397,11 @@
       "好热啊",
       "晒死了",
       "太阳好大",
-      "panas pol"
+      "panas pol",
+      "cuaca terik",
+      "panas sekali",
+      "gerah parah",
+      "matahari nyengat"
     ],
     "options": [
       {
@@ -7896,6 +8591,12 @@
       },
       {
         "ref": "chat-1199"
+      },
+      {
+        "ref": "chat-3142"
+      },
+      {
+        "ref": "chat-3499"
       }
     ]
   },
@@ -7921,7 +8622,10 @@
       "空调太冷",
       "有点冷",
       "冷死了",
-      "吹风好冷"
+      "吹风好冷",
+      "udara adem banget",
+      "kedinginan nih",
+      "menggigil dingin"
     ],
     "options": [
       {
@@ -8072,6 +8776,12 @@
       },
       {
         "ref": "chat-1209"
+      },
+      {
+        "ref": "chat-3143"
+      },
+      {
+        "ref": "chat-3500"
       }
     ]
   },
@@ -8233,6 +8943,12 @@
       },
       {
         "ref": "chat-1619"
+      },
+      {
+        "ref": "chat-3145"
+      },
+      {
+        "ref": "chat-3501"
       }
     ]
   },
@@ -8260,7 +8976,11 @@
       "等网约车",
       "等车",
       "外卖还没到",
-      "叫了车"
+      "叫了车",
+      "pesen gofood",
+      "pesen grabfood",
+      "pesen shopeefood",
+      "nunggu kurir"
     ],
     "options": [
       {
@@ -8409,6 +9129,12 @@
       },
       {
         "ref": "chat-1624"
+      },
+      {
+        "ref": "chat-3144"
+      },
+      {
+        "ref": "chat-3502"
       }
     ]
   },
@@ -8481,6 +9207,12 @@
       },
       {
         "ref": "chat-1630"
+      },
+      {
+        "ref": "chat-3162"
+      },
+      {
+        "ref": "chat-3497"
       }
     ]
   },
@@ -8634,6 +9366,12 @@
       },
       {
         "ref": "chat-1838"
+      },
+      {
+        "ref": "chat-3230"
+      },
+      {
+        "ref": "chat-3481"
       }
     ],
     "safety": true
@@ -8751,6 +9489,12 @@
       },
       {
         "ref": "chat-1707"
+      },
+      {
+        "ref": "chat-3146"
+      },
+      {
+        "ref": "chat-3503"
       }
     ]
   },
@@ -8909,6 +9653,12 @@
       },
       {
         "ref": "chat-1590"
+      },
+      {
+        "ref": "chat-3147"
+      },
+      {
+        "ref": "chat-3504"
       }
     ]
   },
@@ -8939,7 +9689,14 @@
       "躺平了",
       "懒得出门",
       "rebahan aja",
-      "pengen rebahan"
+      "pengen rebahan",
+      "males ngapa ngapain",
+      "lagi mager pol",
+      "mager keluar",
+      "pengen tidur aja",
+      "rebahan seharian",
+      "malas banget gerak",
+      "mager maksimal"
     ],
     "options": [
       {
@@ -9074,6 +9831,12 @@
       },
       {
         "ref": "chat-1230"
+      },
+      {
+        "ref": "chat-3019"
+      },
+      {
+        "ref": "chat-3020"
       }
     ]
   },
@@ -9160,6 +9923,12 @@
       },
       {
         "ref": "chat-1712"
+      },
+      {
+        "ref": "chat-3148"
+      },
+      {
+        "ref": "chat-3505"
       }
     ]
   },
@@ -9283,6 +10052,12 @@
       },
       {
         "ref": "chat-1717"
+      },
+      {
+        "ref": "chat-3158"
+      },
+      {
+        "ref": "chat-3513"
       }
     ]
   },
@@ -9381,6 +10156,12 @@
       },
       {
         "ref": "chat-1819"
+      },
+      {
+        "ref": "chat-3234"
+      },
+      {
+        "ref": "chat-3487"
       }
     ]
   },
@@ -9406,7 +10187,12 @@
       "多谢",
       "太感谢了",
       "谢啦",
-      "tengkyu ya"
+      "tengkyu ya",
+      "terima kasih banyak",
+      "makasih pol",
+      "thank you banget",
+      "thx ya",
+      "makasi banyak ya"
     ],
     "options": [
       {
@@ -9556,6 +10342,12 @@
       },
       {
         "ref": "chat-1329"
+      },
+      {
+        "ref": "chat-3154"
+      },
+      {
+        "ref": "chat-3509"
       }
     ]
   },
@@ -9577,7 +10369,6 @@
       "kamu keren",
       "kamu lucu",
       "kamu perhatian",
-      "gombal banget",
       "你真好",
       "你很会说话",
       "你真厉害",
@@ -9590,13 +10381,18 @@
       "跟你聊很舒服",
       "讲话真有意思",
       "说话好温柔",
-      "你好可爱",
       "kamu lucu banget",
       "喜欢和你聊",
       "跟你聊很开心",
       "nggak benci",
       "nyaman ngobrol",
-      "seru ngobrol"
+      "seru ngobrol",
+      "kamu keren banget",
+      "kamu perhatian banget",
+      "kamu seru banget",
+      "kamu asik banget",
+      "bikin nyaman banget",
+      "suka cara kamu ngomong"
     ],
     "options": [
       {
@@ -9797,6 +10593,33 @@
           "id": "Nggak rugi dong jepret banyak kalau hasilnya bikin senyum. Simpan baik-baik foto favoritmu itu.",
           "zh": "只要最后能选到一张自己喜欢的，这一百下快门就没白按。"
         }
+      },
+      {
+        "ref": "chat-3061"
+      },
+      {
+        "ref": "chat-3062"
+      },
+      {
+        "ref": "chat-3339"
+      },
+      {
+        "ref": "chat-3340"
+      },
+      {
+        "ref": "chat-3341"
+      },
+      {
+        "ref": "chat-3445"
+      },
+      {
+        "ref": "chat-3446"
+      },
+      {
+        "ref": "chat-3598"
+      },
+      {
+        "ref": "chat-3599"
       }
     ]
   },
@@ -9909,7 +10732,14 @@
       "早呀",
       "早",
       "起床啦",
-      "udah bangun belum"
+      "udah bangun belum",
+      "pagi semua",
+      "bangun pagi",
+      "pagi banget",
+      "udah bangun nih",
+      "selamat pagi ya",
+      "morning nih",
+      "masih di kasur pagi"
     ],
     "options": [
       {
@@ -10056,6 +10886,48 @@
       },
       {
         "ref": "chat-1947"
+      },
+      {
+        "ref": "chat-3004"
+      },
+      {
+        "ref": "chat-3005"
+      },
+      {
+        "ref": "chat-3006"
+      },
+      {
+        "ref": "chat-3239"
+      },
+      {
+        "ref": "chat-3240"
+      },
+      {
+        "ref": "chat-3241"
+      },
+      {
+        "ref": "chat-3242"
+      },
+      {
+        "ref": "chat-3243"
+      },
+      {
+        "ref": "chat-3244"
+      },
+      {
+        "ref": "chat-3397"
+      },
+      {
+        "ref": "chat-3399"
+      },
+      {
+        "ref": "chat-3401"
+      },
+      {
+        "ref": "chat-3587"
+      },
+      {
+        "ref": "chat-3588"
       }
     ]
   },
@@ -10235,6 +11107,21 @@
       },
       {
         "ref": "chat-1548"
+      },
+      {
+        "ref": "chat-3038"
+      },
+      {
+        "ref": "chat-3039"
+      },
+      {
+        "ref": "chat-3300"
+      },
+      {
+        "ref": "chat-3301"
+      },
+      {
+        "ref": "chat-3302"
       }
     ],
     "safety": true
@@ -10586,6 +11473,15 @@
           "id": "Lagi curi waktu istirahat sebentar nih, pas banget kamu muncul.",
           "zh": "刚好摸鱼歇一口气，你就发消息来了。"
         }
+      },
+      {
+        "ref": "chat-3232"
+      },
+      {
+        "ref": "chat-3483"
+      },
+      {
+        "ref": "chat-3484"
       }
     ]
   },
@@ -10614,7 +11510,11 @@
       "刚吃过",
       "肚子好撑",
       "masih kenyang",
-      "udah kenyang"
+      "udah kenyang",
+      "kenyang pol",
+      "kekenyangan banget",
+      "sudah kenyang",
+      "nggak muat lagi"
     ],
     "options": [
       {
@@ -10709,6 +11609,9 @@
       },
       {
         "ref": "chat-1702"
+      },
+      {
+        "ref": "chat-3138"
       }
     ]
   },
@@ -10800,6 +11703,9 @@
       },
       {
         "ref": "chat-1346"
+      },
+      {
+        "ref": "chat-3163"
       }
     ]
   },
@@ -10824,7 +11730,8 @@
       "加薪",
       "涨薪",
       "调薪了",
-      "工资涨了"
+      "工资涨了",
+      "naik gaji nih"
     ],
     "options": [
       {
@@ -10986,6 +11893,12 @@
       },
       {
         "ref": "chat-1352"
+      },
+      {
+        "ref": "chat-3092"
+      },
+      {
+        "ref": "chat-3493"
       }
     ]
   },
@@ -11011,7 +11924,10 @@
       "当主管",
       "升职了",
       "晋升了",
-      "升经理"
+      "升经理",
+      "dapat promosi",
+      "jadi manajer",
+      "promosi kerja"
     ],
     "options": [
       {
@@ -11148,6 +12064,12 @@
       },
       {
         "ref": "chat-1359"
+      },
+      {
+        "ref": "chat-3093"
+      },
+      {
+        "ref": "chat-3494"
       }
     ]
   },
@@ -11174,7 +12096,10 @@
       "上岸了",
       "拿到证",
       "通过考试",
-      "过关了"
+      "过关了",
+      "nilai bagus nih",
+      "ujian lancar",
+      "akhirnya lulus"
     ],
     "options": [
       {
@@ -11339,6 +12264,12 @@
       },
       {
         "ref": "chat-1366"
+      },
+      {
+        "ref": "chat-3091"
+      },
+      {
+        "ref": "chat-3492"
       }
     ]
   },
@@ -11369,7 +12300,8 @@
       "被老板夸",
       "被领导夸",
       "被客户夸",
-      "夸我了"
+      "dibilang keren",
+      "hasilku dipuji"
     ],
     "options": [
       {
@@ -11443,6 +12375,15 @@
       },
       {
         "ref": "chat-2752"
+      },
+      {
+        "ref": "chat-3090"
+      },
+      {
+        "ref": "chat-3495"
+      },
+      {
+        "ref": "chat-3636"
       }
     ]
   },
@@ -11470,7 +12411,12 @@
       "发钱了",
       "工资到账",
       "发薪日",
-      "akhirnya gajian"
+      "akhirnya gajian",
+      "gaji cair",
+      "notif gajian",
+      "rekening isi",
+      "hari gajian",
+      "udah masuk gaji"
     ],
     "options": [
       {
@@ -11622,6 +12568,18 @@
           "id": "Seneng banget lihat kamu ikut lega pas gajian. Itu hasil kerja kerasmu sendiri, nikmati ya.",
           "zh": "这是你辛苦一个月换来的，确实该开心一下，好好奖励自己吧。"
         }
+      },
+      {
+        "ref": "chat-3042"
+      },
+      {
+        "ref": "chat-3043"
+      },
+      {
+        "ref": "chat-3496"
+      },
+      {
+        "ref": "chat-3637"
       }
     ]
   },
@@ -11713,6 +12671,12 @@
       },
       {
         "ref": "chat-1387"
+      },
+      {
+        "ref": "chat-3238"
+      },
+      {
+        "ref": "chat-3491"
       }
     ]
   },
@@ -11837,6 +12801,12 @@
       },
       {
         "ref": "chat-1393"
+      },
+      {
+        "ref": "chat-3235"
+      },
+      {
+        "ref": "chat-3488"
       }
     ]
   },
@@ -12026,6 +12996,12 @@
       },
       {
         "ref": "chat-1400"
+      },
+      {
+        "ref": "chat-3236"
+      },
+      {
+        "ref": "chat-3489"
       }
     ]
   },
@@ -12117,6 +13093,12 @@
       },
       {
         "ref": "chat-1407"
+      },
+      {
+        "ref": "chat-3237"
+      },
+      {
+        "ref": "chat-3490"
       }
     ]
   },
@@ -12227,6 +13209,12 @@
         "direction": "heartfelt",
         "stageMin": 1,
         "surprise": 42
+      },
+      {
+        "ref": "chat-3201"
+      },
+      {
+        "ref": "chat-3457"
       }
     ]
   },
@@ -12312,6 +13300,12 @@
       },
       {
         "ref": "chat-1651"
+      },
+      {
+        "ref": "chat-3217"
+      },
+      {
+        "ref": "chat-3469"
       }
     ],
     "safety": true
@@ -12386,6 +13380,12 @@
       },
       {
         "ref": "chat-1657"
+      },
+      {
+        "ref": "chat-3216"
+      },
+      {
+        "ref": "chat-3468"
       }
     ]
   },
@@ -12453,6 +13453,12 @@
       },
       {
         "ref": "chat-1661"
+      },
+      {
+        "ref": "chat-3219"
+      },
+      {
+        "ref": "chat-3425"
       }
     ]
   },
@@ -12524,6 +13530,12 @@
       },
       {
         "ref": "chat-1667"
+      },
+      {
+        "ref": "chat-3218"
+      },
+      {
+        "ref": "chat-3470"
       }
     ],
     "safety": true
@@ -12549,7 +13561,13 @@
       "不知道聊什么",
       "没话题了",
       "好尴尬",
-      "尬住了"
+      "尬住了",
+      "obrolan mati",
+      "bingung topik",
+      "kehabisan topik",
+      "sepi chatnya",
+      "canggung banget",
+      "sunyi banget"
     ],
     "options": [
       {
@@ -12602,6 +13620,30 @@
       },
       {
         "ref": "chat-1672"
+      },
+      {
+        "ref": "chat-3069"
+      },
+      {
+        "ref": "chat-3070"
+      },
+      {
+        "ref": "chat-3353"
+      },
+      {
+        "ref": "chat-3354"
+      },
+      {
+        "ref": "chat-3355"
+      },
+      {
+        "ref": "chat-3422"
+      },
+      {
+        "ref": "chat-3616"
+      },
+      {
+        "ref": "chat-3617"
       }
     ]
   },
@@ -12626,7 +13668,9 @@
       "自拍",
       "看我照片",
       "新拍的自拍",
-      "对镜拍"
+      "对镜拍",
+      "foto baru nih",
+      "cek foto aku"
     ],
     "options": [
       {
@@ -12718,6 +13762,12 @@
       },
       {
         "ref": "chat-2026"
+      },
+      {
+        "ref": "chat-3166"
+      },
+      {
+        "ref": "chat-3514"
       }
     ]
   },
@@ -12742,7 +13792,9 @@
       "发吃的",
       "看我吃的",
       "深夜放毒",
-      "好吃的"
+      "好吃的",
+      "lihat makanan ini",
+      "enak nih lihat"
     ],
     "options": [
       {
@@ -12819,6 +13871,12 @@
       },
       {
         "ref": "chat-1461"
+      },
+      {
+        "ref": "chat-3167"
+      },
+      {
+        "ref": "chat-3407"
       }
     ]
   },
@@ -12907,6 +13965,18 @@
       },
       {
         "ref": "chat-1468"
+      },
+      {
+        "ref": "chat-3107"
+      },
+      {
+        "ref": "chat-3108"
+      },
+      {
+        "ref": "chat-3109"
+      },
+      {
+        "ref": "chat-3517"
       }
     ]
   },
@@ -12925,12 +13995,10 @@
       "shift malam",
       "jaga malam",
       "masuk malam",
-      "pulang shift malam",
       "tukar shift",
       "上夜班",
       "夜班",
       "通宵班",
-      "刚下夜班",
       "倒夜班",
       "值夜班"
     ],
@@ -13094,7 +14162,13 @@
       "开玩笑",
       "gombal",
       "贫嘴",
-      "油嘴滑舌"
+      "油嘴滑舌",
+      "nakal ya",
+      "iseng banget",
+      "jahil banget",
+      "bisa aja nih",
+      "goda terus",
+      "lucu banget sih lu"
     ],
     "options": [
       {
@@ -13239,6 +14313,27 @@
       },
       {
         "ref": "chat-1492"
+      },
+      {
+        "ref": "chat-3063"
+      },
+      {
+        "ref": "chat-3064"
+      },
+      {
+        "ref": "chat-3342"
+      },
+      {
+        "ref": "chat-3343"
+      },
+      {
+        "ref": "chat-3344"
+      },
+      {
+        "ref": "chat-3600"
+      },
+      {
+        "ref": "chat-3601"
       }
     ]
   },
@@ -13381,6 +14476,15 @@
       },
       {
         "ref": "chat-2728"
+      },
+      {
+        "ref": "chat-3221"
+      },
+      {
+        "ref": "chat-3345"
+      },
+      {
+        "ref": "chat-3346"
       }
     ]
   },
@@ -13581,6 +14685,21 @@
       },
       {
         "ref": "chat-2732"
+      },
+      {
+        "ref": "chat-3065"
+      },
+      {
+        "ref": "chat-3066"
+      },
+      {
+        "ref": "chat-3347"
+      },
+      {
+        "ref": "chat-3348"
+      },
+      {
+        "ref": "chat-3677"
       }
     ]
   },
@@ -13739,6 +14858,12 @@
       },
       {
         "ref": "chat-1512"
+      },
+      {
+        "ref": "chat-3222"
+      },
+      {
+        "ref": "chat-3472"
       }
     ]
   },
@@ -13898,6 +15023,18 @@
       },
       {
         "ref": "chat-2735"
+      },
+      {
+        "ref": "chat-3220"
+      },
+      {
+        "ref": "chat-3349"
+      },
+      {
+        "ref": "chat-3350"
+      },
+      {
+        "ref": "chat-3471"
       }
     ]
   },
@@ -13934,7 +15071,12 @@
       "今天不去",
       "nggak mau jalan keluar",
       "nggak jadi keluar",
-      "lagi males keluar"
+      "lagi males keluar",
+      "nggak bisa ikut",
+      "skip dulu deh",
+      "belum bisa ketemu",
+      "nggak dulu ya",
+      "lain kali aja ya"
     ],
     "options": [
       {
@@ -14179,6 +15321,18 @@
       },
       {
         "ref": "chat-1843"
+      },
+      {
+        "ref": "chat-3094"
+      },
+      {
+        "ref": "chat-3095"
+      },
+      {
+        "ref": "chat-3382"
+      },
+      {
+        "ref": "chat-3631"
       }
     ]
   },
@@ -14270,6 +15424,15 @@
       },
       {
         "ref": "chat-1535"
+      },
+      {
+        "ref": "chat-3195"
+      },
+      {
+        "ref": "chat-3549"
+      },
+      {
+        "ref": "chat-3684"
       }
     ]
   },
@@ -14364,6 +15527,12 @@
       },
       {
         "ref": "chat-2010"
+      },
+      {
+        "ref": "chat-3231"
+      },
+      {
+        "ref": "chat-3482"
       }
     ]
   },
@@ -14455,6 +15624,18 @@
       },
       {
         "ref": "chat-1413"
+      },
+      {
+        "ref": "chat-3110"
+      },
+      {
+        "ref": "chat-3111"
+      },
+      {
+        "ref": "chat-3112"
+      },
+      {
+        "ref": "chat-3523"
       }
     ]
   },
@@ -14732,6 +15913,15 @@
           "id": "Nggak usah merasa bersalah karena istirahat sehari. Kamu udah sering capek, wajar banget butuh jeda.",
           "zh": "不用因为歇了一天就自责呀，平时已经够拼了，允许自己偷懒一天很正常。"
         }
+      },
+      {
+        "ref": "chat-3113"
+      },
+      {
+        "ref": "chat-3114"
+      },
+      {
+        "ref": "chat-3524"
       }
     ]
   },
@@ -14759,7 +15949,10 @@
       "跑步",
       "撸铁",
       "打球",
-      "刚练完"
+      "刚练完",
+      "jogging pagi",
+      "lari sore",
+      "workout dulu"
     ],
     "options": [
       {
@@ -14803,6 +15996,15 @@
       },
       {
         "ref": "chat-1419"
+      },
+      {
+        "ref": "chat-3115"
+      },
+      {
+        "ref": "chat-3116"
+      },
+      {
+        "ref": "chat-3525"
       }
     ]
   },
@@ -14829,7 +16031,9 @@
       "买买买",
       "冲动消费",
       "剁手了",
-      "去商场"
+      "去商场",
+      "checkout keranjang",
+      "dapet diskon"
     ],
     "options": [
       {
@@ -15005,6 +16209,15 @@
           "zh": "听起来挺轻松的呀！要是今天时间赶，咱们另约个宽裕点的日子慢慢逛。",
           "id": "Kedengerannya seru! Kalau hari ini waktunya mepet, kita cari hari lain yang lebih santai aja ya."
         }
+      },
+      {
+        "ref": "chat-3117"
+      },
+      {
+        "ref": "chat-3118"
+      },
+      {
+        "ref": "chat-3526"
       }
     ]
   },
@@ -15036,9 +16249,13 @@
       "喝杯咖啡",
       "想喝拿铁",
       "去咖啡店",
-      "ngopi yuk",
       "pengen kopi",
-      "minum kopi dulu"
+      "minum kopi dulu",
+      "mau ngopi",
+      "butuh kopi",
+      "pengen es kopi",
+      "ngopi santai",
+      "kopi susu enak"
     ],
     "options": [
       {
@@ -15305,6 +16522,30 @@
           "id": "Senang banget diajak! Kalau hari ini lagi padat, kita atur pas sama-sama santai ya.",
           "zh": "开心你约我呀！要是今天赶不及，咱们挑个都轻松的时间慢慢喝。"
         }
+      },
+      {
+        "ref": "chat-3025"
+      },
+      {
+        "ref": "chat-3026"
+      },
+      {
+        "ref": "chat-3267"
+      },
+      {
+        "ref": "chat-3268"
+      },
+      {
+        "ref": "chat-3269"
+      },
+      {
+        "ref": "chat-3270"
+      },
+      {
+        "ref": "chat-3610"
+      },
+      {
+        "ref": "chat-3611"
       }
     ]
   },
@@ -15332,7 +16573,11 @@
       "宠物",
       "撸猫",
       "毛孩子",
-      "我家猫"
+      "我家猫",
+      "kucing lucu",
+      "anjing lucu",
+      "anabul gemes",
+      "peliharaan baru"
     ],
     "options": [
       {
@@ -15376,6 +16621,15 @@
       },
       {
         "ref": "chat-1473"
+      },
+      {
+        "ref": "chat-3119"
+      },
+      {
+        "ref": "chat-3120"
+      },
+      {
+        "ref": "chat-3527"
       }
     ]
   },
@@ -15406,7 +16660,11 @@
       "看剧",
       "追一部",
       "好看的剧",
-      "在追"
+      "在追",
+      "lagu enak nih",
+      "nonton netflix",
+      "rekomen film",
+      "series seru"
     ],
     "options": [
       {
@@ -15666,6 +16924,15 @@
           "id": "Kedengarannya seru banget! Kalau sekarang belum pas, kita simpan buat jadwal santai berikutnya.",
           "zh": "听着就很惬意呀！要是这会儿时间凑不上，咱们留到下次有空一起看。"
         }
+      },
+      {
+        "ref": "chat-3121"
+      },
+      {
+        "ref": "chat-3122"
+      },
+      {
+        "ref": "chat-3528"
       }
     ]
   },
@@ -15693,7 +16960,10 @@
       "出去玩",
       "去海边",
       "度假",
-      "想去旅行"
+      "想去旅行",
+      "rencana traveling",
+      "booking tiket",
+      "liburan akhir tahun"
     ],
     "options": [
       {
@@ -15749,6 +17019,15 @@
       },
       {
         "ref": "chat-1479"
+      },
+      {
+        "ref": "chat-3127"
+      },
+      {
+        "ref": "chat-3128"
+      },
+      {
+        "ref": "chat-3531"
       }
     ]
   },
@@ -15775,7 +17054,10 @@
       "换发型",
       "穿搭",
       "新衣服",
-      "打扮"
+      "打扮",
+      "habis cukur",
+      "model rambut baru",
+      "warna rambut baru"
     ],
     "options": [
       {
@@ -15837,6 +17119,12 @@
       },
       {
         "ref": "chat-1431"
+      },
+      {
+        "ref": "chat-3164"
+      },
+      {
+        "ref": "chat-3516"
       }
     ]
   },
@@ -15855,13 +17143,18 @@
       "macet",
       "macet banget",
       "macet parah",
-      "stuck di jalan",
       "nggak gerak",
       "堵车",
       "堵死了",
       "好堵",
       "一动不动",
-      "堵在路上"
+      "jalan macet",
+      "stuck macet",
+      "macet total",
+      "lalu lintas padat",
+      "kendaraan nggak gerak",
+      "macet banget parah",
+      "kena macet"
     ],
     "options": [
       {
@@ -15977,6 +17270,24 @@
       },
       {
         "ref": "chat-1584"
+      },
+      {
+        "ref": "chat-3021"
+      },
+      {
+        "ref": "chat-3022"
+      },
+      {
+        "ref": "chat-3277"
+      },
+      {
+        "ref": "chat-3278"
+      },
+      {
+        "ref": "chat-3279"
+      },
+      {
+        "ref": "chat-3608"
       }
     ]
   },
@@ -16153,6 +17464,9 @@
       },
       {
         "ref": "chat-2747"
+      },
+      {
+        "ref": "chat-3151"
       }
     ]
   },
@@ -16358,6 +17672,9 @@
       },
       {
         "ref": "chat-2738"
+      },
+      {
+        "ref": "chat-3150"
       }
     ]
   },
@@ -16388,7 +17705,12 @@
       "weekend mau kemana",
       "ada rencana weekend",
       "libur nanti ngapain",
-      "weekend kosong"
+      "weekend kosong",
+      "rencana sabtu",
+      "rencana minggu",
+      "sabtu mau kemana",
+      "minggu ngapain",
+      "weekend santai"
     ],
     "options": [
       {
@@ -16526,6 +17848,15 @@
       },
       {
         "ref": "chat-2019"
+      },
+      {
+        "ref": "chat-3129"
+      },
+      {
+        "ref": "chat-3130"
+      },
+      {
+        "ref": "chat-3532"
       }
     ]
   },
@@ -16550,7 +17881,11 @@
       "星期一",
       "不想上班",
       "周一综合症",
-      "又要上班"
+      "又要上班",
+      "benci senin",
+      "males senin",
+      "berat banget senin",
+      "hari senin mulai"
     ],
     "options": [
       {
@@ -16765,6 +18100,15 @@
       },
       {
         "ref": "chat-1300"
+      },
+      {
+        "ref": "chat-3132"
+      },
+      {
+        "ref": "chat-3133"
+      },
+      {
+        "ref": "chat-3533"
       }
     ]
   },
@@ -16789,7 +18133,11 @@
       "终于周五",
       "明天放假",
       "快周末了",
-      "星期五"
+      "星期五",
+      "tgif banget",
+      "jumat ceria",
+      "besok weekend nih",
+      "seneng udah jumat"
     ],
     "options": [
       {
@@ -16939,6 +18287,12 @@
       },
       {
         "ref": "chat-1290"
+      },
+      {
+        "ref": "chat-3131"
+      },
+      {
+        "ref": "chat-3534"
       }
     ]
   },
@@ -16963,9 +18317,9 @@
       "节日快乐",
       "新年快乐",
       "春节快乐",
-      "开斋节快乐",
       "假期愉快",
-      "回老家过节"
+      "selamat liburan",
+      "happy holiday"
     ],
     "options": [
       {
@@ -17006,6 +18360,12 @@
       },
       {
         "ref": "chat-1740"
+      },
+      {
+        "ref": "chat-3179"
+      },
+      {
+        "ref": "chat-3535"
       }
     ]
   },
@@ -17031,7 +18391,10 @@
       "我生日",
       "生日快乐",
       "长一岁",
-      "我的生日"
+      "我的生日",
+      "hari ulang tahun",
+      "happy birthday ya",
+      "selamat ultah"
     ],
     "options": [
       {
@@ -17126,6 +18489,12 @@
       },
       {
         "ref": "chat-1745"
+      },
+      {
+        "ref": "chat-3178"
+      },
+      {
+        "ref": "chat-3536"
       }
     ]
   },
@@ -17156,7 +18525,11 @@
       "真不好意思",
       "bukan sengaja",
       "aku salah deh",
-      "jangan marah ya"
+      "jangan marah ya",
+      "maaf ya tadi",
+      "sori banget",
+      "minta maaf ya",
+      "beneran minta maaf"
     ],
     "options": [
       {
@@ -17221,6 +18594,15 @@
       },
       {
         "ref": "chat-1823"
+      },
+      {
+        "ref": "chat-3097"
+      },
+      {
+        "ref": "chat-3476"
+      },
+      {
+        "ref": "chat-3633"
       }
     ]
   },
@@ -17247,7 +18629,9 @@
       "误会解开了",
       "冷静下来了",
       "冷战后",
-      "吵架后"
+      "吵架后",
+      "damai ya kita",
+      "aku nggak mau marahan"
     ],
     "options": [
       {
@@ -17321,6 +18705,15 @@
       },
       {
         "ref": "chat-1827"
+      },
+      {
+        "ref": "chat-3098"
+      },
+      {
+        "ref": "chat-3477"
+      },
+      {
+        "ref": "chat-3634"
       }
     ]
   },
@@ -17345,7 +18738,10 @@
       "听语音",
       "语音消息",
       "声音难听",
-      "发条语音"
+      "发条语音",
+      "kirim vn nih",
+      "dengerin vn aku",
+      "lagi rekam vn"
     ],
     "options": [
       {
@@ -17392,6 +18788,12 @@
       },
       {
         "ref": "chat-1721"
+      },
+      {
+        "ref": "chat-3180"
+      },
+      {
+        "ref": "chat-3537"
       }
     ]
   },
@@ -17429,7 +18831,9 @@
       "手机开静音",
       "没听到响",
       "di silent",
-      "tidak kedengaran"
+      "tidak kedengaran",
+      "ada missed call",
+      "tadi nelpon ya"
     ],
     "options": [
       {
@@ -17769,6 +19173,15 @@
           "id": "Santai ya, nggak usah merasa bersalah. Aku ngerti kok kalau lagi sibuk.",
           "zh": "真不用道歉呀，谁都有不方便接电话的时候，别有心理负担。"
         }
+      },
+      {
+        "ref": "chat-3181"
+      },
+      {
+        "ref": "chat-3538"
+      },
+      {
+        "ref": "chat-3686"
       }
     ]
   },
@@ -17793,7 +19206,11 @@
       "语音聊天",
       "连麦",
       "想听你声音",
-      "方便打电话吗"
+      "方便打电话吗",
+      "telponan yuk",
+      "mau call nggak",
+      "telepon sebentar yuk",
+      "video call yuk"
     ],
     "options": [
       {
@@ -17960,6 +19377,15 @@
       },
       {
         "ref": "chat-2741"
+      },
+      {
+        "ref": "chat-3182"
+      },
+      {
+        "ref": "chat-3539"
+      },
+      {
+        "ref": "chat-3685"
       }
     ]
   },
@@ -18100,6 +19526,12 @@
       },
       {
         "ref": "chat-1596"
+      },
+      {
+        "ref": "chat-3161"
+      },
+      {
+        "ref": "chat-3520"
       }
     ]
   },
@@ -18235,6 +19667,12 @@
       },
       {
         "ref": "chat-1785"
+      },
+      {
+        "ref": "chat-3160"
+      },
+      {
+        "ref": "chat-3521"
       }
     ]
   },
@@ -18370,6 +19808,18 @@
           "id": "Kamu udah siapin semuanya dengan baik. Semoga lancar ya, aku doain hasilnya sesuai harapanmu.",
           "zh": "加油呀，相信你自己的准备，祝你面试顺利！"
         }
+      },
+      {
+        "ref": "chat-3054"
+      },
+      {
+        "ref": "chat-3055"
+      },
+      {
+        "ref": "chat-3323"
+      },
+      {
+        "ref": "chat-3324"
       }
     ]
   },
@@ -18455,6 +19905,15 @@
       },
       {
         "ref": "chat-1795"
+      },
+      {
+        "ref": "chat-3052"
+      },
+      {
+        "ref": "chat-3053"
+      },
+      {
+        "ref": "chat-3519"
       }
     ]
   },
@@ -18481,7 +19940,12 @@
       "撒娇",
       "撩我",
       "太甜了",
-      "心动了"
+      "心动了",
+      "baper nih",
+      "salting banget",
+      "salah tingkah",
+      "gemes banget kamu",
+      "manis banget sih"
     ],
     "options": [
       {
@@ -18620,6 +20084,33 @@
       },
       {
         "ref": "chat-2744"
+      },
+      {
+        "ref": "chat-3059"
+      },
+      {
+        "ref": "chat-3060"
+      },
+      {
+        "ref": "chat-3336"
+      },
+      {
+        "ref": "chat-3337"
+      },
+      {
+        "ref": "chat-3338"
+      },
+      {
+        "ref": "chat-3443"
+      },
+      {
+        "ref": "chat-3444"
+      },
+      {
+        "ref": "chat-3596"
+      },
+      {
+        "ref": "chat-3597"
       }
     ]
   },
@@ -18700,6 +20191,12 @@
       },
       {
         "ref": "chat-1008"
+      },
+      {
+        "ref": "chat-3223"
+      },
+      {
+        "ref": "chat-3473"
       }
     ]
   },
@@ -19023,6 +20520,12 @@
           "zh": "开心你想到叫我呀！如果今天走不开，咱们周末挑个舒服的时段一起去。",
           "id": "Seneng deh diajakin keluar! Kalau hari ini belum sempat, kita atur pas weekend nanti aja ya."
         }
+      },
+      {
+        "ref": "chat-3192"
+      },
+      {
+        "ref": "chat-3542"
       }
     ]
   },
@@ -19144,6 +20647,15 @@
       },
       {
         "ref": "chat-1635"
+      },
+      {
+        "ref": "chat-3134"
+      },
+      {
+        "ref": "chat-3135"
+      },
+      {
+        "ref": "chat-3406"
       }
     ]
   },
@@ -19169,7 +20681,11 @@
       "hp lowbat",
       "lowbat banget",
       "cas hp dulu",
-      "mau mati hpnya"
+      "mau mati hpnya",
+      "baterai sekarat",
+      "batre 1 persen",
+      "charger ketinggalan",
+      "hp mau mati"
     ],
     "options": [
       {
@@ -19266,6 +20782,12 @@
       },
       {
         "ref": "chat-1640"
+      },
+      {
+        "ref": "chat-3168"
+      },
+      {
+        "ref": "chat-3570"
       }
     ]
   },
@@ -19297,7 +20819,11 @@
       "lagi belajar",
       "stres kuliah",
       "capek belajar",
-      "skripsi bikin pusing"
+      "skripsi bikin pusing",
+      "tugas kuliah numpuk",
+      "revisi skripsi",
+      "ujian besok pagi",
+      "capek ngerjain tugas"
     ],
     "options": [
       {
@@ -19394,6 +20920,12 @@
       },
       {
         "ref": "chat-1602"
+      },
+      {
+        "ref": "chat-3172"
+      },
+      {
+        "ref": "chat-3564"
       }
     ]
   },
@@ -19421,7 +20953,10 @@
       "makan bareng ortu",
       "makan di rumah",
       "kumpul keluarga",
-      "dinner keluarga"
+      "dinner keluarga",
+      "makan malam keluarga",
+      "acara keluarga",
+      "kumpul sama ortu"
     ],
     "options": [
       {
@@ -19536,6 +21071,12 @@
       },
       {
         "ref": "chat-2039"
+      },
+      {
+        "ref": "chat-3177"
+      },
+      {
+        "ref": "chat-3569"
       }
     ]
   },
@@ -19562,7 +21103,11 @@
       "lagi pindahan",
       "beres-beres rumah",
       "pindah rumah",
-      "packing barang"
+      "packing barang",
+      "beresin kardus",
+      "angkat barang",
+      "kosan baru",
+      "pindahan kamar"
     ],
     "options": [
       {
@@ -19660,6 +21205,12 @@
       },
       {
         "ref": "chat-1608"
+      },
+      {
+        "ref": "chat-3170"
+      },
+      {
+        "ref": "chat-3562"
       }
     ]
   },
@@ -19685,7 +21236,11 @@
       "车抛锚了",
       "ke bengkel",
       "mobil rusak",
-      "ban kempes"
+      "ban kempes",
+      "ban kempes parah",
+      "mesin mati",
+      "rantai putus",
+      "mogok di jalan"
     ],
     "options": [
       {
@@ -19782,6 +21337,12 @@
       },
       {
         "ref": "chat-1614"
+      },
+      {
+        "ref": "chat-3169"
+      },
+      {
+        "ref": "chat-3561"
       }
     ],
     "safety": true
@@ -19809,7 +21370,11 @@
       "看现场演出",
       "dapat tiket konser",
       "nonton live music",
-      "lagi di konser"
+      "lagi di konser",
+      "tiket konser aman",
+      "antre konser",
+      "festival musik",
+      "konser malam ini"
     ],
     "options": [
       {
@@ -19910,6 +21475,12 @@
       },
       {
         "ref": "chat-1437"
+      },
+      {
+        "ref": "chat-3171"
+      },
+      {
+        "ref": "chat-3563"
       }
     ]
   },
@@ -19935,7 +21506,11 @@
       "看书放松",
       "lagi baca buku",
       "baca komik",
-      "sambil baca"
+      "sambil baca",
+      "lagi baca",
+      "baca buku seru",
+      "suka baca novel",
+      "hampir tamat buku"
     ],
     "options": [
       {
@@ -20036,6 +21611,15 @@
       },
       {
         "ref": "chat-1443"
+      },
+      {
+        "ref": "chat-3123"
+      },
+      {
+        "ref": "chat-3124"
+      },
+      {
+        "ref": "chat-3529"
       }
     ]
   },
@@ -20060,7 +21644,11 @@
       "lagi mabar",
       "main ml",
       "main pubg",
-      "mabar yuk"
+      "mabar yuk",
+      "push rank dulu",
+      "main mobile legend",
+      "main valo",
+      "mabar bentar"
     ],
     "options": [
       {
@@ -20268,6 +21856,15 @@
           "id": "Wah pengen banget ikutan, tapi kalau aku lagi belum sempat, kita jadwalkan nanti malam atau besok ya.",
           "zh": "挺想跟你一起玩的！要是这会儿刚好走不开，咱们晚点或者明天约一把。"
         }
+      },
+      {
+        "ref": "chat-3125"
+      },
+      {
+        "ref": "chat-3126"
+      },
+      {
+        "ref": "chat-3530"
       }
     ]
   },
@@ -20296,7 +21893,11 @@
       "jangan chat lagi",
       "jangan hubungi lagi",
       "jangan cari aku",
-      "jangan ganggu lagi"
+      "jangan ganggu lagi",
+      "stop hubungi aku",
+      "jangan kontak lagi",
+      "hapus nomorku",
+      "kita putus kontak"
     ],
     "options": [
       {
@@ -20420,6 +22021,12 @@
       },
       {
         "ref": "chat-1844"
+      },
+      {
+        "ref": "chat-3227"
+      },
+      {
+        "ref": "chat-3385"
       }
     ]
   },
@@ -20438,13 +22045,17 @@
       "baru selesai shift malam",
       "habis shift malam",
       "kelar shift malam",
-      "刚下夜班",
       "刚结束夜班",
       "夜班结束了",
       "上完夜班了",
       "下大夜了",
       "夜班终于完",
-      "udah pulang shift malam"
+      "udah pulang shift malam",
+      "kelar shift malem",
+      "beres shift malam",
+      "shift malam selesai",
+      "akhirnya pagi juga",
+      "udah keluar shift malam"
     ],
     "options": [
       {
@@ -20602,6 +22213,21 @@
           "id": "Sip, nggak perlu balas pesan ini. Nanti kalau udah bangun dan seger baru cerita lagi.",
           "zh": "收到，这条不用回。等你睡醒精力回来了再说。"
         }
+      },
+      {
+        "ref": "chat-3040"
+      },
+      {
+        "ref": "chat-3041"
+      },
+      {
+        "ref": "chat-3297"
+      },
+      {
+        "ref": "chat-3298"
+      },
+      {
+        "ref": "chat-3299"
       }
     ]
   },
@@ -20629,7 +22255,10 @@
       "今年没加薪",
       "belum naik gaji",
       "gaji belum naik",
-      "gaji masih sama"
+      "gaji masih sama",
+      "gaji nggak naik",
+      "tahun ini zonk",
+      "gak ada kenaikan gaji"
     ],
     "options": [
       {
@@ -20742,6 +22371,12 @@
       },
       {
         "ref": "chat-2749"
+      },
+      {
+        "ref": "chat-3174"
+      },
+      {
+        "ref": "chat-3566"
       }
     ]
   },
@@ -20770,7 +22405,10 @@
       "ujian gagal",
       "nggak lulus ujian",
       "nilai jelek",
-      "nilainya turun"
+      "nilainya turun",
+      "nilai jelek banget",
+      "remedial lagi",
+      "ujian nggak lolos"
     ],
     "options": [
       {
@@ -20877,6 +22515,12 @@
       },
       {
         "ref": "chat-1805"
+      },
+      {
+        "ref": "chat-3173"
+      },
+      {
+        "ref": "chat-3565"
       }
     ]
   },
@@ -20902,7 +22546,10 @@
       "还是原岗位",
       "belum naik jabatan",
       "tidak jadi promosi",
-      "masih posisi lama"
+      "masih posisi lama",
+      "nggak naik jabatan",
+      "promosi batal",
+      "tetap di posisi sama"
     ],
     "options": [
       {
@@ -20990,6 +22637,12 @@
       },
       {
         "ref": "chat-1810"
+      },
+      {
+        "ref": "chat-3175"
+      },
+      {
+        "ref": "chat-3567"
       }
     ]
   },
@@ -21019,7 +22672,10 @@
       "没工作",
       "lagi nganggur",
       "belum dapat kerja",
-      "habis resign"
+      "habis resign",
+      "cari kerja susah",
+      "ditolak interview",
+      "masih nganggur nih"
     ],
     "options": [
       {
@@ -21109,6 +22765,12 @@
       },
       {
         "ref": "chat-1815"
+      },
+      {
+        "ref": "chat-3176"
+      },
+      {
+        "ref": "chat-3568"
       }
     ]
   },
@@ -21121,14 +22783,12 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
-      "刚加上",
       "刚加好友",
       "刚加微信",
-      "baru add",
       "baru save nomor",
       "baru simpan kontak",
       "baru berteman",
@@ -21139,7 +22799,11 @@
       "baru kenal",
       "baru save kontak",
       "baru add kamu",
-      "baru mulai chat"
+      "baru mulai chat",
+      "salam kenal ya",
+      "baru kenalan",
+      "senang kenal kamu",
+      "kenalan yuk"
     ],
     "options": [
       {
@@ -21195,6 +22859,21 @@
       },
       {
         "ref": "chat-2565"
+      },
+      {
+        "ref": "chat-3077"
+      },
+      {
+        "ref": "chat-3078"
+      },
+      {
+        "ref": "chat-3364"
+      },
+      {
+        "ref": "chat-3365"
+      },
+      {
+        "ref": "chat-3621"
       }
     ]
   },
@@ -21207,8 +22886,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "嗯",
@@ -21222,7 +22901,12 @@
       "cuma dibales ok",
       "dibales singkat",
       "chatnya kering",
-      "bingung mau balas apa"
+      "bingung mau balas apa",
+      "bales singkat banget",
+      "cuma jawab iya",
+      "cuma jawab ok",
+      "balesnya dingin",
+      "kayak males bales"
     ],
     "options": [
       {
@@ -21278,6 +22962,24 @@
       },
       {
         "ref": "chat-2571"
+      },
+      {
+        "ref": "chat-3071"
+      },
+      {
+        "ref": "chat-3072"
+      },
+      {
+        "ref": "chat-3356"
+      },
+      {
+        "ref": "chat-3357"
+      },
+      {
+        "ref": "chat-3424"
+      },
+      {
+        "ref": "chat-3618"
       }
     ]
   },
@@ -21290,8 +22992,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "很久没联系",
@@ -21303,7 +23005,11 @@
       "lama nggak ngobrol",
       "lama banget nih",
       "apa kabar lama",
-      "kangen ngobrol"
+      "kangen ngobrol",
+      "lama nggak ketemu",
+      "lama banget gak chat",
+      "udah lama nggak kabar",
+      "kangen masa ngobrol"
     ],
     "options": [
       {
@@ -21359,6 +23065,21 @@
       },
       {
         "ref": "chat-2577"
+      },
+      {
+        "ref": "chat-3073"
+      },
+      {
+        "ref": "chat-3074"
+      },
+      {
+        "ref": "chat-3360"
+      },
+      {
+        "ref": "chat-3361"
+      },
+      {
+        "ref": "chat-3619"
       }
     ]
   },
@@ -21371,8 +23092,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "跟你说件小事",
@@ -21453,6 +23174,18 @@
       },
       {
         "ref": "chat-2583"
+      },
+      {
+        "ref": "chat-3103"
+      },
+      {
+        "ref": "chat-3104"
+      },
+      {
+        "ref": "chat-3105"
+      },
+      {
+        "ref": "chat-3106"
       }
     ]
   },
@@ -21465,8 +23198,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "我厉害吧",
@@ -21481,7 +23214,11 @@
       "akhirnya beres",
       "berhasil nih",
       "bangga banget",
-      "akhirnya kelar"
+      "akhirnya kelar",
+      "akhirnya sukses",
+      "berhasil juga nih",
+      "menang nih",
+      "pencapaian hari ini"
     ],
     "options": [
       {
@@ -21537,6 +23274,21 @@
       },
       {
         "ref": "chat-2589"
+      },
+      {
+        "ref": "chat-3088"
+      },
+      {
+        "ref": "chat-3089"
+      },
+      {
+        "ref": "chat-3386"
+      },
+      {
+        "ref": "chat-3387"
+      },
+      {
+        "ref": "chat-3635"
       }
     ]
   },
@@ -21549,8 +23301,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "今天好倒霉",
@@ -21623,6 +23375,12 @@
       },
       {
         "ref": "chat-2595"
+      },
+      {
+        "ref": "chat-3159"
+      },
+      {
+        "ref": "chat-3522"
       }
     ]
   },
@@ -21635,8 +23393,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "你怎么不主动找我",
@@ -21750,6 +23508,12 @@
       },
       {
         "ref": "chat-2754"
+      },
+      {
+        "ref": "chat-3215"
+      },
+      {
+        "ref": "chat-3467"
       }
     ]
   },
@@ -21762,8 +23526,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "今天见面好开心",
@@ -21842,6 +23606,15 @@
       },
       {
         "ref": "chat-2757"
+      },
+      {
+        "ref": "chat-3194"
+      },
+      {
+        "ref": "chat-3548"
+      },
+      {
+        "ref": "chat-3683"
       }
     ]
   },
@@ -21854,8 +23627,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "什么时候见面",
@@ -21870,7 +23643,12 @@
       "出来坐坐吧",
       "什么时候有空见面",
       "ketemu langsung yuk",
-      "kapan bisa ketemu"
+      "kapan bisa ketemu",
+      "ketemuan langsung",
+      "kapan kita jalan",
+      "mau ketemu kamu",
+      "ayo jalan bareng",
+      "kapan bisa jalan"
     ],
     "options": [
       {
@@ -22016,6 +23794,24 @@
       },
       {
         "ref": "chat-2760"
+      },
+      {
+        "ref": "chat-3079"
+      },
+      {
+        "ref": "chat-3080"
+      },
+      {
+        "ref": "chat-3366"
+      },
+      {
+        "ref": "chat-3367"
+      },
+      {
+        "ref": "chat-3426"
+      },
+      {
+        "ref": "chat-3622"
       }
     ]
   },
@@ -22028,8 +23824,8 @@
     "safety": false,
     "targetRewards": [
       "understanding",
-      "warmth",
-      "playful"
+      "attention",
+      "joy"
     ],
     "keys": [
       "看我新衣服",
@@ -22101,6 +23897,12 @@
       },
       {
         "ref": "chat-2619"
+      },
+      {
+        "ref": "chat-3165"
+      },
+      {
+        "ref": "chat-3515"
       }
     ]
   },
@@ -22178,6 +23980,12 @@
       },
       {
         "ref": "chat-2124"
+      },
+      {
+        "ref": "chat-3200"
+      },
+      {
+        "ref": "chat-3456"
       }
     ]
   },
@@ -22249,6 +24057,15 @@
       },
       {
         "ref": "chat-2139"
+      },
+      {
+        "ref": "chat-3196"
+      },
+      {
+        "ref": "chat-3451"
+      },
+      {
+        "ref": "chat-3452"
       }
     ]
   },
@@ -22320,6 +24137,12 @@
       },
       {
         "ref": "chat-2154"
+      },
+      {
+        "ref": "chat-3197"
+      },
+      {
+        "ref": "chat-3453"
       }
     ]
   },
@@ -22391,6 +24214,12 @@
       },
       {
         "ref": "chat-2169"
+      },
+      {
+        "ref": "chat-3198"
+      },
+      {
+        "ref": "chat-3454"
       }
     ]
   },
@@ -22462,6 +24291,12 @@
       },
       {
         "ref": "chat-2184"
+      },
+      {
+        "ref": "chat-3199"
+      },
+      {
+        "ref": "chat-3455"
       }
     ]
   },
@@ -22485,7 +24320,11 @@
       "ngopi bareng yuk",
       "minum boba bareng",
       "nongkrong di cafe yuk",
-      "ajak ngopi"
+      "ajak ngopi",
+      "minum kopi bareng",
+      "ngopi kapan yuk",
+      "ayo ke kafe",
+      "teh sore yuk"
     ],
     "options": [
       {
@@ -22532,6 +24371,15 @@
       },
       {
         "ref": "chat-2199"
+      },
+      {
+        "ref": "chat-3188"
+      },
+      {
+        "ref": "chat-3427"
+      },
+      {
+        "ref": "chat-3623"
       }
     ]
   },
@@ -22555,7 +24403,10 @@
       "nonton bareng yuk",
       "ke pameran bareng",
       "nonton bioskop bareng",
-      "ajak nonton"
+      "ajak nonton",
+      "ke bioskop yuk",
+      "nonton film yuk",
+      "film baru yuk"
     ],
     "options": [
       {
@@ -22602,6 +24453,15 @@
       },
       {
         "ref": "chat-2214"
+      },
+      {
+        "ref": "chat-3189"
+      },
+      {
+        "ref": "chat-3428"
+      },
+      {
+        "ref": "chat-3624"
       }
     ]
   },
@@ -22639,7 +24499,10 @@
       "出门散步",
       "jalan santai",
       "ke taman yuk",
-      "cari angin"
+      "cari angin",
+      "cari udara sore",
+      "jalan kaki bareng",
+      "keliling santai yuk"
     ],
     "options": [
       {
@@ -22686,6 +24549,15 @@
       },
       {
         "ref": "chat-2229"
+      },
+      {
+        "ref": "chat-3190"
+      },
+      {
+        "ref": "chat-3429"
+      },
+      {
+        "ref": "chat-3625"
       }
     ]
   },
@@ -22756,6 +24628,12 @@
       },
       {
         "ref": "chat-2244"
+      },
+      {
+        "ref": "chat-3191"
+      },
+      {
+        "ref": "chat-3543"
       }
     ]
   },
@@ -22841,6 +24719,15 @@
       },
       {
         "ref": "chat-2720"
+      },
+      {
+        "ref": "chat-3183"
+      },
+      {
+        "ref": "chat-3544"
+      },
+      {
+        "ref": "chat-3687"
       }
     ]
   },
@@ -22914,6 +24801,15 @@
       },
       {
         "ref": "chat-2274"
+      },
+      {
+        "ref": "chat-3186"
+      },
+      {
+        "ref": "chat-3545"
+      },
+      {
+        "ref": "chat-3690"
       }
     ]
   },
@@ -22945,7 +24841,11 @@
       "突然害羞",
       "gugup banget ketemu",
       "agak grogi ketemu",
-      "malu mau ketemu"
+      "malu mau ketemu",
+      "gugup banget nih",
+      "deg degan banget",
+      "grogi pertama ketemu",
+      "takut canggung pas ketemu"
     ],
     "options": [
       {
@@ -23007,6 +24907,18 @@
       },
       {
         "ref": "chat-2715"
+      },
+      {
+        "ref": "chat-3084"
+      },
+      {
+        "ref": "chat-3380"
+      },
+      {
+        "ref": "chat-3381"
+      },
+      {
+        "ref": "chat-3630"
       }
     ]
   },
@@ -23097,6 +25009,9 @@
       },
       {
         "ref": "chat-2304"
+      },
+      {
+        "ref": "chat-3085"
       }
     ]
   },
@@ -23172,6 +25087,15 @@
       },
       {
         "ref": "chat-2319"
+      },
+      {
+        "ref": "chat-3068"
+      },
+      {
+        "ref": "chat-3421"
+      },
+      {
+        "ref": "chat-3680"
       }
     ]
   },
@@ -23242,6 +25166,15 @@
       },
       {
         "ref": "chat-2334"
+      },
+      {
+        "ref": "chat-3193"
+      },
+      {
+        "ref": "chat-3547"
+      },
+      {
+        "ref": "chat-3682"
       }
     ]
   },
@@ -23313,6 +25246,12 @@
       },
       {
         "ref": "chat-2349"
+      },
+      {
+        "ref": "chat-3202"
+      },
+      {
+        "ref": "chat-3458"
       }
     ]
   },
@@ -23384,6 +25323,12 @@
       },
       {
         "ref": "chat-2364"
+      },
+      {
+        "ref": "chat-3203"
+      },
+      {
+        "ref": "chat-3459"
       }
     ]
   },
@@ -23455,6 +25400,12 @@
       },
       {
         "ref": "chat-2379"
+      },
+      {
+        "ref": "chat-3204"
+      },
+      {
+        "ref": "chat-3460"
       }
     ]
   },
@@ -23526,6 +25477,12 @@
       },
       {
         "ref": "chat-2394"
+      },
+      {
+        "ref": "chat-3205"
+      },
+      {
+        "ref": "chat-3461"
       }
     ]
   },
@@ -23597,6 +25554,12 @@
       },
       {
         "ref": "chat-2409"
+      },
+      {
+        "ref": "chat-3067"
+      },
+      {
+        "ref": "chat-3679"
       }
     ]
   },
@@ -23668,6 +25631,18 @@
       },
       {
         "ref": "chat-2424"
+      },
+      {
+        "ref": "chat-3206"
+      },
+      {
+        "ref": "chat-3351"
+      },
+      {
+        "ref": "chat-3352"
+      },
+      {
+        "ref": "chat-3678"
       }
     ]
   },
@@ -23738,6 +25713,18 @@
       },
       {
         "ref": "chat-2439"
+      },
+      {
+        "ref": "chat-3207"
+      },
+      {
+        "ref": "chat-3388"
+      },
+      {
+        "ref": "chat-3389"
+      },
+      {
+        "ref": "chat-3462"
       }
     ]
   },
@@ -23808,6 +25795,12 @@
       },
       {
         "ref": "chat-2454"
+      },
+      {
+        "ref": "chat-3208"
+      },
+      {
+        "ref": "chat-3463"
       }
     ]
   },
@@ -23878,6 +25871,12 @@
       },
       {
         "ref": "chat-2469"
+      },
+      {
+        "ref": "chat-3209"
+      },
+      {
+        "ref": "chat-3464"
       }
     ]
   },
@@ -23948,6 +25947,15 @@
       },
       {
         "ref": "chat-2484"
+      },
+      {
+        "ref": "chat-3210"
+      },
+      {
+        "ref": "chat-3420"
+      },
+      {
+        "ref": "chat-3681"
       }
     ]
   },
@@ -24018,6 +26026,12 @@
       },
       {
         "ref": "chat-2499"
+      },
+      {
+        "ref": "chat-3211"
+      },
+      {
+        "ref": "chat-3465"
       }
     ]
   },
@@ -24143,6 +26157,15 @@
       },
       {
         "ref": "chat-2762"
+      },
+      {
+        "ref": "chat-3212"
+      },
+      {
+        "ref": "chat-3358"
+      },
+      {
+        "ref": "chat-3359"
       }
     ]
   },
@@ -24271,6 +26294,12 @@
       },
       {
         "ref": "chat-2765"
+      },
+      {
+        "ref": "chat-3213"
+      },
+      {
+        "ref": "chat-3423"
       }
     ]
   },
@@ -24399,6 +26428,12 @@
       },
       {
         "ref": "chat-2768"
+      },
+      {
+        "ref": "chat-3214"
+      },
+      {
+        "ref": "chat-3466"
       }
     ]
   },
@@ -24426,7 +26461,11 @@
       "baru muncul lagi",
       "tiba-tiba ngechat lagi",
       "hilang terus muncul",
-      "lama ngilang baru chat"
+      "lama ngilang baru chat",
+      "muncul lagi nih",
+      "baru nongol lagi",
+      "maaf lama hilang",
+      "hai muncul lagi"
     ],
     "options": [
       {
@@ -24527,6 +26566,21 @@
       },
       {
         "ref": "chat-2771"
+      },
+      {
+        "ref": "chat-3075"
+      },
+      {
+        "ref": "chat-3076"
+      },
+      {
+        "ref": "chat-3362"
+      },
+      {
+        "ref": "chat-3363"
+      },
+      {
+        "ref": "chat-3620"
       }
     ]
   },
@@ -24542,14 +26596,12 @@
       "joy"
     ],
     "keys": [
-      "几点见面",
       "我们定几点",
       "什么时候碰面",
       "几点方便出来",
       "几点钟见面合适",
       "大约几点见",
       "几点碰头合适",
-      "ketemu jam berapa",
       "enaknya jam berapa ketemu",
       "jam berapa kita ketemuan",
       "mau ketemu jam berapa",
@@ -24605,6 +26657,18 @@
       },
       {
         "ref": "chat-2630"
+      },
+      {
+        "ref": "chat-3184"
+      },
+      {
+        "ref": "chat-3368"
+      },
+      {
+        "ref": "chat-3369"
+      },
+      {
+        "ref": "chat-3688"
       }
     ]
   },
@@ -24620,14 +26684,12 @@
       "joy"
     ],
     "keys": [
-      "约在哪里",
       "在哪里见面",
       "去哪儿见面",
       "我们约哪个地方",
       "选哪里碰面",
       "去哪家店见",
       "约在什么地方",
-      "di mana ketemunya",
       "ketemuan di mana enaknya",
       "mau ketemu di mana",
       "tempat ketemunya di mana",
@@ -24692,6 +26754,18 @@
       },
       {
         "ref": "chat-2642"
+      },
+      {
+        "ref": "chat-3185"
+      },
+      {
+        "ref": "chat-3370"
+      },
+      {
+        "ref": "chat-3371"
+      },
+      {
+        "ref": "chat-3689"
       }
     ]
   },
@@ -24718,7 +26792,11 @@
       "bentar lagi nyampe maaf telat",
       "kayaknya telat dikit ya",
       "terjebak macet otw ketemu",
-      "tunggu bentar ya agak telat"
+      "tunggu bentar ya agak telat",
+      "aku telat dikit",
+      "macet jadi telat",
+      "kayaknya telat",
+      "maaf telat sedikit"
     ],
     "options": [
       {
@@ -24753,6 +26831,18 @@
       },
       {
         "ref": "chat-2653"
+      },
+      {
+        "ref": "chat-3086"
+      },
+      {
+        "ref": "chat-3376"
+      },
+      {
+        "ref": "chat-3377"
+      },
+      {
+        "ref": "chat-3628"
       }
     ]
   },
@@ -24786,7 +26876,11 @@
       "周末补上",
       "ganti waktu",
       "lain waktu ya",
-      "minggu depan aja"
+      "minggu depan aja",
+      "ganti hari lain",
+      "reschedule dulu",
+      "geser minggu depan",
+      "minggu depan aja ya"
     ],
     "options": [
       {
@@ -24824,6 +26918,18 @@
       },
       {
         "ref": "chat-2665"
+      },
+      {
+        "ref": "chat-3087"
+      },
+      {
+        "ref": "chat-3378"
+      },
+      {
+        "ref": "chat-3379"
+      },
+      {
+        "ref": "chat-3629"
       }
     ]
   },
@@ -24869,7 +26975,11 @@
       "agak ragu",
       "pikir dulu ya",
       "cek jadwal",
-      "nanti kabari"
+      "nanti kabari",
+      "belum tau nih",
+      "mungkin bisa",
+      "masih ragu sih",
+      "tunggu kabar ya"
     ],
     "options": [
       {
@@ -24907,6 +27017,18 @@
       },
       {
         "ref": "chat-2677"
+      },
+      {
+        "ref": "chat-3083"
+      },
+      {
+        "ref": "chat-3374"
+      },
+      {
+        "ref": "chat-3375"
+      },
+      {
+        "ref": "chat-3627"
       }
     ]
   },
@@ -24945,7 +27067,12 @@
       "aku kosong",
       "gas aja",
       "boleh banget",
-      "oke gas"
+      "oke gas",
+      "ayo banget",
+      "gaskeun",
+      "oke siap ikut",
+      "mau dong",
+      "deal ya fix"
     ],
     "options": [
       {
@@ -24980,6 +27107,21 @@
       },
       {
         "ref": "chat-2688"
+      },
+      {
+        "ref": "chat-3081"
+      },
+      {
+        "ref": "chat-3082"
+      },
+      {
+        "ref": "chat-3372"
+      },
+      {
+        "ref": "chat-3373"
+      },
+      {
+        "ref": "chat-3626"
       }
     ]
   },
@@ -25053,6 +27195,2034 @@
       },
       {
         "ref": "chat-2700"
+      },
+      {
+        "ref": "chat-3187"
+      },
+      {
+        "ref": "chat-3546"
+      },
+      {
+        "ref": "chat-3691"
+      }
+    ]
+  },
+  {
+    "id": "crave_specific_food",
+    "name": "想吃某种具体食物",
+    "sceneType": "normal",
+    "priority": 90,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy",
+      "participation"
+    ],
+    "keys": [
+      "ngidam banget",
+      "pengen bakso",
+      "pengen seblak",
+      "pengen mie ayam",
+      "pengen nasi goreng",
+      "pengen sate",
+      "pengen sushi",
+      "pengen ramen",
+      "pengen dimsum",
+      "pengen es krim",
+      "pengen ayam geprek",
+      "lagi ngidam",
+      "kepengen makan bakso",
+      "kepengen mie",
+      "pengen makan pedes",
+      "pengen yang manis",
+      "想吃火锅",
+      "想吃烧烤",
+      "想吃拉面",
+      "想吃炸鸡",
+      "想吃奶茶"
+    ],
+    "options": [
+      {
+        "ref": "chat-2772"
+      },
+      {
+        "ref": "chat-2773"
+      },
+      {
+        "ref": "chat-2774"
+      },
+      {
+        "ref": "chat-2775"
+      },
+      {
+        "ref": "chat-2776"
+      },
+      {
+        "ref": "chat-2777"
+      },
+      {
+        "ref": "chat-2778"
+      },
+      {
+        "ref": "chat-2779"
+      },
+      {
+        "ref": "chat-2780"
+      },
+      {
+        "ref": "chat-3245"
+      },
+      {
+        "ref": "chat-3246"
+      },
+      {
+        "ref": "chat-3247"
+      },
+      {
+        "ref": "chat-3248"
+      },
+      {
+        "ref": "chat-3249"
+      },
+      {
+        "ref": "chat-3404"
+      },
+      {
+        "ref": "chat-3408"
+      },
+      {
+        "ref": "chat-3638"
+      },
+      {
+        "ref": "chat-3639"
+      }
+    ]
+  },
+  {
+    "id": "not_had_time_to_eat",
+    "name": "还没来得及吃饭",
+    "sceneType": "normal",
+    "priority": 94,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "participation"
+    ],
+    "keys": [
+      "belum sempat makan",
+      "belum sempet makan",
+      "belum sempet sarapan",
+      "belum sempat sarapan",
+      "belum sempet makan siang",
+      "gak sempet makan",
+      "nggak sempat makan",
+      "gak sempat sarapan",
+      "kejar deadline belum makan",
+      "sibuk banget belum makan",
+      "dari pagi belum makan",
+      "belum ada waktu makan",
+      "还没来得及吃饭",
+      "忙得没吃饭",
+      "没时间吃饭",
+      "没来得及吃早饭"
+    ],
+    "options": [
+      {
+        "ref": "chat-2781"
+      },
+      {
+        "ref": "chat-2782"
+      },
+      {
+        "ref": "chat-2783"
+      },
+      {
+        "ref": "chat-2784"
+      },
+      {
+        "ref": "chat-2785"
+      },
+      {
+        "ref": "chat-2786"
+      },
+      {
+        "ref": "chat-2787"
+      },
+      {
+        "ref": "chat-2788"
+      },
+      {
+        "ref": "chat-2789"
+      },
+      {
+        "ref": "chat-3259"
+      },
+      {
+        "ref": "chat-3260"
+      },
+      {
+        "ref": "chat-3261"
+      },
+      {
+        "ref": "chat-3262"
+      },
+      {
+        "ref": "chat-3640"
+      }
+    ]
+  },
+  {
+    "id": "no_appetite",
+    "name": "没有胃口不想吃",
+    "sceneType": "normal",
+    "priority": 96,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "gak selera makan",
+      "nggak selera makan",
+      "tidak nafsu makan",
+      "nggak nafsu makan",
+      "lagi hilang selera",
+      "males makan banget",
+      "lagi gak pengen makan",
+      "mulut lagi pahit",
+      "perut rasanya aneh",
+      "gak enak makan",
+      "bosen makan itu itu",
+      "没有胃口",
+      "不想吃东西",
+      "一点胃口都没有",
+      "吃不下"
+    ],
+    "options": [
+      {
+        "ref": "chat-2790"
+      },
+      {
+        "ref": "chat-2791"
+      },
+      {
+        "ref": "chat-2792"
+      },
+      {
+        "ref": "chat-2793"
+      },
+      {
+        "ref": "chat-2794"
+      },
+      {
+        "ref": "chat-2795"
+      },
+      {
+        "ref": "chat-2796"
+      },
+      {
+        "ref": "chat-2797"
+      },
+      {
+        "ref": "chat-3641"
+      }
+    ]
+  },
+  {
+    "id": "want_company_eat",
+    "name": "想找人陪吃饭",
+    "sceneType": "normal",
+    "priority": 96,
+    "specificity": 4,
+    "targetRewards": [
+      "attention",
+      "participation",
+      "joy"
+    ],
+    "keys": [
+      "nggak mau makan sendirian",
+      "gak mau makan sendiri",
+      "temenin makan yuk",
+      "temenin makan dong",
+      "bosen makan sendiri",
+      "makan sendiri sepi banget",
+      "cari teman makan",
+      "mau ditemenin makan",
+      "ada yang mau nemenin makan",
+      "kalau makan bareng lebih enak",
+      "makan bareng biar gak sepi",
+      "不想一个人吃饭",
+      "陪我吃顿饭",
+      "找个饭搭子",
+      "一个人吃好无聊"
+    ],
+    "options": [
+      {
+        "ref": "chat-2798"
+      },
+      {
+        "ref": "chat-2799"
+      },
+      {
+        "ref": "chat-2800"
+      },
+      {
+        "ref": "chat-2801"
+      },
+      {
+        "ref": "chat-2802"
+      },
+      {
+        "ref": "chat-2803"
+      },
+      {
+        "ref": "chat-2804"
+      },
+      {
+        "ref": "chat-2805"
+      },
+      {
+        "ref": "chat-3263"
+      },
+      {
+        "ref": "chat-3264"
+      },
+      {
+        "ref": "chat-3265"
+      },
+      {
+        "ref": "chat-3266"
+      },
+      {
+        "ref": "chat-3642"
+      }
+    ]
+  },
+  {
+    "id": "arrived_work_school",
+    "name": "到达公司学校楼下",
+    "sceneType": "normal",
+    "priority": 89,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy",
+      "participation"
+    ],
+    "keys": [
+      "udah sampai kantor",
+      "udah nyampe kantor",
+      "baru sampai kantor",
+      "udah di kampus",
+      "sampai kampus nih",
+      "udah di sekolah",
+      "baru nyampe sekolah",
+      "udah di lobi",
+      "udah di depan gedung",
+      "baru turun lift",
+      "udah absen pagi",
+      "已经到公司了",
+      "刚到学校",
+      "刚进办公室"
+    ],
+    "options": [
+      {
+        "ref": "chat-2806"
+      },
+      {
+        "ref": "chat-2807"
+      },
+      {
+        "ref": "chat-2808"
+      },
+      {
+        "ref": "chat-2809"
+      },
+      {
+        "ref": "chat-2810"
+      },
+      {
+        "ref": "chat-2811"
+      },
+      {
+        "ref": "chat-2812"
+      },
+      {
+        "ref": "chat-2813"
+      },
+      {
+        "ref": "chat-3550"
+      }
+    ]
+  },
+  {
+    "id": "starting_work",
+    "name": "刚准备开始工作",
+    "sceneType": "normal",
+    "priority": 89,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy",
+      "participation"
+    ],
+    "keys": [
+      "baru mau mulai kerja",
+      "mau mulai kerja nih",
+      "baru buka laptop",
+      "baru nyalain komputer",
+      "siap siap kerja",
+      "masuk shift pagi nih",
+      "mulai beresin kerjaan",
+      "cek email dulu nih",
+      "baru duduk di meja kerja",
+      "准备开始工作",
+      "刚打开电脑",
+      "准备干活了",
+      "马上开始上班"
+    ],
+    "options": [
+      {
+        "ref": "chat-2814"
+      },
+      {
+        "ref": "chat-2815"
+      },
+      {
+        "ref": "chat-2816"
+      },
+      {
+        "ref": "chat-2817"
+      },
+      {
+        "ref": "chat-2818"
+      },
+      {
+        "ref": "chat-2819"
+      },
+      {
+        "ref": "chat-2820"
+      },
+      {
+        "ref": "chat-3410"
+      },
+      {
+        "ref": "chat-3643"
+      }
+    ]
+  },
+  {
+    "id": "day_off_no_work",
+    "name": "今天休假不上班",
+    "sceneType": "normal",
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "joy",
+      "understanding",
+      "participation"
+    ],
+    "keys": [
+      "hari ini libur",
+      "lagi libur hari ini",
+      "cuti hari ini",
+      "nggak masuk kerja",
+      "gak masuk kerja",
+      "libur kerja nih",
+      "lagi off kerja",
+      "hari ini off",
+      "dapat jatah libur",
+      "akhirnya libur kerja",
+      "free day hari ini",
+      "今天休假",
+      "今天不上班",
+      "今天休息",
+      "请假休息"
+    ],
+    "options": [
+      {
+        "ref": "chat-2821"
+      },
+      {
+        "ref": "chat-2822"
+      },
+      {
+        "ref": "chat-2823"
+      },
+      {
+        "ref": "chat-2824"
+      },
+      {
+        "ref": "chat-2825"
+      },
+      {
+        "ref": "chat-2826"
+      },
+      {
+        "ref": "chat-2827"
+      },
+      {
+        "ref": "chat-3551"
+      },
+      {
+        "ref": "chat-3644"
+      }
+    ]
+  },
+  {
+    "id": "before_night_shift",
+    "name": "夜班开始前",
+    "sceneType": "normal",
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security",
+      "attention"
+    ],
+    "keys": [
+      "mau berangkat shift malam",
+      "sebentar lagi shift malam",
+      "bentar lagi masuk malam",
+      "nanti malam shift",
+      "malam ini dapat shift",
+      "persiapan shift malam",
+      "siap siap masuk malam",
+      "jadwal shift malam malam ini",
+      "准备上夜班",
+      "马上要上夜班了",
+      "今晚值夜班",
+      "要去上晚班"
+    ],
+    "options": [
+      {
+        "ref": "chat-2828"
+      },
+      {
+        "ref": "chat-2829"
+      },
+      {
+        "ref": "chat-2830"
+      },
+      {
+        "ref": "chat-2831"
+      },
+      {
+        "ref": "chat-2832"
+      },
+      {
+        "ref": "chat-2833"
+      },
+      {
+        "ref": "chat-2834"
+      },
+      {
+        "ref": "chat-3552"
+      },
+      {
+        "ref": "chat-3645"
+      }
+    ]
+  },
+  {
+    "id": "offwork_not_home",
+    "name": "下班但还没回家",
+    "sceneType": "normal",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy",
+      "participation"
+    ],
+    "keys": [
+      "udah kelar kerja tapi masih di luar",
+      "udah pulang kantor tapi mampir",
+      "selesai kerja belum pulang",
+      "masih nongkrong habis kerja",
+      "pulang kerja mampir dulu",
+      "udah off tapi belum sampai rumah",
+      "belum langsung pulang habis kerja",
+      "下班了还没回家",
+      "刚下班在外面",
+      "下班顺便逛一下"
+    ],
+    "options": [
+      {
+        "ref": "chat-2835"
+      },
+      {
+        "ref": "chat-2836"
+      },
+      {
+        "ref": "chat-2837"
+      },
+      {
+        "ref": "chat-2838"
+      },
+      {
+        "ref": "chat-2839"
+      },
+      {
+        "ref": "chat-2840"
+      },
+      {
+        "ref": "chat-3553"
+      },
+      {
+        "ref": "chat-3646"
+      }
+    ]
+  },
+  {
+    "id": "scolded_by_boss",
+    "name": "被领导批评",
+    "sceneType": "sensitive",
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "dimarahin bos",
+      "ditegur atasan",
+      "kena omel bos",
+      "kena marah atasan",
+      "dimarahin atasan",
+      "bos lagi marah banget",
+      "ditegur manager",
+      "abis kena semprot bos",
+      "disalahin bos",
+      "被领导批评了",
+      "被老板骂了",
+      "被主管说了",
+      "挨批了"
+    ],
+    "options": [
+      {
+        "ref": "chat-2841"
+      },
+      {
+        "ref": "chat-2842"
+      },
+      {
+        "ref": "chat-2843"
+      },
+      {
+        "ref": "chat-2844"
+      },
+      {
+        "ref": "chat-2845"
+      },
+      {
+        "ref": "chat-2846"
+      },
+      {
+        "ref": "chat-2847"
+      },
+      {
+        "ref": "chat-3303"
+      },
+      {
+        "ref": "chat-3304"
+      },
+      {
+        "ref": "chat-3305"
+      },
+      {
+        "ref": "chat-3647"
+      }
+    ]
+  },
+  {
+    "id": "endless_revision",
+    "name": "工作反复修改",
+    "sceneType": "normal",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy"
+    ],
+    "keys": [
+      "revisi terus",
+      "disuruh revisi lagi",
+      "revisi tiada akhir",
+      "gak kelar revisi",
+      "revisi balik ke awal",
+      "revisi ke tujuh",
+      "revisi mulu capek",
+      "bolak balik revisi",
+      "kerjaan direvisi terus",
+      "反复修改",
+      "一直改稿",
+      "改了好几版",
+      "改来改去"
+    ],
+    "options": [
+      {
+        "ref": "chat-2848"
+      },
+      {
+        "ref": "chat-2849"
+      },
+      {
+        "ref": "chat-2850"
+      },
+      {
+        "ref": "chat-2851"
+      },
+      {
+        "ref": "chat-2852"
+      },
+      {
+        "ref": "chat-2853"
+      },
+      {
+        "ref": "chat-3306"
+      },
+      {
+        "ref": "chat-3307"
+      },
+      {
+        "ref": "chat-3308"
+      },
+      {
+        "ref": "chat-3413"
+      },
+      {
+        "ref": "chat-3648"
+      }
+    ]
+  },
+  {
+    "id": "sudden_task_assigned",
+    "name": "临时被安排工作",
+    "sceneType": "normal",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy"
+    ],
+    "keys": [
+      "kerjaan mendadak",
+      "tugas mendadak",
+      "disuruh dadakan",
+      "tiba tiba dikasih kerjaan",
+      "deadline mendadak",
+      "kerjaan tambahan mendadak",
+      "lagi mau pulang malah dikasih tugas",
+      "mendadak disuruh lembur",
+      "临时安排工作",
+      "突然派活",
+      "临时加任务",
+      "刚要下班又来活"
+    ],
+    "options": [
+      {
+        "ref": "chat-2854"
+      },
+      {
+        "ref": "chat-2855"
+      },
+      {
+        "ref": "chat-2856"
+      },
+      {
+        "ref": "chat-2857"
+      },
+      {
+        "ref": "chat-2858"
+      },
+      {
+        "ref": "chat-2859"
+      },
+      {
+        "ref": "chat-3412"
+      },
+      {
+        "ref": "chat-3649"
+      }
+    ]
+  },
+  {
+    "id": "just_vent_no_advice",
+    "name": "只想抱怨不需要建议",
+    "sceneType": "sensitive",
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "cuma mau curhat",
+      "nggak butuh saran",
+      "gak butuh solusi",
+      "pengen didengerin aja",
+      "cuma pengen ngeluh",
+      "jangan diceramahin",
+      "cukup dengerin aja",
+      "lagi butuh didengerin",
+      "cuma mau cerita biar lega",
+      "只是想吐槽",
+      "不想听道理",
+      "别给我建议",
+      "只想你听我说"
+    ],
+    "options": [
+      {
+        "ref": "chat-2860"
+      },
+      {
+        "ref": "chat-2861"
+      },
+      {
+        "ref": "chat-2862"
+      },
+      {
+        "ref": "chat-2863"
+      },
+      {
+        "ref": "chat-2864"
+      },
+      {
+        "ref": "chat-2865"
+      },
+      {
+        "ref": "chat-3321"
+      },
+      {
+        "ref": "chat-3322"
+      },
+      {
+        "ref": "chat-3650"
+      }
+    ]
+  },
+  {
+    "id": "rest_guilt",
+    "name": "休息却觉得浪费时间",
+    "sceneType": "sensitive",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "istirahat tapi ngerasa bersalah",
+      "libur tapi kayak buang waktu",
+      "rebahan malah kepikiran",
+      "istirahat seharian ngerasa percuma",
+      "takut buang waktu pas istirahat",
+      "pengen produktif tapi capek",
+      "休息觉得浪费时间",
+      "躺着有罪恶感",
+      "放假像虚度光阴"
+    ],
+    "options": [
+      {
+        "ref": "chat-2866"
+      },
+      {
+        "ref": "chat-2867"
+      },
+      {
+        "ref": "chat-2868"
+      },
+      {
+        "ref": "chat-2869"
+      },
+      {
+        "ref": "chat-2870"
+      },
+      {
+        "ref": "chat-2871"
+      },
+      {
+        "ref": "chat-3415"
+      },
+      {
+        "ref": "chat-3651"
+      }
+    ]
+  },
+  {
+    "id": "lucky_moment",
+    "name": "分享小幸运",
+    "sceneType": "normal",
+    "priority": 85,
+    "specificity": 4,
+    "targetRewards": [
+      "joy",
+      "recognition",
+      "participation"
+    ],
+    "keys": [
+      "untung banget tadi",
+      "hoki banget hari ini",
+      "lagi beruntung nih",
+      "dapat promo gede",
+      "kebetulan yang pas banget",
+      "selamat hampir telat",
+      "dapet tempat duduk pas",
+      "keberuntungan kecil",
+      "今天好幸运",
+      "太走运了",
+      "刚好赶上"
+    ],
+    "options": [
+      {
+        "ref": "chat-2872"
+      },
+      {
+        "ref": "chat-2873"
+      },
+      {
+        "ref": "chat-2874"
+      },
+      {
+        "ref": "chat-2875"
+      },
+      {
+        "ref": "chat-2876"
+      },
+      {
+        "ref": "chat-2877"
+      },
+      {
+        "ref": "chat-3554"
+      },
+      {
+        "ref": "chat-3652"
+      }
+    ]
+  },
+  {
+    "id": "miss_hometown_food",
+    "name": "想念家乡的食物",
+    "sceneType": "normal",
+    "priority": 87,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "attention",
+      "curiosity"
+    ],
+    "keys": [
+      "kangen masakan rumah",
+      "kangen masakan kampung",
+      "kangen makanan daerah",
+      "kangen masakan mama",
+      "pengen makan masakan ibu",
+      "susah cari makanan kampung",
+      "beda rasa sama di rumah",
+      "想念家乡菜",
+      "想吃妈妈做的饭",
+      "想念家里的味道"
+    ],
+    "options": [
+      {
+        "ref": "chat-2878"
+      },
+      {
+        "ref": "chat-2879"
+      },
+      {
+        "ref": "chat-2880"
+      },
+      {
+        "ref": "chat-2881"
+      },
+      {
+        "ref": "chat-2882"
+      },
+      {
+        "ref": "chat-2883"
+      },
+      {
+        "ref": "chat-3555"
+      },
+      {
+        "ref": "chat-3653"
+      }
+    ]
+  },
+  {
+    "id": "family_checkup_pending",
+    "name": "家人检查结果等待中",
+    "sceneType": "sensitive",
+    "priority": 99,
+    "specificity": 5,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "hasil cek belum keluar",
+      "hasil lab belum keluar",
+      "nunggu hasil pemeriksaan",
+      "belum ada hasil dokter",
+      "hasil rontgen belum keluar",
+      "tunggu hasil cek ayah",
+      "tunggu hasil cek ibu",
+      "结果还没出来",
+      "复查结果没出来",
+      "等检查结果"
+    ],
+    "options": [
+      {
+        "ref": "chat-2884"
+      },
+      {
+        "ref": "chat-2885"
+      },
+      {
+        "ref": "chat-2886"
+      },
+      {
+        "ref": "chat-2887"
+      },
+      {
+        "ref": "chat-2888"
+      },
+      {
+        "ref": "chat-2889"
+      },
+      {
+        "ref": "chat-3556"
+      },
+      {
+        "ref": "chat-3654"
+      }
+    ]
+  },
+  {
+    "id": "family_checkup_good",
+    "name": "家人检查结果良好",
+    "sceneType": "normal",
+    "priority": 98,
+    "specificity": 5,
+    "targetRewards": [
+      "joy",
+      "security",
+      "attention"
+    ],
+    "keys": [
+      "hasil cek bagus",
+      "hasil pemeriksaan bagus",
+      "hasil lab normal",
+      "dokter bilang aman",
+      "kondisi udah membaik",
+      "hasil kontrol baik",
+      "检查结果很好",
+      "医生说没事"
+    ],
+    "options": [
+      {
+        "ref": "chat-2890"
+      },
+      {
+        "ref": "chat-2891"
+      },
+      {
+        "ref": "chat-2892"
+      },
+      {
+        "ref": "chat-2893"
+      },
+      {
+        "ref": "chat-2894"
+      },
+      {
+        "ref": "chat-3557"
+      },
+      {
+        "ref": "chat-3655"
+      }
+    ]
+  },
+  {
+    "id": "family_checkup_retest",
+    "name": "家人需要再次复查",
+    "sceneType": "sensitive",
+    "priority": 98,
+    "specificity": 5,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "harus cek ulang",
+      "disuruh kontrol lagi",
+      "perlu pemeriksaan lanjutan",
+      "jadwalkan kontrol ulang",
+      "tes ulang minggu depan",
+      "需要再次复查",
+      "医生让再查一次",
+      "还得去复查"
+    ],
+    "options": [
+      {
+        "ref": "chat-2895"
+      },
+      {
+        "ref": "chat-2896"
+      },
+      {
+        "ref": "chat-2897"
+      },
+      {
+        "ref": "chat-2898"
+      },
+      {
+        "ref": "chat-2899"
+      },
+      {
+        "ref": "chat-3558"
+      },
+      {
+        "ref": "chat-3656"
+      }
+    ]
+  },
+  {
+    "id": "waiting_for_you_text",
+    "name": "等待对方主动联系",
+    "sceneType": "normal",
+    "priority": 89,
+    "specificity": 4,
+    "targetRewards": [
+      "attention",
+      "understanding",
+      "joy"
+    ],
+    "keys": [
+      "nungguin chat kamu",
+      "nunggu kamu chat duluan",
+      "kirain kamu lupa chat",
+      "dari tadi nunggu kabar",
+      "cek hp nungguin kamu",
+      "kok belum chat juga",
+      "在等你消息",
+      "以为你忘了发消息",
+      "一直在等你的回复"
+    ],
+    "options": [
+      {
+        "ref": "chat-2900"
+      },
+      {
+        "ref": "chat-2901"
+      },
+      {
+        "ref": "chat-2902"
+      },
+      {
+        "ref": "chat-2903"
+      },
+      {
+        "ref": "chat-2904"
+      },
+      {
+        "ref": "chat-2905"
+      },
+      {
+        "ref": "chat-3419"
+      },
+      {
+        "ref": "chat-3657"
+      }
+    ]
+  },
+  {
+    "id": "uncertain_about_future",
+    "name": "对未来关系不确定",
+    "sceneType": "sensitive",
+    "priority": 91,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "attention"
+    ],
+    "keys": [
+      "takut nanti gimana",
+      "bingung soal ke depannya",
+      "ragu soal hubungan ini",
+      "belum yakin ke depan",
+      "khawatir nanti berubah",
+      "takut akhirnya kecewa",
+      "担心以后会怎样",
+      "对未来不确定",
+      "怕以后会变"
+    ],
+    "options": [
+      {
+        "ref": "chat-2906"
+      },
+      {
+        "ref": "chat-2907"
+      },
+      {
+        "ref": "chat-2908"
+      },
+      {
+        "ref": "chat-2909"
+      },
+      {
+        "ref": "chat-2910"
+      },
+      {
+        "ref": "chat-2911"
+      },
+      {
+        "ref": "chat-3559"
+      },
+      {
+        "ref": "chat-3658"
+      }
+    ]
+  },
+  {
+    "id": "feel_you_distant",
+    "name": "感觉对方变冷淡",
+    "sceneType": "sensitive",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "attention"
+    ],
+    "keys": [
+      "kok kamu jadi cuek",
+      "berasa agak jauh",
+      "kamu jadi dingin ya",
+      "sikap kamu beda",
+      "kayak lagi ngejauh",
+      "nggak sehangat dulu",
+      "感觉你变冷淡了",
+      "觉得你有点疏远",
+      "你态度变了"
+    ],
+    "options": [
+      {
+        "ref": "chat-2912"
+      },
+      {
+        "ref": "chat-2913"
+      },
+      {
+        "ref": "chat-2914"
+      },
+      {
+        "ref": "chat-2915"
+      },
+      {
+        "ref": "chat-2916"
+      },
+      {
+        "ref": "chat-2917"
+      },
+      {
+        "ref": "chat-3560"
+      },
+      {
+        "ref": "chat-3659"
+      }
+    ]
+  },
+  {
+    "id": "dont_want_chat_now",
+    "name": "暂时不想聊天",
+    "sceneType": "sensitive",
+    "priority": 96,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding"
+    ],
+    "keys": [
+      "lagi nggak pengen chat",
+      "lagi males pegang hp",
+      "pengen off dulu",
+      "istirahat dari chat dulu",
+      "nanti dulu ya ngobrolnya",
+      "lagi nggak mood bales",
+      "暂时不想聊天",
+      "不想看手机",
+      "晚点再聊吧"
+    ],
+    "options": [
+      {
+        "ref": "chat-2918"
+      },
+      {
+        "ref": "chat-2919"
+      },
+      {
+        "ref": "chat-2920"
+      },
+      {
+        "ref": "chat-2921"
+      },
+      {
+        "ref": "chat-2922"
+      },
+      {
+        "ref": "chat-3416"
+      },
+      {
+        "ref": "chat-3660"
+      }
+    ]
+  },
+  {
+    "id": "need_space_not_reject",
+    "name": "想独处但未拒绝关系",
+    "sceneType": "sensitive",
+    "priority": 97,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "attention"
+    ],
+    "keys": [
+      "butuh waktu sendiri dulu bukan marah",
+      "mau sendiri sebentar bukan ngejauh",
+      "tenangin diri dulu ya",
+      "butuh me time sebentar",
+      "recharge dulu ya",
+      "想一个人待会不是生气",
+      "独处一下不是拒绝你",
+      "先静一静别多想"
+    ],
+    "options": [
+      {
+        "ref": "chat-2923"
+      },
+      {
+        "ref": "chat-2924"
+      },
+      {
+        "ref": "chat-2925"
+      },
+      {
+        "ref": "chat-2926"
+      },
+      {
+        "ref": "chat-2927"
+      },
+      {
+        "ref": "chat-3417"
+      },
+      {
+        "ref": "chat-3661"
+      }
+    ]
+  },
+  {
+    "id": "decline_call_now",
+    "name": "不想接电话想打字",
+    "sceneType": "normal",
+    "priority": 95,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "security"
+    ],
+    "keys": [
+      "nggak bisa angkat telpon",
+      "gak bisa telepon sekarang",
+      "chat aja ya jangan call",
+      "lagi males telponan",
+      "jangan telepon dulu",
+      "nanti aja telponnya",
+      "现在不方便接电话",
+      "先打字吧别打电话",
+      "不想通电话"
+    ],
+    "options": [
+      {
+        "ref": "chat-2928"
+      },
+      {
+        "ref": "chat-2929"
+      },
+      {
+        "ref": "chat-2930"
+      },
+      {
+        "ref": "chat-2931"
+      },
+      {
+        "ref": "chat-2932"
+      },
+      {
+        "ref": "chat-3540"
+      },
+      {
+        "ref": "chat-3662"
+      }
+    ]
+  },
+  {
+    "id": "decline_activity_alt",
+    "name": "拒绝一项活动但愿意其他",
+    "sceneType": "normal",
+    "priority": 94,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy",
+      "participation"
+    ],
+    "keys": [
+      "nggak mau nonton kopi aja",
+      "skip makan ganti jalan aja",
+      "kurang suka itu mending yang lain",
+      "nggak cocok itu tapi yang lain mau",
+      "mending tempat lain aja",
+      "换个活动吧",
+      "不想去那个换别的",
+      "改成别的也行"
+    ],
+    "options": [
+      {
+        "ref": "chat-2933"
+      },
+      {
+        "ref": "chat-2934"
+      },
+      {
+        "ref": "chat-2935"
+      },
+      {
+        "ref": "chat-2936"
+      },
+      {
+        "ref": "chat-2937"
+      },
+      {
+        "ref": "chat-3541"
+      },
+      {
+        "ref": "chat-3663"
+      }
+    ]
+  },
+  {
+    "id": "date_plan_changed",
+    "name": "临时改变约会安排",
+    "sceneType": "normal",
+    "priority": 90,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "participation",
+      "joy"
+    ],
+    "keys": [
+      "ganti tempat ketemu",
+      "rencana berubah mendadak",
+      "jamnya mundur dikit",
+      "geser jadwal dikit",
+      "pindah lokasi ya",
+      "batal ke sana pindah tempat",
+      "临时改地点",
+      "见面时间推迟一下",
+      "计划有变"
+    ],
+    "options": [
+      {
+        "ref": "chat-2938"
+      },
+      {
+        "ref": "chat-2939"
+      },
+      {
+        "ref": "chat-2940"
+      },
+      {
+        "ref": "chat-2941"
+      },
+      {
+        "ref": "chat-2942"
+      },
+      {
+        "ref": "chat-3664"
+      }
+    ]
+  },
+  {
+    "id": "waiting_for_date",
+    "name": "约会到达等待中",
+    "sceneType": "normal",
+    "priority": 90,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "attention",
+      "joy"
+    ],
+    "keys": [
+      "udah di tempat nih",
+      "aku tunggu di sini",
+      "udah duduk nunggu",
+      "lagi nunggu kamu datang",
+      "udah sampai duluan",
+      "我已经在等了",
+      "我先到了",
+      "在门口等你"
+    ],
+    "options": [
+      {
+        "ref": "chat-2943"
+      },
+      {
+        "ref": "chat-2944"
+      },
+      {
+        "ref": "chat-2945"
+      },
+      {
+        "ref": "chat-2946"
+      },
+      {
+        "ref": "chat-2947"
+      },
+      {
+        "ref": "chat-3665"
+      }
+    ]
+  },
+  {
+    "id": "share_meme_video",
+    "name": "分享短视频图片表情",
+    "sceneType": "normal",
+    "priority": 84,
+    "specificity": 4,
+    "targetRewards": [
+      "joy",
+      "curiosity",
+      "participation"
+    ],
+    "keys": [
+      "lihat video ini",
+      "nemu meme lucu",
+      "video kocak banget",
+      "tiktok ini lucu",
+      "reels ini mirip kamu",
+      "kirim stiker lucu",
+      "nemu postingan bagus",
+      "你看这个视频",
+      "这个表情包笑死",
+      "刚刷到好笑的"
+    ],
+    "options": [
+      {
+        "ref": "chat-2948"
+      },
+      {
+        "ref": "chat-2949"
+      },
+      {
+        "ref": "chat-2950"
+      },
+      {
+        "ref": "chat-2951"
+      },
+      {
+        "ref": "chat-2952"
+      },
+      {
+        "ref": "chat-3518"
+      },
+      {
+        "ref": "chat-3666"
+      }
+    ]
+  },
+  {
+    "id": "ramadan_puasa_sahur",
+    "name": "斋月封斋与开斋",
+    "sceneType": "normal",
+    "priority": 96,
+    "specificity": 4,
+    "targetRewards": [
+      "attention",
+      "understanding",
+      "joy"
+    ],
+    "keys": [
+      "sahur dulu",
+      "bangun sahur",
+      "selamat berbuka",
+      "lagi puasa",
+      "puasa hari ini",
+      "tahan haus",
+      "menu buka puasa",
+      "takjil",
+      "开斋啦",
+      "斋月快乐"
+    ],
+    "options": [
+      {
+        "ref": "chat-2953"
+      },
+      {
+        "ref": "chat-2954"
+      },
+      {
+        "ref": "chat-2955"
+      },
+      {
+        "ref": "chat-2956"
+      },
+      {
+        "ref": "chat-2957"
+      },
+      {
+        "ref": "chat-2958"
+      },
+      {
+        "ref": "chat-3390"
+      },
+      {
+        "ref": "chat-3391"
+      },
+      {
+        "ref": "chat-3430"
+      },
+      {
+        "ref": "chat-3667"
+      }
+    ]
+  },
+  {
+    "id": "mudik_hometown_trip",
+    "name": "印尼回乡返乡",
+    "sceneType": "normal",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "attention",
+      "security",
+      "joy"
+    ],
+    "keys": [
+      "lagi mudik",
+      "mau mudik",
+      "perjalanan mudik",
+      "macet mudik",
+      "arus balik",
+      "otw kampung",
+      "mudik naik kereta",
+      "mudik naik bus",
+      "回乡过节",
+      "返乡路上",
+      "回老家"
+    ],
+    "options": [
+      {
+        "ref": "chat-2959"
+      },
+      {
+        "ref": "chat-2960"
+      },
+      {
+        "ref": "chat-2961"
+      },
+      {
+        "ref": "chat-2962"
+      },
+      {
+        "ref": "chat-2963"
+      },
+      {
+        "ref": "chat-3393"
+      },
+      {
+        "ref": "chat-3432"
+      },
+      {
+        "ref": "chat-3668"
+      }
+    ]
+  },
+  {
+    "id": "lebaran_eid_wish",
+    "name": "开斋节印尼节日祝福",
+    "sceneType": "normal",
+    "priority": 94,
+    "specificity": 4,
+    "targetRewards": [
+      "attention",
+      "joy",
+      "security"
+    ],
+    "keys": [
+      "selamat idul fitri",
+      "mohon maaf lahir batin",
+      "dapat thr",
+      "kumpul lebaran",
+      "minal aidin",
+      "makan ketupat",
+      "opor ayam",
+      "发年终奖啦",
+      "节日聚餐"
+    ],
+    "options": [
+      {
+        "ref": "chat-2964"
+      },
+      {
+        "ref": "chat-2965"
+      },
+      {
+        "ref": "chat-2966"
+      },
+      {
+        "ref": "chat-2967"
+      },
+      {
+        "ref": "chat-2968"
+      },
+      {
+        "ref": "chat-3392"
+      },
+      {
+        "ref": "chat-3431"
+      },
+      {
+        "ref": "chat-3669"
+      }
+    ]
+  },
+  {
+    "id": "hangout_nongkrong",
+    "name": "咖啡馆街边闲聊聚会",
+    "sceneType": "normal",
+    "priority": 86,
+    "specificity": 4,
+    "targetRewards": [
+      "joy",
+      "participation",
+      "understanding"
+    ],
+    "keys": [
+      "lagi nongkrong",
+      "nongkrong dulu",
+      "di warkop",
+      "lagi di kafe",
+      "nongkrong bareng teman",
+      "duduk di angkringan",
+      "ngafe santai",
+      "ngopi di luar",
+      "在咖啡馆坐着",
+      "在外面坐会儿"
+    ],
+    "options": [
+      {
+        "ref": "chat-2969"
+      },
+      {
+        "ref": "chat-2970"
+      },
+      {
+        "ref": "chat-2971"
+      },
+      {
+        "ref": "chat-2972"
+      },
+      {
+        "ref": "chat-2973"
+      },
+      {
+        "ref": "chat-3394"
+      },
+      {
+        "ref": "chat-3433"
+      },
+      {
+        "ref": "chat-3670"
+      }
+    ]
+  },
+  {
+    "id": "ojol_wait_driver",
+    "name": "等网约车外卖骑手",
+    "sceneType": "normal",
+    "priority": 90,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy"
+    ],
+    "keys": [
+      "nunggu grabfood",
+      "driver nyasar",
+      "driver muter",
+      "pesenan belum sampai",
+      "cancel driver",
+      "ojol lama banget",
+      "骑手迷路了"
+    ],
+    "options": [
+      {
+        "ref": "chat-2974"
+      },
+      {
+        "ref": "chat-2975"
+      },
+      {
+        "ref": "chat-2976"
+      },
+      {
+        "ref": "chat-2977"
+      },
+      {
+        "ref": "chat-2978"
+      },
+      {
+        "ref": "chat-3395"
+      },
+      {
+        "ref": "chat-3671"
+      }
+    ]
+  },
+  {
+    "id": "motorbike_rain_gear",
+    "name": "骑摩托遇雨避雨",
+    "sceneType": "normal",
+    "priority": 92,
+    "specificity": 4,
+    "targetRewards": [
+      "security",
+      "understanding",
+      "attention"
+    ],
+    "keys": [
+      "pakai jas hujan",
+      "neduh dulu",
+      "lagi neduh hujan",
+      "helm basah",
+      "kehujanan di motor",
+      "jalan licin hujan",
+      "berhenti neduh",
+      "穿雨衣",
+      "在避雨",
+      "骑车下雨了"
+    ],
+    "options": [
+      {
+        "ref": "chat-2979"
+      },
+      {
+        "ref": "chat-2980"
+      },
+      {
+        "ref": "chat-2981"
+      },
+      {
+        "ref": "chat-2982"
+      },
+      {
+        "ref": "chat-2983"
+      },
+      {
+        "ref": "chat-3396"
+      },
+      {
+        "ref": "chat-3672"
+      }
+    ]
+  },
+  {
+    "id": "salary_wait_end_month",
+    "name": "月底等发工资",
+    "sceneType": "normal",
+    "priority": 90,
+    "specificity": 4,
+    "targetRewards": [
+      "understanding",
+      "joy"
+    ],
+    "keys": [
+      "nunggu gajian",
+      "menunggu gajian",
+      "akhir bulan seret",
+      "mode hemat akhir bulan",
+      "gajian masih lama",
+      "等发工资",
+      "快没钱了"
+    ],
+    "options": [
+      {
+        "ref": "chat-2984"
+      },
+      {
+        "ref": "chat-2985"
+      },
+      {
+        "ref": "chat-2986"
+      },
+      {
+        "ref": "chat-2987"
+      },
+      {
+        "ref": "chat-2988"
+      },
+      {
+        "ref": "chat-3498"
+      },
+      {
+        "ref": "chat-3673"
+      }
+    ]
+  },
+  {
+    "id": "ask_how_your_day",
+    "name": "问对方今天过得怎样",
+    "sceneType": "normal",
+    "priority": 85,
+    "specificity": 4,
+    "targetRewards": [
+      "joy",
+      "attention",
+      "participation"
+    ],
+    "keys": [
+      "gimana hari kamu",
+      "bagaimana hari kamu",
+      "hari ini seru nggak",
+      "hari kamu gimana",
+      "cerita hari ini dong",
+      "今天过得怎么样",
+      "今天开心吗",
+      "今天还顺利吗"
+    ],
+    "options": [
+      {
+        "ref": "chat-2989"
+      },
+      {
+        "ref": "chat-2990"
+      },
+      {
+        "ref": "chat-2991"
+      },
+      {
+        "ref": "chat-2992"
+      },
+      {
+        "ref": "chat-2993"
+      },
+      {
+        "ref": "chat-3674"
+      }
+    ]
+  },
+  {
+    "id": "say_good_afternoon_eve",
+    "name": "午安傍晚问候",
+    "sceneType": "normal",
+    "priority": 82,
+    "specificity": 3,
+    "targetRewards": [
+      "attention",
+      "joy",
+      "participation"
+    ],
+    "keys": [
+      "selamat siang",
+      "met siang",
+      "selamat sore",
+      "met sore",
+      "sore ini ngapain",
+      "siang ini panas",
+      "午安",
+      "下午好",
+      "傍晚好"
+    ],
+    "options": [
+      {
+        "ref": "chat-2994"
+      },
+      {
+        "ref": "chat-2995"
+      },
+      {
+        "ref": "chat-2996"
+      },
+      {
+        "ref": "chat-2997"
+      },
+      {
+        "ref": "chat-2998"
+      },
+      {
+        "ref": "chat-3398"
+      },
+      {
+        "ref": "chat-3400"
+      },
+      {
+        "ref": "chat-3675"
+      }
+    ]
+  },
+  {
+    "id": "say_sleep_tight_wish",
+    "name": "提醒早睡晚安关心",
+    "sceneType": "normal",
+    "priority": 90,
+    "specificity": 4,
+    "targetRewards": [
+      "attention",
+      "security"
+    ],
+    "keys": [
+      "jangan begadang",
+      "tidur yang nyenyak",
+      "jangan tidur kemalaman",
+      "cepet istirahat ya",
+      "selamat istirahat malam",
+      "别熬夜了",
+      "早点睡吧",
+      "睡个好觉"
+    ],
+    "options": [
+      {
+        "ref": "chat-2999"
+      },
+      {
+        "ref": "chat-3000"
+      },
+      {
+        "ref": "chat-3001"
+      },
+      {
+        "ref": "chat-3002"
+      },
+      {
+        "ref": "chat-3003"
+      },
+      {
+        "ref": "chat-3402"
+      },
+      {
+        "ref": "chat-3403"
+      },
+      {
+        "ref": "chat-3676"
       }
     ]
   }
