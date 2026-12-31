@@ -355,6 +355,12 @@
       },
       {
         "ref": "chat-3632"
+      },
+      {
+        "ref": "chat-3698",
+        "direction": "respect",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },
@@ -1652,6 +1658,12 @@
       },
       {
         "ref": "chat-3590"
+      },
+      {
+        "ref": "chat-3695",
+        "direction": "natural",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },
@@ -8104,6 +8116,12 @@
       },
       {
         "ref": "chat-3478"
+      },
+      {
+        "ref": "chat-3699",
+        "direction": "respect",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },
@@ -15333,6 +15351,12 @@
       },
       {
         "ref": "chat-3631"
+      },
+      {
+        "ref": "chat-3696",
+        "direction": "respect",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },
@@ -28198,6 +28222,12 @@
       },
       {
         "ref": "chat-3654"
+      },
+      {
+        "ref": "chat-3692",
+        "direction": "empathy",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },
@@ -28243,6 +28273,12 @@
       },
       {
         "ref": "chat-3655"
+      },
+      {
+        "ref": "chat-3693",
+        "direction": "empathy",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },
@@ -28287,6 +28323,12 @@
       },
       {
         "ref": "chat-3656"
+      },
+      {
+        "ref": "chat-3694",
+        "direction": "empathy",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },
@@ -28569,6 +28611,12 @@
       },
       {
         "ref": "chat-3662"
+      },
+      {
+        "ref": "chat-3697",
+        "direction": "respect",
+        "contentType": "reply",
+        "priority": 100
       }
     ]
   },

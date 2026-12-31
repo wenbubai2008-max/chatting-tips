@@ -376,7 +376,10 @@ function buildStandaloneSite({ rootDir, sourceDir, translationsRoot, lang, outRo
 
   // Copy core web runtime files only (no tests, no scripts, no git, no docs, no other languages)
   const rawHtml = fs.readFileSync(path.join(rootDir, 'index.html'), 'utf8');
-  const localizedHtml = injectHtmlLocalization(rawHtml, files['settings.json']);
+  const htmlForLang = lang === 'id-ID'
+    ? rawHtml
+    : rawHtml.replace(/\s*<script src="\.\/js\/spario-router\.js"><\/script>/, '');
+  const localizedHtml = injectHtmlLocalization(htmlForLang, files['settings.json']);
   fs.writeFileSync(path.join(distDir, 'index.html'), localizedHtml, 'utf8');
   fs.copyFileSync(path.join(rootDir, 'styles.css'), path.join(distDir, 'styles.css'));
   fs.copyFileSync(path.join(rootDir, 'js', 'matcher.js'), path.join(distJsDir, 'matcher.js'));
@@ -385,6 +388,12 @@ function buildStandaloneSite({ rootDir, sourceDir, translationsRoot, lang, outRo
   const srcAssetsDir = path.join(rootDir, 'assets');
   if (fs.existsSync(srcAssetsDir)) {
     fs.cpSync(srcAssetsDir, path.join(distDir, 'assets'), { recursive: true });
+  }
+  if (lang === 'id-ID') {
+    const srcRouter = path.join(rootDir, 'js', 'spario-router.js');
+    const srcModel = path.join(sourceDir, 'spario-model.json');
+    if (fs.existsSync(srcRouter)) fs.copyFileSync(srcRouter, path.join(distJsDir, 'spario-router.js'));
+    if (fs.existsSync(srcModel)) fs.copyFileSync(srcModel, path.join(distDataDir, 'spario-model.json'));
   }
   const srcLexId = path.join(sourceDir, 'lexicon-id.json');
   if (lang === 'id-ID' && fs.existsSync(srcLexId)) {

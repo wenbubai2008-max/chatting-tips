@@ -174,7 +174,9 @@
     "statsExportCsv": "导出统计 CSV",
     "statsClear": "清空统计",
     "statsClearedToast": "已清空本地统计",
-    "statsEmpty": "暂无使用数据"
+    "statsEmpty": "暂无使用数据",
+    "modelFallbackNotice": "离线增强模型未加载，当前已自动切换回基础规则引擎。",
+    "confirmNumberNotice": "对方提到了另一个号码，建议先确认用哪个号码联系。"
   },
   "stages": [
     {
