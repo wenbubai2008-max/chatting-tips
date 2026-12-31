@@ -9392,7 +9392,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Jam segini masih berkutat sama kerjaan pasti udah penat banget. Fokus selesain dulu aja ya, nggak usah mikirin balas chat ini."
+        "id": "Beresin dulu aja, chatku nggak usah dipikirin."
       }
     },
     {
@@ -9421,7 +9421,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Hari ini perjuangan banget ya. Nanti di jalan pulang nggak usah mikirin kerjaan lagi, udah sampai rumah cukup kabarin singkat aja."
+        "id": "Pas udah nyampe rumah, kabarin singkat aja ya."
       }
     },
     {
@@ -9453,7 +9453,7 @@
         "revisions"
       ],
       "text": {
-        "id": "Padahal yang plin-plan bukan kamu, tapi kamu yang harus beresin ujungnya. Siapa pun di posisi kamu pasti bakal kesel banget."
+        "id": "Yang plin-plan bukan kamu, wajar banget kalau kesel."
       },
       "followUp": {
         "expectedReply": "Dia lanjut curhat dan bilang \"iya bener\"",
@@ -9517,7 +9517,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Nggak apa-apa kok kalau hari ini lagi nggak semangat, nggak usah dipaksa ceria. Mau tenang dulu atau ngobrol ngalor-ngidul, aku ikut aja."
+        "id": "Lagi bad mood gapapa, nggak usah dipaksa ceria."
       }
     },
     {
@@ -15327,7 +15327,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Mataku udah mulai berat banget nih, takutnya kalau lanjut malah typo nggak jelas. Aku pamit tidur duluan ya, selamat malam."
+        "id": "Mata udah berat nih, takut typo. Duluan tidur ya."
       },
       "followUp": {
         "expectedReply": "Dia ketawa dan ucapkan selamat tidur",
@@ -15786,7 +15786,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kita cukupin dulu sampai sini ya, sisa topiknya kita simpan buat besok biar ada yang aku tunggu pas bangun tidur."
+        "id": "Sisanya simpan buat besok aja biar ada bahan ngobrol."
       },
       "followUp": {
         "expectedReply": "Dia ketawa dan bilang \"oke besok lanjut lagi\"",
@@ -17030,7 +17030,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Makan berat sama ngemil kan memang beda ruang di perut. Kalau lagi pengen ya makan aja, aku selalu di pihakmu kok."
+        "id": "Makan berat sama ngemil beda ruang perut kok."
       }
     },
     {
@@ -21759,7 +21759,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kalau gitu hari ini nggak usah dipaksain ngobrol dulu ya, rebahan santai aja dulu, nanti kalau udah ada tenaga baru balas."
+        "id": "Udah, rebahan dulu aja. Chatnya lanjut pas udah enakan."
       },
       "followUp": {
         "expectedReply": "Makasih udah ngerti, hari ini beneran habis energiku",
@@ -21823,7 +21823,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Dengernya aja berasa banget pundakmu pasti lagi pegal, malam ini semua urusan serius taruh dulu, izinin dirimu buat benar-benar santai."
+        "id": "Lepasin dulu semua urusan serius, malam ini jatah istirahatmu."
       }
     },
     {
@@ -21852,7 +21852,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kadang bukan cuma badan yang capek, tapi pikiran yang kelamaan tegang. Hari ini kalau nggak ngapa-ngapain juga nggak apa-apa banget kok."
+        "id": "Hari ini mode males dulu gapapa banget kok."
       }
     },
     {
@@ -22035,7 +22035,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Sepinya dini hari emang gampang bikin pikiran ke mana-mana, nggak apa-apa, aku juga belum tidur kok, aku temenin sebentar ya."
+        "id": "Dini hari emang rawan kepikiran. Aku temenin bentar ya."
       }
     },
     {
@@ -22128,7 +22128,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kebangun tengah malam terus nggak bisa tidur lagi itu nggak enak banget, nggak usah bengong liatin langit-langit, mau aku ceritain hal-hal receh biar ngantuk?"
+        "id": "Kebangun lagi ya? Mau ngobrol santai biar ngantuk?"
       }
     },
     {
@@ -22157,7 +22157,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Malam ini biar aku temenin separuhnya ya, kalau nanti udah ngantuk langsung tidur aja nggak usah pamit, aku nggak apa-apa."
+        "id": "Kalau udah ngantuk langsung merem aja, nggak usah pamit."
       }
     },
     {
@@ -22250,7 +22250,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kecapekan banget tuh otak suka belum sadar udah jam pulang kerja ya. Coba putar suara hujan atau white noise biar agak tenang?"
+        "id": "Otaknya masih mode kerja ya? Dengerin lagu santai bentar."
       }
     },
     {
@@ -22631,7 +22631,7 @@
         "explicit_offer"
       ],
       "text": {
-        "id": "Tiap hari beresin masalah orang siapa pun pasti capek, kamu udah kuat banget. Mau curhat luapin kesel atau bahas hal lain aja?"
+        "id": "Keren sih kamu masih tahan. Mau ngomel apa ganti topik?"
       }
     },
     {
@@ -22701,7 +22701,7 @@
         "after_hours_msg"
       ],
       "text": {
-        "id": "Udah jam pulang masih dibombardir grup kerja itu bikin rusak mood banget. Kalau nggak darurat biarin dulu, makan malam tenang dulu ya."
+        "id": "Mute aja dulu grup kantornya, makan yang tenang."
       }
     },
     {
@@ -22733,7 +22733,7 @@
         "want_resign"
       ],
       "text": {
-        "id": "Sampai kepikiran resign, berarti selama ini udah terlalu nahan capek ya. Malam ini nggak usah ambil keputusan dulu, luapin aja, aku di pihakmu."
+        "id": "Malam ini jangan mutusin apa-apa dulu, luapin aja."
       }
     },
     {
@@ -22794,7 +22794,7 @@
         "revisions"
       ],
       "text": {
-        "id": "Udah capek dua hari terus disuruh ubah gitu aja, siapa pun pasti emosi! Itu jelas atasannya aja yang nggak konsisten, bukan salahmu."
+        "id": "Bukan salahmu kok, itu mah emang bikin emosi."
       },
       "followUp": {
         "expectedReply": "Kesal banget, mana bosnya nganggep itu biasa aja",
@@ -22832,7 +22832,7 @@
         "blamed"
       ],
       "text": {
-        "id": "Dilempar kesalahan orang lain itu nyesek banget, kok orang yang santai malah kamu yang kena getahnya? Kalau masih kesel cerita aja ke aku."
+        "id": "Parah sih, kok malah kamu yang kena getahnya?"
       }
     },
     {
@@ -22896,7 +22896,7 @@
         "public_scold"
       ],
       "text": {
-        "id": "Nunjukin muka jutek di depan orang banyak itu nggak sopan banget. Kamu bisa nahan diri tadi udah keren, jangan sampai sikapnya bikin moodmu rusak."
+        "id": "Kamu nahan diri aja udah keren banget tadi."
       }
     },
     {
@@ -22957,7 +22957,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Keterlaluan banget sih. Malam ini nggak usah bahas kerjaan, mau makan di luar atau pesan makanan sambil curhat, aku temenin."
+        "id": "Malam ini skip bahas kerjaan dulu, fokus makan enak."
       }
     },
     {
@@ -22986,7 +22986,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Lagi sedih itu nggak harus ada alasannya kok, sama kayak cuaca kadang mendung. Nggak usah maksa ceria, aku temenin ya."
+        "id": "Nggak harus maksa ceria kok, aku di sini."
       },
       "followUp": {
         "expectedReply": "Merasa diriku terlalu lebay deh",
@@ -23050,7 +23050,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Udah berharap lama terus nggak kesampaian, pasti hampa banget. Kalau hari ini mau sedih, sedih aja dulu, nggak usah buru-buru pura-pura kuat."
+        "id": "Kalau mau sedih, sedih dulu aja. Nggak usah buru-buru kuat."
       }
     },
     {
@@ -23381,7 +23381,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Gagal sekali bukan berarti kamu nggak mampu. Berani melangkah dan nyoba aja udah jauh lebih hebat daripada kebanyakan orang yang cuma mikir."
+        "id": "Gagal sekali nggak bikin kamu payah, santai dulu."
       }
     },
     {
@@ -23410,7 +23410,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Udah disiapin matang malah batal karena hal tak terduga, siapa pun pasti kecewa. Malam ini makan enak dulu buat balikin mood, sisanya pikir nanti aja."
+        "id": "Wajar banget kecewa. Makan enak dulu, sisanya nanti."
       }
     },
     {
@@ -25286,7 +25286,7 @@
         "meeting"
       ],
       "text": {
-        "id": "Siap, fokus rapat dulu aja ya, nggak usah kepikiran balas chat, nanti kalau udah selesai dan luang baru ngobrol lagi."
+        "id": "Fokus dulu, nanti kelar baru lanjut cerita."
       }
     },
     {
@@ -25440,7 +25440,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Jangan pegang HP pas lagi nyetir ya! Chat ini nggak usah dibalas sama sekali, baca nanti aja kalau udah parkir aman."
+        "id": "Fokus jalan dulu ya, balas nanti pas udah aman."
       }
     },
     {
@@ -25501,7 +25501,7 @@
         "motorcycle"
       ],
       "text": {
-        "id": "Hati-hati naik motornya, helmnya dipakai rapi, nggak usah balas chat pas lampu merah ya, kabarin nanti aja kalau udah sampai."
+        "id": "Hati-hati di jalan, kabarin pas udah nyampe aja."
       },
       "followUp": {
         "expectedReply": "Udah sampai rumah dengan selamat nih",
@@ -28688,7 +28688,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Nggak terus-terusan kok, paling cuma pas lihat hal lucu, lewat tempat enak, sama pas lagi senggang aja kepikiran beberapa kali."
+        "id": "Nggak tiap detik sih, cuma pas liat hal lucu aja."
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang kalau begitu sih namanya tetap kangen terus dong",
@@ -28752,7 +28752,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Tidur gih, tapi janji ya, besok pas bangun kalau ada cerita kecil yang mau dibagi, sisain satu tempat buat aku."
+        "id": "Tidur gih, besok cerita lagi pas udah seger."
       }
     },
     {
@@ -29333,7 +29333,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Selamat tidur, semua hal yang bikin capek hari ini biar berhenti di hari ini aja, besok pas kamu bangun aku tetap ada di sini."
+        "id": "Tidur nyenyak ya, capeknya biarin kelar malam ini aja."
       }
     },
     {
@@ -29702,7 +29702,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Nggak usah dua hari, setengah hari nggak ada kabar aja aku mungkin udah scroll balik chat buat ngecek apa ada omonganku yang salah."
+        "id": "Setengah hari nggak ada kabar aja udah bikin nyariin."
       }
     },
     {
@@ -33151,7 +33151,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Pagi, nggak tahu sih hari ini kamu sibuk atau nggak, tapi semoga lebih banyak hal enaknya daripada bikin pusingnya ya."
+        "id": "Pagi! Semoga hari ini nggak banyak dramanya ya."
       }
     },
     {
@@ -35757,7 +35757,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Capek yang rasanya sampai kosong gitu emang paling berat ya, nggak perlu dipaksain kuat terus kok, istirahat dulu aja bentar."
+        "id": "Capek yang bikin kosong gitu berat sih. Istirahat bentar ya."
       },
       "followUp": {
         "expectedReply": "Dia bilang makasih, rasanya akhirnya bisa bernapas lega",
@@ -35823,7 +35823,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Seharian udah berjuang di luar aja kamu udah hebat banget, di depanku nggak perlu maksain diri terus ya, santai aja."
+        "id": "Seharian udah kerja keras, sekarang nggak usah maksain diri."
       },
       "followUp": {
         "expectedReply": "Dia bilang bacanya agak bikin mau nangis tapi jadi lega banget",
@@ -36059,7 +36059,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Malam ini kena tahan lembur lagi ya kayak anak sekolah dihukum, nanti kelar wajib traktir diri sendiri yang enak sih."
+        "id": "Kena lembur lagi? Kelar nanti wajib jajan enak sih."
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang pulang nanti wajib pesan makanan malam favorit buat manjain diri",
@@ -36165,7 +36165,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Lihat kamu jam segini masih sibuk jujur nggak tega deh, jangan dipaksa banget ya, nanti kalau udah kelar kabarin aku."
+        "id": "Jangan dipaksa banget ya, kelar nanti kabarin aku."
       },
       "followUp": {
         "expectedReply": "Dia bilang oke, nanti begitu sampai rumah dengan selamat langsung kabarin kamu",
@@ -36200,7 +36200,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Aku belum tidur kok sambil nunggu kamu kelar, nggak usah buru-buru balas, yang penting kamu tahu kamu nggak begadang sendirian."
+        "id": "Nggak usah buru-buru bales, yang penting kelar aman."
       },
       "followUp": {
         "expectedReply": "Dia terharu bilang kamu tidur duluan aja jangan ikut begadang",
@@ -36235,7 +36235,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kerjaan yang nguras pikiran gini emang paling bikin capek, kelar malam ini langsung tutup laptop ya, jangan kebawa sampai mimpi."
+        "id": "Kelar langsung tutup laptop ya, jangan kebawa mimpi."
       }
     },
     {
@@ -63692,7 +63692,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Hari ini nggak usah dipaksain kuat ya, kalau mau cerita aku dengerin, kalau nggak pengen ngomong kita diem-dieman aja sambil telponan."
+        "id": "Capek ya? Mau cerita ayo, mau diem aja juga aku temenin."
       }
     },
     {
@@ -63820,7 +63820,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kalau jam segini aku jelas tim makan tengah malam sih, tidur kelaparan tuh nggak adil banget buat diri sendiri yang udah capek."
+        "id": "Tidur laper tuh nggak adil. Makan dikit dulu sana."
       },
       "followUp": {
         "expectedReply": "Dia ketawa bilang ya udah mau pesan makanan tengah malam",
@@ -63919,7 +63919,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kamu lagi di dalem ruangan kan? Hujan tuh enak dilihat dari balik jendela doang, kalau lagi di jalan malah ribet."
+        "id": "Hujan enak dilihat dari jendela doang, di jalan ribet."
       }
     },
     {
@@ -64605,7 +64605,7 @@
       "polarity": "affirmative",
       "intent": "share",
       "text": {
-        "id": "Kalau orang lain yang muji paling aku senyum biasa aja, tapi kalau kamu yang bilang, jujur senengnya lebih awet sih."
+        "id": "Kalau kamu yang muji, senengnya lebih awet sih."
       },
       "followUp": {
         "expectedReply": "Dia malu-malu atau ketawa bilang nanti bakal lebih sering muji",
