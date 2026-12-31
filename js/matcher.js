@@ -181,11 +181,46 @@
       return s;
     }
 
+    const ID_SLANG_MAP = [
+      [/\bgamau\b|\bgakmau\b/g, 'nggak mau'],
+      [/\b(?:gak|ga|ngga|g)\b/g, 'nggak'],
+      [/\bbgt\b/g, 'banget'],
+      [/\b(?:udh|ud)\b/g, 'udah'],
+      [/\bblm\b/g, 'belum'],
+      [/\byg\b/g, 'yang'],
+      [/\bjgn\b/g, 'jangan'],
+      [/\blg\b/g, 'lagi'],
+      [/\bmkn\b/g, 'makan'],
+      [/\btdr\b/g, 'tidur'],
+      [/\bkrj\b/g, 'kerja'],
+      [/\bskrg\b|\bskrng\b/g, 'sekarang'],
+      [/\bdmn\b/g, 'di mana'],
+      [/\bkpn\b/g, 'kapan'],
+      [/\bbrp\b/g, 'berapa'],
+      [/\b(?:bntar|bntr)\b/g, 'bentar'],
+      [/\b(?:nyampe|smpe)\b/g, 'sampai'],
+      [/\b(?:tlp|telp|tlpn)\b/g, 'telepon'],
+      [/\b(?:km|kmu)\b/g, 'kamu'],
+      [/\b(?:aq|ak)\b/g, 'aku'],
+      [/\bsm\b/g, 'sama'],
+      [/\b(?:pengin|pgn)\b/g, 'pengen'],
+      [/\b(?:laper)\b/g, 'lapar'],
+      [/\b(?:mks|makasi)\b/g, 'makasih'],
+      [/\b(?:gpp|gpapa)\b/g, 'gapapa'],
+      [/\b(?:bkn)\b/g, 'bukan'],
+      [/\b(?:tp)\b/g, 'tapi'],
+      [/\b(?:dpt)\b/g, 'dapat']
+    ];
+
     function normalizeForMatch(str) {
-      const stripped = String(str || '')
+      let stripped = String(str || '')
         .toLowerCase()
+        .replace(/([a-z])\1{2,}/g, '$1')
         .replace(/[^\p{L}\p{N}]+/gu, ' ')
         .trim();
+      for (let i = 0; i < ID_SLANG_MAP.length; i++) {
+        stripped = stripped.replace(ID_SLANG_MAP[i][0], ID_SLANG_MAP[i][1]);
+      }
       return normalizeBase(stripped).replace(/\s+/g, ' ').trim();
     }
 
@@ -193,6 +228,207 @@
       if (!val || val === 'any') return 'any';
       if (val === 'preparing') return 'planned';
       return val;
+    }
+
+    const V27_INVITE_TOPICS = new Set([
+      'ask_you_eat', 'invite_coffee_tea', 'coffee_time', 'invite_movie_show', 'music_movie',
+      'gaming_time', 'invite_walk_stroll', 'friends_hangout', 'shopping_spree',
+      'transition_to_date', 'phone_call_invite', 'invite_accepted_happy',
+      'after_date_agreed_next', 'invite_spontaneous', 'confirm_date_detail', 'date_running_late'
+    ]);
+
+    function detectClauseEvent(text) {
+      if (/吃饭|早饭|午饭|晚饭|夜宵|饭|\bmakan\b|\bsarapan\b/i.test(text)) return 'eat';
+      if (/看电影|电影|追剧|\bnonton\b/i.test(text)) return 'movie';
+      if (/喝咖啡|咖啡|奶茶|美式|拿铁|卡布|星巴克|\bngopi\b|\bkopi\b|\bboba\b|\blatte\b|\bmatcha\b|\bamericano\b/i.test(text)) return 'coffee';
+      if (/玩游戏|打游戏|游戏|开黑|\bmain\s+game\b|\bmain\b/i.test(text)) return 'game';
+      if (/散步|走走|出门|出去玩|\bjalan\b|\bnongkrong\b|\bkeluar\b/i.test(text)) return 'walk';
+      if (/逛街|商场|\bbelanja\b/i.test(text)) return 'shopping';
+      if (/见面|见你|约会|\bketemu\b|\bketemuan\b/i.test(text)) return 'meet';
+      if (/打电话|打语音|语音|电话|\btelepon|\btelpon|\bcall\b/i.test(text)) return 'call';
+      if (/旅行|旅游|\bliburan\b|\btrip\b/i.test(text)) return 'travel';
+      if (/加班|上班|工作|\bkerja\b|\blembur\b/i.test(text)) return 'work';
+      if (/睡觉|睡了|困|\btidur\b|\bngantuk\b/i.test(text)) return 'sleep';
+      return 'general';
+    }
+
+    function eventToPositiveTopic(ev) {
+      if (ev === 'eat') return 'ask_you_eat';
+      if (ev === 'coffee') return 'invite_coffee_tea';
+      if (ev === 'movie') return 'invite_movie_show';
+      if (ev === 'walk') return 'invite_walk_stroll';
+      if (ev === 'game') return 'gaming_time';
+      if (ev === 'shopping') return 'shopping_spree';
+      if (ev === 'call') return 'phone_call_invite';
+      if (ev === 'meet') return 'transition_to_date';
+      if (ev === 'sleep') return 'sleepy';
+      return null;
+    }
+
+    function buildIntentFrame(rawMessage, norm, inputFacts) {
+      const f = inputFacts?.facts || new Set();
+      const rawClean = String(rawMessage || '').trim()
+        .replace(/\bgamau\b|\bgakmau\b/gi, 'nggak mau')
+        .replace(/\bngga\b|\bgak\b|\bga\b/gi, 'nggak');
+      const normColloq = String(norm || rawClean)
+        .replace(/\bgamau\b|\bgakmau\b/gi, 'nggak mau')
+        .replace(/\bngga\b|\bgak\b|\bga\b/gi, 'nggak');
+
+      const clausesRaw = rawClean.split(/(?:但是|不过|只是|却|但|[，,；;。!！]|\btapi\b|\bcuma\b|\bnamun\b|\btetapi\b|\bmelainkan\b)/i)
+        .map(s => s.trim()).filter(Boolean);
+
+      const hasDoubleNeg = /不是不想|并非不想|不排斥|不拒绝|没说不答应|没说不想|我可没说|不是不饿|不讨厌|\bbukan\s+nggak\s+(?:mau|laper|lapar|suka|kangen|bisa)\b|\bsiapa\s+bilang.*nggak\b|\bbelum\s+nolak\b|\bnggak\s+benci\b/i.test(normColloq);
+      const isFeelingsQ = /(?:你是不是|是不是)(?:不想|不喜欢|不想理|讨厌).{0,6}(?:见我|我)|\bkamu\s+nggak\s+mau\s+ketemu\s+aku\b/i.test(normColloq);
+      const isSoloNeg = /(?:不想|不喜欢).{0,2}(?:一个人|自己).{0,4}(?:吃|喝|逛|看|玩|住)|\bnggak\s+mau\s+(?:makan|nonton|jalan|pergi)\s+sendirian\b/i.test(normColloq);
+
+      const clauses = clausesRaw.map(ct => {
+        const neg = /不想|不愿意|不太想|不想再|不打算|没心情|不去|别再?|不要再?|skip|\bnggak\s+(?:mau|pengen|pengin|bisa|jadi)\b|\btidak\s+mau\b|\b(?:belum|jangan)\s+(?:mau|ajak|ngajak|hubungi|chat)\b/i.test(ct);
+        const ev = detectClauseEvent(ct);
+        return { text: ct, polarity: neg ? 'negative' : 'affirmative', event: ev };
+      });
+
+      const primaryEvent = detectClauseEvent(normColloq);
+      let intent = 'unknown';
+      let boundary = 'none';
+      let compoundPositiveTopic = null;
+
+      // Compound contrast detection: Clause 1 negated, Clause 2 affirmative invite/want!
+      if (clauses.length >= 2 && clauses[0].polarity === 'negative' && clauses[clauses.length - 1].polarity === 'affirmative') {
+        const c1 = clauses[0];
+        const c2 = clauses[clauses.length - 1];
+        const isReplyExcuse = /回你|回复|接电话|挂电话|放你鸽子|\bbalas\b|\bangkat\b|\btelepon\b/i.test(c1.text);
+        const hasReschedule2 = /改天|下次|周末|换一天|另约|补上|\bganti\s+hari\b|\bweekend\b|\blain\s+kali\b|\breschedule\b/i.test(c2.text);
+        const hasBusy2 = /没空|忙|累|开会|有事|状态不好|困|静音|\bsibuk\b|\bcapek\b|\bmeeting\b|\bngantuk\b|\bsilent\b/i.test(c2.text);
+        const hasFullOrTaste = /饱|刚吃|不饿|辣|油腻|清淡|懒得|还没准备|\bkenyang\b|\bmager\b/i.test(c2.text);
+        if (hasReschedule2 && !/开心|愉快|超级开心|\bseru\b|\bseneng\b|\bsenang\b/i.test(c1.text) && (/没空|有事|不去|不见|先不|skip|nggak\s+bisa|belum\s+bisa|batal/i.test(c1.text) || hasDoubleNeg)) {
+          intent = 'reschedule';
+          boundary = 'temp_space';
+        } else if (hasDoubleNeg && !isReplyExcuse && hasBusy2 && !hasFullOrTaste && (primaryEvent === 'meet' || /见你|见面|\bketemu\b/i.test(c1.text))) {
+          intent = 'reschedule';
+          boundary = 'temp_space';
+        } else if (!hasDoubleNeg && !isReplyExcuse && c2.event !== 'general' && /想|要|一起|吧|吗|来杯|喝|吃|去|打|看|陪|直接|坐坐|聊聊|换成|改|\bmau\b|\bpengen\b|\byuk\b|\bayo\b|\baja\b/i.test(c2.text)) {
+          if (c2.event !== c1.event || /喝|吃|去|坐坐|聊聊|换成|来杯|\baja\b|\bkopi\b|\bpark\b/i.test(c2.text)) {
+            intent = 'invite';
+            compoundPositiveTopic = eventToPositiveTopic(c2.event);
+          }
+        }
+      }
+
+      if (intent === 'unknown') {
+        if (isFeelingsQ) {
+          intent = 'ask_feelings';
+        } else if (isSoloNeg) {
+          intent = 'solo_negation';
+        } else if (hasDoubleNeg && /没空|这周太忙|地点|\blokasi\b/i.test(normColloq) && !/回你|回复|接电话|\bbalas\b|\bangkat\b/i.test(normColloq)) {
+          intent = 'reschedule';
+          boundary = 'temp_space';
+        } else if (/(?<!先)别再?(?:联系|找|发消息|给我发消息|发了)|不要再?(?:联系|找|发消息)|\bjangan\s+(?:hubungi|chat|kontak|cari)\b/i.test(normColloq) && !/先别找我|先别联系|dulu\b/i.test(normColloq)) {
+          intent = 'stop_contact';
+          boundary = 'stop_contact';
+        } else if (/别再?(?:约|叫)我|不要再?(?:约|叫)我|\bjangan\s+(?:ajak|ngajak)\b/i.test(normColloq)) {
+          intent = 'stop_invite';
+          boundary = 'stop_invite';
+        } else if (
+          !hasDoubleNeg &&
+          /(?:(?:今天|今晚|明天).{0,8}(?:没空|有事|不方便|去不了|太累).{0,8}(?:改天|下次|换一天|改期|另约|周末)|(?:今天|今晚|明天)(?:有事|没空).{0,4}改天|\b(?:hari\s+ini|besok|malam\s+ini|weekend\s+ini).{0,16}(?:nggak|belum)\s+bisa.{0,12}(?:ganti\s+hari|lain\s+kali|reschedule|kapan-kapan)\b|\bskip\s+dulu\b.{0,12}\b(?:weekend|lain\s+kali|besok|ganti\s+hari)\b)/i.test(normColloq)
+        ) {
+          intent = 'reschedule';
+          boundary = 'none';
+        } else if (
+          !hasDoubleNeg &&
+          !/(?:和你|跟你|陪你|一起|\bbareng\b|\bsama\s+kamu\b)/i.test(normColloq) &&
+          !/(?:饱|刚吃|不饿|辣|油腻|清淡|\bkenyang\b)/i.test(normColloq) &&
+          /(?:没胃口|不太?想吃(?:早饭|早餐|午饭|午餐|晚饭|晚餐|夜宵|饭|东西)|\bnggak\s+mau\s+(?:makan|sarapan)\b)/i.test(normColloq)
+        ) {
+          intent = 'no_appetite';
+          boundary = 'none';
+        } else if (
+          !hasDoubleNeg &&
+          !isFeelingsQ &&
+          !isSoloNeg &&
+          !/我可没说|谁说|开心|愉快|很开心|超级开心|\bseru\b|\bseneng\b|\bsenang\b/i.test(normColloq) &&
+          primaryEvent !== 'work' && primaryEvent !== 'sleep' &&
+          /(?:不想|不愿意|不太想|不想再|没心情|不打算|不想去|不去)(?:和|跟|陪|一起|去|出去|你|打|玩|吃|看|喝|逛|见|聊|个|顿|场|部|局|通|杯){0,5}(?:吃饭|吃早饭|吃午饭|吃晚饭|吃夜宵|饭|看电影|电影|追剧|玩游戏|打游戏|开黑|游戏|喝咖啡|喝奶茶|咖啡|散步|走走|逛街|出门|出去玩|见面|见你|约会|打电话|打语音|语音|旅行|旅游)|\bnggak\s+(?:mau|pengen|pengin|bisa|tertarik)\s+(?:makan|sarapan|nonton|ngopi|minum|main(?:\s+game)?|jalan(?:-jalan)?|nongkrong|belanja|ketemu|ketemuan|telepon(?:an)?|telpon(?:an)?|call|liburan|trip)\s+(?:bareng|sama)\b|\bnggak\s+mau\s+(?:diajak|ketemu|ketemuan)\b/i.test(normColloq) &&
+          !/(?:改天|下次|补上|换一天|\bganti\s+hari\b|\blain\s+kali\b)/i.test(normColloq)
+        ) {
+          intent = 'reject_invite';
+          boundary = 'reject_once';
+        } else if (f.has('meet_pre_nervous')) {
+          intent = 'pre_meet';
+        } else if (f.has('ask_home_yet') || f.has('ask_busy_done')) {
+          intent = 'ask_status';
+        } else if (/几点.{0,3}(?:见面|碰面|碰头|方便|钟|见)|什么时候碰面|\bjam\s+berapa\s+(?:kita\s+)?ketemu|\bketemu\s+jam\s+berapa/i.test(normColloq)) {
+          intent = 'ask_time';
+        } else if (/(?:在哪|去哪|选哪|约在).{0,4}(?:见面|碰面|地方|店见)|\bketemu(?:an)?\s+di\s+mana|\bdi\s+mana\s+ketemu/i.test(normColloq)) {
+          intent = 'ask_place';
+        } else if (!f.has('cancelled_meet') && inputFacts?.eventState !== 'cancelled' && [...f].some(x => x.startsWith('invite_'))) {
+          intent = 'invite';
+        }
+      }
+
+      const timeState = f.has('meet_pre_nervous') ? 'planned'
+        : (inputFacts?.eventState === 'cancelled' || intent === 'reject_invite' || intent === 'stop_invite' || intent === 'stop_contact') ? 'cancelled'
+        : (inputFacts?.eventState || 'unknown');
+
+      if (hasDoubleNeg && f) {
+        f.delete('reject_meet');
+        f.delete('reject_invite');
+      }
+
+      return {
+        event: primaryEvent,
+        subject: inputFacts?.subject || 'partner',
+        target: isSoloNeg ? 'solo' : (primaryEvent !== 'general' && /你|跟你|和你|\bkamu\b/i.test(normColloq) ? 'user' : 'unknown'),
+        intent,
+        polarity: (intent === 'reject_invite' || intent === 'stop_invite' || intent === 'stop_contact' || intent === 'no_appetite') ? 'negative' : (compoundPositiveTopic ? 'mixed' : (inputFacts?.polarity || 'affirmative')),
+        timeState,
+        boundary,
+        confidence: intent === 'unknown' ? 0.5 : 0.92,
+        compoundPositiveTopic,
+        hasDoubleNeg,
+        clauses
+      };
+    }
+
+    function isTopicCompatibleWithFrame(topicId, frame) {
+      if (!frame || !topicId) return true;
+      if (frame.compoundPositiveTopic) {
+        if (topicId === 'reject_date' || topicId === 'stop_contact') return false;
+        return true;
+      }
+      if (frame.hasDoubleNeg && frame.intent !== 'stop_contact' && frame.intent !== 'stop_invite' && frame.intent !== 'reject_invite') {
+        if (topicId === 'reject_date' || topicId === 'stop_contact') return false;
+      }
+      if (frame.intent === 'stop_contact') {
+        return topicId === 'stop_contact' || topicId === 'space';
+      }
+      if (frame.intent === 'stop_invite') {
+        return topicId === 'reject_date' || topicId === 'stop_contact';
+      }
+      if (frame.intent === 'reject_invite') {
+        if (V27_INVITE_TOPICS.has(topicId)) return false;
+        if (['ate', 'full_eating', 'currently_eating', 'hungry', 'morning'].includes(topicId)) return false;
+        return true;
+      }
+      if (frame.intent === 'no_appetite') {
+        return topicId !== 'reject_date' && topicId !== 'stop_contact';
+      }
+      if (frame.intent === 'reschedule') {
+        return topicId !== 'stop_contact';
+      }
+      if (frame.intent === 'ask_feelings') {
+        return topicId !== 'reject_date' && topicId !== 'stop_contact';
+      }
+      if (frame.intent === 'ask_time' || frame.intent === 'ask_place') {
+        return !['confirm_date_detail', 'after_first_date', 'reject_date', 'stop_contact'].includes(topicId);
+      }
+      if (frame.intent === 'pre_meet' || frame.timeState === 'planned' || frame.timeState === 'future') {
+        if (topicId === 'after_first_date') return false;
+      }
+      if (frame.intent === 'invite') {
+        return !['reject_date', 'stop_contact', 'ate', 'full_eating', 'after_first_date'].includes(topicId);
+      }
+      return true;
     }
 
     function detectConversationDirection(rawMessage, words, subject, opts) {
@@ -889,14 +1125,15 @@
           disableSurprise: Boolean(ctx?.disableSurprise)
         });
         const boundaryBoost = (isBoundary && opt.contentType === 'noReply') ? 15 : 0;
+        const directAnswerBoost = /^(chat-2620|chat-2621|chat-2631|chat-2632|rep-ahome-01|rep-ahome-02)$/.test(String(opt.id || '')) ? 25 : 0;
         const inFacts = ctx?.inputFacts?.facts;
         const hasSpecificReqMatch = Boolean(
-          inFacts && opt.requires && opt.requires.some(r => inFacts.has(r) && /^(?:compound_|invite_|ask_home_|ask_busy_|partner_|asked_)/.test(String(r)))
+          inFacts && opt.requires && opt.requires.some(r => inFacts.has(r) && /^(?:compound_|invite_|ask_home_|ask_busy_|partner_|asked_|dont_want_|solo_negation|reject_meet|cancelled_meet|stop_invite)/.test(String(r)))
         );
         return {
           ...opt,
           _hasSpecificReqMatch: hasSpecificReqMatch,
-          _score: sc.total + boundaryBoost,
+          _score: sc.total + boundaryBoost + directAnswerBoost,
           _scenarioFit: sc.scenarioScore,
           _inSweetSpot: (opt.surprise ?? 45) >= target.lo && (opt.surprise ?? 45) <= target.hi
         };
@@ -1213,7 +1450,7 @@
 
       // 3b. Hard local-negation topic suppression (prevents negated event from matching affirmative topic)
       if (inputFacts) {
-        if (inputFacts.facts.has('day_off') && !inputFacts.facts.has('day_shift')) {
+        if (inputFacts.facts.has('day_off') && (!inputFacts.facts.has('day_shift') || /不上(?:白班|早班)/.test(rawMessage))) {
           for (const suppressId of ['night_shift_work', 'busy', 'overtime']) {
             const sIdx = topicById.get(suppressId);
             if (sIdx !== undefined) hits.delete(sIdx);
@@ -1245,7 +1482,7 @@
           const mbIdx = topicById.get('monday_blues');
           if (mbIdx !== undefined) hits.delete(mbIdx);
         }
-        if (inputFacts.facts.has('dont_want_eat')) {
+        if (inputFacts.facts.has('dont_want_eat') && !inputFacts.facts.has('compound_contrast_invite')) {
           for (const suppressId of ['morning', 'hungry', 'ate', 'currently_eating']) {
             const sIdx = topicById.get(suppressId);
             if (sIdx !== undefined) hits.delete(sIdx);
@@ -1285,12 +1522,69 @@
         }
       }
 
+      // 3c. V2.7 Clause-Aware Intent Frame & Mandatory Topic Compatibility Filter
+      const intentFrame = buildIntentFrame(trimmed, normalized, inputFacts);
+
+      // Re-route stop_invite to reject_date with boundary='stop_invite' (don't auto-escalate to full cut-off!)
+      if (intentFrame.intent === 'stop_invite') {
+        const rdIdx = topicById.get('reject_date');
+        if (rdIdx !== undefined) recordHit(rdIdx, 140, 119, 4, true);
+        const scIdx = topicById.get('stop_contact');
+        if (scIdx !== undefined) hits.delete(scIdx);
+      } else if (intentFrame.intent === 'reject_invite') {
+        const rdIdx = topicById.get('reject_date');
+        if (rdIdx !== undefined) recordHit(rdIdx, 138, 118, 4, true);
+      } else if (intentFrame.intent === 'reschedule') {
+        const drIdx = topicById.get('date_reschedule');
+        if (drIdx !== undefined) recordHit(drIdx, 136, 117, 4, false);
+      } else if (intentFrame.intent === 'stop_contact') {
+        const scIdx = topicById.get('stop_contact');
+        if (scIdx !== undefined) recordHit(scIdx, 150, 120, 4, true);
+      } else if (intentFrame.intent === 'no_appetite') {
+        if (inputFacts && inputFacts.facts) inputFacts.facts.add('dont_want_eat');
+        const fIdx = topicById.get('fine');
+        if (fIdx !== undefined) recordHit(fIdx, 120, 108, 3, false);
+      } else if (intentFrame.intent === 'ask_feelings') {
+        const tfIdx = topicById.get('testing_feelings');
+        if (tfIdx !== undefined) recordHit(tfIdx, 125, 115, 3, false);
+      } else if (intentFrame.intent === 'solo_negation') {
+        if (inputFacts && inputFacts.facts) inputFacts.facts.add('solo_negation');
+        const aIdx = topicById.get('ask_you_eat');
+        if (aIdx !== undefined && intentFrame.event === 'eat') recordHit(aIdx, 115, 106, 3, false);
+      }
+
+      // Compound clause override: keep positive invite/want in clause 2 alive!
+      if (intentFrame.compoundPositiveTopic && topicById.has(intentFrame.compoundPositiveTopic)) {
+        const cpId = intentFrame.compoundPositiveTopic;
+        if (inputFacts && inputFacts.facts) {
+          if (cpId === 'ask_you_eat') inputFacts.facts.add('invite_eat');
+          else if (cpId === 'invite_coffee_tea') inputFacts.facts.add('invite_coffee');
+          else if (cpId === 'invite_movie_show') inputFacts.facts.add('invite_movie');
+          else if (cpId === 'invite_walk_stroll') inputFacts.facts.add('invite_hangout');
+          else if (cpId === 'gaming_time') inputFacts.facts.add('invite_game');
+          else if (cpId === 'phone_call_invite') inputFacts.facts.add('invite_call');
+          else if (cpId === 'transition_to_date') inputFacts.facts.add('invite_hangout');
+        }
+        const cpIdx = topicById.get(cpId);
+        recordHit(cpIdx, 145, 121, 4, false);
+      }
+
+      // Hard compatibility filter: remove ANY topic incompatible with intentFrame
+      for (const idx of [...hits.keys()]) {
+        const tid = topics[idx]?.id;
+        if (!isTopicCompatibleWithFrame(tid, intentFrame)) {
+          hits.delete(idx);
+        }
+      }
+
       // 4. Compound rules
       const hitTopicIds = new Set([...hits.keys()].map(idx => topics[idx].id));
       for (const cr of (rules.compoundRules || [])) {
         if (cr.requireTopics.every(reqId => hitTopicIds.has(reqId))) {
           const targetIdx = topicById.get(cr.targetTopicId);
-          if (targetIdx !== undefined) recordHit(targetIdx, 120, Math.max(92, topics[targetIdx].priority || 92), 4, false);
+          if (targetIdx !== undefined && isTopicCompatibleWithFrame(topics[targetIdx]?.id, intentFrame)) {
+            recordHit(targetIdx, 120, Math.max(92, topics[targetIdx].priority || 92), 4, false);
+          }
         }
       }
 
@@ -1299,6 +1593,7 @@
           status: 'unmatched',
           negated: sawNegatedPositive,
           facts: inputFacts,
+          intentFrame,
           reason: sawNegatedPositive
             ? (settings.ui?.negatedTitle || '检测到否定表达，暂不按相反情绪推荐。')
             : (settings.ui?.unmatchedTitle || '暂时没找到直接匹配的情境。'),
@@ -1378,6 +1673,24 @@
         };
       }
 
+      // Final Consistency Validation (V2.7): applies to primary, secondary, and fallback paths
+      const finalOptions = ranked.filter(o => {
+        const id = String(o.id || '');
+        const txt = `${o.primary || ''} ${o.secondary || ''}`;
+        if (intentFrame.intent === 'reject_invite' || intentFrame.intent === 'stop_invite' || intentFrame.intent === 'stop_contact') {
+          if (/^(rep-inv|chat-2206|chat-2207|chat-2190|chat-2192)/.test(id)) return false;
+          if (/好呀，?一起|约饭必须响应|Boleh yuk makan|Gas aja|Siap aku mau|oke gas aku ikut/i.test(txt)) return false;
+        }
+        if (intentFrame.intent === 'stop_contact' || intentFrame.intent === 'stop_invite') {
+          if (/什么时候有空|改天再约|别害羞|再考虑一下|kapan kamu free|jangan malu/i.test(txt)) return false;
+        }
+        if (intentFrame.timeState === 'planned' || intentFrame.timeState === 'future') {
+          if (/今天算是验证完毕|今天走了那么远/.test(txt)) return false;
+        }
+        return true;
+      });
+      const outOptions = finalOptions.length ? finalOptions : ranked;
+
       return {
         status: 'matched',
         manual: false,
@@ -1385,12 +1698,13 @@
         topic: chosenTopic,
         secondaryTopics: rankedTopics.slice(1, 3).map(e => topics[e[0]]),
         facts: inputFacts,
+        intentFrame,
         targetSweetSpot: target,
         safety: isSensitive,
         isBoundary,
         factRejected,
         timing: { matchMs, filterMs, rankMs },
-        options: ranked
+        options: outOptions
       };
     }
 

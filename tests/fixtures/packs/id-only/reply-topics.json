@@ -19,7 +19,11 @@
       "tumbang",
       "tepar",
       "remuk",
-      "capek kerja"
+      "capek kerja",
+      "lemes banget",
+      "energi habis",
+      "badan pegel",
+      "capek pol"
     ],
     "options": [
       {
@@ -186,7 +190,9 @@
       "nggak mau ngobrol",
       "mau sendiri dulu",
       "mau sendiri",
-      "jangan ganggu"
+      "jangan ganggu",
+      "lagi butuh waktu",
+      "mau tenang dulu"
     ],
     "options": [
       {
@@ -258,7 +264,9 @@
       "ngantuk banget",
       "mengantuk",
       "mata udah berat",
-      "nguap terus"
+      "nguap terus",
+      "ngantuk parah",
+      "siap-siap tidur"
     ],
     "options": [
       {
@@ -573,7 +581,10 @@
       "belum bisa tidur",
       "melek terus",
       "belum tidur",
-      "kebangun"
+      "kebangun",
+      "gak bisa tidur",
+      "insomnia nih",
+      "masih melek"
     ],
     "options": [
       {
@@ -967,7 +978,12 @@
       "belum makan",
       "perut bunyi",
       "mau makan",
-      "pengen makan"
+      "pengen makan",
+      "laper banget",
+      "perut keroncongan",
+      "bukan nggak lapar",
+      "mager pesen makan",
+      "pengen makan enak"
     ],
     "options": [
       {
@@ -1339,7 +1355,10 @@
       "bosan banget",
       "gabut banget",
       "nggak ada kerjaan",
-      "bingung mau ngapain"
+      "bingung mau ngapain",
+      "bosen banget",
+      "bosan di rumah",
+      "lagi gabut"
     ],
     "options": [
       {
@@ -1485,7 +1504,13 @@
       "lagi rapat",
       "lagi meeting",
       "bentar ya lagi kerja",
-      "lagi kerja"
+      "lagi kerja",
+      "meeting terus",
+      "rapat terus",
+      "lagi sibuk banget",
+      "sibuk banget hari ini",
+      "gak sempat bales",
+      "nggak sempet bales"
     ],
     "options": [
       {
@@ -1953,7 +1978,10 @@
       "baru pulang kerja",
       "udah selesai kerja",
       "barusan keluar kantor",
-      "baru selesai kerja"
+      "baru selesai kerja",
+      "nggak lembur",
+      "pulang tepat waktu",
+      "selesai kerja"
     ],
     "options": [
       {
@@ -2191,7 +2219,12 @@
       "kecewa",
       "down banget",
       "lagi down",
-      "patah hati"
+      "patah hati",
+      "mood turun",
+      "lagi galau",
+      "perasaan berat",
+      "moodku turun",
+      "lagi bad mood"
     ],
     "options": [
       {
@@ -2280,7 +2313,12 @@
       "sakit perut",
       "masuk angin",
       "migrain",
-      "ke dokter"
+      "ke dokter",
+      "agak meriang",
+      "lagi flu",
+      "kurang enak badan",
+      "demam dikit",
+      "batuk pilek"
     ],
     "options": [
       {
@@ -2934,7 +2972,8 @@
       "pengen pulang kampung",
       "kangen keluarga",
       "kangen mama",
-      "kangen orang tua"
+      "kangen orang tua",
+      "kangen masakan ibu"
     ],
     "options": [
       {
@@ -3194,7 +3233,13 @@
       "hujan deras",
       "gerimis",
       "kehujanan",
-      "mendung"
+      "mendung",
+      "hujan deres",
+      "gak bawa payung",
+      "ujan deras",
+      "hujan berhenti",
+      "hujannya reda",
+      "udah reda"
     ],
     "options": [
       {
@@ -3456,7 +3501,10 @@
       "aku kangen kamu",
       "rindu kamu",
       "kangen banget sama kamu",
-      "kangen ngobrol sama kamu"
+      "kangen ngobrol sama kamu",
+      "kangen banget",
+      "kangen ngobrol langsung",
+      "pengen ketemu lagi"
     ],
     "options": [
       {
@@ -4456,7 +4504,12 @@
       "aman",
       "lumayan",
       "santuy",
-      "oke aja"
+      "oke aja",
+      "nggak sakit kok",
+      "aku sehat",
+      "nggak apa-apa",
+      "biasa aja kok",
+      "baik-baik aja"
     ],
     "options": [
       {
@@ -5986,7 +6039,10 @@
       "sudah makan belum",
       "udah makan kah",
       "sarapan belum",
-      "udah sarapan belum"
+      "udah sarapan belum",
+      "makan apa ya",
+      "makan siang belum",
+      "makan malam belum"
     ],
     "options": [
       {
@@ -6305,6 +6361,69 @@
         ],
         "text": {
           "id": "Seneng deh diajakin! Kalau hari ini waktunya kurang pas, lain kali kita atur waktu santai bareng ya."
+        }
+      },
+      {
+        "optionId": "rep-soloeat-01",
+        "direction": "natural",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 30,
+        "warmth": 82,
+        "clarity": 96,
+        "engagement": 80,
+        "reward": [
+          "understanding"
+        ],
+        "technique": [
+          "empathy"
+        ],
+        "text": {
+          "id": "Makan sendirian emang suka kerasa sepi ya, mau aku temenin ngobrol sambil makan?"
+        }
+      },
+      {
+        "optionId": "rep-soloeat-02",
+        "direction": "fun",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 46,
+        "warmth": 80,
+        "clarity": 94,
+        "engagement": 82,
+        "reward": [
+          "joy"
+        ],
+        "technique": [
+          "teasing"
+        ],
+        "text": {
+          "id": "Oke aku daftar jadi teman makan online kamu nih, meski nggak bisa ikutan nyomot lauknya."
+        }
+      },
+      {
+        "optionId": "rep-soloeat-03",
+        "direction": "heartfelt",
+        "stageMin": 1,
+        "requires": [
+          "solo_negation"
+        ],
+        "surprise": 28,
+        "warmth": 86,
+        "clarity": 95,
+        "engagement": 76,
+        "reward": [
+          "security"
+        ],
+        "technique": [
+          "detail"
+        ],
+        "text": {
+          "id": "Kalau lagi nggak pengen makan sendiri bilang aja ya, lain kali pas sama-sama luang kita makan bareng."
         }
       }
     ]
@@ -7060,7 +7179,8 @@
       "gerah",
       "gerah banget",
       "cuaca panas",
-      "matahari terik"
+      "matahari terik",
+      "panas pol"
     ],
     "options": [
       {
@@ -8202,7 +8322,9 @@
       "rebahan",
       "lagi rebahan",
       "malas banget",
-      "mager banget"
+      "mager banget",
+      "rebahan aja",
+      "pengen rebahan"
     ],
     "options": [
       {
@@ -8547,7 +8669,10 @@
       "maaf baru lihat",
       "sorry ketiduran",
       "baru balas",
-      "telat balas"
+      "telat balas",
+      "maaf slow respon",
+      "tadi nggak pegang hp",
+      "bukan nggak mau balas"
     ],
     "options": [
       {
@@ -8627,7 +8752,8 @@
       "terima kasih",
       "makasih banyak",
       "makasih ya",
-      "thank you"
+      "thank you",
+      "tengkyu ya"
     ],
     "options": [
       {
@@ -8794,7 +8920,11 @@
       "kamu lucu",
       "kamu perhatian",
       "gombal banget",
-      "bahasa indonesia kamu bagus"
+      "bahasa indonesia kamu bagus",
+      "kamu lucu banget",
+      "nggak benci",
+      "nyaman ngobrol",
+      "seru ngobrol"
     ],
     "options": [
       {
@@ -9089,7 +9219,8 @@
       "pagi",
       "morning",
       "good morning",
-      "met pagi"
+      "met pagi",
+      "udah bangun belum"
     ],
     "options": [
       {
@@ -9618,6 +9749,7 @@
         "technique": [
           "validate"
         ],
+        "qualityScore": 98,
         "text": {
           "id": "Udah sampai rumah nih, baru aja duduk santai. Kamu sendiri lagi di mana?"
         }
@@ -9640,6 +9772,7 @@
         "technique": [
           "validate"
         ],
+        "qualityScore": 98,
         "text": {
           "id": "Masih di jalan pulang nih, sebentar lagi nyampe. Makasih udah nanyain ya."
         }
@@ -9749,7 +9882,9 @@
       "kenyang",
       "kenyang banget",
       "kekenyangan",
-      "perut penuh"
+      "perut penuh",
+      "masih kenyang",
+      "udah kenyang"
     ],
     "options": [
       {
@@ -10547,7 +10682,8 @@
       "udah gajian",
       "baru gajian",
       "gaji udah masuk",
-      "tanggal muda"
+      "tanggal muda",
+      "akhirnya gajian"
     ],
     "options": [
       {
@@ -11363,7 +11499,10 @@
       "balasnya lama",
       "lama banget balas",
       "slow respon",
-      "baru sempat balas"
+      "baru sempat balas",
+      "kok lama bales",
+      "slow respon banget",
+      "habis dari mana aja"
     ],
     "options": [
       {
@@ -12226,7 +12365,9 @@
       "sama yang lain juga gini",
       "banyak yang chat ya",
       "lagi chat siapa aja",
-      "aku spesial nggak"
+      "aku spesial nggak",
+      "bukan nggak suka",
+      "pelan-pelan aja"
     ],
     "options": [
       {
@@ -12846,7 +12987,10 @@
       "lain kali aja",
       "belum sempat ketemu",
       "nggak mau ketemu",
-      "nggak mau ketemu kamu"
+      "nggak mau ketemu kamu",
+      "nggak mau jalan keluar",
+      "nggak jadi keluar",
+      "lagi males keluar"
     ],
     "options": [
       {
@@ -12858,7 +13002,10 @@
       {
         "ref": "chat-762",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
@@ -12870,19 +13017,28 @@
       {
         "ref": "chat-764",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
         "ref": "chat-765",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
         "ref": "chat-766",
         "excludes": [
-          "reject_meet"
+          "reject_meet",
+          "reject_invite",
+          "stop_invite",
+          "cancelled_meet"
         ]
       },
       {
@@ -13090,7 +13246,8 @@
       "makasih udah ketemu",
       "senang ketemu kamu",
       "tadi agak gugup",
-      "lain kali gantian traktir"
+      "lain kali gantian traktir",
+      "habis ketemu senang"
     ],
     "options": [
       {
@@ -13863,7 +14020,10 @@
       "es kopi susu",
       "di cafe",
       "beli boba",
-      "minum teh"
+      "minum teh",
+      "ngopi yuk",
+      "pengen kopi",
+      "minum kopi dulu"
     ],
     "options": [
       {
@@ -15129,7 +15289,11 @@
       "akhir pekan",
       "sabtu minggu",
       "weekend mau ke mana",
-      "libur akhir pekan"
+      "libur akhir pekan",
+      "weekend mau kemana",
+      "ada rencana weekend",
+      "libur nanti ngapain",
+      "weekend kosong"
     ],
     "options": [
       {
@@ -15846,7 +16010,10 @@
       "aku salah",
       "maafin aku",
       "sori banget tadi",
-      "aku nyesel"
+      "aku nyesel",
+      "bukan sengaja",
+      "aku salah deh",
+      "jangan marah ya"
     ],
     "options": [
       {
@@ -16088,7 +16255,13 @@
       "nggak keangkat",
       "tadi telepon",
       "maaf nggak angkat",
-      "panggilan tak terjawab"
+      "panggilan tak terjawab",
+      "hp silent",
+      "nggak kedengeran telpon",
+      "nggak lihat missed call",
+      "tadi hp di-silent",
+      "di silent",
+      "tidak kedengaran"
     ],
     "options": [
       {
@@ -17728,7 +17901,11 @@
     "keys": [
       "baterai habis",
       "lowbat",
-      "baterai tinggal"
+      "baterai tinggal",
+      "hp lowbat",
+      "lowbat banget",
+      "cas hp dulu",
+      "mau mati hpnya"
     ],
     "options": [
       {
@@ -17838,7 +18015,13 @@
     ],
     "keys": [
       "belajar buat ujian",
-      "stres ujian"
+      "stres ujian",
+      "tugas numpuk",
+      "ujian susah",
+      "lagi belajar",
+      "stres kuliah",
+      "capek belajar",
+      "skripsi bikin pusing"
     ],
     "options": [
       {
@@ -17947,7 +18130,12 @@
     ],
     "keys": [
       "makan malam bareng keluarga",
-      "bareng keluarga"
+      "bareng keluarga",
+      "makan sama keluarga",
+      "makan bareng ortu",
+      "makan di rumah",
+      "kumpul keluarga",
+      "dinner keluarga"
     ],
     "options": [
       {
@@ -18074,7 +18262,11 @@
     ],
     "keys": [
       "pindahan",
-      "pindah kos"
+      "pindah kos",
+      "lagi pindahan",
+      "beres-beres rumah",
+      "pindah rumah",
+      "packing barang"
     ],
     "options": [
       {
@@ -18185,7 +18377,10 @@
     "keys": [
       "motor mogok",
       "mobil mogok",
-      "ban bocor"
+      "ban bocor",
+      "ke bengkel",
+      "mobil rusak",
+      "ban kempes"
     ],
     "options": [
       {
@@ -18296,7 +18491,10 @@
     ],
     "keys": [
       "nonton konser",
-      "konser"
+      "konser",
+      "dapat tiket konser",
+      "nonton live music",
+      "lagi di konser"
     ],
     "options": [
       {
@@ -18410,7 +18608,10 @@
     ],
     "keys": [
       "baca buku",
-      "baca novel"
+      "baca novel",
+      "lagi baca buku",
+      "baca komik",
+      "sambil baca"
     ],
     "options": [
       {
@@ -18524,7 +18725,11 @@
     ],
     "keys": [
       "main game",
-      "push rank"
+      "push rank",
+      "lagi mabar",
+      "main ml",
+      "main pubg",
+      "mabar yuk"
     ],
     "options": [
       {
@@ -18743,7 +18948,11 @@
     "keys": [
       "jangan chat aku lagi",
       "jangan hubungi aku lagi",
-      "stop chat aku"
+      "stop chat aku",
+      "jangan chat lagi",
+      "jangan hubungi lagi",
+      "jangan cari aku",
+      "jangan ganggu lagi"
     ],
     "options": [
       {
@@ -18875,7 +19084,8 @@
     "keys": [
       "baru selesai shift malam",
       "habis shift malam",
-      "kelar shift malam"
+      "kelar shift malam",
+      "udah pulang shift malam"
     ],
     "options": [
       {
@@ -19046,7 +19256,10 @@
     "keys": [
       "nggak jadi naik gaji",
       "batal naik gaji",
-      "nggak naik gaji"
+      "nggak naik gaji",
+      "belum naik gaji",
+      "gaji belum naik",
+      "gaji masih sama"
     ],
     "options": [
       {
@@ -19173,7 +19386,11 @@
     "keys": [
       "gagal ujian",
       "nggak lulus",
-      "gagal tes"
+      "gagal tes",
+      "ujian gagal",
+      "nggak lulus ujian",
+      "nilai jelek",
+      "nilainya turun"
     ],
     "options": [
       {
@@ -19293,7 +19510,10 @@
     ],
     "keys": [
       "gagal promosi",
-      "nggak jadi naik jabatan"
+      "nggak jadi naik jabatan",
+      "belum naik jabatan",
+      "tidak jadi promosi",
+      "masih posisi lama"
     ],
     "options": [
       {
@@ -19396,7 +19616,10 @@
     "keys": [
       "di phk",
       "kena phk",
-      "kehilangan kerja"
+      "kehilangan kerja",
+      "lagi nganggur",
+      "belum dapat kerja",
+      "habis resign"
     ],
     "options": [
       {
@@ -19502,7 +19725,11 @@
       "baru add",
       "baru save nomor",
       "baru simpan kontak",
-      "baru berteman"
+      "baru berteman",
+      "baru kenal",
+      "baru save kontak",
+      "baru add kamu",
+      "baru mulai chat"
     ],
     "options": [
       {
@@ -19574,12 +19801,11 @@
       "playful"
     ],
     "keys": [
-      "haha",
-      "wkwk",
       "iya nih",
-      "sip",
-      "oke deh",
-      "hmm"
+      "cuma dibales ok",
+      "dibales singkat",
+      "chatnya kering",
+      "bingung mau balas apa"
     ],
     "options": [
       {
@@ -19651,9 +19877,12 @@
       "playful"
     ],
     "keys": [
-      "lama nggak chat",
       "udah lama nggak ngobrol",
-      "kangen ngobrol lagi"
+      "kangen ngobrol lagi",
+      "lama nggak ngobrol",
+      "lama banget nih",
+      "apa kabar lama",
+      "kangen ngobrol"
     ],
     "options": [
       {
@@ -19727,7 +19956,15 @@
     "keys": [
       "tadi lihat",
       "hal kecil hari ini",
-      "iseng cerita"
+      "iseng cerita",
+      "cerita dikit",
+      "lucu deh tadi",
+      "iseng foto",
+      "hari ini nemu",
+      "foto 100 kali",
+      "foto banyak",
+      "cuma suka satu",
+      "pilih foto"
     ],
     "options": [
       {
@@ -19801,7 +20038,11 @@
     "keys": [
       "hebat kan aku",
       "puji dong",
-      "akhirnya berhasil juga"
+      "akhirnya berhasil juga",
+      "akhirnya beres",
+      "berhasil nih",
+      "bangga banget",
+      "akhirnya kelar"
     ],
     "options": [
       {
@@ -19875,7 +20116,11 @@
     "keys": [
       "sial banget hari ini",
       "apes banget",
-      "kenapa sih hari ini"
+      "kenapa sih hari ini",
+      "sial banget",
+      "ketumpahan",
+      "lupa bawa",
+      "kaus kaki basah"
     ],
     "options": [
       {
@@ -19948,7 +20193,15 @@
     ],
     "keys": [
       "kok nggak pernah chat duluan",
-      "kenapa nggak nyapa duluan"
+      "kenapa nggak nyapa duluan",
+      "kenapa nggak chat duluan",
+      "kok nggak nyari aku",
+      "sibuk terus ya",
+      "jarang chat sekarang",
+      "nggak pernah duluan",
+      "sibuk terus nggak nyari",
+      "nggak nyari aku",
+      "jarang nyari"
     ],
     "options": [
       {
@@ -20057,7 +20310,11 @@
     ],
     "keys": [
       "seneng banget ketemu hari ini",
-      "habis ketemu kamu"
+      "habis ketemu kamu",
+      "first date seru",
+      "habis first date",
+      "senang banget habis ketemu",
+      "seru banget jalan tadi"
     ],
     "options": [
       {
@@ -20140,7 +20397,11 @@
     "keys": [
       "kapan ketemu",
       "ketemuan yuk",
-      "pengen ketemu langsung"
+      "pengen ketemu langsung",
+      "yuk ketemu",
+      "ketemu weekend",
+      "ketemu langsung yuk",
+      "kapan bisa ketemu"
     ],
     "options": [
       {
@@ -20301,7 +20562,10 @@
     "keys": [
       "lihat outfitku",
       "foto selfie baru",
-      "cek storyku"
+      "cek storyku",
+      "ganti gaya rambut",
+      "selfie dulu",
+      "baju baru nih"
     ],
     "options": [
       {
@@ -20376,7 +20640,10 @@
       "agak kaku baru kenal",
       "mulai ngobrol dari mana",
       "bingung mulai chat",
-      "masih agak kikuk"
+      "masih agak kikuk",
+      "awal kenal canggung",
+      "pertama kali chat",
+      "agak canggung nih"
     ],
     "options": [
       {
@@ -20835,7 +21102,14 @@
       "jalan sore bareng",
       "cari angin bareng",
       "jalan santai yuk",
-      "mutar-mutar sore yuk"
+      "mutar-mutar sore yuk",
+      "blow angin",
+      "jalan ke taman",
+      "keluar santai yuk",
+      "jalan sore yuk",
+      "jalan santai",
+      "ke taman yuk",
+      "cari angin"
     ],
     "options": [
       {
@@ -21113,7 +21387,10 @@
       "grogi mau ketemu",
       "deg-degan mau ketemu",
       "gugup mau ketemuan",
-      "agak grogi ketemu pertama"
+      "agak grogi ketemu pertama",
+      "gugup banget ketemu",
+      "agak grogi ketemu",
+      "malu mau ketemu"
     ],
     "options": [
       {
@@ -21193,7 +21470,16 @@
       "otw ketemu kamu",
       "lagi di jalan mau ketemu",
       "udah berangkat mau ketemu",
-      "bentar lagi nyampe tempat ketemuan"
+      "bentar lagi nyampe tempat ketemuan",
+      "udah berangkat",
+      "bentar lagi nyampe",
+      "hampir sampai",
+      "udah di depan",
+      "bentar lagi berangkat",
+      "bentaran lagi sampai",
+      "depan resto",
+      "udah di jalan",
+      "otw ketemu"
     ],
     "options": [
       {
@@ -21258,7 +21544,8 @@
       "baru pisah udah kangen",
       "baru pulang udah kangen",
       "masih kebayang tadi",
-      "baru aja pisah kok kangen"
+      "baru aja pisah kok kangen",
+      "masih pengen ketemu"
     ],
     "options": [
       {
@@ -22601,14 +22888,21 @@
       "jam berapa kita ketemuan",
       "mau ketemu jam berapa",
       "bisa jam berapa ketemu",
-      "kira-kira jam berapa"
+      "kira-kira jam berapa",
+      "jam berapa berangkat",
+      "jam berapa nyampe",
+      "jam berapa ketemu",
+      "jam berapa bisa",
+      "besok jam berapa"
     ],
     "options": [
       {
-        "ref": "chat-2620"
+        "ref": "chat-2620",
+        "qualityScore": 98
       },
       {
-        "ref": "chat-2621"
+        "ref": "chat-2621",
+        "qualityScore": 98
       },
       {
         "ref": "chat-2622"
@@ -22656,14 +22950,26 @@
       "mau ketemu di mana",
       "tempat ketemunya di mana",
       "enaknya janjian di mana",
-      "pilih tempat di mana"
+      "pilih tempat di mana",
+      "di mana lokasinya",
+      "sebelah mana",
+      "share lokasi",
+      "ketemu di mana",
+      "tempatnya di mana",
+      "lokasi mana",
+      "jalan ke mana",
+      "pindah lokasi",
+      "tempat tenang",
+      "tempat ngobrol"
     ],
     "options": [
       {
-        "ref": "chat-2631"
+        "ref": "chat-2631",
+        "qualityScore": 98
       },
       {
-        "ref": "chat-2632"
+        "ref": "chat-2632",
+        "qualityScore": 98
       },
       {
         "ref": "chat-2633"
@@ -22769,7 +23075,10 @@
       "kayaknya harus geser jadwal deh",
       "bisa pindah hari lain nggak",
       "maaf hari ini batal ganti besok",
-      "jadwal bentrok ganti waktu ya"
+      "jadwal bentrok ganti waktu ya",
+      "ganti waktu",
+      "lain waktu ya",
+      "minggu depan aja"
     ],
     "options": [
       {
@@ -22828,7 +23137,15 @@
       "agak ragu sih keluar apa nggak",
       "nanti aku kabarin lagi ya",
       "belum bisa pastiin sekarang",
-      "aku cek jadwal dulu ya"
+      "aku cek jadwal dulu ya",
+      "cek jadwal dulu",
+      "belum pasti bisa",
+      "agak ragu sih",
+      "lihat nanti ya",
+      "agak ragu",
+      "pikir dulu ya",
+      "cek jadwal",
+      "nanti kabari"
     ],
     "options": [
       {
@@ -22887,7 +23204,12 @@
       "ayok kebetulan aku juga pengen",
       "deal aku ikut ya",
       "mau dong udah lama pengen",
-      "gas banget ayo jalan"
+      "gas banget ayo jalan",
+      "deal ya",
+      "aku kosong",
+      "gas aja",
+      "boleh banget",
+      "oke gas"
     ],
     "options": [
       {
@@ -22943,7 +23265,10 @@
       "nanti rencananya ngapain aja",
       "habis ketemu enaknya ke mana",
       "ada rencana tambahan pas ketemu",
-      "nanti pas ketemu mau makan apa"
+      "nanti pas ketemu mau makan apa",
+      "udah fix",
+      "perlu siapin apa",
+      "siapin apa ya"
     ],
     "options": [
       {

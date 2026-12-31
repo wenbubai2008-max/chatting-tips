@@ -26,7 +26,7 @@ function injectHtmlLocalization(htmlSrc, settings) {
 
   html = html.replace(/<html\s+lang="[^"]*">/i, `<html lang="${escapeHtml(uiLang)}">`);
   html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`);
-  html = html.replace(/(<div class="brand">[\s\S]*?<\/svg>\s*<span>)[\s\S]*?(<\/span>)/, `$1${escapeHtml(brandName)}$2`);
+  html = html.replace(/(<div class="brand">[\s\S]*?(?:<\/svg>|<img[^>]*>)\s*<span>)[\s\S]*?(<\/span>)/, `$1${escapeHtml(brandName)}$2`);
   html = html.replace(/(<span class="brand-sub">)[\s\S]*?(<\/span>)/, `$1${escapeHtml(brandSub)}$2`);
 
   // Replace inner text of elements with data-i18n="key"
@@ -382,6 +382,10 @@ function buildStandaloneSite({ rootDir, sourceDir, translationsRoot, lang, outRo
   fs.copyFileSync(path.join(rootDir, 'js', 'matcher.js'), path.join(distJsDir, 'matcher.js'));
   fs.copyFileSync(path.join(rootDir, 'js', 'feedback.js'), path.join(distJsDir, 'feedback.js'));
   fs.copyFileSync(path.join(rootDir, 'js', 'app.js'), path.join(distJsDir, 'app.js'));
+  const srcAssetsDir = path.join(rootDir, 'assets');
+  if (fs.existsSync(srcAssetsDir)) {
+    fs.cpSync(srcAssetsDir, path.join(distDir, 'assets'), { recursive: true });
+  }
 
   // Run strict post-build language purity & integrity scan
   const scanReport = scanLanguagePack(distDataDir, {

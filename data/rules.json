@@ -1512,7 +1512,7 @@
     },
     {
       "id": "dont_want_eat_id_zh",
-      "pattern": "(?:不太想吃|不想去吃|不想吃)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|\\bnggak\\s+mau\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+      "pattern": "(?<!不是)(?<!并非)(?:不太想吃|不想去吃|不想吃)(?!辣|油腻|太油|清淡)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|(?<!bukan )\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
       "flags": "i",
       "targetTopicId": "fine",
       "score": 52,
@@ -1896,7 +1896,7 @@
     },
     {
       "id": "dont_want_eat_gen",
-      "pattern": "(?:不太想吃|不想去吃|不想吃)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+      "pattern": "(?<!不是)(?<!并非)(?:不太想吃|不想去吃|不想吃)(?!辣|油腻|太油|清淡)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|(?<!bukan )\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
       "flags": "i",
       "targetTopicId": "fine",
       "score": 56,
@@ -2827,7 +2827,7 @@
       },
       {
         "id": "day_off",
-        "pattern": "今天休息|本周休息|明天休息|今天放假|放假休息|我休息|不用上班|不上班|没上班|没去上班|调休|没班|不用去公司|\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bnggak\\s+kerja\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b",
+        "pattern": "今天休息|本周休息|明天休息|今天放假|放假休息|我休息|不用上班|不上班|没上班|没去上班|调休|没班|不用去公司|\\bnggak\\s+masuk\\s+(?:kerja|kantor)\\b|\\bnggak\\s+kerja\\b|\\blagi\\s+libur\\b|\\bhari\\s+ini\\s+libur\\b|\\blibur\\s+kerja\\b|\\bbebas\\s+kerja\\w*\\b|\\bnggak\\s+ada\\s+jadwal\\s+kerja\\b|\\bcuti\\b|休假",
         "flags": "i"
       },
       {
@@ -2877,7 +2877,7 @@
       },
       {
         "id": "not_overtime",
-        "pattern": "不用加班|不加班|没加班|取消加班|\\bnggak\\s+jadi\\s+lembur\\b|\\bnggak\\s+lembur\\b|\\bbatal\\s+lembur\\b",
+        "pattern": "不用加班|不加班|没加班|不想加班|不愿加班|取消加班|\\bnggak\\s+jadi\\s+lembur\\b|\\bnggak\\s+lembur\\b|\\b(?:gak|nggak|ga|ngga)\\s+mau\\s+lembur\\b|\\bmales\\s+lembur\\b|\\bbatal\\s+lembur\\b",
         "flags": "i"
       },
       {
@@ -2942,7 +2942,7 @@
       },
       {
         "id": "dont_want_eat",
-        "pattern": "(?:不太想吃|不想去吃|不想吃)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
+        "pattern": "(?<!不是)(?<!并非)(?:不太想吃|不想去吃|不想吃)(?!辣|油腻|太油|清淡)(?:早饭|早餐|午饭|午餐|晚饭|晚餐|东西|饭)?|没胃口|(?<!bukan )\\bnggak\\s+(?:mau|pengen)\\s+(?:makan|sarapan)\\b|\\bmalas\\s+makan\\b|\\bnggak\\s+selera\\b",
         "flags": "i"
       },
       {

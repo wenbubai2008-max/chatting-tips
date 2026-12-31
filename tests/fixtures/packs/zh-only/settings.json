@@ -10,9 +10,9 @@
   "prefsKey": "liaoliangju-zh-prefs-v2",
   "isTestPack": false,
   "brand": {
-    "name": "聊两句",
+    "name": "Spario",
     "sub": "中文单语言版",
-    "title": "聊两句 · 中文聊天助手"
+    "title": "Spario · 聊天助手（纯中文版）"
   },
   "ui": {
     "navChat": "聊天",
