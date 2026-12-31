@@ -1,5 +1,5 @@
-// Spario Indonesian offline ML + compositional guard + detail-card router.
-// No DOM/network dependency. Zero CJK characters.
+// Spario Indonesian offline ML + compositional guard + detail-card router (V3.4).
+// Zero DOM/network dependency. Zero CJK characters.
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
   else root.createSparioRouter = factory;
@@ -8,7 +8,7 @@
   const byId = new Map((topics || []).map(t => [t.id, t]));
   const cardMap = cards || {};
   const mp = Object.fromEntries(
-    'ga:gak gk:gak ngga:gak nggak:gak enggak:gak tidak:gak blm:belum udh:udah sudah:udah km:kamu aq:aku ak:aku bgt:banget jgn:jangan tlp:telepon telpon:telepon lg:lagi rindu:kangen merindukan:kangen pesan:chat pekerjaan:kerja kerjaan:kerja sempet:sempat'
+    'ga:gak gk:gak ngga:gak nggak:gak enggak:gak tidak:gak blm:belum udh:udah sudah:udah km:kamu aq:aku ak:aku bgt:banget jgn:jangan tlp:telepon telpon:telepon lg:lagi rindu:kangen merindukan:kangen pesan:chat pekerjaan:kerja kerjaan:kerja sempet:sempat mls:males'
       .split(' ')
       .map(x => x.split(':'))
   );
@@ -33,6 +33,52 @@
     )
       .filter(x => !stop.has(x))
       .map(x => mp[x] || x);
+  }
+
+  // Build option strictly from its own canonical phrase metadata (NEVER inherit ...out.options[0]!)
+  function buildCardOption(engine, pid, directionOverride, topic) {
+    const src = engine.phraseMap ? engine.phraseMap.get(pid) : null;
+    if (!src) return null;
+    const tf = engine.resolveTextFields ? engine.resolveTextFields(src) : {};
+    const prim = src.primary || tf.primary || src.text?.id || '';
+    const sec = engine.settings?.displayMode === 'bilingual'
+      ? (src.secondary || tf.secondary || src.text?.zh || '')
+      : '';
+    return {
+      id: pid,
+      ref: pid,
+      sourceType: 'phrase',
+      primary: prim,
+      indo: prim,
+      secondary: sec,
+      zh: sec,
+      contentType: src.contentType || 'reply',
+      adviceText: '',
+      direction: directionOverride || src.direction || 'natural',
+      stageMin: Number.isFinite(src.stageMin) ? src.stageMin : 0,
+      relationship: src.relationship || '',
+      surprise: Number.isFinite(src.surprise) ? src.surprise : 40,
+      warmth: Number.isFinite(src.warmth) ? src.warmth : 75,
+      clarity: Number.isFinite(src.clarity) ? src.clarity : 95,
+      engagement: Number.isFinite(src.engagement) ? src.engagement : 65,
+      qualityScore: Number.isFinite(src.qualityScore) ? src.qualityScore : 90,
+      qualityTier: src.qualityTier || 'A',
+      reward: Array.isArray(src.reward) ? src.reward.slice() : [],
+      technique: Array.isArray(src.technique) ? src.technique.slice() : [],
+      subject: src.subject || 'any',
+      timeState: src.timeState || 'any',
+      polarity: src.polarity || 'affirmative',
+      intent: src.intent || 'share',
+      requires: Array.isArray(src.requires) ? src.requires.slice() : [],
+      excludes: Array.isArray(src.excludes) ? src.excludes.slice() : [],
+      when: '',
+      nextPrimary: '',
+      nextSecondary: '',
+      nextid: '',
+      nextzh: '',
+      topicId: topic?.id || '',
+      _fromFeaturedCard: true,
+    };
   }
 
   function rank(msg) {
@@ -73,11 +119,45 @@
     if (!m || /[\u3400-\u9fff]/.test(raw)) return;
     if (has(/\b(jangan lupa|jangan berhenti|jangan sampai|bukan gak|bukannya gak|bukan tidak)\b/)) return '?';
     if (has(/\b(katanya|dia bilang|teman bilang|bukan berarti|bukannya|kalau aku bilang|misalnya)\b/)) return;
+
+    // 1. Generalized V3.4 semantic disambiguation (high-precision, before lexical/ML collisions)
+    if (has(/\b(perut|dada|kepala|badan|tenggorokan|lambung|pinggang|punggung)(ku|mu|nya)?\b/) && has(/\b(gak|kurang)\s+nyaman\b/)) {
+      return '@sick';
+    }
+    if (has(/\b(kopi|teh|minuman|makanan|kuah|susu|air|sop|bakso|nasi)\b.{0,28}\btumpah\b|\bketumpahan\b/)) {
+      return '@minor_bad_luck';
+    }
+    if (has(/\b(hasil|buah)\s+(yang\s+)?manis\b|\bmembuahkan\s+hasil\b/)) {
+      return '@good_news_general';
+    }
+    if (has(/\bkabar\s+baik\b/) && has(/\b(ditunggu|akhirnya|datang|dateng|keluar)\b/) && !has(/\bgak\b|\bbelum\b/)) {
+      return '@good_news_general';
+    }
+    if (has(/\b(kangen|rindu)\b.{0,28}\b(keluarga|orang tua|ortu|rumah)\b/) && !has(/\bmakan\b|\bmasakan\b|\bmakanan\b/)) {
+      return '@homesick';
+    }
+    if (has(/\b(di dapur|bikin bekal)\b/) && has(/\b(nyiapin|masak|menyiapkan|bikin|tumis|goreng|rebus)\b/)) {
+      return '@cooking_self';
+    }
+    if (has(/\b(niat|niatnya|pengen)\b.{0,20}\b(istirahat|libur|rebahan)\b/) && has(/\bkepikiran\b.{0,20}\b(kerja|tugas|deadline)\b/)) {
+      return '@rest_guilt';
+    }
+    if (has(/\bmales\s+(ngomong|telepon|telp|call)\b/) && has(/\bchat\b/)) {
+      return '!decline_call_now';
+    }
+    if (has(/\bmasalah\s+lama\b/) && has(/\bkepikiran|ingat|inget|cemas\b/)) {
+      return '@scared_nervous';
+    }
+    if (has(/\b(akhirnya|tadi|barusan)\b/) && has(/\b(tatap muka|ketemu langsung|bertemu langsung)\b/) && !has(/\bgak\b|\bbelum\b|\bmau\b/)) {
+      return '@after_first_date';
+    }
+
+    // 2. Permanent vs temporary boundary & channel separation
     if (
       has(/\b(jangan|stop|berhenti(lah)?|gak usah)\b.{0,22}\b((meng)?hubungi(ku)?|chat|kontak(ku)?|ganggu(ku)?|cari aku)\b/) &&
       !has(/jangan lupa|jangan berhenti|telepon|telp|call|jangan sampai/)
     ) {
-      return has(/mulai (hari ini|sekarang)|seterusnya|selamanya|lagi mulai|hapus nomor/)
+      return has(/mulai (hari ini|sekarang)|seterusnya|selamanya|lagi mulai|hapus nomor|detik ini/)
         ? '!stop_contact'
         : has(/\b(dulu|sementara|sebentar|malam ini|hari ini|selama|sampai|nanti)\b/)
           ? '!space'
@@ -88,7 +168,7 @@
     if (has(/\b(kasih jarak|butuh ruang|mau sendiri|sendiri dulu)\b/) && !has(/gak|makan|jalan|pergi/)) return '!space';
     if (has(/\b(batal(in|kan)?|membatalkan)\b.{0,16}\b(janji|ketemu|kencan)\b/) && !has(/jangan|gak|bukan|belum|\b(kamu|dia)\b/) && !String(raw).includes('?')) return 'cancel';
 
-    // Isolate affirmative activity when one activity is declined and another is offered
+    // 3. Partial activity rejection vs full rejection
     const negative = /\b(?:gak (?:mau|pengen|ingin)|gamau|ogah) (?:pergi )?(ngopi|makan|nonton|jalan|karaoke|ke bioskop)\b/;
     if (negative.test(m) && new Set(m.match(/\b(ngopi|kopi|makan|nonton|bioskop|jalan|karaoke|film)\b/g) || []).size >= 2) {
       const rest = m.replace(negative, '');
@@ -99,7 +179,7 @@
       return '?';
     }
 
-    // Context-first short reply resolution
+    // 4. Context-first short reply resolution
     if (p && m.split(' ').length <= 5) {
       if (/\b(yuk|temenin|bareng|ketemu|ngopi|kencan|mau jalan)\b/.test(p) && has(/^(gas|boleh|ayo|ayok|setuju|oke|sip|iya)( (aja|dong|deh|yuk|boleh))?$/)) return 'accept';
       if (/\b(jadwal|besok|masuk kerja|shift apa)\b/.test(p) && has(/^(shift|masuk|jaga) malam$/)) return 'future';
@@ -129,12 +209,14 @@
       if (/(berangkat|sampai|sampe|nyampe)/.test(p) && has(/^(bentar|sebentar) lagi$/)) return '@otw';
     }
 
+    // 5. Medical checkup result states (never infer positive from pending/checkup!)
     if (has(/\b(ayah|ibu|bapak|papa|mama|nenek|ortu)(ku|nya)?\b/) && has(/\b(periksa|pemeriksaan|kontrol|cek|checkup|hasil|lab|dokter)\b/)) {
       if (has(/belum (juga )?(ada|keluar|jadi)|nunggu hasil|menunggu hasil/)) return 'wait';
       if (has(/(periksa|kontrol|cek|tes) (lagi|ulang)/) && !has(/batal|gak|belum/)) return 'again';
       if (has(/hasil.*(bagus|baik|normal)/) && !has(/gak|semoga|belum|kurang|mudah|tidak|kalau/)) return 'good';
       return;
     }
+
     if (has(/\b(curhat|unek unek|cerita)\b/) && has(/(denger|dengar|solusi|saran|jalan keluar)/) && !has(/minta saran|butuh saran/)) return 'vent';
     if (has(/\b(belum|gak) sempat (makan|sarapan)/) && !String(raw).includes('?')) return 'meal';
     if (has(/\b(kerja|tugas|proyek|deadline)\b/) && has(/belum (juga )?(selesai|tuntas|beres|kelar)/) && !String(raw).includes('?') && !has(/istirahat|libur/)) return 'busy';
@@ -146,6 +228,7 @@
     if (has(/\b(salah nangkap|salah baca|salah paham)\b.*\b(sinyal|kode|maksud)/)) return 'worry';
     if (has(/(gak|belum) (ketemu|bertemu)/) && has(/lama|kangen|rasa/) && !has(/mau|ingin|bisa|jangan/)) return 'time';
     if (has(/\b(kangen|merindukanku)\b/) && has(/\b(aku|merindukanku)\b/) && has(/\bkamu\b/) && String(raw).includes('?') && !has(/kalau|seseorang|kenapa/)) return 'askmiss';
+    if (has(/\brindu\s+seseorang\b/) && String(raw).includes('?')) return '@askmiss';
 
     if (has(/\b(gak|bukan|belum|jangan|batal|gamau|stop|ogah|menolak)\b/)) return;
     if (has(/\b(bakso|baso)\b/) && has(/pengen|pingin|mau makan|ngidam|kepingin/) && !String(raw).includes('?')) return 'bakso';
@@ -231,6 +314,7 @@
       if (/\b(nyaman|betah|asyik|seru|tenang|nyambung)\b/.test(m) && /\b(chat(an)?|obrolan|ngobrol|bercerita)\b/.test(m) && /\b(kamu|kita|denganmu|samamu|bersamamu)\b/.test(m)) return hard('compliment_your_chat');
       if (/\b(kenapa|mengapa)\b.*\b(suka|tertarik|menyukai)\b.*\b(aku|padaku)\b/.test(m)) return hard('why_like_me');
       if (/\b(jarang|selalu aku)\b.*\b(duluan|mulai|memulai)\b/.test(m)) return hard('why_no_text_first');
+      if (/\b(bikin|membuat)\s+orang\s+lain\s+jatuh\s+hati\b/.test(m)) return hard('flirt_back');
       if (/\b(jatuh hati|jatuh cinta|mulai sayang|punya rasa)\b/.test(m) && /\b(kamu|padamu|sama kamu)\b/.test(m)) return hard('subtle_confess_hint');
       if (/\b(ingat|inget|teringat|keinget|ngingetin)\b.{0,24}\b(kamu|dirimu|tentangmu|kenangan kita)\b/.test(m) && /\b(lihat|melihat|dengar|mendengar|lagu|foto|nemu|lewat|parfum|makanan|hujan)\b/.test(m)) return hard('saw_something_reminded');
       if (/\b(membayangkan|bayangin|suatu saat)\b.{0,28}\b(kita berdua|punya rumah|tinggal bareng|liburan berdua)\b/.test(m)) return hard('dream_about_future_us');
@@ -315,26 +399,9 @@
       if (idx > 0) {
         const [picked] = rr.options.splice(idx, 1);
         rr.options.unshift(picked);
-      } else if (idx === -1 && engine.phraseMap && engine.phraseMap.has(pid)) {
-        const p = engine.phraseMap.get(pid);
-        const tf = engine.resolveTextFields ? engine.resolveTextFields(p) : {};
-        rr.options.unshift({
-          ...rr.options[0],
-          id: pid,
-          ref: pid,
-          primary: p.primary || tf.primary || p.text?.id || '',
-          indo: p.primary || tf.primary || p.text?.id || '',
-          secondary: engine.settings?.displayMode === 'bilingual' ? (p.secondary || tf.secondary || p.text?.zh || '') : '',
-          zh: engine.settings?.displayMode === 'bilingual' ? (p.secondary || tf.secondary || p.text?.zh || '') : '',
-          contentType: 'reply',
-          direction: p.direction || 'respect',
-          nextPrimary: '',
-          nextSecondary: '',
-          nextzh: '',
-          nextid: '',
-          when: '',
-          adviceText: '',
-        });
+      } else if (idx === -1) {
+        const own = buildCardOption(engine, pid, 'respect', rr.topic);
+        if (own) rr.options.unshift(own);
       }
     }
     return rr.options.length ? rr : ask([q.id]);
@@ -381,62 +448,20 @@
     });
     if (!out.options?.length) return fail();
     out.manual = false;
-    out.matchLayer = 'v33-' + k;
+    out.matchLayer = 'v34-' + k;
 
     if (k === '!stop_contact') {
       out.options = out.options.filter(x => x.contentType === 'noReply');
     } else if (k.startsWith('!')) {
       const pid = { '!space': 'chat-3698', '!decline_call_now': 'chat-3697', '!reject_date': 'chat-3696' }[k];
-      const src = pid && engine.phraseMap ? engine.phraseMap.get(pid) : null;
-      if (!src) return fail();
-      const tf = engine.resolveTextFields ? engine.resolveTextFields(src) : {};
-      const prim = src.primary || tf.primary || src.text?.id || '';
-      const sec = engine.settings?.displayMode === 'bilingual' ? (src.secondary || tf.secondary || src.text?.zh || '') : '';
-      out.options = [{
-        ...out.options[0],
-        id: pid,
-        ref: pid,
-        primary: prim,
-        secondary: sec,
-        indo: prim,
-        zh: sec,
-        direction: 'respect',
-        when: '',
-        nextPrimary: '',
-        nextSecondary: '',
-        nextid: '',
-        nextzh: '',
-        contentType: 'reply',
-        adviceText: '',
-      }];
+      const own = pid ? buildCardOption(engine, pid, 'respect', out.topic) : null;
+      if (!own) return fail();
+      out.options = [own];
     } else if (entry && Array.isArray(entry.lines)) {
       const picked = entry.lines
         .filter(l => (l.stageMin ?? 0) <= stage)
-        .map(l => {
-          const src = engine.phraseMap ? engine.phraseMap.get(l.id) : null;
-          if (!src) return null;
-          const tf = engine.resolveTextFields ? engine.resolveTextFields(src) : {};
-          const prim = src.primary || tf.primary || src.text?.id || '';
-          const sec = engine.settings?.displayMode === 'bilingual' ? (src.secondary || tf.secondary || src.text?.zh || '') : '';
-          return {
-            ...out.options[0],
-            id: l.id,
-            ref: l.id,
-            primary: prim,
-            indo: prim,
-            secondary: sec,
-            zh: sec,
-            direction: l.direction || src.direction || 'natural',
-            when: '',
-            nextPrimary: '',
-            nextSecondary: '',
-            nextid: '',
-            nextzh: '',
-            contentType: 'reply',
-            adviceText: '',
-          };
-        })
-        .filter(Boolean);
+        .map(l => buildCardOption(engine, l.id, l.direction, out.topic))
+        .filter(o => o && o.stageMin <= stage && o.qualityTier !== 'C');
       if (picked.length) out.options = picked;
     }
 

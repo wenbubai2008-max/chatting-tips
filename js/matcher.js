@@ -1288,15 +1288,15 @@
       if (opt.timeOfDay && opt.timeOfDay !== 'any' && opt.timeOfDay === inputFacts.timeOfDay) fit += 10;
       else if (inputFacts.timeOfDay === 'unknown' && (!opt.timeOfDay || opt.timeOfDay === 'any')) fit += 6;
 
-      // Lexical overlap & concrete Indonesian detail echo with primary reply text (ensures personal & standalone editions rank identically!)
+      // Strict whole-word boundary lexical overlap & concrete Indonesian detail echo (fixes bos vs bosan!)
       if (rawNorm && opt.primary) {
-        const primaryNorm = normalizeBase(opt.primary);
+        const primaryTokens = new Set(normalizeBase(opt.primary).split(/\s+/).filter(Boolean));
         const words = inputFacts.words || [];
         const detailRe = /^(bakso|macet|revisi|lembur|hujan|bos|kopi|soto|mie|motor|ojol|kucing|gaji|shift|pusing|demam|tidur|rapat|deadline|ujian|kangen|cemburu|marah|nangis|lagu|foto|rambut|baju|film|game|telpon|telepon|laptop|kantor|rumah|kos|jalan|panas|dingin|dokter|lab|checkup|cekup|ayah|bapak|ibu|mama|sahur|puasa|nasi|sate|teh|mabar|pindahan|resign)$/;
         let overlap = 0;
         let detailEcho = 0;
         for (const w of words) {
-          if (w.length >= 2 && primaryNorm.includes(w)) {
+          if (w.length >= 2 && primaryTokens.has(w)) {
             overlap++;
             if (detailRe.test(w)) detailEcho++;
           }
@@ -1310,6 +1310,13 @@
           else if (pwc > 20) fit -= 6;
         }
       }
+
+      // Quality tier preference (S/A prioritized, B fallback, C heavily demoted)
+      const qTier = opt.qualityTier || (opt.ref && phraseMap.get(opt.ref)?.qualityTier) || '';
+      if (qTier === 'S') fit += 10;
+      else if (qTier === 'A') fit += 5;
+      else if (qTier === 'B') fit -= 4;
+      else if (qTier === 'C') fit -= 35;
 
       return clamp(fit, 0, 100);
     }

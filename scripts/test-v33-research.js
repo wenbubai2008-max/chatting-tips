@@ -44,14 +44,14 @@ const critical = [
   { msg: 'Jangan chat aku hari ini saja ya, lagi sibuk', prev: '', expectTopic: 'space' },
   { msg: 'Jangan lupa chat aku pas udah nyampe ya', prev: '', expectStatus: 'ambiguous' },
   { msg: 'Jangan berhenti cerita dong, seru banget', prev: '', expectStatus: 'ambiguous' },
-  { msg: 'Gak mau nonton, mending ngopi aja yuk', prev: '', expectLayer: 'v33-altcoffee' },
+  { msg: 'Gak mau nonton, mending ngopi aja yuk', prev: '', expectLayer: 'v34-altcoffee' },
   { msg: 'Gak mau nonton dan gak mau ngopi', prev: '', expectStatus: 'ambiguous' },
-  { msg: 'Gak mau makan, mending ngopi aja', prev: '', expectLayer: 'v33-altcoffee' },
-  { msg: 'Iya', prev: 'Kamu capek banget ya hari ini?', expectLayer: 'v33-exhausted' },
+  { msg: 'Gak mau makan, mending ngopi aja', prev: '', expectLayer: 'v34-altcoffee' },
+  { msg: 'Iya', prev: 'Kamu capek banget ya hari ini?', expectLayer: 'v34-exhausted' },
   { msg: 'Iya', prev: 'Kamu kangen aku nggak?', expectTopic: 'missyou' },
-  { msg: 'Boleh', prev: 'Besok sore kita ngopi yuk?', expectLayer: 'v33-accept' },
-  { msg: 'Belum sempat', prev: 'Udah makan siang belum?', expectLayer: 'v33-meal' },
-  { msg: 'Belum keluar', prev: 'Hasil periksa bapak udah ada?', expectLayer: 'v33-wait' },
+  { msg: 'Boleh', prev: 'Besok sore kita ngopi yuk?', expectLayer: 'v34-accept' },
+  { msg: 'Belum sempat', prev: 'Udah makan siang belum?', expectLayer: 'v34-meal' },
+  { msg: 'Belum keluar', prev: 'Hasil periksa bapak udah ada?', expectLayer: 'v34-wait' },
 ];
 
 for (const tc of critical) {
