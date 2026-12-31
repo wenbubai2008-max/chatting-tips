@@ -66,6 +66,9 @@ jobs:
       - name: Run Spario V3.3 integrated detail-card, context & boundary gate
         run: node scripts/test-v33-research.js
 
+      - name: Run Spario V3.4 semantic disambiguation, card metadata, tier & blind500 gate
+        run: node scripts/test-v34.js
+
       - name: Run 64 real Chrome browser tests across 4 editions
         run: node scripts/test-browser.js
 

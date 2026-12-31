@@ -30,6 +30,7 @@ def features(s):
 
 v31 = json.load(open(ROOT / 'tests/fixtures/v31-eval500-frozen.json', encoding='utf8'))
 v32_blind = json.load(open(ROOT / 'tests/fixtures/v32-blind500-frozen.json', encoding='utf8'))
+v34_blind = json.load(open(ROOT / 'tests/fixtures/v34-blind500-frozen.json', encoding='utf8'))
 topics = {t['id'] for t in json.load(open(ROOT / 'data/reply-topics.json', encoding='utf8'))}
 
 pairs = json.load(open(ML_DIR / 'train.json', encoding='utf8'))
@@ -41,7 +42,7 @@ for line in open(ML_DIR / 'extra.tsv', encoding='utf8'):
     pairs.extend((k.strip(), t.strip()) for k in x.split('|') if k.strip())
 
 # Strictly exclude exact normalized collisions with BOTH v31 dev and v32 blind evaluation sets!
-avoid = {norm(c['msg']) for c in v31} | {norm(c['msg']) for c in v32_blind}
+avoid = {norm(c['msg']) for c in v31} | {norm(c['msg']) for c in v32_blind} | {norm(c['msg']) for c in v34_blind}
 d = collections.defaultdict(set)
 skipped_avoid = 0
 for s, t in pairs:
