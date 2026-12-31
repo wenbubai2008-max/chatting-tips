@@ -1136,6 +1136,7 @@
     $('#reply-submit').addEventListener('click', () => { ui.reply.manualTopicId = ''; runReply(true); });
     $('#reply-clear').addEventListener('click', () => {
       $('#reply-input').value = '';
+      if ($('#reply-prev-input')) $('#reply-prev-input').value = '';
       ui.reply.manualTopicId = '';
       ui.reply.result = null;
       ui.reply.seenIds.clear();
@@ -1375,6 +1376,16 @@
         `<option value="${esc(c.id)}">${esc(c.label)}</option>`
       ).join('');
 
+      let lexicon = null;
+      if (settings.primaryField === 'id') {
+        try {
+          const lexRes = await fetch(`${dataDir}/lexicon-id.json`);
+          if (lexRes.ok) lexicon = await lexRes.json();
+        } catch (_) {
+          lexicon = null;
+        }
+      }
+
       engine = M.createEngine({
         settings,
         rules,
@@ -1382,7 +1393,8 @@
         phrases: phrasesDoc.phrases || [],
         topics: replyTopics,
         openers: openersData,
-        polish: polishData
+        polish: polishData,
+        lexicon
       });
 
       basePhrases = [...engine.phraseMap.values()].map(p => ({

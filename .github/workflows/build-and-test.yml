@@ -40,6 +40,7 @@ jobs:
           node scripts/test-v27.js
           node scripts/test-v27-review.js
           node scripts/test-v30-eval500.js
+          node scripts/test-v31-context.js
           node scripts/test-localization.js
 
       - name: Build standalone single-language web packages
@@ -53,6 +54,9 @@ jobs:
 
       - name: Verify rule & language matching parity
         run: node scripts/test-parity.js
+
+      - name: Run Spario V3.1 frozen 500-case eval, A-E ablation, full-text parity & latency gate
+        run: node scripts/test-v31-eval500.js
 
       - name: Run 64 real Chrome browser tests across 4 editions
         run: node scripts/test-browser.js
