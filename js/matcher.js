@@ -67,11 +67,11 @@
     return clean.split(/\s+/).slice(0, 2).join(' ');
   }
 
-  function getSemanticIntentKey(primary, secondary) {
-    const txt = `${primary || ''} ${secondary || ''}`;
+  function getSemanticIntentKey(primary) {
+    const txt = String(primary || '');
     if (!txt.trim()) return '';
     if (/不用.{0,3}回|不需要回|别回我|不急着回|nggak\s+usah\s+(?:buru-buru\s+)?balas|tidak\s+perlu\s+balas/i.test(txt)) return 'no_reply_needed';
-    if (/快去睡|赶紧睡|早点睡|安心睡|睡个好觉|tidur\s+(?:duluan|nyenyak|lebih\s+awal)|cepet\s+tidur|segera\s+tidur/i.test(txt)) return 'push_sleep';
+    if (/快去睡|赶紧睡|早点睡|安心睡|睡个好觉|tidur\s+(?:duluan|nyenyak|lebih\s+awal|lebih\s+cepat)|cepet\s+tidur|segera\s+tidur/i.test(txt)) return 'push_sleep';
     if (/你吃了吗|吃什么了|吃了啥|udah\s+makan\s+belum|makan\s+apa\s+tadi/i.test(txt)) return 'ask_eat';
     if (/喝水|多喝热水|minum\s+air/i.test(txt)) return 'drink_water';
     if (/洗澡|洗个热水澡|mandi\s+air\s+hangat|mandi\s+dulu/i.test(txt)) return 'take_shower';
@@ -1488,17 +1488,6 @@
     }
 
     function selectDiverseBatch(ranked, seenSet, prefs, ctx, batchSize = 3) {
-      const unseen = ranked.filter(o => !seenSet.has(o.id));
-      if (!unseen.length) return { batch: [], remaining: 0 };
-
-      const isSensitive = Boolean(ctx?.isSensitive);
-      const isBoundary = Boolean(ctx?.isBoundary);
-      const sceneType = ctx?.sceneType || 'daily';
-      const goal = prefs?.goal || 'auto';
-      const target = ctx?.target || computeTargetSweetSpot(prefs, sceneType);
-      const maxQuestions = (isSensitive || sceneType === 'tired') ? 1 : 2;
-
-      // Lightweight freshness / rotation state (V2.3)
       const rot = ctx?.rotation || null;
       const shownSet = new Set(Array.isArray(rot?.shownIds) ? rot.shownIds.slice(-50) : []);
       const copiedSet = new Set(Array.isArray(rot?.copiedIds) ? rot.copiedIds.slice(-30) : []);
@@ -1507,6 +1496,19 @@
       const rng = (rot && rot.seed !== undefined && rot.seed !== null)
         ? createSeededRandom(rot.seed)
         : (rot?.enableRandom ? Math.random : null);
+
+      const rawUnseen = ranked.filter(o => !seenSet.has(o.id));
+      const nonDislikedUnseen = rawUnseen.filter(o => !dislikedSet.has(o.id));
+      // Never refill disliked items during "refresh" (seenSet.size > 0); only fall back on empty batch 1.
+      const unseen = nonDislikedUnseen.length ? nonDislikedUnseen : (seenSet.size === 0 ? rawUnseen : []);
+      if (!unseen.length) return { batch: [], remaining: 0 };
+
+      const isSensitive = Boolean(ctx?.isSensitive);
+      const isBoundary = Boolean(ctx?.isBoundary);
+      const sceneType = ctx?.sceneType || 'daily';
+      const goal = prefs?.goal || 'auto';
+      const target = ctx?.target || computeTargetSweetSpot(prefs, sceneType);
+      const maxQuestions = (isSensitive || sceneType === 'tired') ? 1 : 2;
 
       let slotOrder;
       if (isBoundary) {
@@ -1517,8 +1519,12 @@
         slotOrder = scoring.goalAdjust?.[goal]?.directionOrder || ['natural', 'fun', 'heartfelt'];
       }
 
+      const normTxt = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      const isQ = o => o.primary ? isQuestionText(o.primary) : isQuestionText(o.secondary);
+
       const chosen = [];
       const chosenIds = new Set();
+      const chosenNormTexts = new Set();
       const usedOpenings = new Set();
       const usedTechniques = new Set();
       const usedRewards = new Set();
@@ -1528,14 +1534,31 @@
 
       function pickForDirection(dirName) {
         const dirSpec = scoring.directionSpecs?.[dirName] || {};
-        const eligibleRaw = unseen.filter(cand => !chosenIds.has(cand.id));
+        const eligibleRaw = unseen.filter(cand => {
+          if (chosenIds.has(cand.id)) return false;
+          const nt = normTxt(cand.primary);
+          if (nt && chosenNormTexts.has(nt)) return false;
+          return true;
+        });
+        if (!eligibleRaw.length) return null;
+
+        // Featured-card priority: surface eligible unseen curated cards first (respecting direction when present).
+        const featuredEligible = eligibleRaw.filter(cand => cand._fromFeaturedCard && !dislikedSet.has(cand.id));
+        if (featuredEligible.length) {
+          const exactFeat = featuredEligible.filter(c => c.direction === dirName);
+          const chosenFeatPool = exactFeat.length ? exactFeat : featuredEligible;
+          chosenFeatPool.sort((a, b) =>
+            ((a._featuredOrder ?? 99) - (b._featuredOrder ?? 99)) ||
+            ((b._score ?? 0) - (a._score ?? 0)) ||
+            String(a.id).localeCompare(String(b.id))
+          );
+          return chosenFeatPool[0];
+        }
+
         const specificPool = eligibleRaw.filter(cand => cand._hasSpecificReqMatch);
         const eligibleAll = specificPool.length ? specificPool : eligibleRaw;
-        const hasNonQAll = eligibleAll.some(u => !isQuestionText(u.primary) && !isQuestionText(u.secondary));
-        const qFiltered = eligibleAll.filter(cand => {
-          const candIsQ = isQuestionText(cand.primary) || isQuestionText(cand.secondary);
-          return !(candIsQ && questionCount >= maxQuestions && hasNonQAll);
-        });
+        const hasNonQAll = eligibleAll.some(u => !isQ(u));
+        const qFiltered = eligibleAll.filter(cand => !(isQ(cand) && questionCount >= maxQuestions && hasNonQAll));
         const basePool = qFiltered.length ? qFiltered : eligibleAll;
 
         // On normal scenes, prefer exact-direction candidates for natural/heartfelt,
@@ -1551,10 +1574,6 @@
             const exactDirPool = basePool.filter(c => c.direction === dirName);
             pool = exactDirPool.length ? exactDirPool : basePool;
           }
-        }
-        if (dislikedSet.size > 0 && pool.length > 0 && pool.every(c => dislikedSet.has(c.id))) {
-          const nonDislikedBase = basePool.filter(c => !dislikedSet.has(c.id));
-          if (nonDislikedBase.length > 0) pool = nonDislikedBase;
         }
 
         const scored = [];
@@ -1582,8 +1601,8 @@
           const openKey = getOpeningKey(cand.primary);
           if (openKey && usedOpenings.has(openKey)) adj -= 24;
 
-          // Semantic intent & synonym-level deduplication (V2.5)
-          const intentKey = getSemanticIntentKey(cand.primary, cand.secondary);
+          // Semantic intent & synonym-level deduplication (primary-only for bilingual/monolingual parity)
+          const intentKey = getSemanticIntentKey(cand.primary);
           if (intentKey && usedIntentKeys.has(intentKey)) adj -= 28;
           if (chosenTokenSets.length > 0) {
             const cTokens = tokenSet(cand.primary || cand.secondary);
@@ -1631,10 +1650,12 @@
             : (['natural', 'fun', 'heartfelt'].includes(picked.direction) ? picked.direction : targetDir)
         });
         chosenIds.add(picked.id);
-        if (isQuestionText(picked.primary) || isQuestionText(picked.secondary)) questionCount++;
+        const pickedNt = normTxt(picked.primary);
+        if (pickedNt) chosenNormTexts.add(pickedNt);
+        if (isQ(picked)) questionCount++;
         const ok = getOpeningKey(picked.primary);
         if (ok) usedOpenings.add(ok);
-        const ik = getSemanticIntentKey(picked.primary, picked.secondary);
+        const ik = getSemanticIntentKey(picked.primary);
         if (ik) usedIntentKeys.add(ik);
         chosenTokenSets.push(tokenSet(picked.primary || picked.secondary));
         for (const t of (picked.technique || [])) usedTechniques.add(t);
@@ -1642,7 +1663,7 @@
       }
 
       for (const c of chosen) seenSet.add(c.id);
-      const remaining = ranked.filter(o => !seenSet.has(o.id)).length;
+      const remaining = ranked.filter(o => !seenSet.has(o.id) && !dislikedSet.has(o.id)).length;
       return { batch: chosen, remaining };
     }
 
@@ -2087,7 +2108,7 @@
       // Final Consistency Validation (V2.7): applies to primary, secondary, and fallback paths
       const finalOptions = ranked.filter(o => {
         const id = String(o.id || '');
-        const txt = `${o.primary || ''} ${o.secondary || ''}`;
+        const txt = String(o.primary || o.secondary || '');
         if (intentFrame.intent === 'reject_invite' || intentFrame.intent === 'stop_invite' || intentFrame.intent === 'stop_contact') {
           if (/^(rep-inv|chat-2206|chat-2207|chat-2190|chat-2192)/.test(id)) return false;
           if (/好呀，?一起|约饭必须响应|Boleh yuk makan|Gas aja|Siap aku mau|oke gas aku ikut/i.test(txt)) return false;

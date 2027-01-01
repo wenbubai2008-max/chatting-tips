@@ -450,6 +450,35 @@
     out.manual = false;
     out.matchLayer = 'v34-' + k;
 
+    const normPrimary = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const allowSubSceneFallback = (subKey, opt) => {
+      if (!opt || opt.stageMin > stage || opt.qualityTier === 'C') return false;
+      const t = normPrimary(opt.primary);
+      if (!t) return opt.contentType === 'noReply' || opt.contentType === 'advice';
+      if (subKey === 'altcoffee') {
+        if (/\b(gak|tidak|bukan)\s+(mau|pengen|ingin|minum|usah)\s+(ngopi|kopi)\b/.test(t)) return false;
+        if (/\b(makan|nonton|bioskop|film)\b/.test(t) && !/\b(kopi|ngopi|kafe|minum)\b/.test(t)) return false;
+      } else if (subKey === 'alteat') {
+        if (/\b(gak|tidak|bukan)\s+(mau|pengen|ingin|usah)\s+makan\b/.test(t)) return false;
+        if (/\b(ngopi|kopi|kafe|nonton|bioskop|film)\b/.test(t) && !/\b(makan|kuliner|laper|lapar)\b/.test(t)) return false;
+      } else if (subKey === 'cancel') {
+        if (/\b(gas|ayo|ayok|yuk jadi|jadi ketemu|sampai ketemu|ketemu sesuai jadwal)\b/.test(t) && !/\b(lain kali|reschedule|ganti|pindah|undur|tunda)\b/.test(t)) return false;
+      } else if (subKey === 'accept') {
+        if (/\b(batal|undur|tunda|gak bisa|tidak bisa|menolak|lain kali aja|nggak jadi|gak jadi)\b/.test(t)) return false;
+      } else if (subKey === 'wait') {
+        if (/\b(hasil\w*\s+(bagus|baik|normal|aman)|lega\s+dengar\s+hasil|syukur\s+hasil\w*\s+(bagus|baik|normal))\b/.test(t)) return false;
+      } else if (subKey === 'again') {
+        if (/\b(hasil\w*\s+(bagus|baik|normal|aman)|sudah\s+tuntas|udah\s+sembuh\s+total|gak\s+perlu\s+kontrol)\b/.test(t)) return false;
+      } else if (subKey === 'good') {
+        if (/\b(belum\s+keluar|nunggu\s+hasil|menunggu\s+hasil|kontrol\s+ulang|tes\s+ulang|periksa\s+lagi)\b/.test(t)) return false;
+      } else if (subKey === 'future') {
+        if (/\b(selesai\s+shift|kelar\s+shift|pulang\s+shift|habis\s+shift|udah\s+kelar)\b/.test(t)) return false;
+      } else if (subKey === 'shift') {
+        if (/\b(sebelum\s+shift|mau\s+berangkat\s+shift|semangat\s+shift|hati\s+hati\s+di\s+shift)\b/.test(t)) return false;
+      }
+      return true;
+    };
+
     if (k === '!stop_contact') {
       out.options = out.options.filter(x => x.contentType === 'noReply');
     } else if (k.startsWith('!')) {
@@ -461,8 +490,29 @@
       const picked = entry.lines
         .filter(l => (l.stageMin ?? 0) <= stage)
         .map(l => buildCardOption(engine, l.id, l.direction, out.topic))
-        .filter(o => o && o.stageMin <= stage && o.qualityTier !== 'C');
-      if (picked.length) out.options = picked;
+        .filter(o => o && o.stageMin <= stage && o.qualityTier !== 'C' && (!out.safety || (o.direction !== 'fun' && (o.surprise ?? 0) <= 40)));
+      const fallback = (out.options || []).filter(o => allowSubSceneFallback(k, o));
+      const maxFbScore = fallback.reduce((m, o) => Math.max(m, Number.isFinite(o._score) ? o._score : 0), 0);
+      const seenIds = new Set();
+      const seenTexts = new Set();
+      const merged = [];
+      picked.forEach((o, idx) => {
+        const keyId = o.ref || o.id;
+        const keyTxt = normPrimary(o.primary);
+        if (seenIds.has(keyId) || (keyTxt && seenTexts.has(keyTxt))) return;
+        seenIds.add(keyId);
+        if (keyTxt) seenTexts.add(keyTxt);
+        merged.push({ ...o, _fromFeaturedCard: true, _featuredOrder: idx, _score: maxFbScore + 15 - idx * 0.1 });
+      });
+      for (const o of fallback) {
+        const keyId = o.ref || o.id;
+        const keyTxt = normPrimary(o.primary);
+        if (seenIds.has(keyId) || (keyTxt && seenTexts.has(keyTxt))) continue;
+        seenIds.add(keyId);
+        if (keyTxt) seenTexts.add(keyTxt);
+        merged.push(o);
+      }
+      if (merged.length) out.options = merged;
     }
 
     return out.options.length ? out : fail();
